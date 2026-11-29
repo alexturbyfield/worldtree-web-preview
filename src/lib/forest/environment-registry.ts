@@ -35,7 +35,7 @@ function legacyRoute(r:EnvironmentContext,q:URLSearchParams):EnvironmentRoute{
  if(waveEntry)return {kind:'wave',adapter:waveEntry.adapter,sceneId:waveEntry.id,variant:q.get('fieldStudy')==='rebuild'?'rebuild':'original'};
  return geographicRoute(r);
 }
-function normalizedSettings(search:string){const q=new URLSearchParams(search),normalized=new URLSearchParams(sceneQuery(parseSceneQuery(q))),seen=new Set<string>();for(const [key,value]of q){if(seen.has(key))throw Error('Repeated scene parameters are not a pinned checkpoint');seen.add(key);if(key!=='referenceScene'&&key!=='autoEnvironment'&&key!=='timeOfDay'&&key!=='weather'&&!CORE_KEYS.includes(key))normalized.set(key,value);}normalized.sort();return normalized.toString();}
+function normalizedSettings(search:string){const q=new URLSearchParams(search),normalized=new URLSearchParams(sceneQuery(parseSceneQuery(q))),seen=new Set<string>();for(const [key,value]of q){if(seen.has(key))throw Error('Repeated scene parameters are not a pinned checkpoint');seen.add(key);if(key!=='referenceScene'&&key!=='autoEnvironment'&&key!=='timeOfDay'&&key!=='weather'&&key!=='waterfront'&&!CORE_KEYS.includes(key))normalized.set(key,value);}normalized.sort();return normalized.toString();}
 export function resolveEnvironmentSelection(r:EnvironmentContext,search:string):EnvironmentSelectionManifest{
  const q=new URLSearchParams(search),requested=q.get('referenceScene'),reference=requested?environmentById(requested):undefined,notices:string[]=[];
  let route=legacyRoute(r,q),automatic=resolveAutomaticEnvironment(r,search);

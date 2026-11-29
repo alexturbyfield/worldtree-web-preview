@@ -36,7 +36,7 @@ export function mountainRidges(scene:T.Scene,seed:string){
   const uv:number[]=[];for(let i=0;i<positions.length;i+=3)uv.push((positions[i]+130)/80+layer*.17,(positions[i+1]+5)/80+layer*.06);g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));
   const material=new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide,fog:false});
   if(painted){const air=new T.Color(landscapePalette.ridges[layer]);material.onBeforeCompile=shader=>{shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>\n#ifdef USE_MAP\ndiffuseColor.rgb=mix(vec3(${air.r.toFixed(5)},${air.g.toFixed(5)},${air.b.toFixed(5)}),diffuseColor.rgb,${[.28,.53,.82][layer].toFixed(3)});\n#endif`);};material.customProgramCacheKey=()=>`painted-mountain-v1-${layer}`;}
-  scene.add(new T.Mesh(g,material));ridges.push({geometry:g,material,layer});
+  const mesh=new T.Mesh(g,material);mesh.name='encounter-landscape-ridge';scene.add(mesh);ridges.push({geometry:g,material,layer});
  }
  return ()=>{disposed=true;texture?.dispose();};
 }

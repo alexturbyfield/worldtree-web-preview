@@ -8,6 +8,8 @@ Forest Explorer offers Sunset and Moonlight under Time of day. Both presets pres
 
 Forest Explorer also offers Rain, Fog and climate-gated Snow under Weather. [Weather renders, capture settings and climate provenance](../artifacts/weather/README.md)
 
+The Waterfront control offers a lake basin, a river bend and an ocean shore in composed encounters. [Waterfront comparisons and capture notes](../artifacts/waterfront/README.md)
+
 ## All developed regional checkpoints accepted
 
 [Human batch approval](feedback/all-developed-regions-approved.json): 15 regional recipe directions cover all 14 existing RESOLVE biome families at prototype level. This supersedes pending artistic-review labels for retained checkpoints; historical critiques remain intact. Regional recipes stay opt-in. Global ecological routing, multi-region robustness and physical-mobile performance remain separate work.
