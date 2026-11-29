@@ -1,0 +1,80 @@
+{
+  "key": "hamamelis-vernalis",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=hamamelis-vernalis-botanical",
+  "fit": {
+    "height": 2.077319622039795,
+    "width": 2.5149645805358887,
+    "depth": 2.460577368736267
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8604
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8604
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 4284
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.26188857087488004,
+        1.5624369527696575,
+        4.364809514581334
+      ],
+      "target": [
+        0,
+        1.0386598110198975,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8604
+    }
+  ]
+}

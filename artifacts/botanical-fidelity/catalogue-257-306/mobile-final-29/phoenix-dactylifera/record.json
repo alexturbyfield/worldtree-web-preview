@@ -1,0 +1,43 @@
+{
+  "key": "phoenix-dactylifera",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=phoenix-dactylifera-botanical",
+  "fit": {
+    "height": 8.226171493530273,
+    "width": 4.948266983032227,
+    "depth": 5.333497762680054
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1984
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 1984,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 16.700000000000045,
+    "p95FrameMs": 16.700000000000045,
+    "samples": 15
+  }
+}

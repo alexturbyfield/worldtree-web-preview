@@ -1,0 +1,226 @@
+{
+  "heros": {
+    "boreal": {
+      "models": [
+        "picea-abies",
+        "picea-obovata",
+        "pinus-sylvestris",
+        "betula-pendula"
+      ],
+      "cork": null,
+      "drawCalls": [
+        21,
+        27
+      ],
+      "triangles": [
+        957080,
+        1478972
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "conifer": {
+      "models": [
+        "picea-laxa",
+        "picea-sitchensis"
+      ],
+      "cork": null,
+      "drawCalls": [
+        20,
+        24
+      ],
+      "triangles": [
+        939284,
+        1337876
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "dryforest": {
+      "models": [
+        "kapok"
+      ],
+      "cork": null,
+      "drawCalls": [
+        230,
+        225
+      ],
+      "triangles": [
+        4650816,
+        4337184
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "hispaniola": {
+      "models": [
+        "pinus-occidentalis"
+      ],
+      "cork": null,
+      "drawCalls": [
+        13,
+        15
+      ],
+      "triangles": [
+        824576,
+        1026784
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "mangrove": {
+      "models": [
+        "avicennia-marina"
+      ],
+      "cork": null,
+      "drawCalls": [
+        20,
+        20
+      ],
+      "triangles": [
+        5641414,
+        4979878
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "mediterranean": {
+      "models": [
+        "quercus-ilex"
+      ],
+      "cork": "Quercus suber",
+      "drawCalls": [
+        29,
+        29
+      ],
+      "triangles": [
+        2665592,
+        2603624
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "prairie": {
+      "models": [
+        "salix-nigra",
+        "populus-deltoides"
+      ],
+      "cork": null,
+      "drawCalls": [
+        31,
+        33
+      ],
+      "triangles": [
+        1115588,
+        1093100
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "rainforest": {
+      "models": [
+        "madhuca-montana",
+        "stemonurus-grandifolius",
+        "dryobalanops-aromatica",
+        "rubroshorea-leprosula",
+        "sindora-beccariana",
+        "koompassia-excelsa",
+        "eusideroxylon-zwageri"
+      ],
+      "cork": null,
+      "drawCalls": [
+        15,
+        30
+      ],
+      "triangles": [
+        1507388,
+        1444796
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": false
+    },
+    "tropicalpine": {
+      "models": [],
+      "cork": null,
+      "drawCalls": [
+        13,
+        13
+      ],
+      "triangles": [
+        830848,
+        830848
+      ],
+      "reproducedCamera": true,
+      "pixelIdentical": true
+    }
+  },
+  "protectedRGBHashes": {
+    "mangrove-hero.png": "ea888804714d89c4baf8b61fe3f07255a26b725b85d9dbd19eddcf9d45c1e44d",
+    "mangrove-inspection.png": "d857dd6ed448c4b7ff88ce3bb33837b07360a0bf19a6db85e80f2125a1560061",
+    "puget-hero.png": "39f1953fc5a817dbf8f43a9aca4ebb0e4b24b5e354f13de58856458dde377917",
+    "puget-inspection.png": "cd8883cb1c9fcfacaa5a83ab3d0e529f395f045e2affb364696c44adf6e13307",
+    "rainforest-hero.png": "755703edebecf61d90fd0ed628b5248f8a5813608fd7b4f6f0fc5d047cf06220",
+    "rainforest-inspection.png": "4ead7086c15ab9525b21461746ac5c15341286dfb528501b1abb741f30f84e65"
+  },
+  "mobileSoftwareWebGL": {
+    "boreal": {
+      "calls": [
+        21,
+        27
+      ],
+      "triangles": [
+        957080,
+        1478972
+      ],
+      "pixelRatio": 0.85
+    },
+    "conifer": {
+      "calls": [
+        20,
+        24
+      ],
+      "triangles": [
+        939284,
+        1337876
+      ],
+      "pixelRatio": 0.85
+    },
+    "mangrove": {
+      "calls": [
+        20,
+        20
+      ],
+      "triangles": [
+        5641414,
+        4979878
+      ],
+      "pixelRatio": 0.85
+    },
+    "rainforest": {
+      "calls": [
+        15,
+        30
+      ],
+      "triangles": [
+        1507388,
+        1444796
+      ],
+      "pixelRatio": 0.85
+    }
+  },
+  "secondSeed": "41",
+  "holdoutModels": {
+    "boreal": [
+      "picea-abies",
+      "pinus-sylvestris",
+      "picea-obovata",
+      "betula-pubescens",
+      "betula-pendula"
+    ],
+    "hispaniola": [
+      "pinus-occidentalis"
+    ]
+  },
+  "targetedTestsPassed": 80,
+  "typeScriptNoEmit": true
+}

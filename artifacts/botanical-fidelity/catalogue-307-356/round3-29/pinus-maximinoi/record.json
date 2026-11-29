@@ -1,0 +1,80 @@
+{
+  "key": "pinus-maximinoi",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-maximinoi-botanical",
+  "fit": {
+    "height": 14.018857955932617,
+    "width": 7.959073066711426,
+    "depth": 7.724923610687256
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17688
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17688
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.767363402542781,
+        10.54415578305187,
+        29.45605670904635
+      ],
+      "target": [
+        0,
+        7.009428977966309,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3192
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.767363402542781,
+        10.54415578305187,
+        29.45605670904635
+      ],
+      "target": [
+        0,
+        7.009428977966309,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17688
+    }
+  ]
+}

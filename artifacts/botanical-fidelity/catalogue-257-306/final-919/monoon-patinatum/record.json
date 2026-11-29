@@ -1,0 +1,80 @@
+{
+  "key": "monoon-patinatum",
+  "seed": "919",
+  "url": "http://localhost:3001/lab?species=oak&structure=919&appearance=garden&wind=0&study=monoon-patinatum-botanical",
+  "fit": {
+    "height": 13.215705871582031,
+    "width": 7.077175140380859,
+    "depth": 7.430413722991943
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28656
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28656
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15408
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.666109676667309,
+        9.940072289125634,
+        27.768494611121817
+      ],
+      "target": [
+        0,
+        6.607852935791016,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28656
+    }
+  ]
+}

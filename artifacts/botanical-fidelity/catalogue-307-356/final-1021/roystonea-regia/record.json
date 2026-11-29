@@ -1,0 +1,80 @@
+{
+  "key": "roystonea-regia",
+  "seed": "1021",
+  "url": "http://localhost:3001/lab?species=oak&structure=1021&appearance=garden&wind=0&study=roystonea-regia-botanical",
+  "fit": {
+    "height": 9.429795265197754,
+    "width": 4.398693561553955,
+    "depth": 4.1419618129730225
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 706
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 706
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 322
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.1888183115607431,
+        7.092534255720363,
+        19.813638526012387
+      ],
+      "target": [
+        0,
+        4.714897632598877,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 706
+    }
+  ]
+}

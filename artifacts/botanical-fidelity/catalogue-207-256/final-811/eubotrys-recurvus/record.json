@@ -1,0 +1,80 @@
+{
+  "key": "eubotrys-recurvus",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=oak&structure=811&appearance=garden&wind=0&study=eubotrys-recurvus-botanical",
+  "fit": {
+    "height": 1.2728838920593262,
+    "width": 1.4939611554145813,
+    "depth": 1.5012489557266235
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10038
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10038
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 4998
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.16047301524728294,
+        0.957387976524229,
+        2.6745502541213826
+      ],
+      "target": [
+        0,
+        0.6364419460296631,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10038
+    }
+  ]
+}

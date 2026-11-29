@@ -1,0 +1,80 @@
+{
+  "key": "rubroshorea-leprosula",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=oak&structure=433&appearance=garden&wind=0&study=rubroshorea-leprosula-botanical",
+  "fit": {
+    "height": 16.614572525024414,
+    "width": 8.298266887664795,
+    "depth": 8.305284976959229
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15408
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.094606245524761,
+        12.49649875356173,
+        34.91010409207936
+      ],
+      "target": [
+        0,
+        8.307286262512207,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    }
+  ]
+}

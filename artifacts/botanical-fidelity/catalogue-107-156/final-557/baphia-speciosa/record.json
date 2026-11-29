@@ -1,0 +1,80 @@
+{
+  "key": "baphia-speciosa",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=oak&structure=557&appearance=garden&wind=0&study=baphia-speciosa-botanical",
+  "fit": {
+    "height": 1.2736339569091797,
+    "width": 1.4154961705207825,
+    "depth": 1.5062938928604126
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 7170
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 7170
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3570
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.1605675762428599,
+        0.9579521309403096,
+        2.6761262707143314
+      ],
+      "target": [
+        0,
+        0.6368169784545898,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 7170
+    }
+  ]
+}

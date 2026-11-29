@@ -1,0 +1,80 @@
+{
+  "key": "mwasumbia-alba",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=mwasumbia-alba-botanical",
+  "fit": {
+    "height": 1.9072198867797852,
+    "width": 1.8149401545524597,
+    "depth": 1.8723328709602356
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17568
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17568
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 10512
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.24044402469103524,
+        1.434497992771963,
+        4.007400411517254
+      ],
+      "target": [
+        0,
+        0.9536099433898926,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17568
+    }
+  ]
+}

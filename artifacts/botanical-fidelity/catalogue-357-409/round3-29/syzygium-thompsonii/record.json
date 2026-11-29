@@ -1,0 +1,80 @@
+{
+  "key": "syzygium-thompsonii",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=syzygium-thompsonii-botanical",
+  "fit": {
+    "height": 7.147918224334717,
+    "width": 5.561769723892212,
+    "depth": 5.686309814453125
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21192
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21192
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 11232
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.901141099636553,
+        5.376241311440465,
+        15.019018327275884
+      ],
+      "target": [
+        0,
+        3.5739591121673584,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21192
+    }
+  ]
+}

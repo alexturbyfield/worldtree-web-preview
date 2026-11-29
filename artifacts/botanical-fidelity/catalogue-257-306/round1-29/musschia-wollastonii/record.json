@@ -1,0 +1,80 @@
+{
+  "key": "musschia-wollastonii",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=musschia-wollastonii-botanical",
+  "fit": {
+    "height": 0.8155734539031982,
+    "width": 0.5647425651550293,
+    "depth": 0.6234875619411469
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5234
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5234
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 2282
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.10281969323356574,
+        0.6134261134187307,
+        1.7136615538927626
+      ],
+      "target": [
+        0,
+        0.4077867269515991,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5234
+    }
+  ]
+}

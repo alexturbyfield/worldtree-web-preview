@@ -1,0 +1,34 @@
+✔ 15 approved reference recipes cover all 14 existing biome families (1.8401ms)
+✔ registered queries resolve to their existing adapters and exact settings (12.4947ms)
+✔ legacy routing keeps alpine, expansion, wave1 and geographic precedence (0.34ms)
+✔ scope guards, source gaps and rock/ice retain safe fallback (0.7175ms)
+✔ diagram is never mislabeled as the approved regional render (0.2624ms)
+✔ editing seeds preserves full adapter flags, but invalidates approval (0.3639ms)
+✔ scene export is additive and separates candidate geometry from study vegetation (0.404ms)
+✔ unverified legacy alpine geography and duplicate parameters cannot claim checkpoint approval (0.3103ms)
+(node:13004) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ catalogue-backed pilot location: woodland-europe (13.5905ms)
+✔ catalogue-backed pilot location: woodland-appalachia (62.1834ms)
+✔ catalogue-backed pilot location: woodland-japan (7.0805ms)
+✔ catalogue-backed pilot location: prairie-oklahoma (32.5212ms)
+✔ catalogue-backed pilot location: prairie-pampas (2.2479ms)
+✔ catalogue-backed pilot location: prairie-mongolia (2.2327ms)
+✔ catalogue-backed pilot location: dryforest-costa-rica (20.5585ms)
+✔ catalogue-backed pilot location: dryforest-nicaragua (19.7694ms)
+✔ catalogue-backed pilot location: dryforest-mexico (10.2621ms)
+✔ pilot rejects unsupported location, missing data, filters and conflicting selectors (8.3282ms)
+✔ every protected reference remains outside the pilot and retains its checkpoint (4.4201ms)
+(node:2576) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ Wave1 preview is explicit and cannot override RESOLVE biome data (2.7085ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 820.0866

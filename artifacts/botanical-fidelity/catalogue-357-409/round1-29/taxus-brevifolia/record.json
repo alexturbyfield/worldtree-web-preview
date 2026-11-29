@@ -1,0 +1,80 @@
+{
+  "key": "taxus-brevifolia",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=29&appearance=garden&wind=0&study=taxus-brevifolia-botanical",
+  "fit": {
+    "height": 4.850736141204834,
+    "width": 5.775741100311279,
+    "depth": 5.84145975112915
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10784
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10784
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 2688
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.6115343745050941,
+        3.648436819612605,
+        10.192239575084901
+      ],
+      "target": [
+        0,
+        2.425368070602417,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10784
+    }
+  ]
+}

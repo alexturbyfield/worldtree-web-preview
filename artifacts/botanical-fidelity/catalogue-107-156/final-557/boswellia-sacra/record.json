@@ -1,0 +1,80 @@
+{
+  "key": "boswellia-sacra",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=oak&structure=557&appearance=garden&wind=0&study=boswellia-sacra-botanical",
+  "fit": {
+    "height": 3.230587959289551,
+    "width": 3.0274332761764526,
+    "depth": 3.1333378553390503
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5736
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5736
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 2856
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.40728160210279274,
+        2.429857183850361,
+        6.788026701713213
+      ],
+      "target": [
+        0,
+        1.6152939796447754,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5736
+    }
+  ]
+}

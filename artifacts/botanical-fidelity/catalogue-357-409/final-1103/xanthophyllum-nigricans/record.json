@@ -1,0 +1,80 @@
+{
+  "key": "xanthophyllum-nigricans",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=oak&structure=1103&appearance=garden&wind=0&study=xanthophyllum-nigricans-botanical",
+  "fit": {
+    "height": 6.640475273132324,
+    "width": 3.603398084640503,
+    "depth": 3.2372652292251587
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 20208
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 20208
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 11136
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8371675503180165,
+        4.994572737202195,
+        13.952792505300277
+      ],
+      "target": [
+        0,
+        3.320237636566162,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 20208
+    }
+  ]
+}

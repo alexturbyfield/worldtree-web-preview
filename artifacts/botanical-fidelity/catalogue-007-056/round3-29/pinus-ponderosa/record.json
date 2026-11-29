@@ -1,0 +1,80 @@
+{
+  "key": "pinus-ponderosa",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=ponderosa&structure=29&appearance=garden&wind=0&study=pinus-ponderosa-botanical",
+  "fit": {
+    "height": 12.625354766845703,
+    "width": 8.198453426361084,
+    "depth": 8.115079164505005
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.3920050635342038,
+        8.304753973961718,
+        23.200084392236732
+      ],
+      "target": [
+        0,
+        5.5207438468933105,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14600
+    },
+    {
+      "view": "side",
+      "camera": [
+        23.200084392236732,
+        8.304753973961718,
+        -1.3920050635342038
+      ],
+      "target": [
+        0,
+        5.5207438468933105,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14600
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.3920050635342038,
+        8.304753973961718,
+        23.200084392236732
+      ],
+      "target": [
+        0,
+        5.5207438468933105,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 7784
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.591683861066535,
+        9.496045105555922,
+        26.528064351108917
+      ],
+      "target": [
+        0,
+        6.312677383422852,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14600
+    }
+  ]
+}

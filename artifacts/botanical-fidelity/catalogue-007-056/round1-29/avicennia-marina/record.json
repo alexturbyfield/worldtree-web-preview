@@ -1,0 +1,80 @@
+{
+  "key": "avicennia-marina",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=avicennia&structure=29&appearance=garden&wind=0&study=avicennia-marina-botanical",
+  "fit": {
+    "height": 3.585073471069336,
+    "width": 6.281000137329102,
+    "depth": 6.253565788269043
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.6177450901979346,
+        3.5384901803958693,
+        10.29575150329891
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32328
+    },
+    {
+      "view": "side",
+      "camera": [
+        10.29575150329891,
+        3.5384901803958693,
+        -0.6177450901979346
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32328
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.6177450901979346,
+        3.5384901803958693,
+        10.29575150329891
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 23760
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.49886447096154923,
+        2.7902656774577665,
+        8.314407849359155
+      ],
+      "target": [
+        0,
+        1.792536735534668,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32328
+    }
+  ]
+}

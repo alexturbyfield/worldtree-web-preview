@@ -1,0 +1,80 @@
+{
+  "key": "vangueria-schliebenii",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=oak&structure=1103&appearance=garden&wind=0&study=vangueria-schliebenii-botanical",
+  "fit": {
+    "height": 4.496720314025879,
+    "width": 3.757871627807617,
+    "depth": 3.341457962989807
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 20496
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 20496
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 11424
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.5669034481597554,
+        3.3821670533324504,
+        9.448390802662589
+      ],
+      "target": [
+        0,
+        2.2483601570129395,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 20496
+    }
+  ]
+}

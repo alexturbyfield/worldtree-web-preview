@@ -1,0 +1,80 @@
+{
+  "key": "salix-nigra",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=oak&structure=311&appearance=garden&wind=0&study=salix-nigra-botanical",
+  "fit": {
+    "height": 7.121906280517578,
+    "width": 7.256783485412598,
+    "depth": 8.243033170700073
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 34248
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 34248
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 19920
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8978617627835852,
+        5.35667666582596,
+        14.964362713059755
+      ],
+      "target": [
+        0,
+        3.560953140258789,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 34248
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "key": "vateria-indica",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=oak&structure=433&appearance=garden&wind=0&study=vateria-indica-botanical",
+  "fit": {
+    "height": 14.225735664367676,
+    "width": 8.785229682922363,
+    "depth": 9.444832801818848
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15408
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.793444563493221,
+        10.69975695917028,
+        29.89074272488702
+      ],
+      "target": [
+        0,
+        7.112867832183838,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.8092182607311988,
+          34
+        ],
+        "quaternion": [
+          0.02219191195509899,
+          0,
+          0,
+          0.9997537291972344
+        ],
+        "fov": 47
+      },
+      "calls": 13,
+      "triangles": 1070504,
+      "textures": 11
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.8092182607312,
+          76
+        ],
+        "quaternion": [
+          -0.15904261617240018,
+          0.27666891289722356,
+          0.046485783283363113,
+          0.9465721477150272
+        ],
+        "fov": 47
+      },
+      "calls": 13,
+      "triangles": 1070504,
+      "textures": 11
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "rainforest",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "rainforest-borneo",
+          "name": "Borneo lowland forest",
+          "family": "rainforest",
+          "biome": 1,
+          "eco": 219,
+          "lat": 1.49259730950007,
+          "lon": 112.82353468527072,
+          "area": "BOR"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "2448443971",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Sindora beccariana",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Koompassia excelsa",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Rubroshorea leprosula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Xanthophyllum nigricans",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Dryobalanops aromatica",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Eusideroxylon zwageri",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Stemonurus grandifolius",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Madhuca montana",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Dipterocarpus grandiflorus",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "rainforest-borneo",
+        "name": "Borneo lowland forest",
+        "family": "rainforest",
+        "biome": 1,
+        "eco": 219,
+        "lat": 1.49259730950007,
+        "lon": 112.82353468527072,
+        "area": "BOR"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2448443971",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Sindora beccariana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Koompassia excelsa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Rubroshorea leprosula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Xanthophyllum nigricans",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Dryobalanops aromatica",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Eusideroxylon zwageri",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Stemonurus grandifolius",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Madhuca montana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Dipterocarpus grandiflorus",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "rainforest-borneo",
+      "name": "Borneo lowland forest",
+      "family": "rainforest",
+      "biome": 1,
+      "eco": 219,
+      "lat": 1.49259730950007,
+      "lon": 112.82353468527072,
+      "area": "BOR"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "2448443971",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Sindora beccariana",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Koompassia excelsa",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Rubroshorea leprosula",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Xanthophyllum nigricans",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Dryobalanops aromatica",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Eusideroxylon zwageri",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Stemonurus grandifolius",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Madhuca montana",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Dipterocarpus grandiflorus",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": {
+    "family": "rainforest",
+    "sourceBiome": 1,
+    "treeIdentity": "regional-candidate-architecture",
+    "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+  },
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "rainforest-borneo",
+    "name": "Borneo lowland forest",
+    "family": "rainforest",
+    "biome": 1,
+    "eco": 219,
+    "lat": 1.49259730950007,
+    "lon": 112.82353468527072,
+    "area": "BOR"
+  },
+  "query": "lat=1.49259730950007&lon=112.82353468527072&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=rainforest-borneo",
+  "errors": []
+}

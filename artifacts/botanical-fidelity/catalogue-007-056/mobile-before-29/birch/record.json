@@ -1,0 +1,43 @@
+{
+  "key": "birch",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=birch&structure=29&appearance=garden&wind=0",
+  "fit": {
+    "height": 7.6131768226623535,
+    "width": 3.4522151947021484,
+    "depth": 3.5478039979934692
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.9597964495935468,
+        5.72618131051827,
+        15.996607493225781
+      ],
+      "target": [
+        0,
+        3.8065884113311768,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13944
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 13944,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 16.699999999999932,
+    "p95FrameMs": 16.700000000000045,
+    "samples": 15
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "key": "dracaena-cinnabari",
+  "seed": "709",
+  "url": "http://localhost:3001/lab?species=oak&structure=709&appearance=garden&wind=0&study=dracaena-cinnabari-botanical",
+  "fit": {
+    "height": 4.9346208572387695,
+    "width": 6.039907455444336,
+    "depth": 6.0823609828948975
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22526
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22526
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 6398
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.62210975643828,
+        3.711529941495945,
+        10.368495940638
+      ],
+      "target": [
+        0,
+        2.4673104286193848,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22526
+    }
+  ]
+}

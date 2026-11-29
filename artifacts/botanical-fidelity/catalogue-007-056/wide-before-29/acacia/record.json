@@ -1,0 +1,63 @@
+{
+  "key": "acacia",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=acacia&structure=29&appearance=garden&wind=0&editor=previous",
+  "fit": {
+    "height": 6.181044101715088,
+    "width": 11.083586692810059,
+    "depth": 10.345361232757568
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1686
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1686
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1686
+    }
+  ]
+}

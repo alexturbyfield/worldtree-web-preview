@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.604738268866948,
+          34
+        ],
+        "quaternion": [
+          0.013745477729516167,
+          0,
+          0,
+          0.9999055264583686
+        ],
+        "fov": 47
+      },
+      "calls": 7,
+      "triangles": 295452,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.604738268866946,
+          76
+        ],
+        "quaternion": [
+          -0.1582912878383918,
+          0.2767057207326744,
+          0.04626618122355102,
+          0.9466980790005144
+        ],
+        "fov": 47
+      },
+      "calls": 7,
+      "triangles": 295452,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "conifer-bc",
+    "name": "British Columbia coastal forest",
+    "family": "conifer",
+    "biome": 5,
+    "eco": 349,
+    "lat": 52.84538420850012,
+    "lon": -127.29099170961274,
+    "area": "BRC"
+  },
+  "query": "lat=52.84538420850012&lon=-127.29099170961274&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

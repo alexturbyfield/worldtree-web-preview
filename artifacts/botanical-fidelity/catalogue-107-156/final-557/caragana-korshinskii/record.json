@@ -1,0 +1,80 @@
+{
+  "key": "caragana-korshinskii",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=oak&structure=557&appearance=garden&wind=0&study=caragana-korshinskii-botanical",
+  "fit": {
+    "height": 1.4267913103103638,
+    "width": 1.2769911885261536,
+    "depth": 1.304690420627594
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12906
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12906
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 6426
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.17987618911863362,
+        1.073148033392449,
+        2.9979364853105603
+      ],
+      "target": [
+        0,
+        0.7133956551551819,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12906
+    }
+  ]
+}

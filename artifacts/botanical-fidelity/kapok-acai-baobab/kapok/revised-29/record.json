@@ -1,0 +1,62 @@
+{
+  "url": "http://localhost:3001/lab?species=kapok&structure=29&appearance=garden&study=kapok-botanical",
+  "specimen": "kapok",
+  "seed": "29",
+  "resolution": [
+    640,
+    360
+  ],
+  "views": [
+    {
+      "view": "front",
+      "position": [
+        2.64,
+        15.120000000000001,
+        43.44
+      ],
+      "target": [
+        0,
+        12,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 43872
+    },
+    {
+      "view": "side",
+      "position": [
+        42.96,
+        15.120000000000001,
+        6
+      ],
+      "target": [
+        0,
+        12,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 43872
+    },
+    {
+      "view": "wood",
+      "position": [
+        2.64,
+        15.120000000000001,
+        43.44
+      ],
+      "target": [
+        0,
+        12,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 31776
+    }
+  ]
+}

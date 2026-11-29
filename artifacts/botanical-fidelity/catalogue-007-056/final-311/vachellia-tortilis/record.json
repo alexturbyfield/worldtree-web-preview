@@ -1,0 +1,80 @@
+{
+  "key": "vachellia-tortilis",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=acacia&structure=311&appearance=garden&wind=0&study=vachellia-tortilis-botanical",
+  "fit": {
+    "height": 4.339359283447266,
+    "width": 8.620943069458008,
+    "depth": 8.232174396514893
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.8803068764485598,
+        4.851135803754664,
+        14.671781274142663
+      ],
+      "target": [
+        0,
+        3.090522050857544,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 38136
+    },
+    {
+      "view": "side",
+      "camera": [
+        14.671781274142663,
+        4.851135803754664,
+        -0.8803068764485598
+      ],
+      "target": [
+        0,
+        3.090522050857544,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 38136
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.6847129612328908,
+        3.5391055641894145,
+        11.411882687214847
+      ],
+      "target": [
+        0,
+        2.169679641723633,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 22368
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.6847129612328908,
+        3.5391055641894145,
+        11.411882687214847
+      ],
+      "target": [
+        0,
+        2.169679641723633,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 38136
+    }
+  ]
+}

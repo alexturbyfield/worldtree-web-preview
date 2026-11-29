@@ -1,0 +1,80 @@
+{
+  "key": "calpocalyx-atlanticus",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=oak&structure=557&appearance=garden&wind=0&study=calpocalyx-atlanticus-botanical",
+  "fit": {
+    "height": 3.89876389503479,
+    "width": 3.1168161630630493,
+    "depth": 2.9090681076049805
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29016
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29016
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15840
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.4915188273466769,
+        2.9324196022107487,
+        8.19198045577795
+      ],
+      "target": [
+        0,
+        1.949381947517395,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29016
+    }
+  ]
+}

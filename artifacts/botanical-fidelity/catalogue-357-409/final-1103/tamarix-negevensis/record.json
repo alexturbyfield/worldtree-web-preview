@@ -1,0 +1,80 @@
+{
+  "key": "tamarix-negevensis",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=oak&structure=1103&appearance=garden&wind=0&study=tamarix-negevensis-botanical",
+  "fit": {
+    "height": 1.9468406438827515,
+    "width": 2.5862674713134766,
+    "depth": 2.0923094153404236
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13706
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13706
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 4634
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.24543903044007245,
+        1.4642983828215206,
+        4.090650507334542
+      ],
+      "target": [
+        0,
+        0.9734203219413757,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13706
+    }
+  ]
+}

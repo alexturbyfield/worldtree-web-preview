@@ -1,0 +1,58 @@
+{
+  "unchanged": [
+    {
+      "path": "src/lib/studio/groups.ts",
+      "identicalToHEAD": true
+    },
+    {
+      "path": "src/lib/studio/geometry.ts",
+      "identicalToHEAD": true
+    },
+    {
+      "path": "src/lib/studio/conifer-foliage.ts",
+      "identicalToHEAD": true
+    },
+    {
+      "path": "src/lib/forest/recipe.ts",
+      "identicalToHEAD": true
+    },
+    {
+      "path": "src/lib/forest/library.ts",
+      "identicalToHEAD": true
+    },
+    {
+      "path": "src/lib/forest/presets.ts",
+      "identicalToHEAD": true
+    }
+  ],
+  "conifer": {
+    "actualIndices": 11952,
+    "oldTestExpectedIndices": 71712,
+    "reason": "Existing layered-bough geometry is not one nine-vertex card per source frond."
+  },
+  "placement": {
+    "density": 4,
+    "firstFourA": [
+      "Ribes bracteosum",
+      "Picea sitchensis",
+      "Purshia tridentata",
+      "Elaeagnus commutata"
+    ],
+    "firstFourB": [
+      "Pseudotsuga menziesii",
+      "Tsuga heterophylla",
+      "Taxus brevifolia",
+      "Physocarpus capitatus"
+    ],
+    "reason": "Existing spatial species patches change species assignments when placement seed changes; comparing entire models is not a valid placement-only invariant."
+  },
+  "fullRun": {
+    "tests": 47,
+    "passed": 45,
+    "failed": 2,
+    "failures": [
+      "Legacy conifer card-count assertion",
+      "36-tree model deep comparison exhausted array allocation while formatting a large mismatch"
+    ]
+  }
+}

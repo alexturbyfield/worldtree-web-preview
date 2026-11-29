@@ -1,0 +1,282 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.05620526029552742,
+          0,
+          0,
+          0.9984192349484818
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 925568,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          76
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 925568,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "savanna",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "savanna-tanzania",
+          "name": "Tanzanian savanna",
+          "family": "savanna",
+          "biome": 7,
+          "eco": 57,
+          "lat": -2.3,
+          "lon": 35.2,
+          "area": "TAN"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "2758373755",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "savanna-tanzania",
+        "name": "Tanzanian savanna",
+        "family": "savanna",
+        "biome": 7,
+        "eco": 57,
+        "lat": -2.3,
+        "lon": 35.2,
+        "area": "TAN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2758373755",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "savanna-tanzania",
+      "name": "Tanzanian savanna",
+      "family": "savanna",
+      "biome": 7,
+      "eco": 57,
+      "lat": -2.3,
+      "lon": 35.2,
+      "area": "TAN"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "2758373755",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": {
+    "regionalPlants": [],
+    "communities": [
+      {
+        "x": -8.460120552917942,
+        "z": 22,
+        "rx": 5.440291693434119,
+        "rz": 6.333961724303663
+      },
+      {
+        "x": 7.816349294735119,
+        "z": 19,
+        "rx": 3.6899570818059146,
+        "rz": 9.204195365309715
+      },
+      {
+        "x": -6.246652444824576,
+        "z": 16,
+        "rx": 3.785230482229963,
+        "rz": 9.295509308576584
+      },
+      {
+        "x": 7.1843221539165825,
+        "z": 13,
+        "rx": 4.224202168174088,
+        "rz": 7.080445264000446
+      },
+      {
+        "x": -72.83507487131283,
+        "z": -31.948818526696414,
+        "rx": 16.522413567639887,
+        "rz": 22.213890464045107
+      },
+      {
+        "x": 20.444848793325946,
+        "z": -42.82561727054417,
+        "rx": 9.97399887535721,
+        "rz": 15.066475812345743
+      },
+      {
+        "x": -9.821555935544893,
+        "z": -56.55685245478526,
+        "rx": 16.671538345515728,
+        "rz": 22.40698060207069
+      },
+      {
+        "x": 12.260454382980242,
+        "z": -60.1830840385519,
+        "rx": 12.26490437053144,
+        "rz": 19.27989027905278
+      },
+      {
+        "x": -18.676611786708236,
+        "z": -72.04863010626286,
+        "rx": 10.164111411198974,
+        "rz": 13.897890219232067
+      },
+      {
+        "x": 66.95172084937803,
+        "z": -80.23801138577983,
+        "rx": 18.964143436402082,
+        "rz": 21.644583689281717
+      },
+      {
+        "x": -19.501612612279132,
+        "z": -97.21918061329052,
+        "rx": 16.59939423482865,
+        "rz": 12.85965220630169
+      },
+      {
+        "x": 37.30029984586872,
+        "z": -99.35470473440364,
+        "rx": 9.979018548503518,
+        "rz": 19.69578776299022
+      },
+      {
+        "x": -18.89278845023364,
+        "z": -109.03295826353133,
+        "rx": 15.396066900342703,
+        "rz": 21.671793300891295
+      },
+      {
+        "x": 25.842564534163103,
+        "z": -121.58094137860462,
+        "rx": 10.156247666105628,
+        "rz": 21.95949339051731
+      },
+      {
+        "x": -57.87437526136637,
+        "z": -136.38565901620314,
+        "rx": 18.082663567736745,
+        "rz": 16.94521485432051
+      },
+      {
+        "x": 72.45979321980849,
+        "z": -146.80814933916554,
+        "rx": 14.646451026201248,
+        "rz": 23.018634552834556
+      },
+      {
+        "x": -18.01002226746641,
+        "z": -155.8779670014046,
+        "rx": 7.954868133179843,
+        "rz": 18.819686151342466
+      },
+      {
+        "x": 37.4922927536536,
+        "z": -161.5339381545782,
+        "rx": 13.613657152280211,
+        "rz": 22.231744716409594
+      }
+    ],
+    "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+    "nearTerrainUnchangedWithin": 70,
+    "regionalShrubs": false,
+    "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+  },
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "savanna-tanzania",
+    "name": "Tanzanian savanna",
+    "family": "savanna",
+    "biome": 7,
+    "eco": 57,
+    "lat": -2.3,
+    "lon": 35.2,
+    "area": "TAN"
+  },
+  "query": "lat=-2.3&lon=35.2&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=savanna-tanzania",
+  "errors": []
+}

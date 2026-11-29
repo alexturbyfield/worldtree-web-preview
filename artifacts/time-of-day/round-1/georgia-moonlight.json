@@ -1,0 +1,53 @@
+{
+  "position": [
+    0,
+    1.9987047284739181,
+    34
+  ],
+  "quaternion": [
+    -0.00014024709295553514,
+    0,
+    0,
+    0.9999999901653766
+  ],
+  "fov": 47,
+  "exposure": 0.89,
+  "calls": 27,
+  "triangles": 1515168,
+  "pixelRatio": 1,
+  "lights": [
+    [
+      "HemisphereLight",
+      0.7,
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      "DirectionalLight",
+      0.29,
+      [
+        30,
+        18,
+        -35
+      ]
+    ],
+    [
+      "DirectionalLight",
+      1.42,
+      [
+        20.686890768681028,
+        35.10976583626007,
+        -55.66770315411233
+      ]
+    ]
+  ],
+  "route": "temperate",
+  "active": {
+    "preset": "moonlight",
+    "elevation": 27,
+    "azimuth": 18
+  }
+}

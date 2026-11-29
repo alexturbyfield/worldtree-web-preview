@@ -1,0 +1,80 @@
+{
+  "key": "dryobalanops-aromatica",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=oak&structure=433&appearance=garden&wind=0&study=dryobalanops-aromatica-botanical",
+  "fit": {
+    "height": 18.421802520751953,
+    "width": 10.555951118469238,
+    "depth": 9.621991157531738
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15408
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.3224445019980515,
+        13.855790264372079,
+        38.70740836663419
+      ],
+      "target": [
+        0,
+        9.210901260375977,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28368
+    }
+  ]
+}

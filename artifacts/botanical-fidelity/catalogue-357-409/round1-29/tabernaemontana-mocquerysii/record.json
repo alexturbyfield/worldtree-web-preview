@@ -1,0 +1,80 @@
+{
+  "key": "tabernaemontana-mocquerysii",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=tabernaemontana-mocquerysii-botanical",
+  "fit": {
+    "height": 1.8737525939941406,
+    "width": 2.0372915863990784,
+    "depth": 1.8545962572097778
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17712
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17712
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 10656
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.23622478881337225,
+        1.4093258746238149,
+        3.9370798135562044
+      ],
+      "target": [
+        0,
+        0.9368762969970703,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17712
+    }
+  ]
+}

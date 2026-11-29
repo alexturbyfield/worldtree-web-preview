@@ -1,0 +1,35 @@
+{
+  "frozenAt": "2026-11-28T05:37:37.264Z",
+  "branch": "feat/geographic-pilot",
+  "holdout": {
+    "seed": "91837",
+    "sites": [
+      "woodland-japan",
+      "prairie-mongolia",
+      "dryforest-nicaragua"
+    ],
+    "policy": "Render only after freeze; record failures without tuning"
+  },
+  "sources": [
+    {
+      "path": "src/lib/forest/geographic-pilot.ts",
+      "sha256": "6070e05b273d5a4d50570e64bb21f80da052e27e51d9206e6971251de6bf44d6"
+    },
+    {
+      "path": "src/lib/forest/environment-registry.ts",
+      "sha256": "21aec29f9c2bc7675bc3082581ac231261b3c10ac084fa5daf19db83315efc46"
+    },
+    {
+      "path": "src/lib/forest/wave1.ts",
+      "sha256": "76296743c153ac291f39c968b0ad03876c83af5cd25d7eeb76217a0d81b8a1e3"
+    },
+    {
+      "path": "src/lib/forest/tropical-dry-forest.ts",
+      "sha256": "ab7aa973a8269c5a6ec525b853a3b9078868b959bd346f38754e7081a07c86ee"
+    },
+    {
+      "path": "src/lib/forest/wave3-prairie.ts",
+      "sha256": "d2ceaab7319a328ebb3c5a29f738209eca21983cb3f41e53b5a2151129bfed4b"
+    }
+  ]
+}

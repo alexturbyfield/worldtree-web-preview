@@ -1,0 +1,80 @@
+{
+  "key": "sclerocarya-birrea",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=acacia&structure=29&appearance=garden&wind=0&study=sclerocarya-birrea-botanical",
+  "fit": {
+    "height": 7.827592849731445,
+    "width": 9.234305143356323,
+    "depth": 8.005688428878784
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28440
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28440
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.9868279695898079,
+        5.8874523640453384,
+        16.447132826496798
+      ],
+      "target": [
+        0,
+        3.9137964248657227,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15552
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.9868279695898079,
+        5.8874523640453384,
+        16.447132826496798
+      ],
+      "target": [
+        0,
+        3.9137964248657227,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28440
+    }
+  ]
+}

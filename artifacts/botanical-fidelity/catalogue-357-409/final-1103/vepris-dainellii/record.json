@@ -1,0 +1,80 @@
+{
+  "key": "vepris-dainellii",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=oak&structure=1103&appearance=garden&wind=0&study=vepris-dainellii-botanical",
+  "fit": {
+    "height": 4.160946846008301,
+    "width": 3.0456032752990723,
+    "depth": 3.4608685970306396
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22608
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22608
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 12528
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.5245723438155528,
+        3.1296181106352563,
+        8.74287239692588
+      ],
+      "target": [
+        0,
+        2.0804734230041504,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22608
+    }
+  ]
+}

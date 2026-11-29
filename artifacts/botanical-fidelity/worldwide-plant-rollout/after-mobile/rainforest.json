@@ -1,0 +1,177 @@
+{
+  "query": "lat=1.4925973095&lon=112.8235346853&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "rainforest",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:219",
+        "name": "Borneo lowland rain forests · biome art encounter",
+        "family": "rainforest",
+        "biome": 1,
+        "eco": 219,
+        "lat": 1.4925973095,
+        "lon": 112.8235346853,
+        "area": "BOR"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1975537397",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Sindora beccariana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Koompassia excelsa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Rubroshorea leprosula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Xanthophyllum nigricans",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Dryobalanops aromatica",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Eusideroxylon zwageri",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Stemonurus grandifolius",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Madhuca montana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Dipterocarpus grandiflorus",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Regional candidates use shared architecture approximations; no Amazon species list or foreign regional matte is imported."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Sindora beccariana",
+      "sindora-beccariana"
+    ],
+    [
+      "Koompassia excelsa",
+      "koompassia-excelsa"
+    ],
+    [
+      "Rubroshorea leprosula",
+      "rubroshorea-leprosula"
+    ],
+    [
+      "Xanthophyllum nigricans",
+      "xanthophyllum-nigricans"
+    ],
+    [
+      "Dryobalanops aromatica",
+      "dryobalanops-aromatica"
+    ],
+    [
+      "Eusideroxylon zwageri",
+      "eusideroxylon-zwageri"
+    ],
+    [
+      "Stemonurus grandifolius",
+      "stemonurus-grandifolius"
+    ],
+    [
+      "Avicennia marina",
+      "avicennia-marina"
+    ],
+    [
+      "Madhuca montana",
+      "madhuca-montana"
+    ],
+    [
+      "Dipterocarpus grandiflorus",
+      null
+    ]
+  ],
+  "sourceModels": [
+    "madhuca-montana",
+    "stemonurus-grandifolius",
+    "dryobalanops-aromatica",
+    "rubroshorea-leprosula",
+    "avicennia-marina",
+    "sindora-beccariana",
+    "koompassia-excelsa",
+    "eusideroxylon-zwageri"
+  ],
+  "position": [
+    0,
+    1.645411889630391,
+    34
+  ],
+  "quaternion": [
+    0.024998772743476155,
+    0,
+    0,
+    0.999687481846862
+  ],
+  "fov": 47,
+  "calls": 30,
+  "triangles": 1444796,
+  "pixelRatio": 0.85,
+  "shadows": true,
+  "models": [
+    "madhuca-montana",
+    "stemonurus-grandifolius",
+    "dryobalanops-aromatica",
+    "rubroshorea-leprosula",
+    "sindora-beccariana",
+    "koompassia-excelsa",
+    "eusideroxylon-zwageri"
+  ],
+  "errors": []
+}

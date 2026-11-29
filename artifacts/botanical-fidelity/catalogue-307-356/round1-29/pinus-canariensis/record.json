@@ -1,0 +1,80 @@
+{
+  "key": "pinus-canariensis",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-canariensis-botanical",
+  "fit": {
+    "height": 12.553983688354492,
+    "width": 6.9972453117370605,
+    "depth": 6.67083477973938
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 19864
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 19864
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.582686078756315,
+        9.442364001689876,
+        26.378101312605253
+      ],
+      "target": [
+        0,
+        6.276991844177246,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 10808
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.582686078756315,
+        9.442364001689876,
+        26.378101312605253
+      ],
+      "target": [
+        0,
+        6.276991844177246,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 19864
+    }
+  ]
+}

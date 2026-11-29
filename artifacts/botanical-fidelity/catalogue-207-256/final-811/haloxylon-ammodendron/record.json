@@ -1,0 +1,80 @@
+{
+  "key": "haloxylon-ammodendron",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=oak&structure=811&appearance=garden&wind=0&study=haloxylon-ammodendron-botanical",
+  "fit": {
+    "height": 2.638672351837158,
+    "width": 2.577655792236328,
+    "depth": 2.4379254579544067
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8120
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8120
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 6104
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.3326585489772329,
+        1.984653273873045,
+        5.544309149620549
+      ],
+      "target": [
+        0,
+        1.319336175918579,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8120
+    }
+  ]
+}

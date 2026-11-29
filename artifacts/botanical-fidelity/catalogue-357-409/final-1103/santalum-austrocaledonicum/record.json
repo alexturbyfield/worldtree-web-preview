@@ -1,0 +1,80 @@
+{
+  "key": "santalum-austrocaledonicum",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=oak&structure=1103&appearance=garden&wind=0&study=santalum-austrocaledonicum-botanical",
+  "fit": {
+    "height": 4.7896199226379395,
+    "width": 4.064489364624023,
+    "depth": 4.3514275550842285
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22608
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22608
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 12528
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.6038294267599588,
+        3.602468814838887,
+        10.063823779332646
+      ],
+      "target": [
+        0,
+        2.3948099613189697,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22608
+    }
+  ]
+}

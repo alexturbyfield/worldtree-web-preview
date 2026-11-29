@@ -1,0 +1,80 @@
+{
+  "key": "geoffroea-subtropicalis",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=oak&structure=811&appearance=garden&wind=0&study=geoffroea-subtropicalis-botanical",
+  "fit": {
+    "height": 5.351065635681152,
+    "width": 5.661969423294067,
+    "depth": 5.443484783172607
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26232
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26232
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15936
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.6746111272997798,
+        4.0247550724401355,
+        11.243518788329665
+      ],
+      "target": [
+        0,
+        2.675532817840576,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26232
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+[
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 8,
+        "triangles": 250558,
+        "textures": 9
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 8,
+        "triangles": 250558,
+        "textures": 9
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "woodland-europe",
+      "name": "Central European woodland",
+      "family": "temperate",
+      "biome": 4,
+      "eco": 686,
+      "lat": 50.5,
+      "lon": 10.5,
+      "area": "GER"
+    },
+    "query": "lat=50.5&lon=10.5&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 6,
+        "triangles": 253770,
+        "textures": 7
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 6,
+        "triangles": 253770,
+        "textures": 7
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "woodland-appalachia",
+      "name": "Appalachian woodland",
+      "family": "temperate",
+      "biome": 4,
+      "eco": 331,
+      "lat": 35.6,
+      "lon": -83.5,
+      "area": "TEN"
+    },
+    "query": "lat=35.6&lon=-83.5&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 5,
+        "triangles": 295604,
+        "textures": 7
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 6,
+        "triangles": 307124,
+        "textures": 7
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "woodland-japan",
+      "name": "Japanese deciduous woodland",
+      "family": "temperate",
+      "biome": 4,
+      "eco": 683,
+      "lat": 36,
+      "lon": 138,
+      "area": "JAP"
+    },
+    "query": "lat=36&lon=138&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 4,
+        "triangles": 54764,
+        "textures": 5
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 4,
+        "triangles": 54764,
+        "textures": 5
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "prairie-oklahoma",
+      "name": "Oklahoma mixed-grass prairie",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 389,
+      "lat": 36.5736504415,
+      "lon": -98.3419281896,
+      "area": "OKL"
+    },
+    "query": "lat=36.5736504415&lon=-98.3419281896&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=1",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 2,
+        "triangles": 2060,
+        "textures": 3
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 2,
+        "triangles": 2060,
+        "textures": 3
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "prairie-pampas",
+      "name": "Humid Pampas grassland",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 576,
+      "lat": -35,
+      "lon": -61,
+      "area": "AGE"
+    },
+    "query": "lat=-35&lon=-61&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 2,
+        "triangles": 2060,
+        "textures": 3
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 2,
+        "triangles": 2060,
+        "textures": 3
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "prairie-mongolia",
+      "name": "Mongolian–Manchurian steppe",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 734,
+      "lat": 47,
+      "lon": 107,
+      "area": "MON"
+    },
+    "query": "lat=47&lon=107&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 4,
+        "triangles": 148364,
+        "textures": 5
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 4,
+        "triangles": 148364,
+        "textures": 5
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "dryforest-costa-rica",
+      "name": "Costa Rican seasonal dry woodland",
+      "family": "dryforest",
+      "biome": 2,
+      "eco": 527,
+      "lat": 10.85,
+      "lon": -85.61,
+      "area": "COS"
+    },
+    "query": "lat=10.85&lon=-85.61&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 4,
+        "triangles": 148364,
+        "textures": 5
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 4,
+        "triangles": 148364,
+        "textures": 5
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "dryforest-nicaragua",
+      "name": "Nicaraguan seasonal dry woodland",
+      "family": "dryforest",
+      "biome": 2,
+      "eco": 527,
+      "lat": 12.4,
+      "lon": -86.4,
+      "area": "NIC"
+    },
+    "query": "lat=12.4&lon=-86.4&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 5,
+        "triangles": 194708,
+        "textures": 6
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 5,
+        "triangles": 194708,
+        "textures": 6
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "generic",
+        "adapter": "generic",
+        "sceneId": null
+      },
+      "pilot": null,
+      "mode": "generic",
+      "checkpoint": null,
+      "vegetationCoverage": "canonical",
+      "individualInspection": true,
+      "referenceLocation": null,
+      "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+      "limits": [],
+      "notices": []
+    },
+    "pilot": null,
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "dryforest-mexico",
+      "name": "Jalisco seasonal dry woodland",
+      "family": "dryforest",
+      "biome": 2,
+      "eco": 534,
+      "lat": 19.5,
+      "lon": -104.9,
+      "area": "MXS"
+    },
+    "query": "lat=19.5&lon=-104.9&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+    "errors": []
+  }
+]

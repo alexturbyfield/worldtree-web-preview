@@ -1,0 +1,79 @@
+{
+  "url": "http://localhost:3001/lab?species=acai&structure=197&appearance=garden&study=acai-botanical",
+  "specimen": "acai",
+  "seed": "197",
+  "resolution": [
+    640,
+    360
+  ],
+  "views": [
+    {
+      "view": "front",
+      "position": [
+        1.43,
+        8.19,
+        23.53
+      ],
+      "target": [
+        0,
+        6.5,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 872
+    },
+    {
+      "view": "side",
+      "position": [
+        23.27,
+        8.19,
+        3.25
+      ],
+      "target": [
+        0,
+        6.5,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 872
+    },
+    {
+      "view": "wood",
+      "position": [
+        1.43,
+        8.19,
+        23.53
+      ],
+      "target": [
+        0,
+        6.5,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 560
+    },
+    {
+      "view": "crown",
+      "position": [
+        0.48,
+        12.8,
+        6.6
+      ],
+      "target": [
+        0,
+        11.8,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 872
+    }
+  ]
+}

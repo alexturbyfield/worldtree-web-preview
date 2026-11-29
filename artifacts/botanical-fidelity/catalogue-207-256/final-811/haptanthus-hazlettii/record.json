@@ -1,0 +1,80 @@
+{
+  "key": "haptanthus-hazlettii",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=oak&structure=811&appearance=garden&wind=0&study=haptanthus-hazlettii-botanical",
+  "fit": {
+    "height": 3.491475820541382,
+    "width": 2.3362444639205933,
+    "depth": 2.4467440843582153
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18744
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18744
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 10464
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.4401718460580088,
+        2.6260816023867086,
+        7.336197434300147
+      ],
+      "target": [
+        0,
+        1.745737910270691,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18744
+    }
+  ]
+}

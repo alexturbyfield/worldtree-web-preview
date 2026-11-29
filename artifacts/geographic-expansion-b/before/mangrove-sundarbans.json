@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          54,
+          1.9466015473428777,
+          81
+        ],
+        "quaternion": [
+          -0.005938857434064381,
+          -0.38267552577435215,
+          -0.0024599552941897457,
+          0.9238604443126958
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          116,
+          39.94660154734288,
+          123
+        ],
+        "quaternion": [
+          -0.15954688985872342,
+          0.27664410784377025,
+          0.0466331749565013,
+          0.9464872817556552
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 496340,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mangrove-sundarbans",
+    "name": "Sundarbans tidal mangrove",
+    "family": "mangrove",
+    "biome": 14,
+    "eco": 323,
+    "lat": 22.160026979000122,
+    "lon": 89.11163382745804,
+    "area": "BAN"
+  },
+  "query": "lat=22.160026979000122&lon=89.11163382745804&habitat=coastal&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=fidelity",
+  "errors": []
+}

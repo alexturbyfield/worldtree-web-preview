@@ -1,0 +1,432 @@
+{
+  "baseCommit": "d15ee46b4a6bbdc59cfd8497ccc09a4859a6a7de",
+  "seed": "29",
+  "appearance": "garden",
+  "resolution": [
+    640,
+    360
+  ],
+  "wind": false,
+  "source": [
+    {
+      "path": "src/lib/forest/paint-assets.ts",
+      "sha256": "9bc76d7434678d44b4228934aa8f0f78e15416a05c46d21763b9bf06d6502bff"
+    },
+    {
+      "path": "src/lib/forest/painted-renderer.ts",
+      "sha256": "628505bcc46554c3b72afcc828a115bd7a056b69151ee1fce75f12ac4ccff86b"
+    },
+    {
+      "path": "src/lib/studio/atlas.ts",
+      "sha256": "29c6c9a5c280f7a471308c395079e089b016ddc35acc0a5d40d48f3754824f41"
+    },
+    {
+      "path": "src/lib/studio/renderer.ts",
+      "sha256": "77eb612d8fe9689b864c3dff577eb7aa303ad66cbfb6e92f45e421682ce2e6e4"
+    }
+  ],
+  "stats": [
+    {
+      "id": "oak",
+      "detail": false,
+      "calls": 2,
+      "triangles": 27200,
+      "segments": 940,
+      "groups": 195,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "oak",
+      "detail": true,
+      "calls": 1,
+      "triangles": 13160,
+      "segments": 940,
+      "groups": 195,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "douglas-v1",
+      "detail": false,
+      "calls": 2,
+      "triangles": 24016,
+      "segments": 1208,
+      "groups": 148,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "douglas-v1",
+      "detail": true,
+      "calls": 1,
+      "triangles": 16912,
+      "segments": 1208,
+      "groups": 148,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "avicennia",
+      "detail": false,
+      "calls": 2,
+      "triangles": 40704,
+      "segments": 620,
+      "groups": 120,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "avicennia",
+      "detail": true,
+      "calls": 1,
+      "triangles": 32064,
+      "segments": 620,
+      "groups": 120,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "red-mangrove",
+      "detail": false,
+      "calls": 2,
+      "triangles": 20464,
+      "segments": 718,
+      "groups": 102,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "red-mangrove",
+      "detail": true,
+      "calls": 1,
+      "triangles": 13120,
+      "segments": 718,
+      "groups": 102,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "stilt-mangrove",
+      "detail": false,
+      "calls": 2,
+      "triangles": 21538,
+      "segments": 756,
+      "groups": 112,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "stilt-mangrove",
+      "detail": true,
+      "calls": 1,
+      "triangles": 13474,
+      "segments": 756,
+      "groups": 112,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "cacao",
+      "detail": false,
+      "calls": 2,
+      "triangles": 11544,
+      "segments": 365,
+      "groups": 60,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "cacao",
+      "detail": true,
+      "calls": 1,
+      "triangles": 7224,
+      "segments": 365,
+      "groups": 60,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "rubber",
+      "detail": false,
+      "calls": 2,
+      "triangles": 18874,
+      "segments": 560,
+      "groups": 120,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "rubber",
+      "detail": true,
+      "calls": 1,
+      "triangles": 10234,
+      "segments": 560,
+      "groups": 120,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "cecropia",
+      "detail": false,
+      "calls": 2,
+      "triangles": 4952,
+      "segments": 340,
+      "groups": 24,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "cecropia",
+      "detail": true,
+      "calls": 1,
+      "triangles": 4760,
+      "segments": 340,
+      "groups": 24,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "pandanus",
+      "detail": false,
+      "calls": 2,
+      "triangles": 4840,
+      "segments": 140,
+      "groups": 4,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "pandanus",
+      "detail": true,
+      "calls": 1,
+      "triangles": 1960,
+      "segments": 140,
+      "groups": 4,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "acai",
+      "detail": false,
+      "calls": 2,
+      "triangles": 920,
+      "segments": 40,
+      "groups": 1,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "acai",
+      "detail": true,
+      "calls": 1,
+      "triangles": 560,
+      "segments": 40,
+      "groups": 1,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "mahogany",
+      "detail": false,
+      "calls": 2,
+      "triangles": 32856,
+      "segments": 470,
+      "groups": 139,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "mahogany",
+      "detail": true,
+      "calls": 1,
+      "triangles": 22848,
+      "segments": 470,
+      "groups": 139,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "dipterocarp-alatus",
+      "detail": false,
+      "calls": 2,
+      "triangles": 29376,
+      "segments": 420,
+      "groups": 124,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "dipterocarp-alatus",
+      "detail": true,
+      "calls": 1,
+      "triangles": 20448,
+      "segments": 420,
+      "groups": 124,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "dipterocarp-grandiflorus",
+      "detail": false,
+      "calls": 2,
+      "triangles": 32640,
+      "segments": 470,
+      "groups": 134,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "dipterocarp-grandiflorus",
+      "detail": true,
+      "calls": 1,
+      "triangles": 22992,
+      "segments": 470,
+      "groups": 134,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "kapok",
+      "detail": false,
+      "calls": 2,
+      "triangles": 25680,
+      "segments": 370,
+      "groups": 102,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "kapok",
+      "detail": true,
+      "calls": 1,
+      "triangles": 18336,
+      "segments": 370,
+      "groups": 102,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "ponderosa",
+      "detail": false,
+      "calls": 2,
+      "triangles": 11672,
+      "segments": 340,
+      "groups": 96,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "ponderosa",
+      "detail": true,
+      "calls": 1,
+      "triangles": 4760,
+      "segments": 340,
+      "groups": 96,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "cedar",
+      "detail": false,
+      "calls": 2,
+      "triangles": 34672,
+      "segments": 980,
+      "groups": 291,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "cedar",
+      "detail": true,
+      "calls": 1,
+      "triangles": 13720,
+      "segments": 980,
+      "groups": 291,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "silver-birch",
+      "detail": false,
+      "calls": 2,
+      "triangles": 25380,
+      "segments": 930,
+      "groups": 160,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "silver-birch",
+      "detail": true,
+      "calls": 1,
+      "triangles": 13860,
+      "segments": 930,
+      "groups": 160,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "ash",
+      "detail": false,
+      "calls": 2,
+      "triangles": 9584,
+      "segments": 340,
+      "groups": 67,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "ash",
+      "detail": true,
+      "calls": 1,
+      "triangles": 4760,
+      "segments": 340,
+      "groups": 67,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "birch",
+      "detail": false,
+      "calls": 2,
+      "triangles": 16584,
+      "segments": 660,
+      "groups": 102,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "birch",
+      "detail": true,
+      "calls": 1,
+      "triangles": 9240,
+      "segments": 660,
+      "groups": 102,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "maple",
+      "detail": false,
+      "calls": 2,
+      "triangles": 9944,
+      "segments": 340,
+      "groups": 72,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "maple",
+      "detail": true,
+      "calls": 1,
+      "triangles": 4760,
+      "segments": 340,
+      "groups": 72,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "aspen",
+      "detail": false,
+      "calls": 2,
+      "triangles": 10704,
+      "segments": 420,
+      "groups": 67,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "aspen",
+      "detail": true,
+      "calls": 1,
+      "triangles": 5880,
+      "segments": 420,
+      "groups": 67,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "willow",
+      "detail": false,
+      "calls": 2,
+      "triangles": 18760,
+      "segments": 440,
+      "groups": 175,
+      "geometryCountsPreserved": true
+    },
+    {
+      "id": "willow",
+      "detail": true,
+      "calls": 1,
+      "triangles": 6160,
+      "segments": 440,
+      "groups": 175,
+      "geometryCountsPreserved": true
+    }
+  ],
+  "texture": {
+    "width": 512,
+    "height": 256,
+    "estimatedRGBABytesWithMipmaps": 699051
+  },
+  "humanApproved": false
+}

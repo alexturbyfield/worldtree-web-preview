@@ -1,0 +1,80 @@
+{
+  "key": "pinus-taeda",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-taeda-botanical",
+  "fit": {
+    "height": 10.187376022338867,
+    "width": 7.90198540687561,
+    "depth": 7.8208301067352295
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.367495671045528,
+        8.158530026936027,
+        22.79159451742547
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18032
+    },
+    {
+      "view": "side",
+      "camera": [
+        22.79159451742547,
+        8.158530026936027,
+        -1.367495671045528
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18032
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.28432684077551,
+        7.662341692720453,
+        21.4054473462585
+      ],
+      "target": [
+        0,
+        5.093688011169434,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 9296
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.28432684077551,
+        7.662341692720453,
+        21.4054473462585
+      ],
+      "target": [
+        0,
+        5.093688011169434,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18032
+    }
+  ]
+}

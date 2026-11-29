@@ -2,7 +2,7 @@ import * as T from 'three';
 import type {SceneRecipe} from './recipe';
 import {makeExpansionPlan,expansionHeight,mountExpansionBase,type ExpansionPalette} from './wave2-shared';
 import {randomSource} from './random';
-import {sceneLibraryStudy} from './library';
+import {fitApprovedTree,sceneLibraryStudy,thinEncounterStudy} from './library';
 import {borealTree,borealEmptyCanopy,mountBorealNeedles} from './wave2-boreal-geometry';
 import {mountLivingBorealFloor,installBorealMossLayer} from './wave2-boreal-floor';
 const palette:ExpansionPalette={ground:['#34483b','#687a3e','#b6af58'],soil:'#786447',air:'#9aafa6',sun:'#ffe3a8',foliage:['#243f38','#52774a','#b9bd64'],texture:'/assets/puget-v1/forest-floor.png'};
@@ -21,9 +21,20 @@ function compose(source:SceneRecipe):SceneRecipe{
   if(z>12&&Math.abs(x)<4.8)x=(x<0?-1:1)*(5.2+r()*3);
   const position:[number,number,number]=[x,expansionHeight(p,x,z),z],near=Math.hypot(x,z-34)<45;
   if(/Picea|Pinus|Larix|Abies/.test(t.species.scientificName??'')){
-   const model=borealTree(t.seed+'|occurrence'+i,t.species.scientificName??'',near?1:.78,i<4);
-   trees.push({...t,id:t.id+'-boreal-presentation-'+i,index:i,position,rotation:r()*6.283,studio:undefined,model,canopy:borealEmptyCanopy(model),foliageCards:[],species:{...t.species,visual:{...t.species.visual,fallback:true,reason:'Genus-conditional spruce/pine/larch/fir branching art study; regional candidate retained, local occurrence and dimensions unverified'}}});
-  }else{const studio=/Betula/.test(t.species.scientificName??'')?sceneLibraryStudy('silver-birch',t.seed,t.appearanceSeed??source.appearanceSeed,1):t.studio;trees.push({...t,id:t.id+'-boreal-presentation-'+i,index:i,position,rotation:r()*6.283,studio,model:studio?.model??t.model});}
+   const seed=t.seed+'|occurrence'+i;
+   const fallback=borealTree(seed,t.species.scientificName??'',near?1:.78,i<4);
+   const maximumWidth=z>4?Math.max(3.8,(Math.abs(x)-1.9)*2):fallback.dimensions.crownWidth;
+   const sourceWidth=Math.max(t.model.dimensions.crownWidth,t.model.dimensions.crownDepth);
+   const crownAtRoleHeight=sourceWidth*fallback.dimensions.height/t.model.dimensions.height;
+   const height=fallback.dimensions.height*Math.min(1,maximumWidth/crownAtRoleHeight);
+   const fitted=fitApprovedTree(t,source,height,seed);
+   const studio=fitted&&i>=6?thinEncounterStudy(fitted,near?3:5):fitted,model=studio?.model??fallback;
+   const species=studio?t.species:{...t.species,visual:{...t.species.visual,fallback:true,reason:'Genus-conditional spruce/pine/larch/fir branching art study; regional candidate retained, local occurrence and dimensions unverified'}};
+   trees.push({...t,id:t.id+'-boreal-presentation-'+i,index:i,position,rotation:r()*6.283,studio,model,canopy:borealEmptyCanopy(model),foliageCards:[],species});
+  }else{
+   const studio=t.species.visual.atelierStudy?t.studio:/Betula/.test(t.species.scientificName??'')?sceneLibraryStudy('silver-birch',t.seed,t.appearanceSeed??source.appearanceSeed,1):t.studio;
+   trees.push({...t,id:t.id+'-boreal-presentation-'+i,index:i,position,rotation:r()*6.283,studio,model:studio?.model??t.model});
+  }
  }
  return {...source,trees,purpose:'visual_laboratory',distribution:'Source-linked regional-candidate stand; genus architecture and composition are artistic, not measured abundance',limitations:[...source.limitations,'Boreal bough profiles are morphological hypotheses, not verified measurements. Low moss/heath forms remain unnamed.']};
 }

@@ -1,0 +1,3471 @@
+[
+  {
+    "index": 1,
+    "id": "wcvp:2940222",
+    "name": "Amelanchier gaspensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Low, much-branched Gaspé serviceberry forming thickets.",
+    "observation": "The fitted view shows shoots filling a continuous low mound. The matched front establishes how far the oak exceeded the documented stature.",
+    "remaining": "One clump represents a plant within a thicket. Clonal spread and crowded young stems remain provisional.",
+    "reference": {
+      "name": "Amelanchier gaspensis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/689858062/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/689858062",
+      "caption": "(c) Levi smith, some rights reserved (CC BY-NC), uploaded by Levi smith",
+      "account": "https://upload.wikimedia.org/wikipedia/commons/7/76/American_species_of_Amelanchier_%28IA_americanspecieso202jone%29.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:11190-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/amelanchier-gaspensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/amelanchier-gaspensis",
+      "2": "round2-29/amelanchier-gaspensis"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Low, much-branched Gaspé serviceberry forming thickets.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7370,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 43776
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The fitted view shows shoots filling a continuous low mound. The matched front establishes how far the oak exceeded the documented stature.",
+        "frontChangedPixels": 185,
+        "previousFrontTriangles": 43776,
+        "frontTriangles": 11472
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=amelanchier-gaspensis-botanical",
+    "holdout": "final-557/amelanchier-gaspensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 9840,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 33.399999999999636,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/amelanchier-gaspensis/record.json"
+      },
+      "triangleRatio": 0.202,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 2,
+    "id": "wcvp:2646659",
+    "name": "Arbutus canariensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Forking evergreen tree with cinnamon-colored bark and long simple blades.",
+    "observation": "The warm exposed fork and upright outer branches give the Canary strawberry tree a lighter architecture than the stock oak.",
+    "remaining": "Smooth warm bark reads at this distance. Exfoliating patches and fruit remain absent.",
+    "reference": {
+      "name": "Arbutus canariensis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/315542786/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/315542786",
+      "caption": "(c) Claudia Fernández Bagan, some rights reserved (CC BY-NC), uploaded by Claudia Fernández Bagan",
+      "account": "https://www.gobiernodecanarias.org/medioambiente/descargas/descargas/Biodiversidad/Forestal/monteverde/GUIA-PRODUCCION-ESPECIES-INTERES-FORESTAL.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326442-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/arbutus-canariensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/arbutus-canariensis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Forking evergreen tree with cinnamon-colored bark and long simple blades.",
+        "evidence": "The warm exposed fork and upright outer branches give the Canary strawberry tree a lighter architecture than the stock oak.",
+        "frontChangedPixels": 8107,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 26088
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=arbutus-canariensis-botanical",
+    "holdout": "final-557/arbutus-canariensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 26088,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.70000000000073,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/arbutus-canariensis/record.json"
+      },
+      "triangleRatio": 0.535,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 3,
+    "id": "wcvp:2647166",
+    "name": "Arctostaphylos columbiana",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Spreading hairy manzanita with red wood and gray-green foliage.",
+    "observation": "Opening the lower crown exposes the red-brown stems and separates the pale leaf clusters. The previous trial concealed most of the scaffold.",
+    "remaining": "The stems still rise fairly straight. Individual hairs and peeling bark need a close view.",
+    "reference": {
+      "name": "Arctostaphylos columbiana",
+      "account": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Arctostaphylos+columbiana",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/arco2292A.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/arctostaphylos-columbiana",
+      "caption": "plant habit, winter",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17764-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/arctostaphylos-columbiana",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/arctostaphylos-columbiana",
+      "2": "round2-29/arctostaphylos-columbiana",
+      "3": "round3-29/arctostaphylos-columbiana"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Spreading hairy manzanita with red wood and gray-green foliage.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7572,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 21024
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The dark crowded foliage obscured color or stem structure.",
+        "frontChangedPixels": 795,
+        "previousFrontTriangles": 21024,
+        "frontTriangles": 5736
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Opening the lower crown exposes the red-brown stems and separates the pale leaf clusters. The previous trial concealed most of the scaffold.",
+        "frontChangedPixels": 646,
+        "previousFrontTriangles": 5736,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=arctostaphylos-columbiana-botanical",
+    "holdout": "final-557/arctostaphylos-columbiana",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.799999999999727,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/arctostaphylos-columbiana/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 4,
+    "id": "wcvp:3323452",
+    "name": "Aria bristoliensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Small Bristol whitebeam with a branching trunk and broad toothed leaves.",
+    "observation": "The side view shows a smaller tree with an irregular head. The whitebeam blade breaks the oak-like lobes into shallower teeth.",
+    "remaining": "The cliff photograph supports a forked individual. Exposure and age change the crown markedly.",
+    "reference": {
+      "name": "Aria bristoliensis",
+      "photo": "https://www.uksouthwest.net/p1080/bristol-whitebeam.jpg",
+      "photoPage": "https://www.uksouthwest.net/bristol/avon-gorge/bristol-whitebeam.html",
+      "caption": "UK Southwest, Bristol whitebeam at Black Rocks.",
+      "account": "https://onlinelibrary.wiley.com/doi/10.1111/curt.12483",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77371360-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/aria-bristoliensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/aria-bristoliensis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Small Bristol whitebeam with a branching trunk and broad toothed leaves.",
+        "evidence": "The side view shows a smaller tree with an irregular head. The whitebeam blade breaks the oak-like lobes into shallower teeth.",
+        "frontChangedPixels": 7606,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 22872
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=aria-bristoliensis-botanical",
+    "holdout": "final-557/aria-bristoliensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 22872,
+        "calls": 2,
+        "medianFrameMs": 33.40000000000009,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/aria-bristoliensis/record.json"
+      },
+      "triangleRatio": 0.469,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    },
+    "atlas": "foliage/aria-bristoliensis.png"
+  },
+  {
+    "index": 5,
+    "id": "wcvp:3322625",
+    "name": "Aria franconica",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Franconian whitebeam bearing broad, shallowly lobed leaves.",
+    "observation": "A modest upright head and the shared whitebeam spray better fit the photographed leaves than the broad oak plates.",
+    "remaining": "The Bavarian reference distinguishes leaves more reliably than whole-tree outline. The crown proportions are illustrative.",
+    "reference": {
+      "name": "Aria franconica",
+      "photo": "https://www.lwf.bayern.de/mam/cms04/boden-klima/bilder/fittosize_0_90_77d0d39db58307fe0f7e872528f8d24c_rz_20_abb_12_links_sorbus_franconica_neu_450cmyk.jpg",
+      "photoPage": "https://www.lwf.bayern.de/boden-klima/baumartenwahl/371384/index.php",
+      "caption": "Gregor Aas, figure 11a, Bavarian State Institute of Forestry.",
+      "account": "https://www.lwf.bayern.de/boden-klima/baumartenwahl/371384/index.php",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77371539-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/aria-franconica",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "2": "round2-29/aria-franconica"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Franconian whitebeam bearing broad, shallowly lobed leaves.",
+        "evidence": "A modest upright head and the shared whitebeam spray better fit the photographed leaves than the broad oak plates.",
+        "frontChangedPixels": 7587,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28728
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=aria-franconica-botanical",
+    "holdout": "final-557/aria-franconica",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28728,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.69999999999982,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/aria-franconica/record.json"
+      },
+      "triangleRatio": 0.589,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 6,
+    "id": "wcvp:3014062",
+    "name": "Aria leighensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Leigh Woods whitebeam with a small-tree habit and a toothed simple blade.",
+    "observation": "A relatively upright crown and narrow bole distinguish the study from the squat oak fallback.",
+    "remaining": "The shared whitebeam blade represents the group. Fine venation and differences between Avon Gorge microspecies remain unresolved.",
+    "reference": {
+      "name": "Aria leighensis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/124732132/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/124732132",
+      "caption": "(c) John Crossley, some rights reserved (CC BY-NC-ND), uploaded by John Crossley",
+      "account": "https://archive.bsbi.org.uk/Wats27p217.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164824-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/aria-leighensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/aria-leighensis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Leigh Woods whitebeam with a small-tree habit and a toothed simple blade.",
+        "evidence": "A relatively upright crown and narrow bole distinguish the study from the squat oak fallback.",
+        "frontChangedPixels": 7402,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28728
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=aria-leighensis-botanical",
+    "holdout": "final-557/aria-leighensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28728,
+        "calls": 2,
+        "medianFrameMs": 50.09999999999991,
+        "p95FrameMs": 83.40000000000009,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/aria-leighensis/record.json"
+      },
+      "triangleRatio": 0.589,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 7,
+    "id": "wcvp:15850",
+    "name": "Aristogeitonia limoniifolia",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "Tree bearing one to three leathery leaflets per leaf in the Angolan original material.",
+    "observation": "The oak cutout has large lobed leaves. Prain's account and the Gossweiler voucher support replacing those leaves but give little scale for choosing the supporting tree.",
+    "remaining": "Obtain a measured individual or an authenticated full-tree view before specifying mature height and forks.",
+    "reference": {
+      "name": "Aristogeitonia limoniifolia",
+      "photo": "https://data.nhm.ac.uk/media/e3dbeb1b-8533-4376-bd80-1467fffb2004",
+      "photoPage": "https://www.gbif.org/occurrence/1056254924",
+      "caption": "PRESERVED_SPECIMEN · John Gossweiler · http://creativecommons.org/licenses/by/4.0/",
+      "account": "https://bsi.gov.in/uploads/userfiles/file/Rare%20Books/Hookers%20Icones%20Plantarum%20Vol.%2010%28Fourth%20Series%29.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:339492-1"
+    },
+    "before": "before-29/oak",
+    "after": null,
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {},
+    "selectedRound": null,
+    "roundDecisions": [],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0"
+  },
+  {
+    "index": 8,
+    "id": "wcvp:2922600",
+    "name": "Artemisia tridentata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Broad, low big sagebrush with short gray leaves and woody basal stems.",
+    "observation": "The squat gray-green clump separates from the upright green shrubs. Warm wood is visible beneath the three-tipped foliage.",
+    "remaining": "The render depicts one sagebrush form. Regional subspecies, dead-twig fraction and seasonal color vary.",
+    "reference": {
+      "name": "Artemisia tridentata",
+      "account": "https://www.fs.usda.gov/rm/pubs_int/int_gtr134.pdf",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/artri3438A.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/artemisia-tridentata",
+      "caption": "typical habitat",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20780-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/artemisia-tridentata",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/artemisia-tridentata",
+      "2": "round2-29/artemisia-tridentata",
+      "3": "round3-29/artemisia-tridentata"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Broad, low big sagebrush with short gray leaves and woody basal stems.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7366,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 43776
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The dark crowded foliage obscured color or stem structure.",
+        "frontChangedPixels": 245,
+        "previousFrontTriangles": 43776,
+        "frontTriangles": 11472
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The squat gray-green clump separates from the upright green shrubs. Warm wood is visible beneath the three-tipped foliage.",
+        "frontChangedPixels": 178,
+        "previousFrontTriangles": 11472,
+        "frontTriangles": 11472
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=artemisia-tridentata-botanical",
+    "holdout": "final-557/artemisia-tridentata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 9840,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 100,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/artemisia-tridentata/record.json"
+      },
+      "triangleRatio": 0.202,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    },
+    "atlas": "foliage/artemisia-tridentata.png"
+  },
+  {
+    "index": 9,
+    "id": "wcvp:2653919",
+    "name": "Artocarpus altilis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Breadfruit with a full crown and deeply divided simple leaves.",
+    "observation": "Broad upper foliage sits above a clear bole. The blade has deep incisions along one midrib, visible in the leaf study.",
+    "remaining": "The canopy hides much of the branching at specimen scale. Cultivar, fruit load and age are unspecified.",
+    "reference": {
+      "name": "Artocarpus altilis",
+      "account": "https://ntbg.org/about-breadfruit-2/species/",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/aralt8511A.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/artocarpus-altilis",
+      "caption": "plant habit",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:582598-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/artocarpus-altilis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/artocarpus-altilis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Breadfruit with a full crown and deeply divided simple leaves.",
+        "evidence": "Broad upper foliage sits above a clear bole. The blade has deep incisions along one midrib, visible in the leaf study.",
+        "frontChangedPixels": 11328,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28440
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=artocarpus-altilis-botanical",
+    "holdout": "final-557/artocarpus-altilis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 66.69999999999982,
+        "p95FrameMs": 100.10000000000036,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/artocarpus-altilis/record.json"
+      },
+      "triangleRatio": 0.583,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    },
+    "atlas": "foliage/artocarpus-altilis.png"
+  },
+  {
+    "index": 10,
+    "id": "wcvp:2898891",
+    "name": "Asimina manasota",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "Establish the stature and branching of the Manasota pawpaw from a named individual.",
+    "observation": "The photograph and Florida account identify a local pawpaw. They give too little evidence for choosing between a shrub and a small tree in place of the oak.",
+    "remaining": "A measured Manatee-area individual with stems and full crown visible would resolve the choice. Measurements for common pawpaw apply to a different species.",
+    "reference": {
+      "name": "Asimina manasota",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/356640859/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/356640859",
+      "caption": "(c) Holly Greening, some rights reserved (CC BY-NC), uploaded by Holly Greening",
+      "account": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77108611-1/general-information",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77108611-1"
+    },
+    "before": "before-29/oak",
+    "after": null,
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {},
+    "selectedRound": null,
+    "roundDecisions": [],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0"
+  },
+  {
+    "index": 11,
+    "id": "wcvp:17352",
+    "name": "Aspidosperma reductum",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Small Paraguayan treelet with narrow blades, following collector Schinini 24856.",
+    "observation": "The scanned label records a plant about 1–1.5 m tall. The study reduces the oak to a slender, slightly leaning treelet with leaf clusters on short branches.",
+    "remaining": "The voucher establishes one individual's height and leaves. Lean, branch spacing and maximum mature stature remain provisional.",
+    "reference": {
+      "name": "Aspidosperma reductum",
+      "photo": "https://d2jcv3kl45hlgi.cloudfront.net/b6edc5930db64a1b32a5ee270dea6beb.jpg",
+      "photoPage": "https://www.gbif.org/occurrence/5000166970",
+      "caption": "PRESERVED_SPECIMEN · Schinini, A.; Bordas, E. · http://creativecommons.org/licenses/by/4.0/",
+      "account": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A22052-2/general-information",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:22052-2",
+      "additionalAccount": "https://www.gbif.org/occurrence/5000166970"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/aspidosperma-reductum",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "3": "round3-29/aspidosperma-reductum"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Small Paraguayan treelet with narrow blades, following collector Schinini 24856.",
+        "evidence": "The scanned label records a plant about 1–1.5 m tall. The study reduces the oak to a slender, slightly leaning treelet with leaf clusters on short branches.",
+        "frontChangedPixels": 7358,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 25440
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=aspidosperma-reductum-botanical",
+    "holdout": "final-557/aspidosperma-reductum",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 25440,
+        "calls": 2,
+        "medianFrameMs": 83.30000000000018,
+        "p95FrameMs": 83.39999999999964,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/aspidosperma-reductum/record.json"
+      },
+      "triangleRatio": 0.521,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 12,
+    "id": "wcvp:2664979",
+    "name": "Atraphaxis teretifolia",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Low, woody Atraphaxis of rocky Kazakh slopes with narrow leaves.",
+    "observation": "The small spreading clump and short fine sprays occupy only a fraction of the oak's height. The fitted view shows its separated shoots.",
+    "remaining": "The foliage remains fuller than several exposed rock-growing plants would be. Terete leaf cross sections are simplified.",
+    "reference": {
+      "name": "Atraphaxis teretifolia",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/476337847/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/476337847",
+      "caption": "(c) Osmonali Bektemir, some rights reserved (CC BY-NC), uploaded by Osmonali Bektemir",
+      "account": "https://rep.ksu.kz/bitstream/handle/data/3610/Ishmuratova_endemich_vidyl_2016.pdf?isAllowed=y&sequence=1",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:693145-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/atraphaxis-teretifolia",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/atraphaxis-teretifolia",
+      "2": "round2-29/atraphaxis-teretifolia",
+      "3": "round3-29/atraphaxis-teretifolia"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Low, woody Atraphaxis of rocky Kazakh slopes with narrow leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7359,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 43776
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The dark crowded foliage obscured color or stem structure.",
+        "frontChangedPixels": 89,
+        "previousFrontTriangles": 43776,
+        "frontTriangles": 11472
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The small spreading clump and short fine sprays occupy only a fraction of the oak's height. The fitted view shows its separated shoots.",
+        "frontChangedPixels": 0,
+        "previousFrontTriangles": 11472,
+        "frontTriangles": 11472
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=atraphaxis-teretifolia-botanical",
+    "holdout": "final-557/atraphaxis-teretifolia",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 9840,
+        "calls": 2,
+        "medianFrameMs": 33.30000000000018,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/atraphaxis-teretifolia/record.json"
+      },
+      "triangleRatio": 0.202,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 13,
+    "id": "wcvp:2667002",
+    "name": "Azadirachta indica",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Neem tree with a broad spreading head and divided leaf sprays.",
+    "observation": "A higher clear trunk and finer, wider outer foliage replace the low oak lobes. The silhouette reads best from the side.",
+    "remaining": "The compound sprays simplify leaflet spacing. The early crown can look too level.",
+    "reference": {
+      "name": "Azadirachta indica",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2738",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/azind1438A.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/azadirachta-indica",
+      "caption": "plant habit",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1213180-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/azadirachta-indica",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/azadirachta-indica"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Neem tree with a broad spreading head and divided leaf sprays.",
+        "evidence": "A higher clear trunk and finer, wider outer foliage replace the low oak lobes. The silhouette reads best from the side.",
+        "frontChangedPixels": 13448,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28440
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=azadirachta-indica-botanical",
+    "holdout": "final-557/azadirachta-indica",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 83.29999999999927,
+        "p95FrameMs": 116.69999999999982,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/azadirachta-indica/record.json"
+      },
+      "triangleRatio": 0.583,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 14,
+    "id": "wcvp:3097814",
+    "name": "Baccharis halimifolia",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Groundsel bush with several upright stems and an uneven shrub crown.",
+    "observation": "The revised ground-level stems support the foliage independently. Its small open sections break the oak's single heavy crown.",
+    "remaining": "The study shows the leafy season. The conspicuous pale fruiting heads are absent.",
+    "reference": {
+      "name": "Baccharis halimifolia",
+      "account": "https://plants.ces.ncsu.edu/plants/baccharis-halimifolia/common-name/groundsel/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Baccharis_halimifoli_G37cSxH7avDq.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/baccharis-halimifolia/",
+      "caption": "Form with feathery achenes(Greensboro, NC)-Mid Fall Douglas Goldman, USDA CC BY-NC 4.0 Download Image",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319078-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/baccharis-halimifolia",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/baccharis-halimifolia",
+      "2": "round2-29/baccharis-halimifolia"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Groundsel bush with several upright stems and an uneven shrub crown.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7481,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 34272
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The revised ground-level stems support the foliage independently. Its small open sections break the oak's single heavy crown.",
+        "frontChangedPixels": 670,
+        "previousFrontTriangles": 34272,
+        "frontTriangles": 10038
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=baccharis-halimifolia-botanical",
+    "holdout": "final-557/baccharis-halimifolia",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 8610,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 33.29999999999973,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/baccharis-halimifolia/record.json"
+      },
+      "triangleRatio": 0.176,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 15,
+    "id": "wcvp:19437",
+    "name": "Balanites aegyptiaca",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Dryland Balanites with spreading branches and paired leaflets.",
+    "observation": "The short broad crown and paired blades give the tree a recognizable foliage pattern above a heavy central stem.",
+    "remaining": "The crown looks dense for drought-stressed individuals. Spines are unresolved at this scale.",
+    "reference": {
+      "name": "Balanites aegyptiaca",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/236942490/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/236942490",
+      "caption": "(c) Miguel A. Casado, some rights reserved (CC BY-NC), uploaded by Miguel A. Casado",
+      "account": "https://apps.worldagroforestry.org/usefultrees/pdflib/Balanites_aegyptiaca_ZAM.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813589-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/balanites-aegyptiaca",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/balanites-aegyptiaca"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Dryland Balanites with spreading branches and paired leaflets.",
+        "evidence": "The short broad crown and paired blades give the tree a recognizable foliage pattern above a heavy central stem.",
+        "frontChangedPixels": 7748,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28728
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=balanites-aegyptiaca-botanical",
+    "holdout": "final-557/balanites-aegyptiaca",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28728,
+        "calls": 2,
+        "medianFrameMs": 83.40000000000055,
+        "p95FrameMs": 183.30000000000018,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/balanites-aegyptiaca/record.json"
+      },
+      "triangleRatio": 0.589,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 16,
+    "id": "wcvp:2669449",
+    "name": "Baphia speciosa",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Suberect or scrambling Baphia shrub with broad simple leaves.",
+    "observation": "The short, leafy shoots give a plausible free-standing individual. The oak's tall clear bole disappears in matched view.",
+    "remaining": "The self-supporting study covers the suberect habit. Scrambling branches in neighboring vegetation require a different setting.",
+    "reference": {
+      "name": "Baphia speciosa",
+      "photo": "https://d2jcv3kl45hlgi.cloudfront.net/37406a8ac06b2bb710da45b822b59300.jpg",
+      "photoPage": "https://www.gbif.org/occurrence/4949682573",
+      "caption": "PRESERVED_SPECIMEN · Timberlake, J.; Smith, P.P.; Sichamba, M. · http://creativecommons.org/licenses/by/4.0/",
+      "account": "https://www.zambiaflora.com/speciesdata/species.php?species_id=205330",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:480922-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/baphia-speciosa",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/baphia-speciosa",
+      "2": "round2-29/baphia-speciosa"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Suberect or scrambling Baphia shrub with broad simple leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7371,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 27360
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The short, leafy shoots give a plausible free-standing individual. The oak's tall clear bole disappears in matched view.",
+        "frontChangedPixels": 277,
+        "previousFrontTriangles": 27360,
+        "frontTriangles": 7170
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=baphia-speciosa-botanical",
+    "holdout": "final-557/baphia-speciosa",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 6150,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.800000000000182,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/baphia-speciosa/record.json"
+      },
+      "triangleRatio": 0.126,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 17,
+    "id": "wcvp:2671805",
+    "name": "Bauhinia lunarioides",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Small multistem Anacacho orchid tree with deeply cleft leaves.",
+    "observation": "Open stems rise separately and end in bilobed foliage. The shared petiole and central leaf notch are visible in the atlas.",
+    "remaining": "Flowering is seasonal. Some fitted views divide the crown into coarse clumps.",
+    "reference": {
+      "name": "Bauhinia lunarioides",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/653427/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/653427",
+      "caption": "(c) CARLOS VELAZCO, some rights reserved (CC BY-NC), uploaded by CARLOS VELAZCO",
+      "account": "https://www.wildflower.org/plants/result.php?id_plant=BALU",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1082649-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/bauhinia-lunarioides",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/bauhinia-lunarioides",
+      "2": "round2-29/bauhinia-lunarioides"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Small multistem Anacacho orchid tree with deeply cleft leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7819,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 19152
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Open stems rise separately and end in bilobed foliage. The shared petiole and central leaf notch are visible in the atlas.",
+        "frontChangedPixels": 1446,
+        "previousFrontTriangles": 19152,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=bauhinia-lunarioides-botanical",
+    "holdout": "final-557/bauhinia-lunarioides",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/bauhinia-lunarioides/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    },
+    "atlas": "foliage/bauhinia-lunarioides.png"
+  },
+  {
+    "index": 18,
+    "id": "wcvp:3302190",
+    "name": "Betula aculeata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "Establish the bark, mature stature and crown of the Siberian birch B. aculeata.",
+    "observation": "The catalogue shows an oak. Kew confirms the name, but the sources inspected do not identify a mature individual well enough to choose one of the birch forms.",
+    "remaining": "A named voucher with stature or a field photograph tied to the population is needed. Bark color is provisional.",
+    "reference": {
+      "name": "Betula aculeata",
+      "photoIssue": "An authenticated specimen or habit photograph could not be retrieved under the catalogue name or checked synonyms.",
+      "account": "https://powo.science.kew.org/taxon/77320175-1",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77320175-1"
+    },
+    "before": "before-29/oak",
+    "after": null,
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {},
+    "selectedRound": null,
+    "roundDecisions": [],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0"
+  },
+  {
+    "index": 19,
+    "id": "wcvp:3302457",
+    "name": "Betula duriuscula",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "Establish how B. duriuscula branches and whether its adult crown hangs or remains erect.",
+    "observation": "The same oak obscures birch habit. The taxonomic record alone does not distinguish the appropriate stature, bark and crown from other regional birches.",
+    "remaining": "Locate a determined Siberian individual with trunk and lateral branches in view. The fir decision applies to two other records.",
+    "reference": {
+      "name": "Betula duriuscula",
+      "photoIssue": "An authenticated specimen or habit photograph could not be retrieved under the catalogue name or checked synonyms.",
+      "account": "https://powo.science.kew.org/taxon/77320155-1",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77320155-1"
+    },
+    "before": "before-29/oak",
+    "after": null,
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {},
+    "selectedRound": null,
+    "roundDecisions": [],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0"
+  },
+  {
+    "index": 20,
+    "id": "wcvp:21636",
+    "name": "Betula pubescens",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Upright downy birch with pale bark and ascending branches.",
+    "observation": "The slender pale bole and upward sprays distinguish it from oak. A little more foliage in the third trial helped the thin tip hold together.",
+    "remaining": "The upper crown is still sparse. Bark darkening at the foot and fine shoot pubescence remain approximate.",
+    "reference": {
+      "name": "Betula pubescens",
+      "account": "https://www.treesandshrubsonline.org/articles/betula/betula-pubescens/",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/bepub981.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/betula-pubescens",
+      "caption": "plant habit and trunk of a young tree",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/betula-pubescens",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/betula-pubescens",
+      "3": "round3-29/betula-pubescens"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Upright downy birch with pale bark and ascending branches.",
+        "evidence": "The crown remained thin around the upper branches.",
+        "frontChangedPixels": 8273,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 9586
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The slender pale bole and upward sprays distinguish it from oak. A little more foliage in the third trial helped the thin tip hold together.",
+        "frontChangedPixels": 3413,
+        "previousFrontTriangles": 9586,
+        "frontTriangles": 9586
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=betula-pubescens-botanical",
+    "holdout": "final-557/betula-pubescens",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 8534,
+        "calls": 2,
+        "medianFrameMs": 33.29999999999927,
+        "p95FrameMs": 33.400000000000546,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/betula-pubescens/record.json"
+      },
+      "triangleRatio": 0.175,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 21,
+    "id": "wcvp:2677321",
+    "name": "Blepharis dhofarensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Weak tree or tall shrub of Dhofar with slender upright stems.",
+    "observation": "The narrow, separated shoots and small pointed leaf clusters match the weak woody habit better than the stout oak structure.",
+    "remaining": "This is a free-standing example. The diagnostic bracts and fine spines are absent.",
+    "reference": {
+      "name": "Blepharis dhofarensis",
+      "photo": "https://static.inaturalist.org/photos/421236968/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/421236968",
+      "caption": "(c) Frank Walther, all rights reserved, uploaded by Frank Walther",
+      "account": "https://journals.rbge.org.uk/notes/article/download/3507/3324/13495",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:934737-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/blepharis-dhofarensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/blepharis-dhofarensis",
+      "2": "round2-29/blepharis-dhofarensis"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Weak tree or tall shrub of Dhofar with slender upright stems.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7376,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 20304
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The narrow, separated shoots and small pointed leaf clusters match the weak woody habit better than the stout oak structure.",
+        "frontChangedPixels": 303,
+        "previousFrontTriangles": 20304,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=blepharis-dhofarensis-botanical",
+    "holdout": "final-557/blepharis-dhofarensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/blepharis-dhofarensis/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 22,
+    "id": "wcvp:22716",
+    "name": "Bobea sandwicensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Small Hawaiian Bobea tree with a distinct upper crown and simple leaves.",
+    "observation": "The upright thin trunk and relatively modest head replace the much wider low oak fork.",
+    "remaining": "Opposite leaf placement is only approximate. The source photograph does not fix the mature crown outline.",
+    "reference": {
+      "name": "Bobea sandwicensis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/12835766/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/12835766",
+      "caption": "(c) David  Eickhoff, some rights reserved (CC BY)",
+      "account": "https://plantsofhawaii.org/detail/%7B72279547-8C77-402C-AD38-DB6DABDD907D%7D",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:744601-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/bobea-sandwicensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/bobea-sandwicensis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Small Hawaiian Bobea tree with a distinct upper crown and simple leaves.",
+        "evidence": "The upright thin trunk and relatively modest head replace the much wider low oak fork.",
+        "frontChangedPixels": 7395,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28584
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=bobea-sandwicensis-botanical",
+    "holdout": "final-557/bobea-sandwicensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28584,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 83.39999999999964,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/bobea-sandwicensis/record.json"
+      },
+      "triangleRatio": 0.586,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 23,
+    "id": "wcvp:2680579",
+    "name": "Boswellia sacra",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Frankincense tree with stout low forks and leaves grouped toward branch ends.",
+    "observation": "The pale, thick basal stems stay exposed below separated leafy tips. This gives a recognizable dryland outline.",
+    "remaining": "The sampled individual lacks a pronounced swollen rock attachment and the gnarled branching of older trees.",
+    "reference": {
+      "name": "Boswellia sacra",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1540985/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/1540985",
+      "caption": "(c) scott.zona, bazı hakları saklıdır (CC BY)",
+      "account": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A127065-1/general-information",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127065-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/boswellia-sacra",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/boswellia-sacra",
+      "2": "round2-29/boswellia-sacra"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Frankincense tree with stout low forks and leaves grouped toward branch ends.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7901,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 18432
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The pale, thick basal stems stay exposed below separated leafy tips. This gives a recognizable dryland outline.",
+        "frontChangedPixels": 1725,
+        "previousFrontTriangles": 18432,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=boswellia-sacra-botanical",
+    "holdout": "final-557/boswellia-sacra",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/boswellia-sacra/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 24,
+    "id": "wcvp:2681229",
+    "name": "Brachychiton rupestris",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Queensland bottle tree with a swollen bole narrowing below the branches.",
+    "observation": "The bulge reads in both matched views. Its narrow neck remains visible beneath the rounded foliage.",
+    "remaining": "Seed 29 has an abrupt, nearly flat lower edge. Bark texture and the shoulder of the swelling can be softer.",
+    "reference": {
+      "name": "Brachychiton rupestris",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/52329647/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/52329647",
+      "caption": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
+      "account": "https://anbg.gov.au/gnp/interns-2005/brachychiton-rupestris.html",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:822270-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/brachychiton-rupestris",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/brachychiton-rupestris"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Queensland bottle tree with a swollen bole narrowing below the branches.",
+        "evidence": "The bulge reads in both matched views. Its narrow neck remains visible beneath the rounded foliage.",
+        "frontChangedPixels": 9196,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28440
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=brachychiton-rupestris-botanical",
+    "holdout": "final-557/brachychiton-rupestris",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 66.69999999999982,
+        "p95FrameMs": 166.69999999999982,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/brachychiton-rupestris/record.json"
+      },
+      "triangleRatio": 0.583,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 25,
+    "id": "wcvp:2603855",
+    "name": "Brongniartia papyracea",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Woody Mexican Brongniartia shrub around 4–5 m with compound leaves.",
+    "observation": "Several modest stems carry separate sprays at shrub height. The oak's low heavy forks no longer dominate.",
+    "remaining": "Flower and twig evidence is stronger than evidence for the exact width of a mature crown.",
+    "reference": {
+      "name": "Brongniartia papyracea",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/261165458/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/261165458",
+      "caption": "(c) Mauricio Soto David, some rights reserved (CC BY), uploaded by Mauricio Soto David",
+      "account": "https://www.phytoneuron.net/2020Phytoneuron/07PhytoN-RegistrosGuerrero.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77221605-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/brongniartia-papyracea",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/brongniartia-papyracea",
+      "2": "round2-29/brongniartia-papyracea"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Woody Mexican Brongniartia shrub around 4–5 m with compound leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7621,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 18720
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Several modest stems carry separate sprays at shrub height. The oak's low heavy forks no longer dominate.",
+        "frontChangedPixels": 1210,
+        "previousFrontTriangles": 18720,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=brongniartia-papyracea-botanical",
+    "holdout": "final-557/brongniartia-papyracea",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/brongniartia-papyracea/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 26,
+    "id": "wcvp:2687511",
+    "name": "Bursera dubia",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "Assess the rare Guerrero Bursera using the type and the later revision.",
+    "observation": "The oak lacks the five- to seven-leaflet pattern. The published revision identifies a possible hybrid and highlights the scarcity of plants comparable to the type.",
+    "remaining": "Keep the mature profile open until a documented individual or field description establishes bark and crown. The copper bark of gumbo-limbo is unsupported here.",
+    "reference": {
+      "name": "Bursera dubia",
+      "photo": "https://d2jcv3kl45hlgi.cloudfront.net/6853febee787f568599a6000790440cb.jpg",
+      "photoPage": "https://www.gbif.org/occurrence/912130062",
+      "caption": "PRESERVED_SPECIMEN · Hinton, G.B.; et al. · http://creativecommons.org/licenses/by/4.0/",
+      "account": "https://www.redalyc.org/pdf/574/57411548007.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:38577-2"
+    },
+    "before": "before-29/oak",
+    "after": null,
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {},
+    "selectedRound": null,
+    "roundDecisions": [],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0"
+  },
+  {
+    "index": 27,
+    "id": "regional:Bursera simaruba",
+    "name": "Bursera simaruba",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Gumbo-limbo with smooth copper-toned trunk and a spreading, irregular crown.",
+    "observation": "Warm exposed wood and an open broad head distinguish this dry-season tree from the oak. The finer compound texture follows the branch tips.",
+    "remaining": "Peeling bark plates and partial deciduousness remain provisional. The protected regional scene uses its previous mapping.",
+    "reference": {
+      "name": "Bursera simaruba",
+      "account": "https://ask.ifas.ufl.edu/publication/st104",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Bursera_simaruba_tre_fkjH4fmDCMne.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/bursera-simaruba/",
+      "caption": "Tree. Patricio Novoa Quezada CC BY-NC 2.0 Download Image",
+      "taxonomy": "https://ask.ifas.ufl.edu/publication/st104"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/bursera-simaruba",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/bursera-simaruba"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Gumbo-limbo with smooth copper-toned trunk and a spreading, irregular crown.",
+        "evidence": "Warm exposed wood and an open broad head distinguish this dry-season tree from the oak. The finer compound texture follows the branch tips.",
+        "frontChangedPixels": 10614,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 21504
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=bursera-simaruba-botanical",
+    "holdout": "final-557/bursera-simaruba",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 21504,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 83.30000000000018,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/bursera-simaruba/record.json"
+      },
+      "triangleRatio": 0.441,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 28,
+    "id": "wcvp:2688005",
+    "name": "Buxus sempervirens",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Dense untrimmed common box with many small evergreen leaves.",
+    "observation": "The compact rounded crown closes near ground level. An oak-sized trunk would overwhelm the small natural shrub.",
+    "remaining": "This is a naturally grown shrub. Some large cards still show at the upper edge.",
+    "reference": {
+      "name": "Buxus sempervirens",
+      "account": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/common-name/boxwood/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Buxus_Sempervirens___888qux3Mat0p.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+      "caption": "Form Leonora (Ellie) Enking CC-BY-SA 2.0 Download Image",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340317-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/buxus-sempervirens",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/buxus-sempervirens",
+      "2": "round2-29/buxus-sempervirens"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Dense untrimmed common box with many small evergreen leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7675,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 34560
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The compact rounded crown closes near ground level. An oak-sized trunk would overwhelm the small natural shrub.",
+        "frontChangedPixels": 986,
+        "previousFrontTriangles": 34560,
+        "frontTriangles": 10038
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=buxus-sempervirens-botanical",
+    "holdout": "final-557/buxus-sempervirens",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 8610,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 33.30000000000018,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/buxus-sempervirens/record.json"
+      },
+      "triangleRatio": 0.176,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 29,
+    "id": "wcvp:2692183",
+    "name": "Calliandra longipedicellata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Erect Calliandra shrub branching from the base with finely divided foliage.",
+    "observation": "The clustered stems and upright sprays give it an open shrubby scaffold. The bipinnate atlas breaks up the broad oak leaf texture.",
+    "remaining": "Hair-fine leaflets and the long flower stalks are better seen on the voucher.",
+    "reference": {
+      "name": "Calliandra longipedicellata",
+      "photo": "https://media01.symbiota.org/media/seinet/sernec/BRIT_NLU/NLU0153/NLU0153626.jpg",
+      "photoPage": "https://www.gbif.org/occurrence/4101935315",
+      "caption": "PRESERVED_SPECIMEN ·  · ",
+      "account": "https://d-nb.info/1362411353/34",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:994702-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/calliandra-longipedicellata",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/calliandra-longipedicellata",
+      "2": "round2-29/calliandra-longipedicellata"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Erect Calliandra shrub branching from the base with finely divided foliage.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7781,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 26784
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The clustered stems and upright sprays give it an open shrubby scaffold. The bipinnate atlas breaks up the broad oak leaf texture.",
+        "frontChangedPixels": 1759,
+        "previousFrontTriangles": 26784,
+        "frontTriangles": 8604
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=calliandra-longipedicellata-botanical",
+    "holdout": "final-557/calliandra-longipedicellata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 7380,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 33.399999999999636,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/calliandra-longipedicellata/record.json"
+      },
+      "triangleRatio": 0.151,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 30,
+    "id": "wcvp:456789",
+    "name": "Callitropsis nootkatensis",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Nootka cypress with a tapered leader and drooping scale-covered branchlets.",
+    "observation": "The cone narrows upward and the hanging sprays break the lower outline. The Douglas-fir fallback had a fuller, more uniform envelope.",
+    "remaining": "The highest leader is still relatively straight and the tiers repeat on isolated views. The mobile-layout mesh adds 9,422 triangles over its fallback.",
+    "reference": {
+      "name": "Callitropsis nootkatensis",
+      "account": "https://landscapeplants.oregonstate.edu/plants/callitropsis-nootkatensis-0",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Chamaecyparis_Nootka_tCNxaM0IsLwF.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/callitropsis-nootkatensis/",
+      "caption": "Form Bruce Marlin CC BY-SA 3.0 Download Image",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60450448-2"
+    },
+    "before": "before-29/douglas-v1",
+    "after": "final-29/callitropsis-nootkatensis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/callitropsis-nootkatensis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Nootka cypress with a tapered leader and drooping scale-covered branchlets.",
+        "evidence": "The cone narrows upward and the hanging sprays break the lower outline. The Douglas-fir fallback had a fuller, more uniform envelope.",
+        "frontChangedPixels": 6296,
+        "previousFrontTriangles": 24016,
+        "frontTriangles": 33530
+      }
+    ],
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=callitropsis-nootkatensis-botanical",
+    "holdout": "final-557/callitropsis-nootkatensis",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/douglas-v1/record.json"
+      },
+      "after": {
+        "triangles": 28606,
+        "calls": 2,
+        "medianFrameMs": 100,
+        "p95FrameMs": 200,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/callitropsis-nootkatensis/record.json"
+      },
+      "triangleRatio": 1.491,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 31,
+    "id": "wcvp:2693719",
+    "name": "Calpocalyx atlanticus",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Slender Cameroonian riverine tree with a field-measured trunk.",
+    "observation": "The WAG0001806 label records approximately 7 m height and 10 cm diameter. The slender tree study reflects that proportion and has a modest upper crown.",
+    "remaining": "The old field label uses a tentative earlier identification. The collection record supplies the later determination. Full crown spread remains provisional.",
+    "reference": {
+      "name": "Calpocalyx atlanticus",
+      "photo": "https://medialib.naturalis.nl/file/id/WAG0001806_MLN/format/large",
+      "photoPage": "https://www.gbif.org/occurrence/2515545949",
+      "caption": "PRESERVED_SPECIMEN · Wilde WJJO de; Wilde-Duyfjes BEE de · http://creativecommons.org/publicdomain/zero/1.0/",
+      "account": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A903791-1/general-information",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:903791-1",
+      "additionalAccount": "https://www.gbif.org/occurrence/2515545949"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/calpocalyx-atlanticus",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "3": "round3-29/calpocalyx-atlanticus"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Slender Cameroonian riverine tree with a field-measured trunk.",
+        "evidence": "The WAG0001806 label records approximately 7 m height and 10 cm diameter. The slender tree study reflects that proportion and has a modest upper crown.",
+        "frontChangedPixels": 7380,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28728
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=calpocalyx-atlanticus-botanical",
+    "holdout": "final-557/calpocalyx-atlanticus",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28728,
+        "calls": 2,
+        "medianFrameMs": 83.30000000000018,
+        "p95FrameMs": 100,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/calpocalyx-atlanticus/record.json"
+      },
+      "triangleRatio": 0.589,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 32,
+    "id": "wcvp:2694456",
+    "name": "Camellia assimiloides",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Camellia treelet or shrub with narrow, pointed evergreen blades.",
+    "observation": "The modest upright tree and smaller tapered leaf sprays improve on the large low oak architecture.",
+    "remaining": "A single-stem example is represented. Margin serration and long blade tips need close inspection.",
+    "reference": {
+      "name": "Camellia assimiloides",
+      "photo": "https://d2jcv3kl45hlgi.cloudfront.net/6d2cbb8ccdf7bcb9645dea70a4a6ef18.jpg",
+      "photoPage": "https://www.gbif.org/occurrence/4519455430",
+      "caption": "PRESERVED_SPECIMEN · Baines, R.; Luke, A.; Summers, A.; Ritchie, W.; Bui Hong, Q.; Van Nguyen, D.; Sinh Nguyen, K. · http://creativecommons.org/licenses/by/4.0/",
+      "account": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=242309880",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829878-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/camellia-assimiloides",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/camellia-assimiloides"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Camellia treelet or shrub with narrow, pointed evergreen blades.",
+        "evidence": "The modest upright tree and smaller tapered leaf sprays improve on the large low oak architecture.",
+        "frontChangedPixels": 7511,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 29016
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=camellia-assimiloides-botanical",
+    "holdout": "final-557/camellia-assimiloides",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 29016,
+        "calls": 2,
+        "medianFrameMs": 83.29999999999927,
+        "p95FrameMs": 100,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/camellia-assimiloides/record.json"
+      },
+      "triangleRatio": 0.595,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 33,
+    "id": "wcvp:2695178",
+    "name": "Camphora officinarum",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Large camphor tree with a broad evergreen dome over a substantial bole.",
+    "observation": "A heavier trunk and relatively full rounded head carry smaller simple blades than the oak fallback.",
+    "remaining": "A mature open-grown camphor can develop wider, lower, more irregular limbs than this individual.",
+    "reference": {
+      "name": "Camphora officinarum",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/245245724/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/245245724",
+      "caption": "(c) Greg Tasney, some rights reserved (CC BY-SA), uploaded by Greg Tasney",
+      "account": "https://plants.ces.ncsu.edu/plants/cinnamomum-camphora/",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77328940-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/camphora-officinarum",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/camphora-officinarum"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Large camphor tree with a broad evergreen dome over a substantial bole.",
+        "evidence": "A heavier trunk and relatively full rounded head carry smaller simple blades than the oak fallback.",
+        "frontChangedPixels": 16413,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28296
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=camphora-officinarum-botanical",
+    "holdout": "final-557/camphora-officinarum",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 66.60000000000036,
+        "p95FrameMs": 100.10000000000036,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/camphora-officinarum/record.json"
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 34,
+    "id": "wcvp:33825",
+    "name": "Canthium sarmentosum",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Thai spiny shrub or treelet with fine twigs and simple leaves.",
+    "observation": "Several thin basal stems and loose clusters read at shrub height. The current oak's substantial fork is disproportionate.",
+    "remaining": "Short paired spines and indumentum are diagnostic details outside the main silhouette.",
+    "reference": {
+      "name": "Canthium sarmentosum",
+      "photo": "https://d2jcv3kl45hlgi.cloudfront.net/cd4858b7563ea737bc8691cade893a8a.jpg",
+      "photoPage": "https://www.gbif.org/occurrence/912584658",
+      "caption": "PRESERVED_SPECIMEN · Kerr, A.F.G. · http://creativecommons.org/licenses/by/4.0/",
+      "account": "https://li01.tci-thaijo.org/index.php/ThaiForestBulletin/article/download/250939/175366/946795",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:745632-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/canthium-sarmentosum",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/canthium-sarmentosum",
+      "2": "round2-29/canthium-sarmentosum"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Thai spiny shrub or treelet with fine twigs and simple leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7459,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 23328
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Several thin basal stems and loose clusters read at shrub height. The current oak's substantial fork is disproportionate.",
+        "frontChangedPixels": 636,
+        "previousFrontTriangles": 23328,
+        "frontTriangles": 7170
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=canthium-sarmentosum-botanical",
+    "holdout": "final-557/canthium-sarmentosum",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 6150,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.799999999999727,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/canthium-sarmentosum/record.json"
+      },
+      "triangleRatio": 0.126,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 35,
+    "id": "wcvp:2697038",
+    "name": "Capparis canescens",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Woody Australian caper with a shrubby or small-tree habit.",
+    "observation": "The loose cluster of upright stems forms a light crown, with gaps through to the woody scaffold.",
+    "remaining": "The shrubby individual covers only part of the species' habit range. Fine leaf hairs and flowers are omitted.",
+    "reference": {
+      "name": "Capparis canescens",
+      "photo": "https://static.inaturalist.org/photos/459529259/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/459529259",
+      "caption": "(c) Steve Hancock, all rights reserved, uploaded by Steve Hancock",
+      "account": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Capparis~canescens&page=nswfl",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:146335-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/capparis-canescens",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/capparis-canescens",
+      "2": "round2-29/capparis-canescens"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Woody Australian caper with a shrubby or small-tree habit.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7594,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 25344
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The loose cluster of upright stems forms a light crown, with gaps through to the woody scaffold.",
+        "frontChangedPixels": 897,
+        "previousFrontTriangles": 25344,
+        "frontTriangles": 7170
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=capparis-canescens-botanical",
+    "holdout": "final-557/capparis-canescens",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 6150,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 33.29999999999973,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/capparis-canescens/record.json"
+      },
+      "triangleRatio": 0.126,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 36,
+    "id": "wcvp:2698797",
+    "name": "Caragana korshinskii",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Drought-adapted Caragana shrub with many slender shoots and small leaflets.",
+    "observation": "Multiple shoots and a pale divided canopy read together as a compact shrub. The original oak is much too coarse.",
+    "remaining": "The sprays look denser than some exposed field plants. Spine tips and leaflet number remain approximate.",
+    "reference": {
+      "name": "Caragana korshinskii",
+      "photo": "https://static.inaturalist.org/photos/79599460/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/79599460",
+      "caption": "(c) Urgamal Magsar, all rights reserved, uploaded by Urgamal Magsar",
+      "account": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012001",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:483847-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/caragana-korshinskii",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/caragana-korshinskii",
+      "2": "round2-29/caragana-korshinskii",
+      "3": "round3-29/caragana-korshinskii"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Drought-adapted Caragana shrub with many slender shoots and small leaflets.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7372,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 47808
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The dark crowded foliage obscured color or stem structure.",
+        "frontChangedPixels": 357,
+        "previousFrontTriangles": 47808,
+        "frontTriangles": 12906
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Multiple shoots and a pale divided canopy read together as a compact shrub. The original oak is much too coarse.",
+        "frontChangedPixels": 261,
+        "previousFrontTriangles": 12906,
+        "frontTriangles": 12906
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=caragana-korshinskii-botanical",
+    "holdout": "final-557/caragana-korshinskii",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 11070,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/caragana-korshinskii/record.json"
+      },
+      "triangleRatio": 0.227,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 37,
+    "id": "wcvp:2698959",
+    "name": "Caraipa parvifolia",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "French Guianan tree with narrow, two-ranked blades and a documented 15–20 m forest individual.",
+    "observation": "The matched side view separates a long slim bole from the fine upper leaves. Its scale follows voucher P04634759.",
+    "remaining": "The monograph also describes a small tree. The selected forest individual is one expression of that range.",
+    "reference": {
+      "name": "Caraipa parvifolia",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/337747708/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/337747708",
+      "caption": "(c) Hervé GALLIFFET, certains droits réservés (CC BY-NC), publiées par Hervé GALLIFFET",
+      "account": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=33877",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828579-1",
+      "additionalAccount": "https://science.mnhn.fr/institution/mnhn/collection/p/item/p04634759"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/caraipa-parvifolia",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "2": "round2-29/caraipa-parvifolia"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "French Guianan tree with narrow, two-ranked blades and a documented 15–20 m forest individual.",
+        "evidence": "The matched side view separates a long slim bole from the fine upper leaves. Its scale follows voucher P04634759.",
+        "frontChangedPixels": 9782,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28440
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=caraipa-parvifolia-botanical",
+    "holdout": "final-557/caraipa-parvifolia",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 50.099999999999454,
+        "p95FrameMs": 66.70000000000073,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/caraipa-parvifolia/record.json"
+      },
+      "triangleRatio": 0.583,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 38,
+    "id": "wcvp:2700843",
+    "name": "Cardwellia sublimis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Tall Queensland rainforest tree with compound foliage above a long trunk.",
+    "observation": "The study raises the crown substantially and keeps the long lower trunk legible. The oak's squat outline failed at both tasks.",
+    "remaining": "The upper crown can read small at this distance. Adult leaflet detail and naturally variable buttresses remain approximate.",
+    "reference": {
+      "name": "Cardwellia sublimis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/169945779/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/169945779",
+      "caption": "(c) Matt B, some rights reserved (CC BY), uploaded by Matt B",
+      "account": "https://apps.lucidcentral.org/rainforest/pdf/entities/cardwellia_sublimis.pdf",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703237-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/cardwellia-sublimis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/cardwellia-sublimis"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Tall Queensland rainforest tree with compound foliage above a long trunk.",
+        "evidence": "The study raises the crown substantially and keeps the long lower trunk legible. The oak's squat outline failed at both tasks.",
+        "frontChangedPixels": 16473,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28296
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=cardwellia-sublimis-botanical",
+    "holdout": "final-557/cardwellia-sublimis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50.100000000000364,
+        "p95FrameMs": 66.69999999999982,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/cardwellia-sublimis/record.json"
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 39,
+    "id": "wcvp:2701096",
+    "name": "Carmichaelia stevensonii",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Adult weeping tree broom with green hanging branchlets in place of normal foliage.",
+    "observation": "The thicker strands create a hanging curtain from separate upper limbs. In the first trial the cords nearly vanished and the base carried an inappropriate flare.",
+    "remaining": "The seed-29 crown splits into two masses. The photographed wild tree has more overlap and more irregular cord lengths.",
+    "reference": {
+      "name": "Carmichaelia stevensonii",
+      "photo": "https://www.nzpcn.org.nz/site/assets/files/0/24/109/carmiste-03.240x240-u1i1s1q90f1.jpg",
+      "photoPage": "https://www.nzpcn.org.nz/flora/species/carmichaelia-stevensonii/",
+      "caption": "Shannel Courtney, NZPCN, CC BY-NC 4.0. Wild plant showing the hanging green shoots.",
+      "account": "https://www.nzpcn.org.nz/flora/species/carmichaelia-stevensonii/",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1003274-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/carmichaelia-stevensonii",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/carmichaelia-stevensonii",
+      "2": "round2-29/carmichaelia-stevensonii"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Adult weeping tree broom with green hanging branchlets in place of normal foliage.",
+        "evidence": "The cord sprays vanished at specimen scale and the base flared.",
+        "frontChangedPixels": 7363,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 7824
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The thicker strands create a hanging curtain from separate upper limbs. In the first trial the cords nearly vanished and the base carried an inappropriate flare.",
+        "frontChangedPixels": 1168,
+        "previousFrontTriangles": 7824,
+        "frontTriangles": 6000
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=carmichaelia-stevensonii-botanical",
+    "holdout": "final-557/carmichaelia-stevensonii",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 5712,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 33.399999999999636,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/carmichaelia-stevensonii/record.json"
+      },
+      "triangleRatio": 0.117,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    },
+    "atlas": "foliage/carmichaelia-stevensonii.png"
+  },
+  {
+    "index": 40,
+    "id": "wcvp:34347",
+    "name": "Carpinus hebestroma",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Taiwanese hornbeam with a modest upright crown and toothed simple leaves.",
+    "observation": "The smaller upward-reaching head and slender bole separate the tree from the stock oak silhouette.",
+    "remaining": "The leaf spray simplifies vein relief and serration. Old bark and fruiting bracts are unmodeled.",
+    "reference": {
+      "name": "Carpinus hebestroma",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/219903522/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/219903522",
+      "caption": "(c) jimmy_hualien, sommige rechten voorbehouden (CC BY-NC)",
+      "account": "https://www.treesandshrubsonline.org/articles/carpinus/carpinus-hebestroma/",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107963-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/carpinus-hebestroma",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/carpinus-hebestroma"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Taiwanese hornbeam with a modest upright crown and toothed simple leaves.",
+        "evidence": "The smaller upward-reaching head and slender bole separate the tree from the stock oak silhouette.",
+        "frontChangedPixels": 7417,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28584
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=carpinus-hebestroma-botanical",
+    "holdout": "final-557/carpinus-hebestroma",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28584,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 83.39999999999964,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/carpinus-hebestroma/record.json"
+      },
+      "triangleRatio": 0.586,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 41,
+    "id": "wcvp:488279",
+    "name": "Cartrema floridanum",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Scrub wild olive with a relatively tall, narrow evergreen outline.",
+    "observation": "Lengthening the exposed stems brings the height-to-width ratio closer to the Florida account. The narrow leaves preserve open gaps near the base.",
+    "remaining": "The study represents one multistem individual. Actual crown density varies with site.",
+    "reference": {
+      "name": "Cartrema floridanum",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/27657282/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/27657282",
+      "caption": "(c) Kim and Peter Connolly, some rights reserved (CC BY-NC), uploaded by Kim and Peter Connolly",
+      "account": "https://www.fnps.org/plant/cartrema-floridanum",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77128533-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/cartrema-floridanum",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/cartrema-floridanum",
+      "2": "round2-29/cartrema-floridanum",
+      "3": "round3-29/cartrema-floridanum"
+    },
+    "selectedRound": 3,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Scrub wild olive with a relatively tall, narrow evergreen outline.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7413,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 19584
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The wild olive remained squat against the Florida account.",
+        "frontChangedPixels": 557,
+        "previousFrontTriangles": 19584,
+        "frontTriangles": 5736
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Lengthening the exposed stems brings the height-to-width ratio closer to the Florida account. The narrow leaves preserve open gaps near the base.",
+        "frontChangedPixels": 572,
+        "previousFrontTriangles": 5736,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=cartrema-floridanum-botanical",
+    "holdout": "final-557/cartrema-floridanum",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/cartrema-floridanum/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 42,
+    "id": "wcvp:2701774",
+    "name": "Carya floridana",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Florida scrub hickory with a shrubby, sometimes suckering habit and divided leaves.",
+    "observation": "A few basal stems carry compound sprays above open ground. The fitted view reads as a scrub-form hickory.",
+    "remaining": "A taller tree form also occurs. A solitary specimen cannot demonstrate colony spread.",
+    "reference": {
+      "name": "Carya floridana",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/28160092/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/28160092",
+      "caption": "(c) Tom Palmer, some rights reserved (CC BY-NC), uploaded by Tom Palmer",
+      "account": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=233500316",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47794-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/carya-floridana",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/carya-floridana",
+      "2": "round2-29/carya-floridana"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Florida scrub hickory with a shrubby, sometimes suckering habit and divided leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7677,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 16560
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "A few basal stems carry compound sprays above open ground. The fitted view reads as a scrub-form hickory.",
+        "frontChangedPixels": 1875,
+        "previousFrontTriangles": 16560,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=carya-floridana-botanical",
+    "holdout": "final-557/carya-floridana",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/carya-floridana/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 43,
+    "id": "wcvp:2701896",
+    "name": "Caryodaphnopsis poilanei",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Vietnamese laurel with stiff branchlets, opposite elliptic leaves and a recorded 8–15 m stature.",
+    "observation": "The narrower head and upright bole fit the protologue better than the low oak. The dimensions follow the account for Poilane 18803.",
+    "remaining": "The published description fixes leaf and stem proportions. Crown architecture lacks an authenticated whole-tree photograph.",
+    "reference": {
+      "name": "Caryodaphnopsis poilanei",
+      "photoIssue": "No authenticated photograph located. Kostermans illustrates type Poilane 18803 in figure 1 and gives field dimensions on pp. 129–130.",
+      "account": "https://www.researchgate.net/publication/285850080_A_monograph_of_Caryodaphnopsis_A_Shaw",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463186-1",
+      "illustration": "https://www.researchgate.net/publication/285850080_A_monograph_of_Caryodaphnopsis_A_Shaw"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/caryodaphnopsis-poilanei",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "2": "round2-29/caryodaphnopsis-poilanei"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Vietnamese laurel with stiff branchlets, opposite elliptic leaves and a recorded 8–15 m stature.",
+        "evidence": "The narrower head and upright bole fit the protologue better than the low oak. The dimensions follow the account for Poilane 18803.",
+        "frontChangedPixels": 7774,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28440
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=caryodaphnopsis-poilanei-botanical",
+    "holdout": "final-557/caryodaphnopsis-poilanei",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 116.69999999999982,
+        "p95FrameMs": 183.29999999999927,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/caryodaphnopsis-poilanei/record.json"
+      },
+      "triangleRatio": 0.583,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 44,
+    "id": "wcvp:3313541",
+    "name": "Casearia septandra",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Slender Guinean forest tree with simple pointed leaves.",
+    "observation": "The long narrow trunk and elevated small-leaved crown are consistent with the described forest individual. The published fruiting branch validates foliage shape.",
+    "remaining": "The authors' photograph establishes the branch and fruits. The complete crown outline and fork height remain provisional.",
+    "reference": {
+      "name": "Casearia septandra",
+      "photo": "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs12225-024-10166-8/MediaObjects/12225_2024_10166_Fig1_HTML.jpg",
+      "photoPage": "https://link.springer.com/article/10.1007/s12225-024-10166-8",
+      "caption": "Breteler and Baldé, Kew Bulletin (2024), fig. 1. Branch and floral photographs by Abdoulaye Baldé and Xander van der Burgt.",
+      "account": "https://link.springer.com/article/10.1007/s12225-024-10166-8",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77335482-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/casearia-septandra",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "2": "round2-29/casearia-septandra"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Slender Guinean forest tree with simple pointed leaves.",
+        "evidence": "The long narrow trunk and elevated small-leaved crown are consistent with the described forest individual. The published fruiting branch validates foliage shape.",
+        "frontChangedPixels": 10340,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28296
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=casearia-septandra-botanical",
+    "holdout": "final-557/casearia-septandra",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 83.30000000000018,
+        "p95FrameMs": 99.90000000000055,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/casearia-septandra/record.json"
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 45,
+    "id": "wcvp:2913622",
+    "name": "Cassipourea atanganae",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Lower Guinean understorey shrub reaching roughly 2.5 m.",
+    "observation": "Fine separate stems with a loose small-leaved head replace the oak. The matched view retains the documented low stature.",
+    "remaining": "The voucher establishes leaves more securely than it establishes a complete crown. Branch count is illustrative.",
+    "reference": {
+      "name": "Cassipourea atanganae",
+      "photo": "https://medialib.naturalis.nl/file/id/WAG.1193696_MLN/format/large",
+      "photoPage": "https://www.gbif.org/occurrence/2515854586",
+      "caption": "PRESERVED_SPECIMEN · Thomas DW · http://creativecommons.org/publicdomain/zero/1.0/",
+      "account": "https://www.researchgate.net/publication/232664502_Cassipourea_atanganaesp_nov_a_new_species_of_Rhizophoraceae_from_Lower_Guinea",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117452-1"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/cassipourea-atanganae",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/cassipourea-atanganae",
+      "2": "round2-29/cassipourea-atanganae"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Lower Guinean understorey shrub reaching roughly 2.5 m.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7361,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 19872
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Fine separate stems with a loose small-leaved head replace the oak. The matched view retains the documented low stature.",
+        "frontChangedPixels": 167,
+        "previousFrontTriangles": 19872,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=cassipourea-atanganae-botanical",
+    "holdout": "final-557/cassipourea-atanganae",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.799999999999272,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/cassipourea-atanganae/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 46,
+    "id": "wcvp:2706841",
+    "name": "Ceanothus parryi",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Upright California ceanothus with clustered narrow leaves.",
+    "observation": "Ascending stems produce an airy shrub silhouette. The size and foliage placement are closer to the flora account than the broad oak crown.",
+    "remaining": "This is the leafy state. The long flowering sprays would change its spring silhouette.",
+    "reference": {
+      "name": "Ceanothus parryi",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/124368879/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/124368879",
+      "caption": "(c) DKN, some rights reserved (CC BY-NC), uploaded by DKN",
+      "account": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=250101411",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50749-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/ceanothus-parryi",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/ceanothus-parryi",
+      "2": "round2-29/ceanothus-parryi"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Upright California ceanothus with clustered narrow leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7374,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 23472
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "Ascending stems produce an airy shrub silhouette. The size and foliage placement are closer to the flora account than the broad oak crown.",
+        "frontChangedPixels": 338,
+        "previousFrontTriangles": 23472,
+        "frontTriangles": 7170
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=ceanothus-parryi-botanical",
+    "holdout": "final-557/ceanothus-parryi",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 6150,
+        "calls": 2,
+        "medianFrameMs": 16.69999999999891,
+        "p95FrameMs": 16.700000000000728,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/ceanothus-parryi/record.json"
+      },
+      "triangleRatio": 0.126,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 47,
+    "id": "wcvp:382686",
+    "name": "Cedrus atlantica",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Atlas cedar with ascending limb tips and an upright upper axis.",
+    "observation": "Tiered branches build a tapered crown with open gaps. The outline is more conical than the Lebanon cedar study.",
+    "remaining": "The branch shelves repeat at regular intervals. Old irregular crowns and glaucous horticultural selections are outside this individual.",
+    "reference": {
+      "name": "Cedrus atlantica",
+      "account": "https://landscapeplants.oregonstate.edu/plants/cedrus-atlantica",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Cedrus_atlantica__Ka_huEhBhlvBZdB.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/cedrus-atlantica/",
+      "caption": "Cedrus atlantica form Kathleen Moore CC BY 2.0 Download Image",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50881822-1"
+    },
+    "before": "before-29/douglas-v1",
+    "after": "final-29/cedrus-atlantica",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/cedrus-atlantica"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Atlas cedar with ascending limb tips and an upright upper axis.",
+        "evidence": "Tiered branches build a tapered crown with open gaps. The outline is more conical than the Lebanon cedar study.",
+        "frontChangedPixels": 6728,
+        "previousFrontTriangles": 24016,
+        "frontTriangles": 24750
+      }
+    ],
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=cedrus-atlantica-botanical",
+    "holdout": "final-557/cedrus-atlantica",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/douglas-v1/record.json"
+      },
+      "after": {
+        "triangles": 20906,
+        "calls": 2,
+        "medianFrameMs": 33.30000000000018,
+        "p95FrameMs": 33.40000000000009,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/cedrus-atlantica/record.json"
+      },
+      "triangleRatio": 1.09,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 48,
+    "id": "wcvp:382698",
+    "name": "Cedrus libani",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Cedar of Lebanon with long, nearly horizontal branch platforms.",
+    "observation": "Fewer, broader platforms and a flatter upper crown separate the mature form from the Atlas cedar and the dense Douglas-fir fallback.",
+    "remaining": "The tier spacing remains conspicuously regular. Young Lebanon cedars can be much more conical.",
+    "reference": {
+      "name": "Cedrus libani",
+      "account": "https://landscapeplants.oregonstate.edu/plants/cedrus-libani",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Cedrus_libani_cone_L_b081VKrv6cCA.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/cedrus-libani/",
+      "caption": "Cone Line1 CC BY-SA 3.0 Download Image",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676705-1"
+    },
+    "before": "before-29/douglas-v1",
+    "after": "final-29/cedrus-libani",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/cedrus-libani"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Cedar of Lebanon with long, nearly horizontal branch platforms.",
+        "evidence": "Fewer, broader platforms and a flatter upper crown separate the mature form from the Atlas cedar and the dense Douglas-fir fallback.",
+        "frontChangedPixels": 7854,
+        "previousFrontTriangles": 24016,
+        "frontTriangles": 21260
+      }
+    ],
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=cedrus-libani-botanical",
+    "holdout": "final-557/cedrus-libani",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/douglas-v1/record.json"
+      },
+      "after": {
+        "triangles": 17956,
+        "calls": 2,
+        "medianFrameMs": 33.30000000000018,
+        "p95FrameMs": 66.59999999999991,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/cedrus-libani/record.json"
+      },
+      "triangleRatio": 0.936,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 49,
+    "id": "wcvp:2708344",
+    "name": "Celtis lindheimeri",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Lindheimer's hackberry with a modest rounded crown and simple blades.",
+    "observation": "A more upright trunk and smaller irregular head replace the low oak framework.",
+    "remaining": "Leaf-base asymmetry, venation and bark relief are stronger field identifiers than this isolated crown.",
+    "reference": {
+      "name": "Celtis lindheimeri",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/426004185/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/426004185",
+      "caption": "(c) Jeremy Collison, some rights reserved (CC BY-NC), uploaded by Jeremy Collison",
+      "account": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=233500333",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305661-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/celtis-lindheimeri",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/celtis-lindheimeri"
+    },
+    "selectedRound": 1,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "hypothesis": "Lindheimer's hackberry with a modest rounded crown and simple blades.",
+        "evidence": "A more upright trunk and smaller irregular head replace the low oak framework.",
+        "frontChangedPixels": 7490,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 28584
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=celtis-lindheimeri-botanical",
+    "holdout": "final-557/celtis-lindheimeri",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 28584,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.59999999999991,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/celtis-lindheimeri/record.json"
+      },
+      "triangleRatio": 0.586,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    }
+  },
+  {
+    "index": 50,
+    "id": "wcvp:2711433",
+    "name": "Cercis occidentalis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Western redbud with several basal trunks and rounded leaves.",
+    "observation": "The visible lower forks and rounder blades give a small broad-crowned plant. The oak's heavy single trunk disappears.",
+    "remaining": "A leafy summer individual omits spring blossom and pods. Some terminal sprays merge in front view.",
+    "reference": {
+      "name": "Cercis occidentalis",
+      "account": "https://landscapeplants.oregonstate.edu/plants/cercis-occidentalis",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/ceocc3900A.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/cercis-occidentalis",
+      "caption": "plant habit, summer",
+      "taxonomy": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:52663-2"
+    },
+    "before": "before-29/oak",
+    "after": "final-29/cercis-occidentalis",
+    "reviewer": "Codex, direct screenshot inspection",
+    "severity": "major",
+    "trialImages": {
+      "1": "round1-29/cercis-occidentalis",
+      "2": "round2-29/cercis-occidentalis"
+    },
+    "selectedRound": 2,
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "hypothesis": "Western redbud with several basal trunks and rounded leaves.",
+        "evidence": "The oversized buttresses dominated the basal shoots.",
+        "frontChangedPixels": 7903,
+        "previousFrontTriangles": 48800,
+        "frontTriangles": 17568
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "hypothesis": "Address the visible defect in the preceding trial while preserving seed and camera.",
+        "evidence": "The visible lower forks and rounder blades give a small broad-crowned plant. The oak's heavy single trunk disappears.",
+        "frontChangedPixels": 1691,
+        "previousFrontTriangles": 17568,
+        "frontTriangles": 5736
+      }
+    ],
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=cercis-occidentalis-botanical",
+    "holdout": "final-557/cercis-occidentalis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999636,
+        "p95FrameMs": 50.099999999999454,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-before-29/oak/record.json"
+      },
+      "after": {
+        "triangles": 4920,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          331,
+          186
+        ],
+        "pixelRatio": 0.85,
+        "record": "mobile-final-29/cercis-occidentalis/record.json"
+      },
+      "triangleRatio": 0.101,
+      "qualification": "Isolated mobile-layout software WebGL. GPU timings on a physical handset remain unmeasured."
+    },
+    "atlas": "foliage/cercis-occidentalis.png"
+  }
+]

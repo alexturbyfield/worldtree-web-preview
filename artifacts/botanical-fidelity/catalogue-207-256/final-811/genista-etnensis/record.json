@@ -1,0 +1,80 @@
+{
+  "key": "genista-etnensis",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=oak&structure=811&appearance=garden&wind=0&study=genista-etnensis-botanical",
+  "fit": {
+    "height": 2.6929314136505127,
+    "width": 2.8118468523025513,
+    "depth": 2.67400062084198
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8778
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8778
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 6594
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.33949901204538513,
+        2.0254637309160266,
+        5.658316867423086
+      ],
+      "target": [
+        0,
+        1.3464657068252563,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8778
+    }
+  ]
+}

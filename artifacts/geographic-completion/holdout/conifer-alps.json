@@ -1,0 +1,270 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.626155433086825,
+          34
+        ],
+        "quaternion": [
+          0.011647399177172769,
+          0,
+          0,
+          0.9999321667455285
+        ],
+        "fov": 47
+      },
+      "calls": 15,
+      "triangles": 692632,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.62615543308682,
+          76
+        ],
+        "quaternion": [
+          -0.15837002495299765,
+          0.2767018717790827,
+          0.04628919490714108,
+          0.9466849105088704
+        ],
+        "fov": 47
+      },
+      "calls": 15,
+      "triangles": 692632,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "conifer",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "conifer-alps",
+          "name": "Alps conifer forest",
+          "family": "conifer",
+          "biome": 5,
+          "eco": 689,
+          "lat": 46.094221942500155,
+          "lon": 10.609839209495618,
+          "area": "ITA"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "3144451718",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Pinus pinea",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea abies",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Pinus sylvestris",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Abies alba",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pubescens",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "conifer-alps",
+        "name": "Alps conifer forest",
+        "family": "conifer",
+        "biome": 5,
+        "eco": 689,
+        "lat": 46.094221942500155,
+        "lon": 10.609839209495618,
+        "area": "ITA"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "3144451718",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Pinus pinea",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea abies",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus sylvestris",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Abies alba",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pubescens",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "conifer-alps",
+      "name": "Alps conifer forest",
+      "family": "conifer",
+      "biome": 5,
+      "eco": 689,
+      "lat": 46.094221942500155,
+      "lon": 10.609839209495618,
+      "area": "ITA"
+    },
+    "inputSeed": "847193",
+    "effectiveSeed": "3144451718",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Pinus pinea",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Picea abies",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Pinus sylvestris",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Abies alba",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Betula pubescens",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "conifer-alps",
+    "name": "Alps conifer forest",
+    "family": "conifer",
+    "biome": 5,
+    "eco": 689,
+    "lat": 46.094221942500155,
+    "lon": 10.609839209495618,
+    "area": "ITA"
+  },
+  "query": "lat=46.094221942500155&lon=10.609839209495618&habitat=forest&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=conifer-alps",
+  "errors": []
+}

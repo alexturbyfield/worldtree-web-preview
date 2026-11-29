@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.617559212246276,
+          34
+        ],
+        "quaternion": [
+          0.008842429773783456,
+          0,
+          0,
+          0.9999609049536367
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 221732,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.61755921224628,
+          76
+        ],
+        "quaternion": [
+          -0.15833842340166865,
+          0.27670341681304556,
+          0.04627995824528368,
+          0.9466901965603504
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 221732,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tropicalpine-guatemala",
+    "name": "Guatemalan pine–oak",
+    "family": "tropicalpine",
+    "biome": 3,
+    "eco": 553,
+    "lat": 14.507672,
+    "lon": -89.435797,
+    "area": "GUA"
+  },
+  "query": "lat=14.507672&lon=-89.435797&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

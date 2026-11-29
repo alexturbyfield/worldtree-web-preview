@@ -1,0 +1,80 @@
+{
+  "key": "podocarpus-latifolius",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=spruce&structure=29&appearance=garden&wind=0&study=podocarpus-latifolius-botanical",
+  "fit": {
+    "height": 10.087096214294434,
+    "width": 8.345698833465576,
+    "depth": 7.98784613609314
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        3.656042370559204,
+        20.942084741118407,
+        60.93403950932007
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24144
+    },
+    {
+      "view": "side",
+      "camera": [
+        60.93403950932007,
+        20.942084741118407,
+        -3.656042370559204
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24144
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.2716845225988895,
+        7.586917152344996,
+        21.194742043314825
+      ],
+      "target": [
+        0,
+        5.043548107147217,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 13200
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.2716845225988895,
+        7.586917152344996,
+        21.194742043314825
+      ],
+      "target": [
+        0,
+        5.043548107147217,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24144
+    }
+  ]
+}

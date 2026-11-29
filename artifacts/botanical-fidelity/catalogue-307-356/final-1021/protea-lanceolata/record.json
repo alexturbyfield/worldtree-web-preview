@@ -1,0 +1,80 @@
+{
+  "key": "protea-lanceolata",
+  "seed": "1021",
+  "url": "http://localhost:3001/lab?species=oak&structure=1021&appearance=garden&wind=0&study=protea-lanceolata-botanical",
+  "fit": {
+    "height": 1.9519761800765991,
+    "width": 1.3676310777664185,
+    "depth": 1.3276128768920898
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8462
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8462
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 4046
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.2460864696787017,
+        1.468161029395703,
+        4.101441161311695
+      ],
+      "target": [
+        0,
+        0.9759880900382996,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 8462
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "key": "corymbia-maculata",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=oak&structure=433&appearance=garden&wind=0&study=corymbia-maculata-botanical",
+  "fit": {
+    "height": 13.117534637451172,
+    "width": 8.868330240249634,
+    "depth": 8.47910475730896
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23784
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23784
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 12912
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.6537331873034293,
+        9.866233693332445,
+        27.56221978839049
+      ],
+      "target": [
+        0,
+        6.558767318725586,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23784
+    }
+  ]
+}

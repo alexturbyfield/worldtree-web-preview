@@ -1,0 +1,80 @@
+{
+  "key": "abies-alba",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=29&appearance=garden&wind=0&study=abies-alba-botanical",
+  "fit": {
+    "height": 11.29601001739502,
+    "width": 6.685762643814087,
+    "depth": 6.71221923828125
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 33530
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 33530
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 17234
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.4240928014433587,
+        8.496190611584227,
+        23.73488002405598
+      ],
+      "target": [
+        0,
+        5.64800500869751,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 33530
+    }
+  ]
+}

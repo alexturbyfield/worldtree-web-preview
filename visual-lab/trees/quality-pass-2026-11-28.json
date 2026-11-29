@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "shared-tree-quality-pass-2026-11-28",
+  "status": "experimentally-supported",
+  "humanApproval": null,
+  "scope": "Shared wood surface/joints and library ponderosa/cedar atlas; retained regional hero architectures and palettes preserved",
+  "loaded": ["AGENTS.md", ".agents/skills/foliage-study/SKILL.md", ".agents/skills/visual-review/SKILL.md", ".agents/skills/mobile-budget/SKILL.md", "docs/visual-quality-workflow.md", "visual-lab/art-direction-policy.json", "visual-lab/README.md", "visual-lab/feedback/all-developed-regions-approved.json", "visual-lab/feedback/tree-ground-cohesion.json"],
+  "interpretation": {"actualImageInspection": true, "reviewer": "implementation agent", "independentReviewer": false},
+  "evidence": {"comparison": "artifacts/tree-quality/comparison.png", "models": "artifacts/tree-quality/after/trees-sheet.png", "wood": "artifacts/tree-quality/after/wood-sheet.png", "protectedHero": "artifacts/tree-quality/protected/hero-comparison.png", "protectedInspection": "artifacts/tree-quality/protected/inspection-comparison.png", "metrics": "artifacts/tree-quality/protected/parity.json", "provenance": "artifacts/tree-quality/provenance.json", "catalogue": "artifacts/tree-quality/catalogue-audit.json"},
+  "diagnosisBeforeImplementation": [
+    {"severity": "major", "observation": "Bright gaps and collars break curved wood paths in isolated oak and other legacy segment models", "confirmedCause": "Adjacent untagged segments used different end-ring planes", "decision": "Retain matched joint frames without adding geometry"},
+    {"severity": "major", "observation": "Wood reads as plain plastic with little bark distinction", "confirmedCause": "Low-detail common texture and height-only UVs collapse bark detail along horizontal branches", "decision": "Retain longitudinal arc-length UVs and a shared neutral four-family atlas"},
+    {"severity": "major", "observation": "Library ponderosa/cedar fine silhouettes use broad scalloped leaf-like marks", "hypothesis": "Growth-form-specific sprays improve identity while retaining branch-owned cards", "decision": "Retain fuller needle tufts/flat scale sprays; reject thin trial that lost crown mass"}
+  ],
+  "rules": [
+    {"principle": "Continuous branch texture and ring frames must follow the limb rather than world height", "status": "experimentally-supported", "constraints": "Existing ring counts and segment adjacency; does not solve all fork intersections", "evaluation": "Matched wood detail, deterministic horizontal-UV and joint tests"},
+    {"principle": "Material detail must preserve smooth, plated, furrowed and pale-bark differences", "status": "experimentally-supported", "constraints": "Broad artistic families, not measured species surfaces; preserve dedicated cork/holm/willow assets", "evaluation": "22 isolated library models and 15 environment pairs"},
+    {"principle": "Needle identity must survive downsampling without losing the crown's supporting mass", "status": "experimentally-supported", "constraints": "Ponderosa and cedar library atlases only; remaining genus-specific needle architecture not generalized", "evaluation": "Thin version rejected; fuller tufts retained at 640x360 and thumbnail review"}
+  ],
+  "references": [
+    {"url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_pipo.pdf", "evidence": "Ponderosa scaly orange-brown bark and crown identity"},
+    {"url": "https://research.fs.usda.gov/treesearch/13730", "evidence": "Paper birch pale bark and horizontal lenticels; does not establish all birch species as identical"},
+    {"url": "https://www.epa.gov/wetlands/mangrove-swamps", "evidence": "Preserve prop-root versus pneumatophore distinctions"},
+    {"url": "https://research.fs.usda.gov/feis/species-reviews/purtri", "evidence": "Ambiguous catalogue shrub/tree records require habit and size review, rather than automatic mature oak dimensions"}
+  ],
+  "rejected": [{"approach": "Very fine pine strokes on unchanged spray cards", "evidence": "artifacts/tree-quality/rejected-thin-needles/ponderosa.png", "reason": "Minification/alpha masking destroyed encounter-scale foliage mass", "status": "rejected"}],
+  "limitations": ["402 catalogue taxa are not 402 reconstructed models. Base mappings: 25 exact design mappings, 377 fallbacks; regional adapters may supersede them.", "Ambiguous shrub-or-tree taxa can receive oversize tree templates in the generic recipe. This requires evidence-led habit/size adapters; data and approved compositions were not silently rewritten.", "Sparse birch/aspen and small palm crowns remain simplified and need species/age-specific review before claiming botanical accuracy.", "Bark remains synthetic and can read as regular furrows or plates up close.", "No physical mobile test or hardware alpha-overdraw/frame-time evidence.", "No commit, push, deployment or human approval by this pass."]
+}

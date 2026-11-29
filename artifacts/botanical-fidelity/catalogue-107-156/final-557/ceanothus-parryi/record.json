@@ -1,0 +1,80 @@
+{
+  "key": "ceanothus-parryi",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=oak&structure=557&appearance=garden&wind=0&study=ceanothus-parryi-botanical",
+  "fit": {
+    "height": 2.3021445274353027,
+    "width": 2.0531304478645325,
+    "depth": 1.7456187009811401
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 7170
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 7170
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3570
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.290232342601878,
+        1.7315369489214074,
+        4.8372057100313
+      ],
+      "target": [
+        0,
+        1.1510722637176514,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 7170
+    }
+  ]
+}

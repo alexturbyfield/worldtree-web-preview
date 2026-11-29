@@ -1,7 +1,9 @@
 import {mountDryWoodlandContinuation} from './dryforest-pilot-polish';
 import {resolveGeographicPilot} from './geographic-pilot';
 import * as T from 'three';
-import type {SceneRecipe} from './recipe';
+import type {SceneRecipe,SceneTree} from './recipe';
+import {fitApprovedTree,libraryFoliageBatch} from './library';
+import {paintedWoodGeometry} from './paint-assets';
 import type {Point,Segment} from './tree';
 import {randomSource} from './random';
 import {makeExpansionPlan,mountExpansionBase,expansionHeight,expansionCommunity} from './wave2-shared';
@@ -12,9 +14,11 @@ import {rockGeometry} from './savanna-recipe';
 import {mountLandscapeMatte,type LandscapeMatteAsset} from './landscape-matte';
 const camera={position:[0,1.7,34] as Point,target:[0,2.3,-55] as Point};
 const palette={ground:['#715746','#ad8052','#d2b071'] as [string,string,string],soil:'#ad744c',air:'#c4b7a1',sun:'#ffdc9e',foliage:['#424b34','#7c8346','#b6ab63'] as [string,string,string]};
+type DryScene=SceneRecipe&{approvedDrySources?:SceneTree[]};
 /** Isolated ACG lowland reconstruction. Regional candidates, not verified point occurrences. */
 export const tropicalDryStudy={id:'dryforest',biome:2,camera:()=>camera,
- compose:(r:SceneRecipe):SceneRecipe=>({...r,trees:[],purpose:'visual_laboratory'}),
+ compose:(r:SceneRecipe):DryScene=>({...r,trees:[],purpose:'visual_laboratory',
+  approvedDrySources:[...new Map(r.trees.filter(tree=>tree.studio&&tree.species.visual.atelierStudy).map(tree=>[tree.species.id,tree])).values()]}),
  mount:(scene:T.Scene,r:SceneRecipe,sun:T.DirectionalLight,fill:T.DirectionalLight)=>{
  const plan=makeExpansionPlan('temperate',2,r.seed,1.5);plan.camera=camera;
  const base=mountExpansionBase(scene,r,plan,sun,fill,palette,{canopy:false,sunDirection:[-36,32,22],surfaceArtwork:{texture:'/assets/dry-forest/soil-albedo.webp',worldScale:4}});
@@ -23,6 +27,9 @@ export const tropicalDryStudy={id:'dryforest',biome:2,camera:()=>camera,
  scene.traverse(obj=>{if(obj instanceof T.Mesh&&obj.name==='expansion-terrain'){const p=obj.geometry.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,height(p.getX(i),p.getZ(i)));obj.geometry.computeVertexNormals();obj.geometry.computeBoundingSphere();}});
  const pilot=scene.userData.environmentSelection?.regional??scene.userData.environmentSelection?.pilot??resolveGeographicPilot(r,location.search).pilot;
  const flowering=!pilot&&new URLSearchParams(location.search).get('drySeason')==='flowering';
+ const approvedSources=pilot?.version==='global-auto-v1'?(r as DryScene).approvedDrySources??[]:[];
+ const approvedStand:SceneTree[]=[];
+ const mobile=typeof window!=='undefined'&&window.matchMedia('(pointer:coarse)').matches;
  const soil=base.groundMaterial;soil.normalMap=base.load('/assets/dry-forest/soil-normal.png');soil.normalMap.colorSpace=T.NoColorSpace;soil.normalScale.set(.35,.35);soil.roughnessMap=base.load('/assets/dry-forest/soil-roughness.png');soil.roughnessMap.colorSpace=T.NoColorSpace;
  const old=soil.onBeforeCompile;soil.onBeforeCompile=function(s,renderer){old.call(this,s,renderer);s.fragmentShader=s.fragmentShader.replace('#include <normalmap_pars_fragment>',T.ShaderChunk.normalmap_pars_fragment.replaceAll('vNormalMapUv','exWorld.xz/4.0')).replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>');s.fragmentShader=s.fragmentShader.replaceAll('texture2D( roughnessMap, vRoughnessMapUv )','texture2D( roughnessMap, exWorld.xz/4.0 )');if(pilot)s.fragmentShader=s.fragmentShader.replace('#include <roughnessmap_fragment>',`float dryCover=exNoise(exWorld.xz*.043);float dryFar=smoothstep(45.,160.,length(exWorld.xz-vec2(0.,34.)));float dryEdge=smoothstep(1.8,4.5,abs(exWorld.x-1.7*sin((34.-exWorld.z)*.07)));vec3 dryFloor=mix(vec3(.17,.18,.085),vec3(.32,.30,.15),dryCover)*clamp(.65+sqrt(dot(diffuseColor.rgb,vec3(.2126,.7152,.0722)))*.7,.65,1.10);diffuseColor.rgb=mix(diffuseColor.rgb,dryFloor,max(dryFar*.82,dryEdge*(.28+dryCover*.22)));\n#include <roughnessmap_fragment>`);};
  const bark=base.load('/assets/cork-oak/bark-v1.webp'),leaf=base.load('/assets/dry-forest/guanacaste-leaf-v2.webp');leaf.wrapS=leaf.wrapT=T.ClampToEdgeWrapping;
@@ -47,9 +54,31 @@ export const tropicalDryStudy={id:'dryforest',biome:2,camera:()=>camera,
  }
  for(let root=0;root<5;root++){const a=root*2.399;branch([new T.Vector3(Math.cos(a)*1.6,-.07,Math.sin(a)*1.6),new T.Vector3(Math.cos(a)*.6,.12,Math.sin(a)*.6),new T.Vector3(0,.6,0)],.055,.23,1);}
  const tree=new T.Group();tree.position.set(x,height(x,z),z);tree.scale.set(scale*(i===0?1.45:1),scale*(i===0?.90:1),scale*(i===0?1.2:1));tree.rotation.y=rng()*6.283;group.add(tree);
+ // Reuse the closest established roles. Preserve the foliage and terrain random streams.
+ const source=i<Math.min(6,approvedSources.length*2)?approvedSources[i%approvedSources.length]:undefined;
+ if(source){
+  const maxHeight=(red?8.5:7.5)*scale,maxWidth=(red?7:13)*scale;
+  const target=Math.min(maxHeight,maxWidth*source.model.dimensions.height/source.model.dimensions.crownWidth);
+  const studio=fitApprovedTree(source,r,target,source.seed+'|dry-role-'+i);
+  if(studio){
+   approvedStand.push({...source,id:'dry-study-'+i,index:i,position:[x,height(x,z),z],rotation:-tree.rotation.y,studio,model:studio.model});
+   for(let j=0;j<sprays.length;j++){rng();rng();}
+   group.remove(tree);
+   continue;
+  }
+ }
  const m=new T.Mesh(corkWoodGeometry(segments),red?redwood:wood);m.castShadow=m.receiveShadow=true;tree.add(m);
  if(bloom){const flowers=new T.InstancedMesh(petalGeometry,flowerMaterial,sprays.length*3);for(let j=0;j<flowers.count;j++){const p=sprays[Math.floor(j/3)].p;o.position.copy(p).add(new T.Vector3((rng()-.5)*.4,(rng()-.5)*.3,(rng()-.5)*.4));o.rotation.set(rng()*3,rng()*6,rng()*3);o.scale.setScalar(1.0+rng()*.9);o.updateMatrix();flowers.setMatrixAt(j,o.matrix);flowers.setColorAt(j,new T.Color('#bf6696').lerp(new T.Color('#f5bed0'),rng()));}flowers.castShadow=flowers.receiveShadow=true;flowers.computeBoundingSphere();tree.add(flowers);}
  const fg=(red?leafGeo:compoundGeo).clone(),normals=new Float32Array(sprays.length*3);sprays.forEach((s,j)=>s.n.toArray(normals,j*3));fg.setAttribute('dryNormal',new T.InstancedBufferAttribute(normals,3));const fm=foliage.clone();if(!red){fm.map=null;fm.vertexColors=true;}fm.alphaTest=.63;fm.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\nfloat dryInk=dot(diffuseColor.rgb,vec3(.2126,.7152,.0722));diffuseColor.rgb=mix(vec3(.14,.18,.065),vec3(.42,.40,.17),clamp(sqrt(dryInk)*2.0,0.,1.));');s.fragmentShader=s.fragmentShader.replace('#include <lights_physical_pars_fragment>',T.ShaderChunk.lights_physical_pars_fragment.replace('reflectedLight.directDiffuse += irradiance * diffuseBRDF * ( 1.0 - F );','reflectedLight.directDiffuse += (irradiance+directLight.color*.13*(1.-dotNL))*diffuseBRDF*(1.-F);'));s.vertexShader='attribute vec3 dryNormal;\n'+s.vertexShader;s.vertexShader=s.vertexShader.replace('#include <defaultnormal_vertex>','#include <defaultnormal_vertex>\ntransformedNormal=normalMatrix*normalize(dryNormal*.60+mat3(instanceMatrix)*objectNormal*.40);');};fm.customProgramCacheKey=()=> 'dry-cluster-normals-v1';const leaves=new T.InstancedMesh(fg,fm,sprays.length);sprays.forEach((s,j)=>{o.position.copy(s.p);o.quaternion.setFromUnitVectors(new T.Vector3(0,0,1),s.n).multiply(new T.Quaternion().setFromAxisAngle(new T.Vector3(0,0,1),rng()*6.283));o.scale.setScalar(s.s);o.updateMatrix();leaves.setMatrixAt(j,o.matrix);leaves.setColorAt(j,new T.Color('#b6b183').lerp(new T.Color('#777f4a'),rng()*.65));});if(bloom)leaves.count=Math.floor(leaves.count*.08);leaves.castShadow=leaves.receiveShadow=true;leaves.computeBoundingSphere();tree.add(leaves);
+ }
+ if(approvedStand.length){
+  const stems=paintedWoodGeometry(approvedStand,false,mobile).geometry;
+  const stemMaterial=wood.clone();stemMaterial.vertexColors=true;
+  const trunks=new T.Mesh(stems,stemMaterial);trunks.castShadow=trunks.receiveShadow=true;group.add(trunks);
+  for(const id of new Set(approvedStand.map(tree=>tree.model.presetId))){
+   const {mesh}=libraryFoliageBatch(approvedStand.filter(tree=>tree.model.presetId===id),id,r.appearanceSeed,mobile,false);
+   mesh.receiveShadow=true;group.add(mesh);
+  }
  }
  const place=(mesh:T.InstancedMesh,i:number,x:number,z:number,s:number,sy=s)=>{o.position.set(x,height(x,z)-.025,z);o.rotation.set(0,rng()*6.283,0);o.scale.set(s,sy,s);o.updateMatrix();mesh.setMatrixAt(i,o.matrix);};
  const makeGrass=(far:boolean,count:number)=>{const gm=meadowMaterial(far);gm.color.set('#d0b87d');const geometry=meadowGeometry(far),p=geometry.attributes.position,columns=far?2:3;for(let i=0;i<p.count;i+=columns){const center=new T.Vector3();for(let j=0;j<columns;j++)center.add(new T.Vector3().fromBufferAttribute(p,i+j));center.divideScalar(columns);for(let j=0;j<columns;j++){const q=new T.Vector3().fromBufferAttribute(p,i+j).sub(center).multiplyScalar(.40).add(center);p.setXYZ(i+j,q.x,q.y,q.z);}}geometry.computeVertexNormals();const grass=new T.InstancedMesh(geometry,gm,count);grass.receiveShadow=true;group.add(grass);let n=0;for(let k=0;k<count*30&&n<count;k++){const x=(rng()-.5)*(far?210:34),z=far?8-rng()*220:34-rng()*44,c=expansionCommunity(plan,x,z),route=Math.sin((34-z)*.07)*1.7,opening=Math.abs(x-route)<(z>24?1.6:1.0);if(opening&&rng()<.97||c<.27)continue;const mass=.55+c*.9;place(grass,n++,x,z,(far?.75:.9)+rng()*.9,(far?.50:.62)*mass+rng()*.5);grass.setColorAt(n-1,new T.Color('#aaa06a').lerp(new T.Color('#e6c57e'),rng()));}grass.count=n;grass.computeBoundingSphere();};makeGrass(false,5600);makeGrass(true,3200);
@@ -62,6 +91,6 @@ export const tropicalDryStudy={id:'dryforest',biome:2,camera:()=>camera,
  const disposeMatte=pilot?()=>{}:mountLandscapeMatte(scene,matte,base.load);sun.intensity=3.8;sun.shadow.intensity=.73;fill.intensity=.24;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-42,right:42,top:42,bottom:-42,far:170});sun.shadow.camera.updateProjectionMatrix();sun.shadow.normalBias=.035;scene.fog=new T.Fog(palette.air,130,1250);
  const disposeContinuation=pilot?mountDryWoodlandContinuation(scene,group,r.seed,height):()=>{};
  if(pilot){sun.shadow.intensity=.56;fill.intensity=.32;soil.color.set('#d6ded4');redwood.color.set('#bdb8a3');wood.color.set('#c5baa0');for(const barkMaterial of [wood,redwood]){barkMaterial.onBeforeCompile=shader=>{shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\ndiffuseColor.rgb=mix(vec3(.075,.065,.045),diffuseColor.rgb,.88);');};barkMaterial.customProgramCacheKey=()=> 'dry-pilot-readable-bark-v1';}}
- scene.userData.dryForest={seed:r.seed,region:'ACG Costa Rica regional study',ecology:{trees:['Enterolobium cyclocarpum: regional candidate, approximate spreading architecture','Bursera simaruba: regional candidate, approximate reddish bark'],understory:'Unnamed dry shrub and grass functional forms; no verified local species labels',flowering:flowering?'Explicit flowering-season reference state; regional Tabebuia rosea candidate, timing varies locally':'Disabled outside explicit flowering-season state'},limits:['Guanacaste uses dimensional compound-leaf approximation; generated broad-leaf study retained for secondary foliage, not a verified species texture','No surveyed topography or point occurrence'],approval:'pending'};if(pilot)scene.userData.dryForest={seed:r.seed,region:pilot.site.name,ecology:{trees:[],renderedGrowthForms:['Unnamed spreading seasonal broadleaf','Unnamed irregular open-crowned broadleaf'],eligibleCatalogueCandidates:pilot.eligibleTreeCandidates,flowering:'Withheld: no verified local flowering phenology'},limits:pilot.limitations,approval:'experimental-unreviewed'};base.finish();
+ scene.userData.dryForest={seed:r.seed,region:'ACG Costa Rica regional study',ecology:{trees:['Enterolobium cyclocarpum: regional candidate, approximate spreading architecture','Bursera simaruba: regional candidate, approximate reddish bark'],understory:'Unnamed dry shrub and grass functional forms; no verified local species labels',flowering:flowering?'Explicit flowering-season reference state; regional Tabebuia rosea candidate, timing varies locally':'Disabled outside explicit flowering-season state'},limits:['Guanacaste uses dimensional compound-leaf approximation; generated broad-leaf study retained for secondary foliage, not a verified species texture','No surveyed topography or point occurrence'],approval:'pending'};if(pilot)scene.userData.dryForest={seed:r.seed,region:pilot.site.name,ecology:{trees:[...new Set(approvedStand.map(tree=>tree.species.scientificName))],renderedGrowthForms:['Unnamed spreading seasonal broadleaf','Unnamed irregular open-crowned broadleaf'],eligibleCatalogueCandidates:pilot.eligibleTreeCandidates,flowering:'Withheld: no verified local flowering phenology'},limits:pilot.limitations,approval:'experimental-unreviewed'};base.finish();
  return()=>{disposeContinuation();disposeMatte();base.dispose();scene.remove(group);const geometries=new Set<T.BufferGeometry>(),materials=new Set<T.Material>();group.traverse(obj=>{if(obj instanceof T.Mesh){geometries.add(obj.geometry);for(const m of Array.isArray(obj.material)?obj.material:[obj.material])materials.add(m);}});geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());leafGeo.dispose();compoundGeo.dispose();foliage.dispose();petalGeometry.dispose();flowerMaterial.dispose();};
  }};

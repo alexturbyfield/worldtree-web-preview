@@ -1,0 +1,80 @@
+{
+  "key": "pinus-halepensis",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-halepensis-botanical",
+  "fit": {
+    "height": 6.785429000854492,
+    "width": 5.865166902542114,
+    "depth": 5.608003854751587
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11488
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11488
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.8554419286050079,
+        5.103598357637262,
+        14.257365476750133
+      ],
+      "target": [
+        0,
+        3.392714500427246,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 6272
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8554419286050079,
+        5.103598357637262,
+        14.257365476750133
+      ],
+      "target": [
+        0,
+        3.392714500427246,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11488
+    }
+  ]
+}

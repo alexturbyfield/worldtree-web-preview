@@ -1,0 +1,245 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.0033707290692054958,
+          0,
+          0,
+          0.9999943190766345
+        ],
+        "fov": 47
+      },
+      "calls": 15,
+      "triangles": 914562,
+      "textures": 13
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          38,
+          76
+        ],
+        "quaternion": [
+          -0.14225669339427574,
+          0.2709366497614252,
+          0.04052142593573312,
+          0.9511647486322844
+        ],
+        "fov": 47
+      },
+      "calls": 15,
+      "triangles": 914562,
+      "textures": 13
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "temperate",
+      "sceneId": null,
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "woodland-japan",
+          "name": "Japanese deciduous woodland",
+          "family": "temperate",
+          "biome": 4,
+          "eco": 683,
+          "lat": 36,
+          "lon": 138,
+          "area": "JAP"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "4454027",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Tilia maximowicziana",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835435-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Fagus crenata",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Acer palmatum",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pendula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "woodland-japan",
+        "name": "Japanese deciduous woodland",
+        "family": "temperate",
+        "biome": 4,
+        "eco": 683,
+        "lat": 36,
+        "lon": 138,
+        "area": "JAP"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "4454027",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Tilia maximowicziana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835435-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Fagus crenata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Acer palmatum",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pendula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "woodland-japan",
+      "name": "Japanese deciduous woodland",
+      "family": "temperate",
+      "biome": 4,
+      "eco": 683,
+      "lat": 36,
+      "lon": 138,
+      "area": "JAP"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "4454027",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Tilia maximowicziana",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835435-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Fagus crenata",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Acer palmatum",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Betula pendula",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "woodland-japan",
+    "name": "Japanese deciduous woodland",
+    "family": "temperate",
+    "biome": 4,
+    "eco": 683,
+    "lat": 36,
+    "lon": 138,
+    "area": "JAP"
+  },
+  "query": "lat=36&lon=138&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=woodland-japan",
+  "errors": []
+}

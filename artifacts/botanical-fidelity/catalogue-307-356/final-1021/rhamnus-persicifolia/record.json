@@ -1,0 +1,80 @@
+{
+  "key": "rhamnus-persicifolia",
+  "seed": "1021",
+  "url": "http://localhost:3001/lab?species=oak&structure=1021&appearance=garden&wind=0&study=rhamnus-persicifolia-botanical",
+  "fit": {
+    "height": 2.6431891918182373,
+    "width": 2.891788363456726,
+    "depth": 2.7991501092910767
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24096
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24096
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15600
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.3332279889204005,
+        1.9880505737499197,
+        5.5537998153400085
+      ],
+      "target": [
+        0,
+        1.3215945959091187,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24096
+    }
+  ]
+}

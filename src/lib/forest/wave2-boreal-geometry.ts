@@ -38,8 +38,31 @@ function geometry(s:Surface){const g=new T.BufferGeometry();g.setAttribute('posi
 /** Needle sprays contain many rounded needles: their collective diffuse response wraps across the thin support surface. */
 function needleMaterial(map?:T.Texture){const m=new T.MeshStandardMaterial({map,alphaTest:map ? .55 : 0,vertexColors:true,side:T.DoubleSide,roughness:1});m.onBeforeCompile=shader=>{shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\nnormal=normalize(normal*.70+mat3(viewMatrix)*vec3(0.,.75,0.));');};m.customProgramCacheKey=()=> 'boreal-rounded-needle-wrap-3|'+!!map;return m;}
 
-export function mountBorealNeedles(scene:T.Scene,recipe:SceneRecipe,plan:ExpansionPlan,atlas:T.Texture){
- const s=surface(),r=randomSource(recipe.seed+'|needle-paint'),form=(t:SceneRecipe['trees'][number])=>t.species.scientificName??(t.species.id==='unnamed-conifer-growth-form'?'Pinus':'');
+// Foliage at a living shoot end, oriented around its tangent. Older inner
+// wood remains visible between groups. The same local axes work after orbit.
+export function terminalPineNeedles(model:TreeModel,atlas:T.Texture){
+ const out=surface(),rand=randomSource(model.seed+'|terminal-needle-pigment');
+ for(const segment of model.segments){
+  if(!segment.capEnd||segment.depth===0)continue;
+  const tip=new T.Vector3(...segment.b),axis=new T.Vector3(...segment.tangentB!);
+  const horizontal=new T.Vector3(-axis.z,0,axis.x).normalize();
+  const phase=rand()*Math.PI*2,scale=(.78+rand()*.50)*(model.parameters.height/21);
+  const tint=new T.Color('#81956c').lerp(new T.Color('#dce1a0'),tip.y/model.parameters.height*.59+rand()*.17);
+  const base=tip.clone().addScaledVector(axis,-scale*.50);
+  for(let i=0;i<5;i++){
+   const angle=phase+i*2.399,reach=scale*(.78+rand()*.35);
+   const end=tip.clone().addScaledVector(axis,reach*(.45+.25*Math.cos(angle)))
+     .addScaledVector(horizontal,Math.sin(angle)*reach*.75);
+   end.y+=reach*(.15+.47*Math.cos(angle));
+   spray(out,base,end,scale*(.55+rand()*.24),tint,rand()*6.283,2,(i-2)*.45);
+  }
+ }
+ const mesh=new T.Mesh(geometry(out),needleMaterial(atlas));mesh.name='boreal-attached-needle-sprays';
+ mesh.castShadow=true;return mesh;
+}
+const form=(t:SceneRecipe['trees'][number])=>t.species.scientificName??(t.species.id==='unnamed-conifer-growth-form'?'Pinus':'');
+export function nearBorealNeedles(recipe:Pick<SceneRecipe,'seed'|'trees'>,atlas:T.Texture){
+ const s=surface(),r=randomSource(recipe.seed+'|needle-paint');
  for(const tree of recipe.trees){if(tree.studio||!/Picea|Pinus|Larix|Abies/.test(form(tree)))continue;
   const pine=/Pinus/.test(form(tree)),near=Math.hypot(tree.position[0],tree.position[2]-34)<48,c=Math.cos(tree.rotation),sn=Math.sin(tree.rotation),transform=(p:Point)=>new T.Vector3(p[0]*c-p[2]*sn+tree.position[0],p[1]+tree.position[1],p[0]*sn+p[2]*c+tree.position[2]);
   for(const segment of tree.model.segments){if(segment.depth!==1||segment.r1!==.008)continue;const a=transform(segment.a),b=transform(segment.b),len=a.distanceTo(b),axis=b.clone().sub(a).normalize(),t=segment.b[1]/tree.model.parameters.height;
@@ -48,7 +71,10 @@ export function mountBorealNeedles(scene:T.Scene,recipe:SceneRecipe,plan:Expansi
    for(const side of [-1,1])spray(s,a,b,len*(pine?.58:.68),tint,r()*6.283,near?4:2,side*(.63+r()*.17));
   }
  }
- const mesh=new T.Mesh(geometry(s),needleMaterial(atlas));mesh.name='boreal-attached-needle-sprays';mesh.castShadow=true;mesh.receiveShadow=false;scene.add(mesh);
+ const mesh=new T.Mesh(geometry(s),needleMaterial(atlas));mesh.name='boreal-attached-needle-sprays';mesh.castShadow=true;mesh.receiveShadow=false;return {mesh,random:r};
+}
+export function mountBorealNeedles(scene:T.Scene,recipe:SceneRecipe,plan:ExpansionPlan,atlas:T.Texture){
+ const {mesh,random:r}=nearBorealNeedles(recipe,atlas);scene.add(mesh);
  const farS=surface();for(let level=0;level<8;level++)for(let arm=0;arm<5;arm++){const t=level/8,a=arm*1.256+level*2.399,reach=(1-t)*.48,root=new T.Vector3(0,.18+t*.78,0),end=new T.Vector3(Math.cos(a)*reach,root.y-reach*.17,Math.sin(a)*reach);for(const side of [-1,1])spray(farS,root,end,reach*.55,new T.Color('#b8c9bc'),level+arm,2,side*.70);}
  const far=new T.InstancedMesh(geometry(farS),needleMaterial(atlas),recipe.trees.some(t=>/Picea|Pinus|Larix|Abies/.test(form(t)))?420:0),o=new T.Object3D();far.name='boreal-distant-attached-boughs';
  for(let i=0;i<far.count;i++){const angle=r()*6.283,d=72+r()*270,x=Math.cos(angle)*d,z=34+Math.sin(angle)*d;o.position.set(x,expansionHeight(plan,x,z),z);o.rotation.set(0,r()*6.283,0);o.scale.set(10+r()*6,20+r()*9,10+r()*6);o.updateMatrix();far.setMatrixAt(i,o.matrix);}far.computeBoundingSphere();far.receiveShadow=false;scene.add(far);

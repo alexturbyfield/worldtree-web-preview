@@ -1,0 +1,80 @@
+{
+  "key": "fitzroya-cupressoides",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=811&appearance=garden&wind=0&study=fitzroya-cupressoides-botanical",
+  "fit": {
+    "height": 17.365629196166992,
+    "width": 6.944026470184326,
+    "depth": 6.529909610748291
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22104
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22104
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 10808
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.1892922804347066,
+        13.06139915895291,
+        36.48820467391178
+      ],
+      "target": [
+        0,
+        8.682814598083496,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22104
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "catalogueRecords": 409,
+  "documented": 409,
+  "remaining": 0,
+  "next": null,
+  "catalogueStatuses": {
+    "awaiting approval": 145,
+    "approved": 239,
+    "blocked": 25
+  },
+  "reviews": 53,
+  "retainedStudies": 52,
+  "unresolved": 1,
+  "selectedByRound": {
+    "1": 31,
+    "2": 14,
+    "3": 7
+  },
+  "trainingSeed": 29,
+  "holdoutSeed": 1103,
+  "holdoutCount": 52,
+  "matchedViews": [
+    "front",
+    "side",
+    "wood"
+  ],
+  "wideComparisons": [
+    "Sequoia sempervirens",
+    "Sequoiadendron giganteum",
+    "Shorea robusta",
+    "Sindora beccariana"
+  ],
+  "independentlyFramedView": "habit",
+  "previousBatchViewsReproduced": 196,
+  "protected": [
+    {
+      "view": "mangrove-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "ea888804714d89c4baf8b61fe3f07255a26b725b85d9dbd19eddcf9d45c1e44d"
+    },
+    {
+      "view": "mangrove-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "d857dd6ed448c4b7ff88ce3bb33837b07360a0bf19a6db85e80f2125a1560061"
+    },
+    {
+      "view": "puget-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "39f1953fc5a817dbf8f43a9aca4ebb0e4b24b5e354f13de58856458dde377917"
+    },
+    {
+      "view": "puget-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "cd8883cb1c9fcfacaa5a83ab3d0e529f395f045e2affb364696c44adf6e13307"
+    },
+    {
+      "view": "rainforest-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "755703edebecf61d90fd0ed628b5248f8a5813608fd7b4f6f0fc5d047cf06220"
+    },
+    {
+      "view": "rainforest-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "4ead7086c15ab9525b21461746ac5c15341286dfb528501b1abb741f30f84e65"
+    }
+  ],
+  "mobileStudyCount": 52,
+  "mobileTriangleIncreases": 0,
+  "softwareRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "baselineQueueCompared": true,
+  "referenceCoverage": {
+    "photographs": 52,
+    "illustrationOnly": [
+      "Swartzia lanata"
+    ]
+  },
+  "reproduction": "All four final seed-29 views matched their selected trial pixel for pixel.",
+  "checks": [
+    "TypeScript no-emit",
+    "Four focused tree quality and regional botanical tests"
+  ],
+  "galleryBrowserCheck": {
+    "records": 53,
+    "combinations": 264,
+    "images": 524,
+    "atelierStudiesOpened": [
+      "Sequoiadendron giganteum",
+      "Yucca luminosa",
+      "Zygophyllum darvasicum"
+    ],
+    "unresolvedFallbackChecked": "Sophora macnabiana"
+  },
+  "catalogueEvidenceAudit": {
+    "namedEntries": 409,
+    "uniqueIds": 409,
+    "individualStructuredReviews": 403,
+    "initialStudiesInNamedReports": 6,
+    "recordsWithEvidenceAndHistory": 409,
+    "unresolvedWithIndividualReason": 25,
+    "evidenceFiles": [
+      "catalogue-007-056.json",
+      "catalogue-057-106.json",
+      "catalogue-107-156.json",
+      "catalogue-157-206.json",
+      "catalogue-207-256.json",
+      "catalogue-257-306.json",
+      "catalogue-307-356.json",
+      "catalogue-357-409.json",
+      "cork-oocarpa.md",
+      "guanacaste.md",
+      "kapok-acai-baobab.md"
+    ],
+    "catalogueReconciled": true
+  },
+  "holdoutLimitations": [
+    "Sambucus williamsii",
+    "Sciodaphyllum tipuanicum",
+    "Sequoia sempervirens",
+    "Sequoiadendron giganteum",
+    "Sloanea dussii",
+    "Spiraea virginiana",
+    "Swartzia lanata",
+    "Syzygium thompsonii",
+    "Tamarix negevensis",
+    "Taxus brevifolia",
+    "Tetraclinis articulata",
+    "Yucca luminosa",
+    "Zygophyllum darvasicum"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "key": "dacrydium-cupressinum",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=433&appearance=garden&wind=0&study=dacrydium-cupressinum-botanical",
+  "fit": {
+    "height": 12.961394309997559,
+    "width": 8.2004554271698,
+    "depth": 8.008546113967896
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18770
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18770
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 9674
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.6340485096164155,
+        9.74879417423161,
+        27.23414182694026
+      ],
+      "target": [
+        0,
+        6.480697154998779,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18770
+    }
+  ]
+}

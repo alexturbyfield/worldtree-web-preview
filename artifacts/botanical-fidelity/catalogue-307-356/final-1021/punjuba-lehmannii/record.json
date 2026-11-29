@@ -1,0 +1,80 @@
+{
+  "key": "punjuba-lehmannii",
+  "seed": "1021",
+  "url": "http://localhost:3001/lab?species=oak&structure=1021&appearance=garden&wind=0&study=punjuba-lehmannii-botanical",
+  "fit": {
+    "height": 3.609200954437256,
+    "width": 3.4830552339553833,
+    "depth": 3.2319005727767944
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12480
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12480
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 9840
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.45501350390639056,
+        2.714627485031409,
+        7.583558398439843
+      ],
+      "target": [
+        0,
+        1.804600477218628,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12480
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+const sharp=require('sharp'),fs=require('fs'),path=require('path'),d=__dirname;
+(async()=>{const [stage='round1',seed='29',view='habit']=process.argv.slice(2),rows=require('./batch.json'),variants=require(stage.startsWith('round')?'./trial-variants.json':'./variants.json');
+const selected=rows.filter(row=>fs.existsSync(path.join(d,stage+'-'+seed,variants[row.name]||'none',view+'.png')));
+for(let start=0;start<selected.length;start+=12){const group=selected.slice(start,start+12),tiles=[];
+for(const [i,row] of group.entries()){const id=variants[row.name],dir=path.join(d,stage+'-'+seed,id),buf=await sharp(path.join(dir,view+'.png')).resize(300,169).extend({bottom:24,background:'#273d33'}).composite([{input:Buffer.from('<svg width="300" height="24"><text x="8" y="17" fill="white" font-family="sans-serif" font-size="14">'+row.index+'  '+row.name+'</text></svg>'),left:0,top:169}]).png().toBuffer();tiles.push({input:buf,left:i%3*300,top:Math.floor(i/3)*193});}
+await sharp({create:{width:900,height:Math.ceil(group.length/3)*193,channels:3,background:'#e2e8e1'}}).composite(tiles).png().toFile(path.join(d,stage+'-'+seed,view+'-'+start+'.png'));}})().catch(e=>{console.error(e);process.exitCode=1})

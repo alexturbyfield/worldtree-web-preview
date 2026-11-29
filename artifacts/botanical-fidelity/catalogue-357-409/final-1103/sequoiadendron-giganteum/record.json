@@ -1,0 +1,80 @@
+{
+  "key": "sequoiadendron-giganteum",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=1103&appearance=garden&wind=0&study=sequoiadendron-giganteum-botanical",
+  "fit": {
+    "height": 25.491012573242188,
+    "width": 14.668634414672852,
+    "depth": 14.105606079101562
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26564
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26564
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 6468
+    },
+    {
+      "view": "habit",
+      "camera": [
+        3.213662828835546,
+        19.172831944292184,
+        53.5610471472591
+      ],
+      "target": [
+        0,
+        12.745506286621094,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26564
+    }
+  ]
+}

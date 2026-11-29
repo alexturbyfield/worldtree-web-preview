@@ -1,0 +1,249 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.024878035536722,
+          34
+        ],
+        "quaternion": [
+          0.009404496941739683,
+          0,
+          0,
+          0.9999557767407881
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 659466,
+      "textures": 9
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.02487803553672,
+          76
+        ],
+        "quaternion": [
+          -0.15983402164339908,
+          0.27662994784534506,
+          0.046717099292238655,
+          0.9464388359075817
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 659466,
+      "textures": 9
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "conifer",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "conifer-puget",
+          "name": "Puget conifer forest",
+          "family": "conifer",
+          "biome": 5,
+          "eco": 364,
+          "lat": 47.6062,
+          "lon": -122.3321,
+          "area": "WAS"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "150762142",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Pinus ponderosa",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307165-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Abies amabilis",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325658-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Populus tremuloides",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea sitchensis",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676986-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "conifer-puget",
+        "name": "Puget conifer forest",
+        "family": "conifer",
+        "biome": 5,
+        "eco": 364,
+        "lat": 47.6062,
+        "lon": -122.3321,
+        "area": "WAS"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "150762142",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Pinus ponderosa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307165-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Abies amabilis",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325658-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Populus tremuloides",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea sitchensis",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676986-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "conifer-puget",
+      "name": "Puget conifer forest",
+      "family": "conifer",
+      "biome": 5,
+      "eco": 364,
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "area": "WAS"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "150762142",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Pinus ponderosa",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307165-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Abies amabilis",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325658-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Populus tremuloides",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Picea sitchensis",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676986-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "conifer-puget",
+    "name": "Puget conifer forest",
+    "family": "conifer",
+    "biome": 5,
+    "eco": 364,
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "area": "WAS"
+  },
+  "query": "lat=47.6062&lon=-122.3321&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=conifer-puget",
+  "errors": []
+}

@@ -1,0 +1,80 @@
+{
+  "key": "cheirodendron-bastardianum",
+  "seed": "709",
+  "url": "http://localhost:3001/lab?species=oak&structure=709&appearance=garden&wind=0&study=cheirodendron-bastardianum-botanical",
+  "fit": {
+    "height": 3.3699452877044678,
+    "width": 2.934470057487488,
+    "depth": 2.8127965927124023
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29088
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29088
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15984
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.4248504399418573,
+        2.5346735237359486,
+        7.080840665697622
+      ],
+      "target": [
+        0,
+        1.6849726438522339,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29088
+    }
+  ]
+}

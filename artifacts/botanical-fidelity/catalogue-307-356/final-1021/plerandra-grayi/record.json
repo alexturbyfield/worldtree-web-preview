@@ -1,0 +1,80 @@
+{
+  "key": "plerandra-grayi",
+  "seed": "1021",
+  "url": "http://localhost:3001/lab?species=oak&structure=1021&appearance=garden&wind=0&study=plerandra-grayi-botanical",
+  "fit": {
+    "height": 2.8274827003479004,
+    "width": 2.392335593700409,
+    "depth": 2.6462570428848267
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14496
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14496
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 8160
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.35646195015500265,
+        2.1266652504839554,
+        5.941032502583378
+      ],
+      "target": [
+        0,
+        1.4137413501739502,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14496
+    }
+  ]
+}

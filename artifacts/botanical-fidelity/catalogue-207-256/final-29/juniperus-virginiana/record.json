@@ -1,0 +1,80 @@
+{
+  "key": "juniperus-virginiana",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=29&appearance=garden&wind=0&study=juniperus-virginiana-botanical",
+  "fit": {
+    "height": 7.387250900268555,
+    "width": 5.392509460449219,
+    "depth": 4.887615442276001
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 25216
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 25216
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 12320
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.9313138721839125,
+        5.556253194502102,
+        15.521897869731875
+      ],
+      "target": [
+        0,
+        3.6936254501342773,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 25216
+    }
+  ]
+}

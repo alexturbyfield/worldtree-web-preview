@@ -1,0 +1,80 @@
+{
+  "key": "sindora-beccariana",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=sindora-beccariana-botanical",
+  "fit": {
+    "height": 19.678451538085938,
+    "width": 10.0200834274292,
+    "depth": 10.897223949432373
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        3.1517606642751756,
+        18.053521328550353,
+        52.52934440458627
+      ],
+      "target": [
+        0,
+        11.75,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28152
+    },
+    {
+      "view": "side",
+      "camera": [
+        52.52934440458627,
+        18.053521328550353,
+        -3.1517606642751756
+      ],
+      "target": [
+        0,
+        11.75,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28152
+    },
+    {
+      "view": "wood",
+      "camera": [
+        3.1517606642751756,
+        18.053521328550353,
+        52.52934440458627
+      ],
+      "target": [
+        0,
+        11.75,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15264
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.4808707796633835,
+        14.800967328369737,
+        41.34784632772306
+      ],
+      "target": [
+        0,
+        9.839225769042969,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28152
+    }
+  ]
+}

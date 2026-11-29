@@ -1,0 +1,80 @@
+{
+  "key": "dipterocarp-grandiflorus",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=dipterocarp-grandiflorus&structure=29&appearance=garden&wind=0",
+  "fit": {
+    "height": 17.914525985717773,
+    "width": 12.307254791259766,
+    "depth": 16.549011707305908
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.25849193283683,
+        13.474246858532545,
+        37.641532213947166
+      ],
+      "target": [
+        0,
+        8.957262992858887,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32640
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.641532213947166,
+        13.474246858532545,
+        -2.25849193283683
+      ],
+      "target": [
+        0,
+        8.957262992858887,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32640
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.25849193283683,
+        13.474246858532545,
+        37.641532213947166
+      ],
+      "target": [
+        0,
+        8.957262992858887,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 22992
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.25849193283683,
+        13.474246858532545,
+        37.641532213947166
+      ],
+      "target": [
+        0,
+        8.957262992858887,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32640
+    }
+  ]
+}

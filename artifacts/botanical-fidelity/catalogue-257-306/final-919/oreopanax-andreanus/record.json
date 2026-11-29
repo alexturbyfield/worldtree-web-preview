@@ -1,0 +1,80 @@
+{
+  "key": "oreopanax-andreanus",
+  "seed": "919",
+  "url": "http://localhost:3001/lab?species=oak&structure=919&appearance=garden&wind=0&study=oreopanax-andreanus-botanical",
+  "fit": {
+    "height": 4.477095603942871,
+    "width": 3.537886142730713,
+    "depth": 3.961333155632019
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29088
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29088
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15840
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.5644293525882581,
+        3.367406507147952,
+        9.407155876470968
+      ],
+      "target": [
+        0,
+        2.2385478019714355,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 29088
+    }
+  ]
+}

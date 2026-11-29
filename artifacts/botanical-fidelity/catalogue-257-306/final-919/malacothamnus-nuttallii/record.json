@@ -1,0 +1,80 @@
+{
+  "key": "malacothamnus-nuttallii",
+  "seed": "919",
+  "url": "http://localhost:3001/lab?species=oak&structure=919&appearance=garden&wind=0&study=malacothamnus-nuttallii-botanical",
+  "fit": {
+    "height": 1.181668758392334,
+    "width": 1.3112778663635254,
+    "depth": 1.1881680488586426
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11472
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11472
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 5712
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.1489734844361538,
+        0.8887813480684745,
+        2.4828914072692303
+      ],
+      "target": [
+        0,
+        0.590834379196167,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11472
+    }
+  ]
+}

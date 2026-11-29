@@ -1,0 +1,80 @@
+{
+  "key": "tetraclinis-articulata",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=29&appearance=garden&wind=0&study=tetraclinis-articulata-botanical",
+  "fit": {
+    "height": 4.817014217376709,
+    "width": 4.384164810180664,
+    "depth": 4.2342424392700195
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12888
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12888
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3192
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.6072830371832872,
+        3.623073183054929,
+        10.121383953054789
+      ],
+      "target": [
+        0,
+        2.4085071086883545,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 12888
+    }
+  ]
+}

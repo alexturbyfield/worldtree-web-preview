@@ -1,0 +1,49 @@
+{
+  "frozenAt": "2026-11-28T12:28:49.814Z",
+  "seed": "847193",
+  "sites": [
+    "rainforest-borneo",
+    "tropicalpine-himalaya",
+    "conifer-alps",
+    "savanna-arnhem",
+    "flooded-pantanal",
+    "montane-ethiopia",
+    "mediterranean-portugal",
+    "desert-namib"
+  ],
+  "policy": "Reserved-seed capture follows recipe freeze. Record failures; no artistic tuning against these views.",
+  "sources": [
+    {
+      "path": "src/lib/forest/geographic-pilot.ts",
+      "sha256": "0723120f6785712a21a3a6c1f2469969ef07900bab46ef94c74505dad9b569b5"
+    },
+    {
+      "path": "src/lib/forest/environment-registry.ts",
+      "sha256": "b257a783861267a9342bb0956740a8c958085c677ad4b9aa35dbfe4d7cf7ba04"
+    },
+    {
+      "path": "src/lib/forest/wave1.ts",
+      "sha256": "deb1c8f2c87fc95c626da962b25287e4556891eec96e742bca32917f1bfb1500"
+    },
+    {
+      "path": "src/lib/forest/regional-pilot-study.ts",
+      "sha256": "3069b9dfe207a4107b6989150b5dc8dad2992a87d091b594c095aa244e2de506"
+    },
+    {
+      "path": "src/lib/forest/landscape-matte.ts",
+      "sha256": "7f82667f8bbbe5d6a9cdb98463ceb06fa95757a41d8ae6452bf5dca359ebf70e"
+    },
+    {
+      "path": "src/lib/forest/andean-puna.ts",
+      "sha256": "147ca4872ec4f1922779a662f98b4960d216490ea464c8ed65934cfd7f54ad9d"
+    },
+    {
+      "path": "src/lib/forest/wave1-depth-texture.ts",
+      "sha256": "a8e473da5717ad1edb97114eafcd1057c81a9e5b8cbbb950c212a04c71d1a9dc"
+    },
+    {
+      "path": "src/lib/forest/wave2-boreal-geometry.ts",
+      "sha256": "dc768e77743655ac5e31f86d040560098aeb100633a21b34c30606f61aef4bc1"
+    }
+  ]
+}

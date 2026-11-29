@@ -1,0 +1,80 @@
+{
+  "key": "deinbollia-cauliflora",
+  "seed": "709",
+  "url": "http://localhost:3001/lab?species=oak&structure=709&appearance=garden&wind=0&study=deinbollia-cauliflora-botanical",
+  "fit": {
+    "height": 1.9926010370254517,
+    "width": 0.8714619576931,
+    "depth": 0.9752408564090729
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 656
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 656
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 224
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.25120806272362967,
+        1.4987166439599853,
+        4.186801045393828
+      ],
+      "target": [
+        0,
+        0.9963005185127258,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 656
+    }
+  ]
+}

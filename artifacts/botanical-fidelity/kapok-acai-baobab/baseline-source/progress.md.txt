@@ -1,0 +1,7 @@
+# Botanical fidelity queue
+
+Three of the 409 catalogue records have studies awaiting human review. The other 406 remain unreviewed. The catalogue includes 402 global taxa and seven additional regional or prairie records. Ambiguous growth habits have an explicit review flag. An approved environment and an approved species study are separate decisions.
+
+[Browse the local Atelier catalogue](http://localhost:3001/lab/catalogue) by scientific name or status. Each record identifies its actual mapped preset or shared fallback. The study links open the candidate. [Side-by-side renders](../../artifacts/botanical-fidelity/cork-oocarpa/comparison.png) and [photographic evidence and performance](cork-oocarpa.md) accompany this batch. The [guanacaste record](guanacaste.md) includes the original encounter comparison.
+
+**Resume with** kapok (*Ceiba pentandra*), a palm (*Euterpe precatoria*) and African baobab (*Adansonia digitata*). Each presents a different architectural problem. The [queue](queue.json) preserves the user's review decisions and the next checkpoint. Run `npx tsx scripts/studies/tree-refinement-queue.ts` after catalogue changes.

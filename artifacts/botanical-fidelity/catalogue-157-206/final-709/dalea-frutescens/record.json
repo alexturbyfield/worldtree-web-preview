@@ -1,0 +1,80 @@
+{
+  "key": "dalea-frutescens",
+  "seed": "709",
+  "url": "http://localhost:3001/lab?species=oak&structure=709&appearance=garden&wind=0&study=dalea-frutescens-botanical",
+  "fit": {
+    "height": 0.721908450126648,
+    "width": 0.9339362978935242,
+    "depth": 0.8491581678390503
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10038
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10038
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 4998
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.09101130625268106,
+        0.5429768375686861,
+        1.5168551042113512
+      ],
+      "target": [
+        0,
+        0.360954225063324,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 10038
+    }
+  ]
+}

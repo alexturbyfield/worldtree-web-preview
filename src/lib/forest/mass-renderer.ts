@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import type {SceneRecipe} from './recipe';
 import {terrainHeight} from './recipe';
+import {mountTimeOfDay,readTimeOfDay} from './time-of-day';
 import {createPaintMaterials,crownGeometry,paintedWoodGeometry} from './paint-assets';
 import type {PaintedTree} from './painterly';
 import type {BenchmarkResult,CameraView,RenderOptions,RenderStats} from './render-types';
@@ -69,6 +70,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
       });mesh.computeBoundingSphere();mesh.userData.ids=ids;group.add(mesh);pickables.push(mesh);
     }
   }
+  const disposeTimeOfDay=mountTimeOfDay(scene,renderer,sun,fill,controls.target.clone().sub(camera.position),lab?'original':readTimeOfDay(location.search));
   const ring=new THREE.Mesh(new THREE.RingGeometry(.95,1.22,32),new THREE.MeshBasicMaterial({color:'#ffdb8b',side:THREE.DoubleSide,depthTest:false}));ring.rotation.x=-Math.PI/2;ring.visible=false;ring.renderOrder=10;scene.add(ring);
   let dirty=true,frame=0,stopped=false,lastReport=0,lastFar=false,frameCount=0;
   const buildMs=performance.now()-start;
@@ -95,8 +97,11 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   };
   const lost=(e:Event)=>{e.preventDefault();measurement?.resolve(null);measurement=null;stopped=true;onError('The WebGL context was lost. Reload to restore the scene; its seeds and ecological recipe are preserved.');};
   renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);renderer.domElement.addEventListener('pointercancel',pointerCancel);renderer.domElement.addEventListener('webglcontextlost',lost);
+  let lastArtRevision=0;
   function animate(){
-    if(stopped)return;frame=requestAnimationFrame(animate);controls.update();if(!dirty&&!measurement)return;dirty=false;
+    if(stopped)return;frame=requestAnimationFrame(animate);controls.update();
+    if(lastArtRevision!==(scene.userData.artRevision??0)){lastArtRevision=scene.userData.artRevision??0;dirty=true;}
+    if(!dirty&&!measurement)return;dirty=false;
     const far=!lab&&camera.position.distanceTo(controls.target)>(mobile?76:125);lods.forEach((g,i)=>g.visible=far?i===1:i===0);
     if(far!==lastFar){renderer.shadowMap.needsUpdate=true;lastFar=far;}
     const now=performance.now(),renderStart=now;renderer.render(scene,camera);if(stopped)return;const cpu=performance.now()-renderStart;frameCount++;
@@ -115,7 +120,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     focus(index:number){const t=recipe.trees.find(t=>t.index===index);if(!t)return;controls.target.set(t.position[0],t.position[1]+t.model.dimensions.height*.45,t.position[2]);camera.position.set(t.position[0]+16,t.position[1]+t.model.dimensions.height*.7,t.position[2]+24);controls.update();dirty=true;},
     benchmark():Promise<BenchmarkResult|null>{if(stopped||measurement)return Promise.resolve(null);return new Promise(resolve=>{measurement={start:performance.now(),previous:0,intervals:[],cpu:[],resolve};controls.autoRotate=true;controls.autoRotateSpeed=2;dirty=true;});},
     dispose(){
-      stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
+      disposeTimeOfDay();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
       renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);renderer.domElement.removeEventListener('pointercancel',pointerCancel);renderer.domElement.removeEventListener('webglcontextlost',lost);
       const geometries=new Set<THREE.BufferGeometry>(),allMaterials=new Set<THREE.Material>([materials.wood,materials.foliage,...materials.cards]);
       scene.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.LineSegments){geometries.add(o.geometry);(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>allMaterials.add(m));}if(o instanceof THREE.InstancedMesh)o.dispose();});

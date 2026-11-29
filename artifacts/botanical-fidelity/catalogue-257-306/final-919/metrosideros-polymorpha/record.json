@@ -1,0 +1,80 @@
+{
+  "key": "metrosideros-polymorpha",
+  "seed": "919",
+  "url": "http://localhost:3001/lab?species=oak&structure=919&appearance=garden&wind=0&study=metrosideros-polymorpha-botanical",
+  "fit": {
+    "height": 4.857633590698242,
+    "width": 5.808216571807861,
+    "depth": 5.3497419357299805
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28848
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28848
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 17952
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.6124039389049799,
+        3.653624673159081,
+        10.206732315083
+      ],
+      "target": [
+        0,
+        2.428816795349121,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28848
+    }
+  ]
+}

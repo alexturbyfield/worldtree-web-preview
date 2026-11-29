@@ -1,0 +1,80 @@
+{
+  "key": "maclura-pomifera",
+  "seed": "919",
+  "url": "http://localhost:3001/lab?species=oak&structure=919&appearance=garden&wind=0&study=maclura-pomifera-botanical",
+  "fit": {
+    "height": 7.300146102905273,
+    "width": 8.840246200561523,
+    "depth": 9.369382381439209
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 25176
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 25176
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15744
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.9203325332239425,
+        5.490738117900522,
+        15.338875553732375
+      ],
+      "target": [
+        0,
+        3.6500730514526367,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 25176
+    }
+  ]
+}

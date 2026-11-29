@@ -1,0 +1,103 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.024878035536722,
+          34
+        ],
+        "quaternion": [
+          0.009404496941739683,
+          0,
+          0,
+          0.9999557767407881
+        ],
+        "fov": 47
+      },
+      "calls": 9,
+      "triangles": 265748,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.02487803553672,
+          76
+        ],
+        "quaternion": [
+          -0.15983402164339908,
+          0.27662994784534506,
+          0.046717099292238655,
+          0.9464388359075817
+        ],
+        "fov": 47
+      },
+      "calls": 9,
+      "triangles": 265748,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": {
+      "id": "puget",
+      "name": "Puget woodland",
+      "version": "accepted-v1"
+    },
+    "route": {
+      "kind": "profile",
+      "adapter": "puget",
+      "sceneId": "puget"
+    },
+    "pilot": null,
+    "mode": "geographic",
+    "checkpoint": {
+      "id": "puget-accepted-v1",
+      "approvalRecord": "visual-lab/feedback/all-developed-regions-approved.json",
+      "exactSettings": false
+    },
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": {
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "evidence": "Regional candidates and/or unnamed growth forms; selected-point occurrence is not established.",
+    "limits": [
+      "Artistic approval applies to retained regional checkpoints, not global ecoregion coverage.",
+      "Synthetic terrain and materials are not measured land cover.",
+      "Reference lighting and matte camera envelopes remain adapter-specific.",
+      "Mobile performance and unreviewed variations are not approved."
+    ],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "conifer-puget",
+    "name": "Puget conifer forest",
+    "family": "conifer",
+    "biome": 5,
+    "eco": 364,
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "area": "WAS"
+  },
+  "query": "lat=47.6062&lon=-122.3321&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

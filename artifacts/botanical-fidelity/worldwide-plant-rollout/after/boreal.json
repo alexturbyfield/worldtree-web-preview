@@ -1,0 +1,127 @@
+{
+  "query": "lat=66.5&lon=26&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "boreal",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:717",
+        "name": "Scandinavian and Russian taiga · biome art encounter",
+        "family": "boreal",
+        "biome": 6,
+        "eco": 717,
+        "lat": 66.5,
+        "lon": 26,
+        "area": "FIN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1910010078",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Betula pendula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea obovata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pubescens",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea abies",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus sylvestris",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Betula pendula",
+      "betula-pendula"
+    ],
+    [
+      "Picea obovata",
+      "picea-obovata"
+    ],
+    [
+      "Betula pubescens",
+      "betula-pubescens"
+    ],
+    [
+      "Picea abies",
+      "picea-abies"
+    ],
+    [
+      "Quercus robur",
+      null
+    ],
+    [
+      "Pinus sylvestris",
+      "pinus-sylvestris"
+    ]
+  ],
+  "sourceModels": [
+    "betula-pubescens",
+    "betula-pendula",
+    "oak",
+    "picea-abies",
+    "picea-obovata",
+    "pinus-sylvestris"
+  ],
+  "position": [
+    0,
+    1.9377332273442405,
+    34
+  ],
+  "quaternion": [
+    0.011560194476637475,
+    0,
+    0,
+    0.9999331787192894
+  ],
+  "fov": 47,
+  "calls": 27,
+  "triangles": 1478972,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [
+    "picea-abies",
+    "picea-obovata",
+    "pinus-sylvestris",
+    "betula-pendula"
+  ],
+  "errors": []
+}

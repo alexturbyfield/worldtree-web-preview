@@ -1,0 +1,80 @@
+{
+  "key": "tabebuia-rosea",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=oak&structure=433&appearance=garden&wind=0&study=tabebuia-rosea-botanical",
+  "fit": {
+    "height": 9.852164268493652,
+    "width": 9.249221324920654,
+    "depth": 9.580901145935059
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28512
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28512
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15552
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.242066551976628,
+        7.410215238200083,
+        20.70110919961047
+      ],
+      "target": [
+        0,
+        4.926082134246826,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28512
+    }
+  ]
+}

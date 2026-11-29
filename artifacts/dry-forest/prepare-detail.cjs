@@ -1,0 +1,1 @@
+const fs=require('fs');let s=fs.readFileSync('artifacts/dry-forest/capture.cjs','utf8');s=s.replace('r.setSize(640,360,false)','r.setSize(1280,720,false)');fs.writeFileSync('artifacts/dry-forest/capture-detail.cjs',s);

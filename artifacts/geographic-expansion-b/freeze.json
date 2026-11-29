@@ -1,0 +1,26 @@
+{
+  "frozenAt": "2026-11-28T05:58:55.768Z",
+  "holdout": {
+    "seed": "62417",
+    "sites": [
+      "boreal-siberia",
+      "tundra-chukchi",
+      "mangrove-sundarbans"
+    ],
+    "policy": "No visual tuning after reserved-seed capture"
+  },
+  "sources": [
+    {
+      "path": "src/lib/forest/geographic-pilot.ts",
+      "sha256": "67526b2f53a94e4f6dd7aa97082fb53d72a409992db47f97c38460151753623a"
+    },
+    {
+      "path": "src/lib/forest/environment-registry.ts",
+      "sha256": "de40666522b2dfaf8ad57cc282ac73ee6f726de4fdd41b29590c11ebbe4764f8"
+    },
+    {
+      "path": "src/components/EnvironmentReferencePanel.tsx",
+      "sha256": "9f71276f9971255e226bfdf6e50d83dbed785291a18729c9416069fa3ad772c0"
+    }
+  ]
+}

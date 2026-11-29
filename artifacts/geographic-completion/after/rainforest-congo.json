@@ -1,0 +1,237 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.0375560005850546,
+          34
+        ],
+        "quaternion": [
+          0.020348164035018122,
+          0,
+          0,
+          0.9997929546763188
+        ],
+        "fov": 47
+      },
+      "calls": 12,
+      "triangles": 1024528,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.037556000585056,
+          76
+        ],
+        "quaternion": [
+          -0.15988051385216703,
+          0.27662765260348293,
+          0.04673068827104927,
+          0.946430983156811
+        ],
+        "fov": 47
+      },
+      "calls": 12,
+      "triangles": 1024528,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "rainforest",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "rainforest-congo",
+          "name": "Congolian coastal forest",
+          "family": "rainforest",
+          "biome": 1,
+          "eco": 5,
+          "lat": -0.732960091999928,
+          "lon": 10.536357117199982,
+          "area": "GAB"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "2038089378",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Gilbertiodendron dewevrei",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496537-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Microdesmis afrodecandra",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:938094-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Entandrophragma cylindricum",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578406-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "rainforest-congo",
+        "name": "Congolian coastal forest",
+        "family": "rainforest",
+        "biome": 1,
+        "eco": 5,
+        "lat": -0.732960091999928,
+        "lon": 10.536357117199982,
+        "area": "GAB"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2038089378",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Gilbertiodendron dewevrei",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496537-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Microdesmis afrodecandra",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:938094-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Entandrophragma cylindricum",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578406-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "rainforest-congo",
+      "name": "Congolian coastal forest",
+      "family": "rainforest",
+      "biome": 1,
+      "eco": 5,
+      "lat": -0.732960091999928,
+      "lon": 10.536357117199982,
+      "area": "GAB"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "2038089378",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Gilbertiodendron dewevrei",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496537-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Microdesmis afrodecandra",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:938094-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Entandrophragma cylindricum",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578406-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": {
+    "family": "rainforest",
+    "sourceBiome": 1,
+    "treeIdentity": "regional-candidate-architecture",
+    "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+  },
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "rainforest-congo",
+    "name": "Congolian coastal forest",
+    "family": "rainforest",
+    "biome": 1,
+    "eco": 5,
+    "lat": -0.732960091999928,
+    "lon": 10.536357117199982,
+    "area": "GAB"
+  },
+  "query": "lat=-0.732960091999928&lon=10.536357117199982&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=rainforest-congo",
+  "errors": []
+}

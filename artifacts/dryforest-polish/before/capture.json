@@ -1,0 +1,218 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.0033707290692054958,
+          0,
+          0,
+          0.9999943190766345
+        ],
+        "fov": 47
+      },
+      "calls": 134,
+      "triangles": 3044310,
+      "textures": 11
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          38,
+          76
+        ],
+        "quaternion": [
+          -0.14225669339427574,
+          0.2709366497614252,
+          0.04052142593573312,
+          0.9511647486322844
+        ],
+        "fov": 47
+      },
+      "calls": 136,
+      "triangles": 3058430,
+      "textures": 11
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "dryforest",
+      "sceneId": null,
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "dryforest-costa-rica",
+          "name": "Costa Rican seasonal dry woodland",
+          "family": "dryforest",
+          "biome": 2,
+          "eco": 527,
+          "lat": 10.85,
+          "lon": -85.61,
+          "area": "COS"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1477906739",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Ceiba pentandra",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "unnamed-seasonal-growth-forms",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+          "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "dryforest-costa-rica",
+        "name": "Costa Rican seasonal dry woodland",
+        "family": "dryforest",
+        "biome": 2,
+        "eco": 527,
+        "lat": 10.85,
+        "lon": -85.61,
+        "area": "COS"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1477906739",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Ceiba pentandra",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "unnamed-seasonal-growth-forms",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+        "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+      "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "dryforest-costa-rica",
+      "name": "Costa Rican seasonal dry woodland",
+      "family": "dryforest",
+      "biome": 2,
+      "eco": 527,
+      "lat": 10.85,
+      "lon": -85.61,
+      "area": "COS"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1477906739",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Ceiba pentandra",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "unnamed-seasonal-growth-forms",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+      "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+    ]
+  },
+  "dryForest": {
+    "seed": "1477906739",
+    "region": "Costa Rican seasonal dry woodland",
+    "ecology": {
+      "trees": [],
+      "renderedGrowthForms": [
+        "Unnamed spreading seasonal broadleaf",
+        "Unnamed irregular open-crowned broadleaf"
+      ],
+      "eligibleCatalogueCandidates": [
+        {
+          "scientificName": "Ceiba pentandra",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "flowering": "Withheld: no verified local flowering phenology"
+    },
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+      "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+    ],
+    "approval": "experimental-unreviewed"
+  },
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "dryforest-costa-rica",
+    "name": "Costa Rican seasonal dry woodland",
+    "family": "dryforest",
+    "biome": 2,
+    "eco": 527,
+    "lat": 10.85,
+    "lon": -85.61,
+    "area": "COS"
+  },
+  "query": "lat=10.85&lon=-85.61&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=dryforest-costa-rica",
+  "errors": []
+}

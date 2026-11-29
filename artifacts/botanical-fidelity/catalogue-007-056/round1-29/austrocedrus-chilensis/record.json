@@ -1,0 +1,80 @@
+{
+  "key": "austrocedrus-chilensis",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=29&appearance=garden&wind=0&study=austrocedrus-chilensis-botanical",
+  "fit": {
+    "height": 6.957172393798828,
+    "width": 4.212137818336487,
+    "depth": 4.390705585479736
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28240
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28240
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15344
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8770936914142524,
+        5.232773579727919,
+        14.618228190237541
+      ],
+      "target": [
+        0,
+        3.478586196899414,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28240
+    }
+  ]
+}

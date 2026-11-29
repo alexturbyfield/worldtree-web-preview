@@ -6,7 +6,7 @@ export interface CorkSpray {position:Point;rotation:[number,number,number,number
 export interface CorkHero {source:SceneTree;position:Point;segments:Segment[];sprays:CorkSpray[];height:number}
 export type CorkScene=SceneRecipe&{corkHero?:CorkHero};
 /** Low fork and irregular changes of direction; terminal sprays remain branch-owned. */
-export function corkOakHero(source:SceneTree,position:Point):CorkHero{
+export function corkOakHero(source:SceneTree,position:Point,forwardGrowth=0):CorkHero{
  const random=randomSource(source.seed+'|cork-oak-hero-v1'),segments:Segment[]=[],sprays:CorkSpray[]=[];let pathId=0;
  const tuple=(p:T.Vector3)=>p.toArray() as Point,vec=(p:Point)=>new T.Vector3(...p);
  const path=(points:Point[],radius:number,endRadius:number,depth:number,parentPathId?:number)=>{
@@ -16,8 +16,12 @@ export function corkOakHero(source:SceneTree,position:Point):CorkHero{
  };
  const trunk=path([[0,-.06,0],[-.18,.43,.06],[.12,1.05,-.08],[.02,1.62,0]],.57,.34,0);
  const arms:Point[][]=[[[1.0,1.86,.15],[2.55,2.62,-.12],[3.70,3.65,-.35]],[[-1.15,2.0,.15],[-2.20,2.80,.42],[-3.85,3.42,.15]],[[-.35,2.57,-.20],[.56,3.65,-.75],[.20,4.67,-1.05]],[[.35,2.16,-1.13],[-.85,2.94,-2.25],[-1.25,4.04,-3.0]]];
+ // Optional plinth study: grow into the unoccupied forward quadrant of the crown.
+ // The existing four scaffolds consume exactly their retained seed sequence.
+ if(forwardGrowth>0)arms.push([[.13,1.92,.54],[.48,2.58,1.05+forwardGrowth*.7],
+   [.78,3.07+forwardGrowth*.26,1.3+forwardGrowth*1.75]]);
  arms.forEach((control,arm)=>{
-  const start=trunk.curve.getPoint(.68+arm*.085),jitter=(p:Point):Point=>[p[0]+(random()-.5)*.22,p[1]+(random()-.5)*.20,p[2]+(random()-.5)*.25],primary=path([tuple(start),...control.map(jitter)],.30-arm*.018,.055,1,trunk.id);
+  const start=trunk.curve.getPoint(arm===4?.82:.68+arm*.085),jitter=(p:Point):Point=>[p[0]+(random()-.5)*.22,p[1]+(random()-.5)*.20,p[2]+(random()-.5)*.25],primary=path([tuple(start),...control.map(jitter)],.30-arm*.018,.055,1,trunk.id);
   for(let shoot=0;shoot<5;shoot++){
    const t=.35+shoot*.145,root=primary.curve.getPoint(t),tangent=primary.curve.getTangent(t),side=new T.Vector3(-tangent.z,0,tangent.x).normalize().multiplyScalar(shoot%2?-1:1),reach=1.05+random()*.70,rise=.65+random()*.70;
    const end=root.clone().addScaledVector(side,reach).addScaledVector(tangent,.45+random()*.45).add(new T.Vector3(0,rise,0)),bend=root.clone().lerp(end,.48).add(new T.Vector3((random()-.5)*.45,-.16+random()*.43,(random()-.5)*.35));

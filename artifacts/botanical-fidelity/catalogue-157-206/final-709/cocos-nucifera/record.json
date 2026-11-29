@@ -1,0 +1,80 @@
+{
+  "key": "cocos-nucifera",
+  "seed": "709",
+  "url": "http://localhost:3001/lab?species=oak&structure=709&appearance=garden&wind=0&study=cocos-nucifera-botanical",
+  "fit": {
+    "height": 9.546307563781738,
+    "width": 5.637413740158081,
+    "depth": 5.111851930618286
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 704
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 704
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 224
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.2035070667439947,
+        7.180167915378858,
+        20.05845111239991
+      ],
+      "target": [
+        0,
+        4.773153781890869,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 704
+    }
+  ]
+}

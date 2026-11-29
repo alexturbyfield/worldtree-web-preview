@@ -1,0 +1,62 @@
+{
+  "query": "lat=22.43424455&lon=-84.18066864&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "tropicalpine",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:554",
+        "name": "Cuban pine forests · biome art encounter",
+        "family": "tropicalpine",
+        "biome": 3,
+        "eco": 554,
+        "lat": 22.43424455,
+        "lon": -84.18066864,
+        "area": "CUB"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1281865060",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Eligible local pines are used only when source-backed; otherwise the tree architecture is explicitly an unnamed conifer growth form. No Guatemalan species are imported."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Ceiba pentandra",
+      null
+    ]
+  ],
+  "sourceModels": [
+    "kapok"
+  ],
+  "position": [
+    0,
+    1.638570369712033,
+    34
+  ],
+  "quaternion": [
+    0.010022333915543174,
+    0,
+    0,
+    0.9999497751501748
+  ],
+  "fov": 47,
+  "calls": 13,
+  "triangles": 830848,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [],
+  "errors": []
+}

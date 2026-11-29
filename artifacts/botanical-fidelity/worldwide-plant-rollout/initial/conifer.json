@@ -1,0 +1,154 @@
+{
+  "query": "lat=52.8453842085&lon=-127.2909917096&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "conifer",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:349",
+        "name": "British Columbia coastal conifer forests · biome art encounter",
+        "family": "conifer",
+        "biome": 5,
+        "eco": 349,
+        "lat": 52.8453842085,
+        "lon": -127.2909917096,
+        "area": "BRC"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "759514704",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Picea sitchensis",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676986-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea laxa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195881-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus ponderosa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307165-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Populus tremuloides",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Abies amabilis",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325658-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Genus-conditioned conifer structure and shared needle artwork are approximations; local canopy composition is unverified."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Picea sitchensis",
+      "picea-sitchensis"
+    ],
+    [
+      "Thuja plicata",
+      null
+    ],
+    [
+      "Picea laxa",
+      "picea-laxa"
+    ],
+    [
+      "Pinus ponderosa",
+      "pinus-ponderosa"
+    ],
+    [
+      "Populus tremuloides",
+      "populus-tremuloides"
+    ],
+    [
+      "Frangula purshiana",
+      "frangula-purshiana"
+    ],
+    [
+      "Purshia tridentata",
+      "purshia-tridentata"
+    ],
+    [
+      "Abies amabilis",
+      null
+    ],
+    [
+      "Physocarpus capitatus",
+      "physocarpus-capitatus"
+    ],
+    [
+      "Oemleria cerasiformis",
+      "oemleria-cerasiformis"
+    ],
+    [
+      "Elaeagnus commutata",
+      "elaeagnus-commutata"
+    ],
+    [
+      "Ribes bracteosum",
+      "ribes-bracteosum"
+    ]
+  ],
+  "sourceModels": [
+    "purshia-tridentata",
+    "populus-tremuloides",
+    "picea-laxa",
+    "physocarpus-capitatus",
+    "douglas-v1",
+    "elaeagnus-commutata",
+    "cedar",
+    "oemleria-cerasiformis",
+    "frangula-purshiana",
+    "picea-sitchensis"
+  ],
+  "position": [
+    0,
+    1.695360369415619,
+    34
+  ],
+  "quaternion": [
+    0.010317154848202984,
+    0,
+    0,
+    0.9999467767415616
+  ],
+  "fov": 47,
+  "calls": 24,
+  "triangles": 2301524,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [
+    "picea-laxa",
+    "picea-sitchensis"
+  ],
+  "errors": []
+}

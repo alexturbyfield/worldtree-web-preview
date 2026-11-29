@@ -1,0 +1,80 @@
+{
+  "key": "pinus-sibirica",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-sibirica-botanical",
+  "fit": {
+    "height": 10.245405197143555,
+    "width": 6.486456632614136,
+    "depth": 6.80661678314209
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28240
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28240
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.2916426035967004,
+        7.705987805765178,
+        21.527376726611674
+      ],
+      "target": [
+        0,
+        5.122702598571777,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15344
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.2916426035967004,
+        7.705987805765178,
+        21.527376726611674
+      ],
+      "target": [
+        0,
+        5.122702598571777,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28240
+    }
+  ]
+}

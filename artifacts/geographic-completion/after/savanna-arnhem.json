@@ -1,0 +1,282 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.05620526029552742,
+          0,
+          0,
+          0.9984192349484818
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 880240,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          76
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 880240,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "savanna",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "savanna-arnhem",
+          "name": "Arnhem Land savanna",
+          "family": "savanna",
+          "biome": 7,
+          "eco": 181,
+          "lat": -12.848173361499903,
+          "lon": 133.41901648916127,
+          "area": "NTA"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1319745650",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "savanna-arnhem",
+        "name": "Arnhem Land savanna",
+        "family": "savanna",
+        "biome": 7,
+        "eco": 181,
+        "lat": -12.848173361499903,
+        "lon": 133.41901648916127,
+        "area": "NTA"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1319745650",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "savanna-arnhem",
+      "name": "Arnhem Land savanna",
+      "family": "savanna",
+      "biome": 7,
+      "eco": 181,
+      "lat": -12.848173361499903,
+      "lon": 133.41901648916127,
+      "area": "NTA"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1319745650",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": {
+    "regionalPlants": [],
+    "communities": [
+      {
+        "x": -5.4662442149128765,
+        "z": 22,
+        "rx": 4.038694850401953,
+        "rz": 5.468089883215725
+      },
+      {
+        "x": 6.061684748856351,
+        "z": 19,
+        "rx": 3.0417258725501597,
+        "rz": 5.936840822687373
+      },
+      {
+        "x": -5.720634638564661,
+        "z": 16,
+        "rx": 5.7672684418503195,
+        "rz": 6.793154936749488
+      },
+      {
+        "x": 7.633702273014933,
+        "z": 13,
+        "rx": 4.8675583933945745,
+        "rz": 7.6970317389350384
+      },
+      {
+        "x": -69.05227415007539,
+        "z": -33.28152572689578,
+        "rx": 15.65554229170084,
+        "rz": 12.929907922865823
+      },
+      {
+        "x": 12.331372420070693,
+        "z": -45.693881299346685,
+        "rx": 8.107354269362986,
+        "rz": 23.741490490501747
+      },
+      {
+        "x": -59.040276820072904,
+        "z": -57.853268722072244,
+        "rx": 18.537359314970672,
+        "rz": 19.05563852773048
+      },
+      {
+        "x": 47.267830269178376,
+        "z": -66.12159887515008,
+        "rx": 12.436459830962121,
+        "rz": 8.890055072493851
+      },
+      {
+        "x": -68.86755082500167,
+        "z": -76.09047612827271,
+        "rx": 12.458821466192603,
+        "rz": 22.48929852596484
+      },
+      {
+        "x": 52.08955564862117,
+        "z": -78.67749635549262,
+        "rx": 10.535083247348666,
+        "rz": 20.049856844823807
+      },
+      {
+        "x": -31.600303306244314,
+        "z": -93.17667287262157,
+        "rx": 16.210542315617204,
+        "rz": 24.440640188986436
+      },
+      {
+        "x": 50.159659111872315,
+        "z": -100.38543747225776,
+        "rx": 7.958567539229989,
+        "rz": 12.467929690144956
+      },
+      {
+        "x": -31.08772754878737,
+        "z": -115.07652712473646,
+        "rx": 15.038692634552717,
+        "rz": 13.536287566646934
+      },
+      {
+        "x": 55.60025524790399,
+        "z": -124.09506993088871,
+        "rx": 10.86571094673127,
+        "rz": 23.365065173711628
+      },
+      {
+        "x": -12.513680042233318,
+        "z": -134.73322367714718,
+        "rx": 11.840772098861635,
+        "rz": 21.49880843819119
+      },
+      {
+        "x": 48.97745974222198,
+        "z": -145.5798971252516,
+        "rx": 18.87681876309216,
+        "rz": 18.88024385808967
+      },
+      {
+        "x": -55.488335594767705,
+        "z": -156.6839269893244,
+        "rx": 7.172167093493044,
+        "rz": 21.296048705698922
+      },
+      {
+        "x": 9.558322046417743,
+        "z": -162.03389438521117,
+        "rx": 12.333745723590255,
+        "rz": 15.345343533204868
+      }
+    ],
+    "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+    "nearTerrainUnchangedWithin": 70,
+    "regionalShrubs": false,
+    "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+  },
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "savanna-arnhem",
+    "name": "Arnhem Land savanna",
+    "family": "savanna",
+    "biome": 7,
+    "eco": 181,
+    "lat": -12.848173361499903,
+    "lon": 133.41901648916127,
+    "area": "NTA"
+  },
+  "query": "lat=-12.848173361499903&lon=133.41901648916127&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=savanna-arnhem",
+  "errors": []
+}

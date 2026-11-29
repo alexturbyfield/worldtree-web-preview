@@ -1,0 +1,80 @@
+{
+  "key": "pinus-palustris",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-palustris-botanical",
+  "fit": {
+    "height": 13.086764335632324,
+    "width": 7.7752344608306885,
+    "depth": 7.4169745445251465
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 19880
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 19880
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.6498539622274087,
+        9.84309009227098,
+        27.49756603712348
+      ],
+      "target": [
+        0,
+        6.543382167816162,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 7784
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.6498539622274087,
+        9.84309009227098,
+        27.49756603712348
+      ],
+      "target": [
+        0,
+        6.543382167816162,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 19880
+    }
+  ]
+}

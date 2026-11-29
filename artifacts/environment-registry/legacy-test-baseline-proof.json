@@ -1,0 +1,33 @@
+{
+  "baseline": "master",
+  "dependencyInputs": [
+    "src/lib/forest/random.ts",
+    "src/lib/forest/presets.ts",
+    "src/lib/forest/tree.ts",
+    "src/lib/forest/painterly.ts",
+    "src/lib/studio/hierarchy.ts",
+    "src/lib/studio/growth-profile.ts",
+    "src/lib/studio/species-v1.ts",
+    "src/lib/studio/groups.ts",
+    "src/lib/studio/conifer-foliage.ts",
+    "src/lib/studio/geometry.ts",
+    "src/lib/studio/atlas.ts",
+    "src/lib/forest/paint-assets.ts",
+    "src/lib/studio/renderer.ts",
+    "src/lib/forest/library.ts",
+    "src/lib/forest/canopy.ts",
+    "src/lib/forest/recipe.ts",
+    "src/lib/forest/query.ts",
+    "data/prairie-land-cover.json",
+    "src/lib/regional-land-cover.ts",
+    "data/global/taxa.json",
+    "data/global/ecoregion-associations.json",
+    "data/species_associations.json",
+    "src/lib/catalog.ts",
+    "src/lib/geography.ts",
+    "src/lib/vegetation.ts",
+    "tests/forest.test.ts"
+  ],
+  "changedInputs": [],
+  "note": "The legacy forest test bundle and all repository inputs match the accepted baseline; five old assertions fail, including douglas versus douglas-v1 preset naming."
+}

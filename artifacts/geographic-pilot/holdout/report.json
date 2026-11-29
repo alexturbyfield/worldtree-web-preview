@@ -1,0 +1,743 @@
+[
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 15,
+        "triangles": 879118,
+        "textures": 13
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 15,
+        "triangles": 879118,
+        "textures": 13
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "temperate",
+        "sceneId": null,
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "woodland-japan",
+            "name": "Japanese deciduous woodland",
+            "family": "temperate",
+            "biome": 4,
+            "eco": 683,
+            "lat": 36,
+            "lon": 138,
+            "area": "JAP"
+          },
+          "inputSeed": "91837",
+          "effectiveSeed": "3798293754",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Tilia maximowicziana",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835435-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Fagus crenata",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Acer palmatum",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Betula pendula",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "regional-candidate-architecture",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "woodland-japan",
+          "name": "Japanese deciduous woodland",
+          "family": "temperate",
+          "biome": 4,
+          "eco": 683,
+          "lat": 36,
+          "lon": 138,
+          "area": "JAP"
+        },
+        "inputSeed": "91837",
+        "effectiveSeed": "3798293754",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Tilia maximowicziana",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835435-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Fagus crenata",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Acer palmatum",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pendula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "woodland-japan",
+        "name": "Japanese deciduous woodland",
+        "family": "temperate",
+        "biome": 4,
+        "eco": 683,
+        "lat": 36,
+        "lon": 138,
+        "area": "JAP"
+      },
+      "inputSeed": "91837",
+      "effectiveSeed": "3798293754",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Tilia maximowicziana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835435-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Fagus crenata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Acer palmatum",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pendula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "woodland-japan",
+      "name": "Japanese deciduous woodland",
+      "family": "temperate",
+      "biome": 4,
+      "eco": 683,
+      "lat": 36,
+      "lon": 138,
+      "area": "JAP"
+    },
+    "query": "lat=36&lon=138&habitat=forest&seed=91837&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=woodland-japan",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 835610,
+        "textures": 8
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 835610,
+        "textures": 8
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "prairie",
+        "sceneId": null,
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "prairie-mongolia",
+            "name": "Mongolian–Manchurian steppe",
+            "family": "prairie",
+            "biome": 8,
+            "eco": 734,
+            "lat": 47,
+            "lon": 107,
+            "area": "MON"
+          },
+          "inputSeed": "91837",
+          "effectiveSeed": "3086107566",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "conditional-regional-trees",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "prairie-mongolia",
+          "name": "Mongolian–Manchurian steppe",
+          "family": "prairie",
+          "biome": 8,
+          "eco": 734,
+          "lat": 47,
+          "lon": 107,
+          "area": "MON"
+        },
+        "inputSeed": "91837",
+        "effectiveSeed": "3086107566",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "conditional-regional-trees",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "prairie-mongolia",
+        "name": "Mongolian–Manchurian steppe",
+        "family": "prairie",
+        "biome": 8,
+        "eco": 734,
+        "lat": 47,
+        "lon": 107,
+        "area": "MON"
+      },
+      "inputSeed": "91837",
+      "effectiveSeed": "3086107566",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "conditional-regional-trees",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+      ]
+    },
+    "dryForest": null,
+    "prairie": {
+      "regionalPlants": [],
+      "communities": [
+        {
+          "x": -8.753004004247487,
+          "z": 22,
+          "rx": 4.20418581739068,
+          "rz": 6.923592287348583
+        },
+        {
+          "x": 7.699873367091641,
+          "z": 19,
+          "rx": 3.8814963970799,
+          "rz": 9.87613204633817
+        },
+        {
+          "x": -7.73184142773971,
+          "z": 16,
+          "rx": 5.7042492418549955,
+          "rz": 8.646830120123923
+        },
+        {
+          "x": 6.601082728011534,
+          "z": 13,
+          "rx": 5.188552396371961,
+          "rz": 8.158353975741193
+        },
+        {
+          "x": -46.09636032464914,
+          "z": -30.34872545581311,
+          "rx": 14.410967024974525,
+          "rz": 8.390889573143795
+        },
+        {
+          "x": 41.358859105734155,
+          "z": -43.969637520611286,
+          "rx": 16.123069637455046,
+          "rz": 10.508879653876647
+        },
+        {
+          "x": -69.01866253791377,
+          "z": -49.55646163504571,
+          "rx": 15.819348305463791,
+          "rz": 21.092032689368352
+        },
+        {
+          "x": 15.617427660385147,
+          "z": -65.37613470526412,
+          "rx": 12.418073411099613,
+          "rz": 10.409357440657914
+        },
+        {
+          "x": -32.32826642901637,
+          "z": -69.21553243603557,
+          "rx": 11.393526687286794,
+          "rz": 20.138205615105107
+        },
+        {
+          "x": 32.43015374382958,
+          "z": -85.00656993547454,
+          "rx": 7.405579001642764,
+          "rz": 19.712485674070194
+        },
+        {
+          "x": -19.333976744441316,
+          "z": -89.89400603994727,
+          "rx": 13.410708170384169,
+          "rz": 11.198577327886596
+        },
+        {
+          "x": 25.20829699910246,
+          "z": -102.61962750647217,
+          "rx": 15.971660441718996,
+          "rz": 12.488299660850316
+        },
+        {
+          "x": -69.97809218103066,
+          "z": -111.53062668349594,
+          "rx": 18.33733292389661,
+          "rz": 15.34018857544288
+        },
+        {
+          "x": 34.72920660022646,
+          "z": -121.99160709464923,
+          "rx": 13.657541698776186,
+          "rz": 14.418493408244103
+        },
+        {
+          "x": -17.938155238283798,
+          "z": -131.8225202797912,
+          "rx": 18.100449804216623,
+          "rz": 24.728370269294828
+        },
+        {
+          "x": 42.318169235717505,
+          "z": -147.78071296354756,
+          "rx": 14.089999279007316,
+          "rz": 13.619281822582707
+        },
+        {
+          "x": -44.13321604230441,
+          "z": -149.4080425677821,
+          "rx": 9.292069694027305,
+          "rz": 24.720177612034604
+        },
+        {
+          "x": 56.18120718258433,
+          "z": -165.87178112892434,
+          "rx": 13.439613959752023,
+          "rz": 17.89954655733891
+        }
+      ],
+      "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+      "nearTerrainUnchangedWithin": 70,
+      "regionalShrubs": false,
+      "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+    },
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "prairie-mongolia",
+      "name": "Mongolian–Manchurian steppe",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 734,
+      "lat": 47,
+      "lon": 107,
+      "area": "MON"
+    },
+    "query": "lat=47&lon=107&habitat=grassland&seed=91837&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=prairie-mongolia",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.0033707290692054958,
+            0,
+            0,
+            0.9999943190766345
+          ],
+          "fov": 47
+        },
+        "calls": 134,
+        "triangles": 3053110,
+        "textures": 11
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            38,
+            76
+          ],
+          "quaternion": [
+            -0.14225669339427574,
+            0.2709366497614252,
+            0.04052142593573312,
+            0.9511647486322844
+          ],
+          "fov": 47
+        },
+        "calls": 136,
+        "triangles": 3058430,
+        "textures": 11
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "dryforest",
+        "sceneId": null,
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "dryforest-nicaragua",
+            "name": "Nicaraguan seasonal dry woodland",
+            "family": "dryforest",
+            "biome": 2,
+            "eco": 527,
+            "lat": 12.4,
+            "lon": -86.4,
+            "area": "NIC"
+          },
+          "inputSeed": "91837",
+          "effectiveSeed": "3365360991",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Ceiba pentandra",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "unnamed-seasonal-growth-forms",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+            "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "dryforest-nicaragua",
+          "name": "Nicaraguan seasonal dry woodland",
+          "family": "dryforest",
+          "biome": 2,
+          "eco": 527,
+          "lat": 12.4,
+          "lon": -86.4,
+          "area": "NIC"
+        },
+        "inputSeed": "91837",
+        "effectiveSeed": "3365360991",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Ceiba pentandra",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "unnamed-seasonal-growth-forms",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+          "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+        "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "dryforest-nicaragua",
+        "name": "Nicaraguan seasonal dry woodland",
+        "family": "dryforest",
+        "biome": 2,
+        "eco": 527,
+        "lat": 12.4,
+        "lon": -86.4,
+        "area": "NIC"
+      },
+      "inputSeed": "91837",
+      "effectiveSeed": "3365360991",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Ceiba pentandra",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "unnamed-seasonal-growth-forms",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+        "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+      ]
+    },
+    "dryForest": {
+      "seed": "3365360991",
+      "region": "Nicaraguan seasonal dry woodland",
+      "ecology": {
+        "trees": [],
+        "renderedGrowthForms": [
+          "Unnamed spreading seasonal broadleaf",
+          "Unnamed irregular open-crowned broadleaf"
+        ],
+        "eligibleCatalogueCandidates": [
+          {
+            "scientificName": "Ceiba pentandra",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "flowering": "Withheld: no verified local flowering phenology"
+      },
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.",
+        "Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary."
+      ],
+      "approval": "experimental-unreviewed"
+    },
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "dryforest-nicaragua",
+      "name": "Nicaraguan seasonal dry woodland",
+      "family": "dryforest",
+      "biome": 2,
+      "eco": 527,
+      "lat": 12.4,
+      "lon": -86.4,
+      "area": "NIC"
+    },
+    "query": "lat=12.4&lon=-86.4&habitat=forest&seed=91837&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=dryforest-nicaragua",
+    "errors": []
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "reviews": 50,
+  "retainedStudies": 49,
+  "unresolved": 1,
+  "selectedByRound": {
+    "2": 6,
+    "1": 27,
+    "3": 16
+  },
+  "trainingSeed": 29,
+  "holdoutSeed": 1021,
+  "holdoutCount": 49,
+  "matchedViews": "Front and side across renderers. Wood also matched for the oak fallback.",
+  "independentlyFramedView": "habit",
+  "previousBatchViewsReproduced": 188,
+  "protected": [
+    {
+      "view": "mangrove-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "ea888804714d89c4baf8b61fe3f07255a26b725b85d9dbd19eddcf9d45c1e44d"
+    },
+    {
+      "view": "mangrove-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "d857dd6ed448c4b7ff88ce3bb33837b07360a0bf19a6db85e80f2125a1560061"
+    },
+    {
+      "view": "puget-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "39f1953fc5a817dbf8f43a9aca4ebb0e4b24b5e354f13de58856458dde377917"
+    },
+    {
+      "view": "puget-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "cd8883cb1c9fcfacaa5a83ab3d0e529f395f045e2affb364696c44adf6e13307"
+    },
+    {
+      "view": "rainforest-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "755703edebecf61d90fd0ed628b5248f8a5813608fd7b4f6f0fc5d047cf06220"
+    },
+    {
+      "view": "rainforest-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "4ead7086c15ab9525b21461746ac5c15341286dfb528501b1abb741f30f84e65"
+    }
+  ],
+  "mobileStudyCount": 49,
+  "softwareRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "baselineQueueCompared": true,
+  "referenceCoverage": {
+    "photos": 48,
+    "illustrationOnly": [
+      "Reaumuria botschantzevii"
+    ],
+    "missingPhoto": [
+      "Pittosporum cacondense"
+    ]
+  },
+  "reproduction": "All four retained seed-29 views reproduced their selected trial pixel for pixel.",
+  "checks": [
+    "TypeScript no-emit",
+    "Four tree quality and regional botanical tests"
+  ],
+  "galleryBrowserCheck": {
+    "records": 50,
+    "enabledRecordViewCombinations": 239,
+    "decodedImages": 474,
+    "catalogueToAtelier": [
+      "Ravenala madagascariensis",
+      "Platycladus orientalis"
+    ]
+  },
+  "holdoutInspection": "Seed 1021 preserved the narrow traveller fan, the clustered palm heads and exposed basal forks. The live oak showed a more continuous crown than seed 29. Small flowers and fine leaf characters still recede at the matched camera distance. No tuning followed the holdout."
+}

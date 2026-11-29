@@ -1,0 +1,166 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          90,
+          2.7148078072891986,
+          -72
+        ],
+        "quaternion": [
+          -0.005938857434064381,
+          0.3826755257743522,
+          0.002459955294189746,
+          0.9238604443126958
+        ],
+        "fov": 47
+      },
+      "calls": 17,
+      "triangles": 896028,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          152,
+          40.7148078072892,
+          -30
+        ],
+        "quaternion": [
+          -0.16235891521447934,
+          0.2765043038250416,
+          0.0474550880035886,
+          0.9460089678428943
+        ],
+        "fov": 47
+      },
+      "calls": 17,
+      "triangles": 896028,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "desert",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "desert-namib",
+          "name": "Namib rockland study",
+          "family": "desert",
+          "biome": 13,
+          "eco": 103,
+          "lat": -23.976386401999946,
+          "lon": 15.074216811019252,
+          "area": "NAM"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "4069986489",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "desert-namib",
+        "name": "Namib rockland study",
+        "family": "desert",
+        "biome": 13,
+        "eco": 103,
+        "lat": -23.976386401999946,
+        "lon": 15.074216811019252,
+        "area": "NAM"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "4069986489",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "desert-namib",
+      "name": "Namib rockland study",
+      "family": "desert",
+      "biome": 13,
+      "eco": 103,
+      "lat": -23.976386401999946,
+      "lon": 15.074216811019252,
+      "area": "NAM"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "4069986489",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "desert-namib",
+    "name": "Namib rockland study",
+    "family": "desert",
+    "biome": 13,
+    "eco": 103,
+    "lat": -23.976386401999946,
+    "lon": 15.074216811019252,
+    "area": "NAM"
+  },
+  "query": "lat=-23.976386401999946&lon=15.074216811019252&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=desert-namib&artPass=fidelity",
+  "errors": []
+}

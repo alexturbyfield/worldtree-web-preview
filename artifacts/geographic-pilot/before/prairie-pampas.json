@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.0033707290692054958,
+          0,
+          0,
+          0.9999943190766345
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          38,
+          76
+        ],
+        "quaternion": [
+          -0.14225669339427574,
+          0.2709366497614252,
+          0.04052142593573312,
+          0.9511647486322844
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "prairie-pampas",
+    "name": "Humid Pampas grassland",
+    "family": "prairie",
+    "biome": 8,
+    "eco": 576,
+    "lat": -35,
+    "lon": -61,
+    "area": "AGE"
+  },
+  "query": "lat=-35&lon=-61&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

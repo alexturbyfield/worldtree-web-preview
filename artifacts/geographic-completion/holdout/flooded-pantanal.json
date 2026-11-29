@@ -1,0 +1,166 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -36,
+          2.239725179624821,
+          0
+        ],
+        "quaternion": [
+          -0.0024599552941897453,
+          0.9238604443126958,
+          0.00593885743406438,
+          0.38267552577435204
+        ],
+        "fov": 47
+      },
+      "calls": 11,
+      "triangles": 1299374,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          26,
+          40.23972517962482,
+          42
+        ],
+        "quaternion": [
+          -0.16062142009733668,
+          0.27659098264710613,
+          0.046947244109824655,
+          0.94630552359939
+        ],
+        "fov": 47
+      },
+      "calls": 11,
+      "triangles": 1299374,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "flooded",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "flooded-pantanal",
+          "name": "Pantanal wetland mosaic",
+          "family": "flooded",
+          "biome": 9,
+          "eco": 584,
+          "lat": -18.759949358999904,
+          "lon": -56.39052109683886,
+          "area": "BZC"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "1714865546",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "flooded-pantanal",
+        "name": "Pantanal wetland mosaic",
+        "family": "flooded",
+        "biome": 9,
+        "eco": 584,
+        "lat": -18.759949358999904,
+        "lon": -56.39052109683886,
+        "area": "BZC"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "1714865546",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "flooded-pantanal",
+      "name": "Pantanal wetland mosaic",
+      "family": "flooded",
+      "biome": 9,
+      "eco": 584,
+      "lat": -18.759949358999904,
+      "lon": -56.39052109683886,
+      "area": "BZC"
+    },
+    "inputSeed": "847193",
+    "effectiveSeed": "1714865546",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "flooded-pantanal",
+    "name": "Pantanal wetland mosaic",
+    "family": "flooded",
+    "biome": 9,
+    "eco": 584,
+    "lat": -18.759949358999904,
+    "lon": -56.39052109683886,
+    "area": "BZC"
+  },
+  "query": "lat=-18.759949358999904&lon=-56.39052109683886&habitat=wetland&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=flooded-pantanal&artPass=flooded-finish",
+  "errors": []
+}

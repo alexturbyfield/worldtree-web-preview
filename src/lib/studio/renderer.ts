@@ -5,7 +5,7 @@ import {batchSpecies} from './species-v1';
 import {studioAtlas} from './atlas';
 import {createStudioStudy,studioKinds,oakGrowthForms,type StudioSettings,type OakGrowth} from './groups';
 import {studioGeometry} from './geometry';
-import {brushTexture,paintedWoodGeometry} from '../forest/paint-assets';
+import {treeBarkTexture,paintedWoodGeometry} from '../forest/paint-assets';
 import {randomSource} from '../forest/random';
 import type {Point} from '../forest/tree';
 const vertex=/*glsl*/`
@@ -59,6 +59,11 @@ void main(){
     float rim=smoothstep(.5,.92,h)*silhouette*sunFacing*(.2+.8*broken);
     shaded=mix(shaded,highPigment,rimStrength*rim*.6);
   }
+  #ifdef BOTANICAL_PENDANTS
+  // Botanical accents keep their painted hues in the second atlas patch.
+  if(atlasUv.x>.25&&atlasUv.x<.50&&atlasUv.y>2./3.)
+    shaded=leaf.rgb*mix(.57,1.20,canopyValue);
+  #endif
   gl_FragColor=vec4(shaded,1.);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
@@ -121,8 +126,18 @@ export function studioFoliageMaterial(q:StudioSettings,mobile=false){
   const needleAtlas=layeredConifersEnabled()&&q.evergreenStudy&&q.view==='conifer';
   const texture=needleAtlas?new THREE.TextureLoader().load('/assets/conifer-v2/fir-sprays-v1.png',()=>window.dispatchEvent(new Event('resize'))):new THREE.CanvasTexture(studioAtlas(q,mobile));texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=needleAtlas?4:2;
   const library=!!q.presetId&&!!batchSpecies[q.presetId];
-  const pigments=q.evergreenStudy&&q.view==='conifer'?['#163c37','#647f65','#a5b697']:{sage:['#294135','#6e9462','#d9c976'],woodland:['#254c45','#3e6c37','#b8b15c'],sunlit:['#2c5147','#507639','#c4b45b'],cool:['#264e4c','#3d6950','#a2ab68']}[q.palette??'woodland'];
-  const material=new THREE.ShaderMaterial({uniforms:{windTime:{value:0},windAmplitude:{value:0},crownMin:{value:new THREE.Vector3()},crownMax:{value:new THREE.Vector3(1,1,1)},gradientStrength:{value:q.crownGradient??.45},rimStrength:{value:q.crownRim??.4},sage:{value:q.palette==='sage'||q.evergreenStudy&&q.view==='conifer'?1:0},woodland:{value:q.unified&&q.view==='broadleaf'||q.evergreenStudy&&q.view==='conifer'||library?1:0},shadowPigment:{value:new THREE.Color(pigments[0])},midPigment:{value:new THREE.Color(pigments[1])},highPigment:{value:new THREE.Color(pigments[2])},foliageMap:{value:texture},metric:{value:0},silhouette:{value:0}},vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,transparent:false});
+  const pigments=q.presetId==='guanacaste-v1'&&q.palette==='woodland'?['#384933','#788857','#b7b77d']:q.evergreenStudy&&q.view==='conifer'?['#163c37','#647f65','#a5b697']:{sage:['#294135','#6e9462','#d9c976'],woodland:['#254c45','#3e6c37','#b8b15c'],sunlit:['#2c5147','#507639','#c4b45b'],cool:['#264e4c','#3d6950','#a2ab68']}[q.palette??'woodland'];
+  const tint=q.presetId && batchSpecies[q.presetId]?.habit?.foliageTint;
+  const pigmentColors=pigments.map(color=>new THREE.Color(color));
+  if(tint){
+    const leafColor=new THREE.Color(tint);
+    pigmentColors[0].lerp(leafColor.clone().multiplyScalar(.19),.68);
+    pigmentColors[1].lerp(leafColor,.65);
+    pigmentColors[2].lerp(leafColor,.44);
+  }
+  const material=new THREE.ShaderMaterial({uniforms:{windTime:{value:0},windAmplitude:{value:0},crownMin:{value:new THREE.Vector3()},crownMax:{value:new THREE.Vector3(1,1,1)},gradientStrength:{value:q.crownGradient??.45},rimStrength:{value:q.crownRim??.4},sage:{value:q.palette==='sage'||q.evergreenStudy&&q.view==='conifer'?1:0},woodland:{value:q.unified&&q.view==='broadleaf'||q.evergreenStudy&&q.view==='conifer'||library?1:0},shadowPigment:{value:pigmentColors[0]},midPigment:{value:pigmentColors[1]},highPigment:{value:pigmentColors[2]},foliageMap:{value:texture},metric:{value:0},silhouette:{value:0}},vertexShader:vertex,fragmentShader:fragment,side:THREE.DoubleSide,depthWrite:true,transparent:false});
+  const habit=q.presetId?batchSpecies[q.presetId]?.habit:undefined;
+  if(habit?.pendants||habit?.palmSkirt||habit?.terminalPanicle)material.defines={BOTANICAL_PENDANTS:1};
   return material;
 }
 export interface FillReport {width:number;height:number;meanLayers:number;meanQuadLayers:number;alphaRejectedFraction:number;coverageFraction:number;peakLayers:number;saturatedPixels:number;quadPeakLayers:number;quadSaturatedPixels:number;method:string;heatmap:string}
@@ -136,9 +151,10 @@ export function mountStudio(host:HTMLDivElement,q:StudioSettings,onReady:(m:Stud
   const kinds=q.view==='all'?studioKinds:[q.view],studies=kinds.map(kind=>createStudioStudy(kind,q)),spacing=q.mode==='trees'?8:7.5,positions=kinds.map((_,i)=>(i-(kinds.length-1)/2)*spacing);
   const material=studioFoliageMaterial(q,mobile),texture=material.uniforms.foliageMap.value as THREE.Texture;
   const originalOak=q.unified&&q.view==='broadleaf'&&(!q.presetId||q.presetId==='oak');
-  const geometry=studioGeometry(studies,positions);material.uniforms.crownMin.value.copy(geometry.boundingBox!.min);material.uniforms.crownMax.value.copy(geometry.boundingBox!.max);const foliage=new THREE.Mesh(geometry,material);scene.add(foliage);
+  const compactNeedles=mobile&&!!batchSpecies[q.presetId??'']?.habit?.compactNeedles;
+  const geometry=studioGeometry(studies,positions,compactNeedles);material.uniforms.crownMin.value.copy(geometry.boundingBox!.min);material.uniforms.crownMax.value.copy(geometry.boundingBox!.max);const foliage=new THREE.Mesh(geometry,material);foliage.visible=!(q.branchesOnly&&q.mode==='trees');scene.add(foliage);
   const scaled=studies.map((s,i)=>({model:{...s.model,segments:s.segments.map(segment=>({...segment,a:segment.a.map((v,k)=>v*s.scale+s.offset[k]) as Point,b:segment.b.map((v,k)=>v*s.scale+s.offset[k]) as Point,r0:segment.r0*s.scale,r1:segment.r1*s.scale}))},position:[positions[i],0,0] as Point,rotation:0}));
-  const bark=originalOak?oakBark():brushTexture('bark'),wood=new THREE.Mesh<THREE.BufferGeometry,THREE.Material>(originalOak?oakWood(scaled[0].model.segments,oakGrowthForms[q.oakGrowth??'spreading'].taper,q.structure):paintedWoodGeometry(scaled,false,mobile).geometry,new THREE.MeshStandardMaterial({color:'#ffffff',map:bark,bumpMap:originalOak?bark:null,bumpScale:.012,vertexColors:true,roughness:1}));wood.visible=q.mode!=='leaf';scene.add(wood);
+  const bark=originalOak?oakBark():treeBarkTexture(),wood=new THREE.Mesh<THREE.BufferGeometry,THREE.Material>(originalOak?oakWood(scaled[0].model.segments,oakGrowthForms[q.oakGrowth??'spreading'].taper,q.structure):paintedWoodGeometry(scaled,false,mobile).geometry,new THREE.MeshStandardMaterial({color:'#ffffff',map:bark,bumpMap:bark,bumpScale:originalOak?.012:.024,vertexColors:true,roughness:1}));wood.visible=q.mode!=='leaf';scene.add(wood);
   const paintedWood=wood.material,silhouetteWood=new THREE.MeshBasicMaterial({color:'#060908',toneMapped:false});
   scene.add(new THREE.HemisphereLight('#d9e9ef','#667658',2));const sun=new THREE.DirectionalLight('#fff0d8',2.5);sun.position.set(-8,12,10);scene.add(sun);
   const bounds=geometry.boundingBox!.clone();if(q.mode!=='leaf')bounds.union(new THREE.Box3().setFromObject(wood));const center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());

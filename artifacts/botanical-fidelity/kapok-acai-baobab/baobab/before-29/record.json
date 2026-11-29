@@ -1,0 +1,62 @@
+{
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden",
+  "specimen": "oak",
+  "seed": "29",
+  "resolution": [
+    640,
+    360
+  ],
+  "views": [
+    {
+      "view": "front",
+      "position": [
+        1.32,
+        7.5600000000000005,
+        21.72
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 48800
+    },
+    {
+      "view": "side",
+      "position": [
+        21.48,
+        7.5600000000000005,
+        3
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 48800
+    },
+    {
+      "view": "wood",
+      "position": [
+        1.32,
+        7.5600000000000005,
+        21.72
+      ],
+      "target": [
+        0,
+        6,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 30080
+    }
+  ]
+}

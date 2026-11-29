@@ -1,0 +1,80 @@
+{
+  "key": "angophora-costata",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=oak&structure=311&appearance=garden&wind=0&study=angophora-costata-botanical",
+  "fit": {
+    "height": 8.344844818115234,
+    "width": 8.757383346557617,
+    "depth": 9.284106731414795
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 33384
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 33384
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 19056
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.0520381458886452,
+        6.276498700834908,
+        17.533969098144087
+      ],
+      "target": [
+        0,
+        4.172422409057617,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 33384
+    }
+  ]
+}

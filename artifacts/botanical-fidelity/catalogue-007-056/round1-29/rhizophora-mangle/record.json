@@ -1,0 +1,80 @@
+{
+  "key": "rhizophora-mangle",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=red-mangrove&structure=29&appearance=garden&wind=0&study=rhizophora-mangle-botanical",
+  "fit": {
+    "height": 5.222947120666504,
+    "width": 6.928304433822632,
+    "depth": 8.100489616394043
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.6370190737911259,
+        3.8004794832603523,
+        10.616984563185431
+      ],
+      "target": [
+        0,
+        2.5264413356781006,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23214
+    },
+    {
+      "view": "side",
+      "camera": [
+        10.616984563185431,
+        3.8004794832603523,
+        -0.6370190737911259
+      ],
+      "target": [
+        0,
+        2.5264413356781006,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23214
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.6370190737911259,
+        3.8004794832603523,
+        10.616984563185431
+      ],
+      "target": [
+        0,
+        2.5264413356781006,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15870
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.658459171460239,
+        3.92839190325373,
+        10.974319524337318
+      ],
+      "target": [
+        0,
+        2.611473560333252,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23214
+    }
+  ]
+}

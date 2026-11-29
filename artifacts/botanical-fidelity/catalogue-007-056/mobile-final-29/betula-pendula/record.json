@@ -1,0 +1,43 @@
+{
+  "key": "betula-pendula",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=silver-birch&structure=29&appearance=garden&wind=0&study=betula-pendula-botanical",
+  "fit": {
+    "height": 8.414819717407227,
+    "width": 5.024829149246216,
+    "depth": 5.191398620605469
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.0559560850658432,
+        6.299873271663669,
+        17.59926808443072
+      ],
+      "target": [
+        0,
+        4.187961101531982,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21580
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 21580,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 33.299999999999955,
+    "p95FrameMs": 33.40000000000009,
+    "samples": 15
+  }
+}

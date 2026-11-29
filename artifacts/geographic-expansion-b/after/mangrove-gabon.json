@@ -1,0 +1,187 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -63,
+          2.2565575412028496,
+          81
+        ],
+        "quaternion": [
+          -0.005938857434064383,
+          0.3826755257743522,
+          0.002459955294189747,
+          0.9238604443126958
+        ],
+        "fov": 47
+      },
+      "calls": 20,
+      "triangles": 2494066,
+      "textures": 14
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          -1,
+          40.25655754120285,
+          123
+        ],
+        "quaternion": [
+          -0.16068306612463312,
+          0.2765879237169805,
+          0.046965262323647776,
+          0.9462950580287246
+        ],
+        "fov": 47
+      },
+      "calls": 20,
+      "triangles": 2494066,
+      "textures": 14
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "mangrove",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "mangrove-gabon",
+          "name": "Gabon tidal mangrove",
+          "family": "mangrove",
+          "biome": 14,
+          "eco": 111,
+          "lat": 0.07135971000002428,
+          "lon": 9.73893832629247,
+          "area": "GAB"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1470514659",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Rhizophora mangle",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "mangrove-gabon",
+        "name": "Gabon tidal mangrove",
+        "family": "mangrove",
+        "biome": 14,
+        "eco": 111,
+        "lat": 0.07135971000002428,
+        "lon": 9.73893832629247,
+        "area": "GAB"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1470514659",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Rhizophora mangle",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "mangrove-gabon",
+      "name": "Gabon tidal mangrove",
+      "family": "mangrove",
+      "biome": 14,
+      "eco": 111,
+      "lat": 0.07135971000002428,
+      "lon": 9.73893832629247,
+      "area": "GAB"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1470514659",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Rhizophora mangle",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mangrove-gabon",
+    "name": "Gabon tidal mangrove",
+    "family": "mangrove",
+    "biome": 14,
+    "eco": 111,
+    "lat": 0.07135971000002428,
+    "lon": 9.73893832629247,
+    "area": "GAB"
+  },
+  "query": "lat=0.07135971000002428&lon=9.73893832629247&habitat=coastal&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=mangrove-gabon&artPass=fidelity",
+  "errors": []
+}

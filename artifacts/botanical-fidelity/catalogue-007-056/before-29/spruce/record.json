@@ -1,0 +1,63 @@
+{
+  "key": "spruce",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=spruce&structure=29&appearance=garden&wind=0&editor=previous",
+  "fit": {
+    "height": 23.72279930114746,
+    "width": 1.3205411434173584,
+    "depth": 0.8034379780292511
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.990743427354048,
+        17.842886505281825,
+        49.845723789234135
+      ],
+      "target": [
+        0,
+        11.86139965057373,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1052
+    },
+    {
+      "view": "side",
+      "camera": [
+        49.845723789234135,
+        17.842886505281825,
+        -2.990743427354048
+      ],
+      "target": [
+        0,
+        11.86139965057373,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1052
+    },
+    {
+      "view": "habit",
+      "camera": [
+        2.990743427354048,
+        17.842886505281825,
+        49.845723789234135
+      ],
+      "target": [
+        0,
+        11.86139965057373,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1052
+    }
+  ]
+}

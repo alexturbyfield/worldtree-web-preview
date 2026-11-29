@@ -1,0 +1,80 @@
+{
+  "key": "×-amelasorbus-jackii",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=oak&structure=433&appearance=garden&wind=0&study=%C3%97-amelasorbus-jackii-botanical",
+  "fit": {
+    "height": 1.8592383861541748,
+    "width": 1.9692880511283875,
+    "depth": 1.848796546459198
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32976
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32976
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 24192
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.23439497643964752,
+        1.3984091459563825,
+        3.906582940660792
+      ],
+      "target": [
+        0,
+        0.9296191930770874,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32976
+    }
+  ]
+}

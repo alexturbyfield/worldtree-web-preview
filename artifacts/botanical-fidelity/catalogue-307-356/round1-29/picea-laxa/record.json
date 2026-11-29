@@ -1,0 +1,80 @@
+{
+  "key": "picea-laxa",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=spruce&structure=29&appearance=garden&wind=0&study=picea-laxa-botanical",
+  "fit": {
+    "height": 10.477892875671387,
+    "width": 5.015426874160767,
+    "depth": 5.19679069519043
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        3.656042370559204,
+        20.942084741118407,
+        60.93403950932007
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 31440
+    },
+    {
+      "view": "side",
+      "camera": [
+        60.93403950932007,
+        20.942084741118407,
+        -3.656042370559204
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 31440
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.3209524244012074,
+        7.880851286638109,
+        22.015873740020126
+      ],
+      "target": [
+        0,
+        5.238946437835693,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15344
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.3209524244012074,
+        7.880851286638109,
+        22.015873740020126
+      ],
+      "target": [
+        0,
+        5.238946437835693,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 31440
+    }
+  ]
+}

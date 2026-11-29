@@ -1,0 +1,191 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          -0.03714499174327802,
+          -0.008145735650401822,
+          -0.0003027923110738257,
+          0.999276640823712
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 2133040,
+      "textures": 14
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          76
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 2133040,
+      "textures": 14
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "montane",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "montane-ethiopia",
+          "name": "Ethiopian montane moorland",
+          "family": "montane",
+          "biome": 10,
+          "eco": 80,
+          "lat": 10.969166666500087,
+          "lon": 39.235833333500096,
+          "area": "ETH"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "654862818",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "montane-ethiopia",
+        "name": "Ethiopian montane moorland",
+        "family": "montane",
+        "biome": 10,
+        "eco": 80,
+        "lat": 10.969166666500087,
+        "lon": 39.235833333500096,
+        "area": "ETH"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "654862818",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "montane-ethiopia",
+      "name": "Ethiopian montane moorland",
+      "family": "montane",
+      "biome": 10,
+      "eco": 80,
+      "lat": 10.969166666500087,
+      "lon": 39.235833333500096,
+      "area": "ETH"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "654862818",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": {
+    "seed": "654862818",
+    "region": "Ethiopian montane moorlands",
+    "ecology": {
+      "system": "Montane functional-form transfer; no named Andean plants imported",
+      "trees": "withheld",
+      "rosettes": "withheld",
+      "lowCover": "Unnamed tussocks, cushions and low shrubs"
+    },
+    "instances": {
+      "grass": [
+        1700,
+        4300
+      ],
+      "rocks": 360,
+      "cushions": 550,
+      "rosettes": 0,
+      "trees": 0
+    },
+    "approval": "experimental-unreviewed"
+  },
+  "withheldMattes": [
+    {
+      "id": "cordillera-blanca-puna-v1",
+      "reason": "Location-conditioned reference asset outside its geographic pilot envelope"
+    }
+  ],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "montane-ethiopia",
+    "name": "Ethiopian montane moorland",
+    "family": "montane",
+    "biome": 10,
+    "eco": 80,
+    "lat": 10.969166666500087,
+    "lon": 39.235833333500096,
+    "area": "ETH"
+  },
+  "query": "lat=10.969166666500087&lon=39.235833333500096&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=montane-ethiopia",
+  "errors": []
+}

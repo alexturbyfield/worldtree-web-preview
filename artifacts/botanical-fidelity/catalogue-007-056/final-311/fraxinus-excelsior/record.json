@@ -1,0 +1,80 @@
+{
+  "key": "fraxinus-excelsior",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=ash&structure=311&appearance=garden&wind=0&study=fraxinus-excelsior-botanical",
+  "fit": {
+    "height": 7.636975288391113,
+    "width": 7.333831787109375,
+    "depth": 7.131114482879639
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.9155042716335077,
+        5.461932529701952,
+        15.258404527225128
+      ],
+      "target": [
+        0,
+        3.6309239864349365,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11386
+    },
+    {
+      "view": "side",
+      "camera": [
+        15.258404527225128,
+        5.461932529701952,
+        -0.9155042716335077
+      ],
+      "target": [
+        0,
+        3.6309239864349365,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11386
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.9155042716335077,
+        5.461932529701952,
+        15.258404527225128
+      ],
+      "target": [
+        0,
+        3.6309239864349365,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3682
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.9627967323197072,
+        5.744081108834971,
+        16.046612205328454
+      ],
+      "target": [
+        0,
+        3.8184876441955566,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 11386
+    }
+  ]
+}

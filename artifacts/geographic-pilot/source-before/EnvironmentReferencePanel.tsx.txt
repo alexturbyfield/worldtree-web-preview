@@ -1,0 +1,17 @@
+'use client';
+import {environmentRegistry,referenceSceneUrl,type EnvironmentSelectionManifest} from '@/lib/forest/environment-registry';
+
+export default function EnvironmentReferencePanel({selection,viewMatches=true}:{selection:EnvironmentSelectionManifest|null;viewMatches?:boolean}){
+ const exact=selection?.checkpoint?.exactSettings&&viewMatches;
+ return <section className="forest-controls" aria-label="Approved reference scenes" data-testid="environment-reference-panel">
+  <details><summary style={{minHeight:44,cursor:'pointer',display:'flex',alignItems:'center'}}>Approved reference scenes</summary>
+   <p>Open an accepted regional study at its reference location and settings. Normal map selection stays unchanged.</p>
+   <label>Reference scene<select style={{minHeight:44,width:'100%',font:'inherit'}} aria-label="Approved reference scene" value={selection?.selectedScene?.id??''} onChange={e=>{if(e.target.value)window.location.assign(referenceSceneUrl(e.target.value));}}>
+    <option value="">Geographic selection / choose a reference</option>{environmentRegistry.map(entry=><option key={entry.id} value={entry.id}>{entry.name}</option>)}
+   </select></label>
+   {selection?.selectedScene&&<><h3>{selection.selectedScene.name}</h3><p data-testid="reference-checkpoint-state">{exact?'Approved checkpoint':'Variation — unreviewed'}</p><dl><dt>Recipe version</dt><dd>{selection.selectedScene.version}</dd><dt>Reference region</dt><dd>{selection.referenceLocation?.lat}, {selection.referenceLocation?.lon}</dd><dt>Vegetation record</dt><dd>{selection.vegetationCoverage==='canonical'?'Canonical tree recipe':'Study vegetation and ecological candidates are separate'}</dd></dl><p>{selection.evidence}</p><p>Approval covers the retained regional artwork. Other locations, camera views, lighting states and device performance need separate validation.</p><details><summary>Reference settings and limits</summary><ul>{selection.limits.map(limit=><li key={limit}>{limit}</li>)}</ul><p>Checkpoint: {selection.checkpoint?.id}</p><p>Approval record: {selection.checkpoint?.approvalRecord}</p></details><a href={referenceSceneUrl(selection.selectedScene.id)}>Restore approved reference settings</a></>}
+   {!selection?.selectedScene&&<p>Using the existing geographic fallback; no reference artwork approval is implied.</p>}
+  </details>
+  {selection?.notices.map(notice=><p role="status" key={notice}>{notice}</p>)}
+ </section>;
+}

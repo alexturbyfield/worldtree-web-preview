@@ -1,0 +1,80 @@
+{
+  "key": "picea-abies",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=spruce&structure=29&appearance=garden&wind=0&study=picea-abies-botanical",
+  "fit": {
+    "height": 9.743022918701172,
+    "width": 6.305850267410278,
+    "depth": 5.838251829147339
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.990743427354048,
+        17.842886505281825,
+        49.845723789234135
+      ],
+      "target": [
+        0,
+        11.86139965057373,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40172
+    },
+    {
+      "view": "side",
+      "camera": [
+        49.845723789234135,
+        17.842886505281825,
+        -2.990743427354048
+      ],
+      "target": [
+        0,
+        11.86139965057373,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40172
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.2283070554517546,
+        7.328125570254095,
+        20.471784257529247
+      ],
+      "target": [
+        0,
+        4.871511459350586,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 20636
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.2283070554517546,
+        7.328125570254095,
+        20.471784257529247
+      ],
+      "target": [
+        0,
+        4.871511459350586,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40172
+    }
+  ]
+}

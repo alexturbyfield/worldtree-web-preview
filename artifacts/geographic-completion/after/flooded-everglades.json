@@ -1,0 +1,166 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -18,
+          1.8392752266456482,
+          54
+        ],
+        "quaternion": [
+          -0.004545404694389373,
+          0.7070921717118387,
+          0.004545404694389374,
+          0.7070921717118385
+        ],
+        "fov": 47
+      },
+      "calls": 11,
+      "triangles": 1247970,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          44,
+          39.83927522664565,
+          96
+        ],
+        "quaternion": [
+          -0.15915297775820017,
+          0.2766634911498931,
+          0.0465180403279451,
+          0.9465535981969
+        ],
+        "fov": 47
+      },
+      "calls": 11,
+      "triangles": 1247970,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "flooded",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "flooded-everglades",
+          "name": "Everglades grassland mosaic",
+          "family": "flooded",
+          "biome": 9,
+          "eco": 581,
+          "lat": 26.20995741900012,
+          "lon": -80.93838259249979,
+          "area": "FLA"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "2355785096",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "flooded-everglades",
+        "name": "Everglades grassland mosaic",
+        "family": "flooded",
+        "biome": 9,
+        "eco": 581,
+        "lat": 26.20995741900012,
+        "lon": -80.93838259249979,
+        "area": "FLA"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2355785096",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "flooded-everglades",
+      "name": "Everglades grassland mosaic",
+      "family": "flooded",
+      "biome": 9,
+      "eco": 581,
+      "lat": 26.20995741900012,
+      "lon": -80.93838259249979,
+      "area": "FLA"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "2355785096",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "flooded-everglades",
+    "name": "Everglades grassland mosaic",
+    "family": "flooded",
+    "biome": 9,
+    "eco": 581,
+    "lat": 26.20995741900012,
+    "lon": -80.93838259249979,
+    "area": "FLA"
+  },
+  "query": "lat=26.20995741900012&lon=-80.93838259249979&habitat=wetland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=flooded-everglades&artPass=flooded-finish",
+  "errors": []
+}

@@ -1,0 +1,251 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          -0.03714499174327802,
+          -0.008145735650401822,
+          -0.0003027923110738257,
+          0.999276640823712
+        ],
+        "fov": 47
+      },
+      "calls": 21,
+      "triangles": 2268504,
+      "textures": 18
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          76
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 19,
+      "triangles": 2268500,
+      "textures": 18
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "montane",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "montane-peru",
+          "name": "Cordillera Blanca puna",
+          "family": "montane",
+          "biome": 10,
+          "eco": 589,
+          "lat": -9.88,
+          "lon": -77.19,
+          "area": "PER"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "3857258623",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "montane-peru",
+        "name": "Cordillera Blanca puna",
+        "family": "montane",
+        "biome": 10,
+        "eco": 589,
+        "lat": -9.88,
+        "lon": -77.19,
+        "area": "PER"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3857258623",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "montane-peru",
+      "name": "Cordillera Blanca puna",
+      "family": "montane",
+      "biome": 10,
+      "eco": 589,
+      "lat": -9.88,
+      "lon": -77.19,
+      "area": "PER"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "3857258623",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": {
+    "schemaVersion": 1,
+    "id": "cordillera-blanca-puna-v1",
+    "asset": "/assets/andean-puna/distance.png",
+    "conditioning": {
+      "location": {
+        "lat": -9.88,
+        "lon": -77.19
+      },
+      "ecoregionId": 589,
+      "biomeId": 10,
+      "topography": {
+        "source": "UNESCO/SERNANP Cordillera Blanca regional glaciated highland evidence; no DEM",
+        "measured": false,
+        "landform": "Puna shoulders and broad glacial valley with remote snowy Cordillera Blanca peaks"
+      },
+      "landCover": [
+        "puna tussock grassland",
+        "cushions",
+        "sheltered Polylepis pockets"
+      ],
+      "seed": "3857258623",
+      "season": "seasonal dry reference state, not permanent biome default",
+      "timeOfDay": "clear high altitude directional sunlight",
+      "weather": "clear with remote valley clouds",
+      "viewAzimuth": 0,
+      "horizonFraction": 0.28
+    },
+    "layers": [
+      {
+        "position": [
+          0,
+          40,
+          -900
+        ],
+        "size": [
+          2300,
+          600
+        ],
+        "yaw": 0,
+        "opacity": 1
+      }
+    ],
+    "supportedView": {
+      "anchor": [
+        0,
+        1.7,
+        34
+      ],
+      "maxHorizontalDisplacement": 100,
+      "maxElevation": 30,
+      "halfAngleDegrees": 55
+    },
+    "provenance": {
+      "method": "Offline generated regional RGBA matte",
+      "source": "imagegen",
+      "limitations": [
+        "Not a surveyed skyline or georeferenced photograph",
+        "Only reference illumination and viewing envelope",
+        "Exact plant occurrences unverified"
+      ]
+    },
+    "visibility": "World-space static plane; hidden outside declared camera envelope and in elevated inspection. No 360-degree claim."
+  },
+  "regionalTransfer": null,
+  "andean": {
+    "seed": "3857258623",
+    "region": "Cordillera Blanca / Huascaran regional puna study",
+    "reference": "visual-lab/andean-puna/concept.png",
+    "ecology": {
+      "system": "Central Andean puna; no páramo frailejones",
+      "trees": "Polylepis regional candidate, restricted sheltered grove, local occurrence unverified",
+      "rosettes": "Puya regional candidate, juvenile growth-form approximation, flowering omitted",
+      "lowCover": "Unnamed cushion and low leathery growth forms; regional functional placeholders"
+    },
+    "fields": "Synthetic slope/moisture/soil fields, not observed environmental data",
+    "instances": {
+      "grass": [
+        1700,
+        4300
+      ],
+      "rocks": 360,
+      "cushions": 550,
+      "rosettes": 13,
+      "trees": 4
+    },
+    "approval": "pending"
+  },
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "montane-peru",
+    "name": "Cordillera Blanca puna",
+    "family": "montane",
+    "biome": 10,
+    "eco": 589,
+    "lat": -9.88,
+    "lon": -77.19,
+    "area": "PER"
+  },
+  "query": "lat=-9.88&lon=-77.19&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=montane-peru",
+  "errors": []
+}

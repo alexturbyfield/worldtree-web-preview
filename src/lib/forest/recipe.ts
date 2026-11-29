@@ -1,4 +1,4 @@
-import {sceneLibraryStudy} from './library';
+import {isDedicatedTreeStudy,sceneLibraryStudy} from './library';
 import type {StudioStudy} from '../studio/groups';
 import type {VegetationProfile,VegetationHabitat} from '../global-types';
 import {mapVisual, type VisualMapping} from './presets';
@@ -9,7 +9,7 @@ import {hashSeed,randomSource} from './random';
 import {generatePainterlyTree,defaultArt,type ArtControls,type RenderMode} from './painterly';
 export interface SceneSpecies {
   id:string;scientificName:string|null;commonName:string;confidence:string;
-  evidenceLevel:string;origin:string;sources:string[];visual:VisualMapping;
+  evidenceLevel:string;origin:string;sources:string[];visual:VisualMapping & {atelierStudy?:string;dedicatedStudy?:string};
 }
 export interface SceneTree {id:string;index:number;species:SceneSpecies;seed:string;appearanceSeed?:string;revision:number;position:Point;rotation:number;model:TreeModel;foliageCards?:FoliageCard[];canopy?:Canopy;studio?:StudioStudy;sizeScale?:number}
 export interface SceneRecipe {
@@ -26,7 +26,7 @@ export function terrainHeight(x:number,z:number,seed:string){
   const phase=(hashSeed(seed)%6283)/1000;
   return Math.sin(x*.055+phase)*1.1+Math.cos(z*.073-phase)*.8+Math.sin((x+z)*.12+phase)*.25;
 }
-export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,density=36,revisions={},conditional=false,structureSeed='grove-1',appearanceSeed='pigment-1',renderMode='painterly',stylization=defaultArt.stylization,foliageDensity=defaultArt.foliageDensity,asymmetry=defaultArt.asymmetry,foliageDetail=.65,wind=true,fluffiness=defaultCanopy.fluffiness,clumpOverlap=defaultCanopy.clumpOverlap,surfaceLeafDetail=defaultCanopy.surfaceLeafDetail,branchExposure=defaultCanopy.branchExposure}:{seed?:string;density?:number;revisions?:Record<number,number>;conditional?:boolean;structureSeed?:string;appearanceSeed?:string;renderMode?:RenderMode;stylization?:number;foliageDensity?:number;asymmetry?:number;foliageDetail?:number;wind?:boolean;fluffiness?:number;clumpOverlap?:number;surfaceLeafDetail?:number;branchExposure?:number}={}):SceneRecipe {
+export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,density=36,revisions={},conditional=false,structureSeed='grove-1',appearanceSeed='pigment-1',renderMode='painterly',stylization=defaultArt.stylization,foliageDensity=defaultArt.foliageDensity,asymmetry=defaultArt.asymmetry,foliageDetail=.65,wind=true,fluffiness=defaultCanopy.fluffiness,clumpOverlap=defaultCanopy.clumpOverlap,surfaceLeafDetail=defaultCanopy.surfaceLeafDetail,branchExposure=defaultCanopy.branchExposure,approvedSceneStudies}:{seed?:string;density?:number;revisions?:Record<number,number>;conditional?:boolean;structureSeed?:string;appearanceSeed?:string;renderMode?:RenderMode;stylization?:number;foliageDensity?:number;asymmetry?:number;foliageDetail?:number;wind?:boolean;fluffiness?:number;clumpOverlap?:number;surfaceLeafDetail?:number;branchExposure?:number;approvedSceneStudies?:Readonly<Record<string,string>>}={}):SceneRecipe {
   if(!Number.isInteger(density)||density<0||density>60)throw new Error('Scene density must be an integer from 0 to 60.');
   const art={stylization,foliageDensity,asymmetry,foliageDetail,fluffiness,clumpOverlap,surfaceLeafDetail,branchExposure};
   if(!['painterly','performance','diagram'].includes(renderMode)||Object.values(art).some(v=>!Number.isFinite(v)||v<0||v>1))throw new Error('Invalid renderer or art controls.');
@@ -44,6 +44,14 @@ export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,d
     for(const f of forms)palette.push({id:f.archetype,scientificName:null,commonName:f.name,confidence:'biome design fallback',evidenceLevel:'biome_realm_fallback',origin:f.conditional?'Conditional canopy study; habitat unverified':'Unnamed growth form; no local species presence asserted',sources:[],visual:mapVisual(null,f.archetype)});
   }
   if(blocked)palette.length=0;
+  if(renderMode!=='diagram'&&approvedSceneStudies){
+    for(const species of palette){
+      const study=species.scientificName&&Object.hasOwn(approvedSceneStudies,species.scientificName)&&approvedSceneStudies[species.scientificName];
+      if(study&&isDedicatedTreeStudy(study))species.visual={...species.visual,dedicatedStudy:study};
+      else if(study)species.visual={...species.visual,rendererPresetId:study,atelierStudy:study,fallback:false,
+        reason:'Uses the approved Tree Atelier study for this species.'};
+    }
+  }
   const rand=randomSource(seed+'|placement'),cells=Array.from({length:64},(_,i)=>i);
   for(let i=cells.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[cells[i],cells[j]]=[cells[j],cells[i]];}
   const positions=cells.map(i=>[(i%8-3.5)*11+rand()*3-1.5,0,(Math.floor(i/8)-3.5)*11+rand()*3-1.5] as Point);
@@ -56,7 +64,7 @@ export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,d
     const pigmentSeed=String(hashSeed(`${appearanceSeed}|${species.id}|${index}`));
     p[1]=terrainHeight(p[0],p[2],seed);
     const sizeScale=.68+randomSource(structureSeed+'|size|'+index)()*.42;
-    const studio=renderMode==='diagram'?undefined:sceneLibraryStudy(species.visual.rendererPresetId??species.visual.presetId,individualSeed,pigmentSeed,sizeScale,art);
+    const studio=renderMode==='diagram'?undefined:sceneLibraryStudy(species.visual.rendererPresetId??species.visual.presetId,individualSeed,pigmentSeed,sizeScale,art,!!species.visual.atelierStudy);
     const model=studio?.model??generatePainterlyTree({presetId:species.visual.presetId==='douglas-v1'?'douglas':species.visual.presetId,structuralSeed:individualSeed,appearanceSeed:pigmentSeed,...art});
     const canopy=renderMode==='diagram'||studio?undefined:generateCanopy(model,{fluffiness,clumpOverlap,surfaceLeafDetail,branchExposure});
     return {id:`tree-${index}`,index,species,seed:individualSeed,appearanceSeed:pigmentSeed,revision,position:p,studio,sizeScale:studio?sizeScale:1,rotation:randomSource(seed+'|rotation|'+index)()*Math.PI*2,model:canopy?{...model,dimensions:canopy.dimensions}:model,canopy,foliageCards:canopy?.surfaceCards??[]};

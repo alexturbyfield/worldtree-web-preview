@@ -1,0 +1,86 @@
+{
+  "reviews": 50,
+  "retainedStudies": 46,
+  "unresolved": 4,
+  "selectedByRound": {
+    "1": 38,
+    "2": 5,
+    "3": 3
+  },
+  "trainingSeed": 29,
+  "holdoutSeed": 811,
+  "holdoutCount": 46,
+  "matchedViewsCheckedPerFinalist": [
+    "front",
+    "side",
+    "wood"
+  ],
+  "independentlyFramedView": "habit",
+  "previousBatchViewsReproduced": 184,
+  "protected": [
+    {
+      "view": "mangrove-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "ea888804714d89c4baf8b61fe3f07255a26b725b85d9dbd19eddcf9d45c1e44d"
+    },
+    {
+      "view": "mangrove-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "d857dd6ed448c4b7ff88ce3bb33837b07360a0bf19a6db85e80f2125a1560061"
+    },
+    {
+      "view": "puget-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "39f1953fc5a817dbf8f43a9aca4ebb0e4b24b5e354f13de58856458dde377917"
+    },
+    {
+      "view": "puget-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "cd8883cb1c9fcfacaa5a83ab3d0e529f395f045e2affb364696c44adf6e13307"
+    },
+    {
+      "view": "rainforest-hero.png",
+      "changedPixels": 0,
+      "rgbSha256": "755703edebecf61d90fd0ed628b5248f8a5813608fd7b4f6f0fc5d047cf06220"
+    },
+    {
+      "view": "rainforest-inspection.png",
+      "changedPixels": 0,
+      "rgbSha256": "4ead7086c15ab9525b21461746ac5c15341286dfb528501b1abb741f30f84e65"
+    }
+  ],
+  "mobileStudyCount": 46,
+  "softwareRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "baselineQueueCompared": true,
+  "referenceCoverage": {
+    "speciesWithVisualEvidence": 45,
+    "withoutAuthenticatedPhoto": [
+      6,
+      12,
+      17,
+      21,
+      35
+    ],
+    "excludedMisidentifiedSheets": [
+      21,
+      43
+    ]
+  },
+  "protectedViewsInspected": 6,
+  "reproduction": "Each retained training image reproduced its selected trial pixel for pixel. Camera, target, FOV and exposure match the baseline in all three fixed views.",
+  "checks": [
+    "TypeScript no-emit",
+    "4 targeted tree-quality and regional botanical tests passed"
+  ],
+  "galleryDecodedImages": 476,
+  "catalogueNavigationVerified": [
+    "Fouquieria fasciculata botanical study",
+    "Garcinia jelinekii display fallback"
+  ],
+  "wideMatchedSpecies": "Eucalyptus regnans",
+  "mobileView": "Full specimen, wider matching camera for Eucalyptus regnans",
+  "revertedPlacements": [
+    "Garrya elliptica round 3",
+    "Laburnum alpinum round 3"
+  ]
+}

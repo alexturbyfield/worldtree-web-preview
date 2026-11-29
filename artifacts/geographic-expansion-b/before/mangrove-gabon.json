@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -63,
+          2.2565575412028496,
+          81
+        ],
+        "quaternion": [
+          -0.005938857434064383,
+          0.3826755257743522,
+          0.002459955294189747,
+          0.9238604443126958
+        ],
+        "fov": 47
+      },
+      "calls": 0,
+      "triangles": 0,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          -1,
+          40.25655754120285,
+          123
+        ],
+        "quaternion": [
+          -0.16068306612463312,
+          0.2765879237169805,
+          0.046965262323647776,
+          0.9462950580287246
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 251684,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mangrove-gabon",
+    "name": "Gabon tidal mangrove",
+    "family": "mangrove",
+    "biome": 14,
+    "eco": 111,
+    "lat": 0.07135971000002428,
+    "lon": 9.73893832629247,
+    "area": "GAB"
+  },
+  "query": "lat=0.07135971000002428&lon=9.73893832629247&habitat=coastal&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=fidelity",
+  "errors": []
+}

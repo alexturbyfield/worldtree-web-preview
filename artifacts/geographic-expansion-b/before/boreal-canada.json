@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.6390717472856093,
+          34
+        ],
+        "quaternion": [
+          0.013049880995570251,
+          0,
+          0,
+          0.9999148466774566
+        ],
+        "fov": 47
+      },
+      "calls": 9,
+      "triangles": 240634,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.63907174728561,
+          76
+        ],
+        "quaternion": [
+          -0.1584175050315468,
+          0.27669954983091777,
+          0.046303072625546546,
+          0.9466769663873632
+        ],
+        "fov": 47
+      },
+      "calls": 9,
+      "triangles": 240634,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "boreal-canada",
+    "name": "Canadian Shield forest",
+    "family": "boreal",
+    "biome": 6,
+    "eco": 370,
+    "lat": 50.03395423650011,
+    "lon": -79.9693233989495,
+    "area": "ONT"
+  },
+  "query": "lat=50.03395423650011&lon=-79.9693233989495&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

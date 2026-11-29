@@ -1,0 +1,110 @@
+[
+  {
+    "id": "kapok",
+    "version": "before",
+    "url": "http://localhost:3001/lab?species=kapok&structure=29&appearance=garden",
+    "calls": 2,
+    "triangles": 25680,
+    "medianFrameMs": 49.90000000000009,
+    "p95FrameMs": 50.09999999999991,
+    "samples": 25,
+    "pixelRatio": 0.85,
+    "shadow": false,
+    "alphaCutoff": 0.34,
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "drawingBuffer": [
+      331,
+      379
+    ]
+  },
+  {
+    "id": "kapok",
+    "version": "final",
+    "url": "http://localhost:3001/lab?species=kapok&structure=29&appearance=garden&study=kapok-botanical",
+    "calls": 2,
+    "triangles": 37464,
+    "medianFrameMs": 116.69999999999982,
+    "p95FrameMs": 166.70000000000027,
+    "samples": 25,
+    "pixelRatio": 0.85,
+    "shadow": false,
+    "alphaCutoff": 0.34,
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "drawingBuffer": [
+      331,
+      379
+    ]
+  },
+  {
+    "id": "acai",
+    "version": "before",
+    "url": "http://localhost:3001/lab?species=acai&structure=29&appearance=garden",
+    "calls": 2,
+    "triangles": 760,
+    "medianFrameMs": 16.699999999999818,
+    "p95FrameMs": 16.700000000000045,
+    "samples": 25,
+    "pixelRatio": 0.85,
+    "shadow": false,
+    "alphaCutoff": 0.34,
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "drawingBuffer": [
+      331,
+      379
+    ]
+  },
+  {
+    "id": "acai",
+    "version": "final",
+    "url": "http://localhost:3001/lab?species=acai&structure=29&appearance=garden&study=acai-botanical",
+    "calls": 2,
+    "triangles": 712,
+    "medianFrameMs": 16.699999999999818,
+    "p95FrameMs": 16.700000000000045,
+    "samples": 25,
+    "pixelRatio": 0.85,
+    "shadow": false,
+    "alphaCutoff": 0.34,
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "drawingBuffer": [
+      331,
+      379
+    ]
+  },
+  {
+    "id": "baobab",
+    "version": "before",
+    "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden",
+    "calls": 2,
+    "triangles": 48800,
+    "medianFrameMs": 116.59999999999991,
+    "p95FrameMs": 150,
+    "samples": 25,
+    "pixelRatio": 0.85,
+    "shadow": false,
+    "alphaCutoff": 0.34,
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "drawingBuffer": [
+      331,
+      379
+    ]
+  },
+  {
+    "id": "baobab",
+    "version": "final",
+    "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&study=baobab-botanical",
+    "calls": 2,
+    "triangles": 20868,
+    "medianFrameMs": 33.299999999999955,
+    "p95FrameMs": 33.40000000000009,
+    "samples": 25,
+    "pixelRatio": 0.85,
+    "shadow": false,
+    "alphaCutoff": 0.34,
+    "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "drawingBuffer": [
+      331,
+      379
+    ]
+  }
+]

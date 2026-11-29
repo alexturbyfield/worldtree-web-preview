@@ -386,6 +386,94 @@
       },
       "status": "experimentally-supported",
       "humanApproval": null
+    },
+    {
+      "id": "TC-cork-depth",
+      "principle": "Check horizontal crown depth from a second fixed azimuth before filling apparent holes.",
+      "referenceEvidence": [
+        {
+          "source": "https://trees.stanford.edu/ENCYC/QUEsuber",
+          "observation": "The mature tree has spreading limbs supporting a crown with depth. The selected short habit comes from the user reference."
+        }
+      ],
+      "implementationHypothesis": "Extend one supported branch into the underoccupied sector while preserving the existing front silhouette.",
+      "renderEvidence": [
+        "artifacts/botanical-fidelity/cork-oocarpa/cork-oak/retained-29/side.png",
+        "artifacts/botanical-fidelity/cork-oocarpa/cork-oak/study-29/side.png",
+        "artifacts/botanical-fidelity/cork-oocarpa/cork-oak/study-83/front.png"
+      ],
+      "result": "An additional forward limb makes the side view read as a crown extending around the trunk.",
+      "knownLimitations": "The longest new limb reads as a sweep ending in a small tuft. One short specimen design and two seeds.",
+      "constraints": {
+        "species": [
+          "Quercus suber"
+        ],
+        "biome": [
+          "Mediterranean woodland"
+        ],
+        "otherBiomes": "Untested"
+      },
+      "status": "experimentally-supported",
+      "humanApproval": null
+    },
+    {
+      "id": "TC-oocarpa-terminals",
+      "principle": "Shape the branch hierarchy and terminal needle groups together.",
+      "referenceEvidence": [
+        {
+          "source": "https://www.conifers.org/pi/Pinus_oocarpa.php",
+          "observation": "The Uruapan specimen carries ascending needle tufts at the ends of spreading limbs. Stand-grown crowns vary in breadth."
+        }
+      ],
+      "implementationHypothesis": "Vary lateral reach up the leader and place small groups of needle sprays around the growing tips.",
+      "renderEvidence": [
+        "artifacts/botanical-fidelity/cork-oocarpa/oocarpa/retained-29/front.png",
+        "artifacts/botanical-fidelity/cork-oocarpa/oocarpa/study-29/front.png",
+        "artifacts/botanical-fidelity/cork-oocarpa/oocarpa/study-29/scaffold.png",
+        "artifacts/botanical-fidelity/cork-oocarpa/oocarpa/study-83/side.png"
+      ],
+      "result": "The upper crown tapers and the middle breaks into irregular masses. Simplified terminal wood retained the effect at 24,360 triangles versus 47,672 in the discarded trial.",
+      "knownLimitations": "Fairly symmetrical overall. Needle groups still read as small clumps. Stand competition and device cost need further validation.",
+      "constraints": {
+        "species": [
+          "Pinus oocarpa"
+        ],
+        "biome": [
+          "Central American pine-oak forest"
+        ],
+        "otherBiomes": "Untested"
+      },
+      "status": "experimentally-supported",
+      "humanApproval": null
+    },
+    {
+      "id": "TC-guanacaste-divided",
+      "principle": "Preserve connected crown values while depicting divided leaf margins.",
+      "referenceEvidence": [
+        {
+          "source": "visual-lab/tree-refinement/guanacaste.md",
+          "observation": "The compound leaves carry numerous small paired leaflets. The crown reads as connected masses from the ground."
+        }
+      ],
+      "implementationHypothesis": "Distribute the same leaf type across three shoots in the foliage texture.",
+      "renderEvidence": [
+        "artifacts/botanical-fidelity/guanacaste/after/side.png",
+        "artifacts/botanical-fidelity/guanacaste/divided/side.png",
+        "artifacts/botanical-fidelity/guanacaste/divided-83/front.png"
+      ],
+      "result": "Finer perforations at the outside of the crown. Limited difference in the interior at whole-tree scale.",
+      "knownLimitations": "Proposed optical variant only. Evidence is insufficient to adopt it as a general foliage convention.",
+      "constraints": {
+        "species": [
+          "Enterolobium cyclocarpum"
+        ],
+        "biome": [
+          "Central American dry forest"
+        ],
+        "otherBiomes": "Untested"
+      },
+      "status": "proposed",
+      "humanApproval": null
     }
   ],
   "latestHumanDirection": {

@@ -1,0 +1,380 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.0033707290692054958,
+          0,
+          0,
+          0.9999943190766345
+        ],
+        "fov": 47
+      },
+      "calls": 24,
+      "triangles": 979334,
+      "textures": 12
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          38,
+          76
+        ],
+        "quaternion": [
+          -0.14225669339427574,
+          0.2709366497614252,
+          0.04052142593573312,
+          0.9511647486322844
+        ],
+        "fov": 47
+      },
+      "calls": 22,
+      "triangles": 979330,
+      "textures": 12
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "prairie",
+      "sceneId": null,
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "prairie-oklahoma",
+          "name": "Oklahoma mixed-grass prairie",
+          "family": "prairie",
+          "biome": 8,
+          "eco": 389,
+          "lat": 36.5736504415,
+          "lon": -98.3419281896,
+          "area": "OKL"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "92431767",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Populus deltoides",
+            "sources": [
+              "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+            ]
+          },
+          {
+            "scientificName": "Salix nigra",
+            "sources": [
+              "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "conditional-regional-trees",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "prairie-oklahoma",
+        "name": "Oklahoma mixed-grass prairie",
+        "family": "prairie",
+        "biome": 8,
+        "eco": 389,
+        "lat": 36.5736504415,
+        "lon": -98.3419281896,
+        "area": "OKL"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "92431767",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Populus deltoides",
+          "sources": [
+            "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+          ]
+        },
+        {
+          "scientificName": "Salix nigra",
+          "sources": [
+            "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "conditional-regional-trees",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "prairie-oklahoma",
+      "name": "Oklahoma mixed-grass prairie",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 389,
+      "lat": 36.5736504415,
+      "lon": -98.3419281896,
+      "area": "OKL"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "92431767",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Populus deltoides",
+        "sources": [
+          "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+        ]
+      },
+      {
+        "scientificName": "Salix nigra",
+        "sources": [
+          "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "conditional-regional-trees",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season."
+    ]
+  },
+  "dryForest": null,
+  "prairie": {
+    "regionalPlants": [
+      {
+        "id": "fragrant-sumac",
+        "scientificName": "Rhus aromatica",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "eastern-redcedar",
+        "scientificName": "Juniperus virginiana",
+        "conditional": true,
+        "renderEligible": false
+      },
+      {
+        "id": "sand-dropseed",
+        "scientificName": "Sporobolus cryptandrus",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "little-bluestem",
+        "scientificName": "Schizachyrium scoparium",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "indiangrass",
+        "scientificName": "Sorghastrum nutans",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "sand-plum",
+        "scientificName": "Prunus angustifolia",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "sand-sagebrush",
+        "scientificName": "Artemisia filifolia",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "sand-sunflower",
+        "scientificName": "Helianthus petiolaris",
+        "conditional": false,
+        "renderEligible": true
+      },
+      {
+        "id": "eastern-cottonwood",
+        "scientificName": "Populus deltoides",
+        "conditional": true,
+        "renderEligible": true
+      },
+      {
+        "id": "black-willow",
+        "scientificName": "Salix nigra",
+        "conditional": true,
+        "renderEligible": true
+      },
+      {
+        "id": "sand-bluestem",
+        "scientificName": "Andropogon hallii",
+        "conditional": false,
+        "renderEligible": true
+      }
+    ],
+    "communities": [
+      {
+        "x": -5.4731954366434366,
+        "z": 22,
+        "rx": 3.36012242292054,
+        "rz": 5.194534523179755
+      },
+      {
+        "x": 9.515104432357475,
+        "z": 19,
+        "rx": 3.6367083282675594,
+        "rz": 5.029622535221279
+      },
+      {
+        "x": -7.605788263026625,
+        "z": 16,
+        "rx": 3.17356249387376,
+        "rz": 8.684425074607134
+      },
+      {
+        "x": 6.4777446002699435,
+        "z": 13,
+        "rx": 3.5151254483498633,
+        "rz": 6.407471088459715
+      },
+      {
+        "x": -34.861984374932945,
+        "z": -28.793356883805245,
+        "rx": 12.362991767935455,
+        "rz": 20.017047711182386
+      },
+      {
+        "x": 53.768905121600255,
+        "z": -43.54941754322499,
+        "rx": 15.139811257831752,
+        "rz": 17.496679674601182
+      },
+      {
+        "x": -28.5867696555797,
+        "z": -51.475235148798674,
+        "rx": 18.859355221502483,
+        "rz": 10.88495354889892
+      },
+      {
+        "x": 53.47111483546905,
+        "z": -63.69128679810092,
+        "rx": 8.48975467402488,
+        "rz": 22.285919600864872
+      },
+      {
+        "x": -72.01937020616606,
+        "z": -76.18374270340428,
+        "rx": 14.67374587804079,
+        "rz": 20.02557840780355
+      },
+      {
+        "x": 56.248048682231456,
+        "z": -78.98768846364692,
+        "rx": 18.794654430821538,
+        "rz": 19.304866382386535
+      },
+      {
+        "x": -24.92208846937865,
+        "z": -93.084564818535,
+        "rx": 18.498247778974473,
+        "rz": 8.001875899964944
+      },
+      {
+        "x": 17.390551569173113,
+        "z": -103.85631200112402,
+        "rx": 9.177908569574356,
+        "rz": 9.18052098620683
+      },
+      {
+        "x": -44.32431869301945,
+        "z": -109.09128289623186,
+        "rx": 7.6489334953948855,
+        "rz": 16.379182351985946
+      },
+      {
+        "x": 35.93139906274155,
+        "z": -119.78069408982992,
+        "rx": 8.876710508950055,
+        "rz": 17.40818762825802
+      },
+      {
+        "x": -23.96128478087485,
+        "z": -135.72480603307486,
+        "rx": 12.498577953316271,
+        "rz": 18.777897889725864
+      },
+      {
+        "x": 12.647292229579762,
+        "z": -145.9479755857028,
+        "rx": 10.4526341650635,
+        "rz": 19.550436517689377
+      },
+      {
+        "x": -15.35477676289156,
+        "z": -156.94956826465204,
+        "rx": 13.433255260810256,
+        "rz": 8.789811527356505
+      },
+      {
+        "x": 44.97465554601513,
+        "z": -159.9441390573047,
+        "rx": 17.589263253845274,
+        "rz": 23.85095607745461
+      }
+    ],
+    "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+    "nearTerrainUnchangedWithin": 70,
+    "regionalShrubs": true,
+    "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+  },
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "prairie-oklahoma",
+    "name": "Oklahoma mixed-grass prairie",
+    "family": "prairie",
+    "biome": 8,
+    "eco": 389,
+    "lat": 36.5736504415,
+    "lon": -98.3419281896,
+    "area": "OKL"
+  },
+  "query": "lat=36.5736504415&lon=-98.3419281896&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=1&geographicPilot=prairie-oklahoma",
+  "errors": []
+}

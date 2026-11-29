@@ -1,0 +1,80 @@
+{
+  "key": "populus-tremuloides",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=aspen&structure=29&appearance=garden&wind=0&study=populus-tremuloides-botanical",
+  "fit": {
+    "height": 8.982776641845703,
+    "width": 2.998186230659485,
+    "depth": 2.970765471458435
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.114342840917155,
+        6.648210828318685,
+        18.572380681952584
+      ],
+      "target": [
+        0,
+        4.419525146484375,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13292
+    },
+    {
+      "view": "side",
+      "camera": [
+        18.572380681952584,
+        6.648210828318685,
+        -1.114342840917155
+      ],
+      "target": [
+        0,
+        4.419525146484375,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13292
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.114342840917155,
+        6.648210828318685,
+        18.572380681952584
+      ],
+      "target": [
+        0,
+        4.419525146484375,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 5012
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.132462483029566,
+        6.7563132869819835,
+        18.874374717159434
+      ],
+      "target": [
+        0,
+        4.491388320922852,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13292
+    }
+  ]
+}

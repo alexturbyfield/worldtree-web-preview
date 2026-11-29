@@ -14,8 +14,9 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import type {SceneRecipe} from './recipe';
 import {terrainHeight} from './recipe';
+import {mountTimeOfDay,readTimeOfDay} from './time-of-day';
 import {treeExperiment,treeStudyRendering} from './tree-experiment';
-import {brushTexture,paintedWoodGeometry} from './paint-assets';
+import {brushTexture,treeBarkTexture,paintedWoodGeometry} from './paint-assets';
 import {generateCanopy,defaultCanopy} from './canopy';
 import {generateCanopyBillboards,transformCanopyNormal} from './canopy-billboards';
 import {batchCanopyBillboards,canopyBillboardMaterial,installCanopyShader} from './canopy-billboard-material';
@@ -49,7 +50,8 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.domElement.setAttribute('aria-label','Interactive painterly trees. Drag to orbit, pinch to zoom, tap a tree to inspect.');renderer.domElement.setAttribute('role','img');host.appendChild(renderer.domElement);
   const scene=new THREE.Scene();scene.userData.environmentSelection=environmentSelection;scene.background=new THREE.Color(lab?'#e3e9dd':'#dde7de');scene.fog=new THREE.Fog(lab?'#e3e9dd':'#dde7de',lab?110:95,lab?260:230);
   const camera=new THREE.PerspectiveCamera(lab?38:47,1,.2,alpine?3500:wave?2500:350),controls=new OrbitControls(camera,renderer.domElement);
-  const model=recipe.trees[0]?.model,treeHeight=model?.dimensions.height??18;
+  const specimen=lab?options.specimen:undefined;
+  const model=specimen??recipe.trees[0]?.model,treeHeight=model?.dimensions.height??18;
   camera.position.set(...(lab?[treeHeight*1.05,treeHeight*.65,treeHeight*1.5]:[58,39,70]) as [number,number,number]);
   controls.target.set(0,lab?treeHeight*.43:9,0);controls.enableDamping=true;controls.dampingFactor=.1;controls.minDistance=lab?.8:12;controls.maxDistance=lab?90:175;controls.maxPolarAngle=Math.PI*.49;controls.minPolarAngle=.08;
   controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
@@ -92,7 +94,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     }
     scene.userData.composition=resolveEncounterComposition(recipe,camera,profile);scene.userData.compositionMode=compositionMode;
   }
-  const disposeEncounter=wave?wave.mount(scene,recipe,sun,fill):alpine?mountAlpineEnvironment(scene,alpine,sun,fill):dressEncounter(scene,recipe as EncounterRecipe,mobile,foundations);
+  const disposeEncounter=specimen?specimen.mount(scene,onError):wave?wave.mount(scene,recipe,sun,fill):alpine?mountAlpineEnvironment(scene,alpine,sun,fill):dressEncounter(scene,recipe as EncounterRecipe,mobile,foundations);
   if(wave){scene.userData.recipeEye=wave.camera(recipe);scene.userData.wave1??={id:wave.id,biome:wave.biome};}
   if(scene.userData.environmentArt){sun.color.set('#ffe1a4');sun.intensity=4.1;fill.color.set('#779cb9');fill.intensity=.42;scene.children.forEach(o=>{if(o instanceof THREE.HemisphereLight)o.intensity=1.15;});scene.fog=new THREE.Fog('#c5d9cc',76,175);}
   const lighting=new URLSearchParams(location.search).get('lighting')??'final';
@@ -111,7 +113,8 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const gradedMaterials=new Set<THREE.Material>();
   const grade=(material:THREE.Material,kind:'library'|'billboards'|'wood',deciduous=false)=>{if(foundations&&!gradedMaterials.has(material)){installTreeAttention(material,kind,{...attention,deciduous});if(!alpine&&biomeVisualProfile(recipe)?.id==='amazon'&&rainforestV4()&&rainforestV5())installRainforestDepthResponse(material,kind);if(directLighting&&biome&&prettySceneEnabled(biome.id))installPrettyFoliage(material,kind,prettyScenePlan(recipe,biome.id as 'savanna'|'amazon'));if(alpine)gradeAlpineTree(material,alpine.alpinePlan);if(wave?.id==='prairie'&&recipe.ecoregion?.ECO_ID===389)finishPrairieTreeMaterial(material,kind);gradedMaterials.add(material);}};
   const prairieFinish=wave?.id==='prairie'&&recipe.ecoregion?.ECO_ID===389;
-  const bark=prairieFinish?prairieBarkTexture():brushTexture('bark'),woodMaterial=new THREE.MeshStandardMaterial({map:bark,vertexColors:true,roughness:1,wireframe:options.debug==='wireframe'});
+  const polishedWood=new URLSearchParams(location.search).get('treeWood')!=='legacy';
+  const bark=prairieFinish?prairieBarkTexture():polishedWood?treeBarkTexture():brushTexture('bark'),woodMaterial=new THREE.MeshStandardMaterial({map:bark,bumpMap:prairieFinish||!polishedWood?null:bark,bumpScale:.024,vertexColors:true,roughness:1,wireframe:options.debug==='wireframe'});
   grade(woodMaterial,'wood');
   const pickables:THREE.Object3D[]=[],lods:THREE.Group[]=[],cardCounts:number[]=[];
   const debugSkeleton=options.debug==='skeleton';
@@ -128,10 +131,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   }else for(const far of [false,true]){
     const group=new THREE.Group();lods.push(group);scene.add(group);if(!recipe.trees.length){cardCounts.push(0);clumpCounts.push(0);continue;}
     const woodInputs=recipe.trees.map((t,i)=>({model:{...t.model,segments:t.model.segments.filter(segment=>segment.depth===0||(t.studio&&segment.depth<=(alpine&&Math.hypot(t.position[0]-alpine.alpinePlan.camera.position[0],t.position[2]-alpine.alpinePlan.camera.position[2])>60?1:2))||(t.model.presetId==='acacia'&&segment.depth<=2)||(segment.depth===1&&canopies[i].controls.branchExposure>.28)||(segment.depth>1&&canopies[i].controls.branchExposure>.7))},position:t.position,rotation:t.rotation}));
-    const {geometry,faces}=paintedWoodGeometry(woodInputs,far,mobile);
+    const {geometry,faces}=paintedWoodGeometry(woodInputs,far,mobile,polishedWood);
     if(prairieFinish)prairieWoodUV(geometry,woodInputs,far,mobile);
     faces.forEach(face=>{face.treeIndex=recipe.trees[face.treeIndex].index;});
-    const wood=new THREE.Mesh(geometry,woodMaterial);wood.castShadow=true;wood.userData.faces=faces;group.add(wood);pickables.push(wood);
+    const wood=new THREE.Mesh(geometry,woodMaterial);wood.castShadow=true;wood.receiveShadow=polishedWood;wood.userData.faces=faces;group.add(wood);pickables.push(wood);
     let libraryCards=0;
     for(const [id,trees] of libraryGroups){
       const resource=libraryFoliageBatch(trees,id,recipe.appearanceSeed,mobile,far||performanceMode,options.debug==='wireframe',libraryMaterials.get(id));
@@ -165,8 +168,12 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
       const outlines=new THREE.Mesh(cardGeometry,outlineMaterial);outlines.renderOrder=4;outlines.frustumCulled=false;group.add(outlines);
     }
   }
-  if(experiment.hero&&diagnosticFoliage){const diag=new THREE.Group();diag.name='tree-study-diagnostics';diag.visible=false;const geometry=paintedWoodGeometry([{model:experiment.hero.model,position:experiment.hero.position,rotation:experiment.hero.rotation}],false,mobile).geometry,branch=new THREE.Mesh(geometry,woodMaterial);branch.name='tree-study-branches';diagnosticFoliage.name='tree-study-foliage';diag.add(branch,diagnosticFoliage);scene.add(diag);}
+  if(experiment.hero&&diagnosticFoliage){const diag=new THREE.Group();diag.name='tree-study-diagnostics';diag.visible=false;const geometry=paintedWoodGeometry([{model:experiment.hero.model,position:experiment.hero.position,rotation:experiment.hero.rotation}],false,mobile,polishedWood).geometry,branch=new THREE.Mesh(geometry,woodMaterial);branch.name='tree-study-branches';diagnosticFoliage.name='tree-study-foliage';diag.add(branch,diagnosticFoliage);scene.add(diag);}
   if(alpine)scene.userData.alpineSetLOD=(far:boolean)=>lods.forEach((g,i)=>g.visible=far?i===1:i===0);
+  const timeOfDay=lab?'original':readTimeOfDay(location.search);
+  const hero=scene.userData.recipeEye as CameraView|undefined;
+  const opening=hero?new THREE.Vector3(...hero.target).sub(new THREE.Vector3(...hero.position)):controls.target.clone().sub(camera.position);
+  const disposeTimeOfDay=mountTimeOfDay(scene,renderer,sun,fill,opening,timeOfDay);
   const ring=new THREE.Mesh(new THREE.RingGeometry(.95,1.22,32),new THREE.MeshBasicMaterial({color:'#ffdb8b',side:THREE.DoubleSide,depthTest:false}));ring.rotation.x=-Math.PI/2;ring.visible=false;ring.renderOrder=10;scene.add(ring);
   let dirty=true,frame=0,stopped=false,lastReport=0,lastFar=false,frameCount=0,lastWindFrame=0;
   const windEnabled=(recipe.wind??true)&&(allCards.length>0||libraryGroups.size>0)&&!debugSkeleton&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -211,7 +218,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);renderer.domElement.addEventListener('pointercancel',pointerCancel);renderer.domElement.addEventListener('webglcontextlost',lost);
   const pinnedView=environmentSelection.selectedScene?environmentById(environmentSelection.selectedScene.id)?.reference.camera:undefined;
   let reportedReferenceMatch:boolean|undefined;
-  const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
+  const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=timeOfDay==='original'&&!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
   let lastArtRevision=-1;
   function animate(){
     if(scene.userData.recipeShadowDirty){renderer.shadowMap.needsUpdate=true;scene.userData.recipeShadowDirty=false;}
@@ -233,6 +240,11 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   }animate();
   return {
     focusFoliage(){
+      if(specimen){
+        controls.target.fromArray(specimen.foliageFocus);
+        camera.position.copy(controls.target).add(new THREE.Vector3(1,.4,2).multiplyScalar(treeHeight*.14));
+        controls.update();dirty=true;return;
+      }
       const t=recipe.trees[0];if(!t||!allCards.length)return;
       const candidates=allCards.filter(d=>d.t.index===t.index&&d.card.position[1]<treeHeight*.7&&d.card.position[1]>treeHeight*.16);
       const chosen=[...(candidates.length?candidates:allCards)].sort((a,b)=>Math.hypot(...b.card.position.filter((_,i)=>i!==1))-Math.hypot(...a.card.position.filter((_,i)=>i!==1)))[0];
@@ -246,7 +258,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     focus(index:number){const t=recipe.trees.find(t=>t.index===index);if(!t)return;controls.target.set(t.position[0],t.position[1]+t.model.dimensions.height*.45,t.position[2]);camera.position.set(t.position[0]+16,t.position[1]+t.model.dimensions.height*.7,t.position[2]+24);controls.update();dirty=true;},
     benchmark():Promise<BenchmarkResult|null>{if(stopped||measurement)return Promise.resolve(null);return new Promise(resolve=>{measurement={start:performance.now(),previous:0,intervals:[],cpu:[],resolve};controls.autoRotate=true;controls.autoRotateSpeed=2;dirty=true;});},
     dispose(){
-      disposeEncounter();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
+      disposeTimeOfDay();disposeEncounter();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
       renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);renderer.domElement.removeEventListener('pointercancel',pointerCancel);renderer.domElement.removeEventListener('webglcontextlost',lost);
       const geometries=new Set<THREE.BufferGeometry>(),allMaterials=new Set<THREE.Material>([woodMaterial,...foliageResources.map(r=>r.material)]);
       scene.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.LineSegments){geometries.add(o.geometry);if(o instanceof THREE.Mesh&&o.customDepthMaterial)allMaterials.add(o.customDepthMaterial);(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>allMaterials.add(m));}if(o instanceof THREE.InstancedMesh)o.dispose();});

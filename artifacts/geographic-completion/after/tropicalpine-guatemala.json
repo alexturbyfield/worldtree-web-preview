@@ -1,0 +1,171 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.617559212246276,
+          34
+        ],
+        "quaternion": [
+          0.008842429773783456,
+          0,
+          0,
+          0.9999609049536367
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 768584,
+      "textures": 7
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.61755921224628,
+          76
+        ],
+        "quaternion": [
+          -0.15833842340166865,
+          0.27670341681304556,
+          0.04627995824528368,
+          0.9466901965603504
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 768584,
+      "textures": 7
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "tropicalpine",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "tropicalpine-guatemala",
+          "name": "Guatemalan pine–oak",
+          "family": "tropicalpine",
+          "biome": 3,
+          "eco": 553,
+          "lat": 14.507672,
+          "lon": -89.435797,
+          "area": "GUA"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "309460136",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "tropicalpine-guatemala",
+        "name": "Guatemalan pine–oak",
+        "family": "tropicalpine",
+        "biome": 3,
+        "eco": 553,
+        "lat": 14.507672,
+        "lon": -89.435797,
+        "area": "GUA"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "309460136",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "tropicalpine-guatemala",
+      "name": "Guatemalan pine–oak",
+      "family": "tropicalpine",
+      "biome": 3,
+      "eco": 553,
+      "lat": 14.507672,
+      "lon": -89.435797,
+      "area": "GUA"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "309460136",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": {
+    "family": "tropicalpine",
+    "sourceBiome": 3,
+    "treeIdentity": "unnamed-conifer-growth-forms",
+    "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+  },
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tropicalpine-guatemala",
+    "name": "Guatemalan pine–oak",
+    "family": "tropicalpine",
+    "biome": 3,
+    "eco": 553,
+    "lat": 14.507672,
+    "lon": -89.435797,
+    "area": "GUA"
+  },
+  "query": "lat=14.507672&lon=-89.435797&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=tropicalpine-guatemala",
+  "errors": []
+}

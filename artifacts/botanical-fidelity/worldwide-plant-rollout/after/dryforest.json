@@ -1,0 +1,72 @@
+{
+  "query": "lat=10.85&lon=-85.61&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "dryforest",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:527",
+        "name": "Central American dry forests · biome art encounter",
+        "family": "dryforest",
+        "biome": 2,
+        "eco": 527,
+        "lat": 10.85,
+        "lon": -85.61,
+        "area": "COS"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1663977874",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Ceiba pentandra",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1166232-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "mixed-regional-and-unnamed",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Approved regional tree candidates share the composition with unnamed seasonal growth forms. Fixed flowering and the Costa Rica matte are withheld."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Ceiba pentandra",
+      "kapok"
+    ]
+  ],
+  "sourceModels": [
+    "kapok"
+  ],
+  "position": [
+    0,
+    1.7,
+    34
+  ],
+  "quaternion": [
+    0.0033707290692054958,
+    0,
+    0,
+    0.9999943190766345
+  ],
+  "fov": 47,
+  "calls": 225,
+  "triangles": 4337184,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [
+    "kapok"
+  ],
+  "errors": []
+}

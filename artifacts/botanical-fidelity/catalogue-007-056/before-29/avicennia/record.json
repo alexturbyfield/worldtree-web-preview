@@ -1,0 +1,80 @@
+{
+  "key": "avicennia",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=avicennia&structure=29&appearance=garden&wind=0",
+  "fit": {
+    "height": 3.523172616958618,
+    "width": 6.09693968296051,
+    "depth": 6.204631805419922
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.6177450901979346,
+        3.5384901803958693,
+        10.29575150329891
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40704
+    },
+    {
+      "view": "side",
+      "camera": [
+        10.29575150329891,
+        3.5384901803958693,
+        -0.6177450901979346
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40704
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.6177450901979346,
+        3.5384901803958693,
+        10.29575150329891
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 32064
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.492798964407956,
+        2.747184237295221,
+        8.213316073465935
+      ],
+      "target": [
+        0,
+        1.761586308479309,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40704
+    }
+  ]
+}

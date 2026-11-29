@@ -1,0 +1,103 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.05620526029552742,
+          0,
+          0,
+          0.9984192349484818
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          76
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": {
+      "id": "savanna",
+      "name": "East African savanna",
+      "version": "accepted-v1"
+    },
+    "route": {
+      "kind": "profile",
+      "adapter": "savanna",
+      "sceneId": "savanna"
+    },
+    "pilot": null,
+    "mode": "geographic",
+    "checkpoint": {
+      "id": "savanna-accepted-v1",
+      "approvalRecord": "visual-lab/feedback/all-developed-regions-approved.json",
+      "exactSettings": false
+    },
+    "vegetationCoverage": "mixed",
+    "individualInspection": true,
+    "referenceLocation": {
+      "lat": -2.3,
+      "lon": 35.2
+    },
+    "evidence": "Regional candidates and/or unnamed growth forms; selected-point occurrence is not established.",
+    "limits": [
+      "Artistic approval applies to retained regional checkpoints, not global ecoregion coverage.",
+      "Synthetic terrain and materials are not measured land cover.",
+      "Reference lighting and matte camera envelopes remain adapter-specific.",
+      "Mobile performance and unreviewed variations are not approved."
+    ],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "savanna-tanzania",
+    "name": "Tanzanian savanna",
+    "family": "savanna",
+    "biome": 7,
+    "eco": 57,
+    "lat": -2.3,
+    "lon": 35.2,
+    "area": "TAN"
+  },
+  "query": "lat=-2.3&lon=35.2&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

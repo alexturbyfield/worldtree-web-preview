@@ -1,0 +1,80 @@
+{
+  "key": "liquidambar-styraciflua",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=oak&structure=311&appearance=garden&wind=0&study=liquidambar-styraciflua-botanical",
+  "fit": {
+    "height": 8.60599422454834,
+    "width": 6.053220272064209,
+    "depth": 6.034029006958008
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28584
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28584
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15552
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.084961362956432,
+        6.472919838187034,
+        18.082689382607203
+      ],
+      "target": [
+        0,
+        4.30299711227417,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28584
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "key": "pinus-pinea",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-pinea-botanical",
+  "fit": {
+    "height": 8.8199462890625,
+    "width": 8.987428665161133,
+    "depth": 7.6454222202301025
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17072
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17072
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.11193439099548,
+        6.63384192652221,
+        18.532239849924668
+      ],
+      "target": [
+        0,
+        4.40997314453125,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 9296
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.11193439099548,
+        6.63384192652221,
+        18.532239849924668
+      ],
+      "target": [
+        0,
+        4.40997314453125,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17072
+    }
+  ]
+}

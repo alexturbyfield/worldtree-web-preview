@@ -1,0 +1,80 @@
+{
+  "key": "cedrus-atlantica",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=557&appearance=garden&wind=0&study=cedrus-atlantica-botanical",
+  "fit": {
+    "height": 9.972115516662598,
+    "width": 7.628953456878662,
+    "depth": 7.7510106563568115
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24750
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24750
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 13454
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.257188857001012,
+        7.500435472333322,
+        20.95314761668353
+      ],
+      "target": [
+        0,
+        4.986057758331299,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24750
+    }
+  ]
+}

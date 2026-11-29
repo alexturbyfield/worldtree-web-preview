@@ -1,0 +1,43 @@
+{
+  "url": "http://localhost:3001/lab?study=cork-oak&structure=29&version=retained",
+  "seed": "29",
+  "version": "retained",
+  "records": [
+    {
+      "view": "front",
+      "calls": 2,
+      "triangles": 18048,
+      "position": [
+        0,
+        4.422000000000001,
+        13.735
+      ],
+      "fov": 38,
+      "exposure": 1.12
+    },
+    {
+      "view": "side",
+      "calls": 2,
+      "triangles": 18048,
+      "position": [
+        13.735,
+        4.422000000000001,
+        2.88435
+      ],
+      "fov": 38,
+      "exposure": 1.12
+    },
+    {
+      "view": "scaffold",
+      "calls": 1,
+      "triangles": 10848,
+      "position": [
+        0,
+        4.422000000000001,
+        13.735
+      ],
+      "fov": 38,
+      "exposure": 1.12
+    }
+  ]
+}

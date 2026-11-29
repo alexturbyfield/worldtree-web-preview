@@ -1,0 +1,80 @@
+{
+  "key": "pandanus-tectorius",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pandanus&structure=29&appearance=garden&wind=0&study=pandanus-tectorius-botanical",
+  "fit": {
+    "height": 3.20934796333313,
+    "width": 5.573894500732422,
+    "depth": 5.222090721130371
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.4509274989409096,
+        2.429728990801741,
+        7.515458315681828
+      ],
+      "target": [
+        0,
+        1.5278739929199219,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5432
+    },
+    {
+      "view": "side",
+      "camera": [
+        7.515458315681828,
+        2.429728990801741,
+        -0.4509274989409096
+      ],
+      "target": [
+        0,
+        1.5278739929199219,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5432
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.4509274989409096,
+        2.429728990801741,
+        7.515458315681828
+      ],
+      "target": [
+        0,
+        1.5278739929199219,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 1400
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.44270305214254985,
+        2.4900800859516647,
+        7.378384202375831
+      ],
+      "target": [
+        0,
+        1.604673981666565,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 5432
+    }
+  ]
+}

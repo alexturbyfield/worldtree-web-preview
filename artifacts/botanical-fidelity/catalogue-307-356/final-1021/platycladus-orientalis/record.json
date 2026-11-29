@@ -1,0 +1,80 @@
+{
+  "key": "platycladus-orientalis",
+  "seed": "1021",
+  "url": "http://localhost:3001/lab?species=spruce&structure=1021&appearance=garden&wind=0&study=platycladus-orientalis-botanical",
+  "fit": {
+    "height": 6.254411697387695,
+    "width": 4.557140827178955,
+    "depth": 4.919590473175049
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        3.656042370559204,
+        20.942084741118407,
+        60.93403950932007
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14992
+    },
+    {
+      "view": "side",
+      "camera": [
+        60.93403950932007,
+        20.942084741118407,
+        -3.656042370559204
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14992
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.7884963506403629,
+        4.704198549974573,
+        13.14160584400605
+      ],
+      "target": [
+        0,
+        3.1272058486938477,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3696
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.7884963506403629,
+        4.704198549974573,
+        13.14160584400605
+      ],
+      "target": [
+        0,
+        3.1272058486938477,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14992
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+import {hashSeed} from './random';
+
+/** A bounded test set, not a new biome taxonomy or global permission map. */
+export const geographicPilotSites=[
+ {id:'woodland-europe',name:'Central European woodland',family:'temperate',biome:4,eco:686,lat:50.5,lon:10.5,area:'GER'},
+ {id:'woodland-appalachia',name:'Appalachian woodland',family:'temperate',biome:4,eco:331,lat:35.6,lon:-83.5,area:'TEN'},
+ {id:'woodland-japan',name:'Japanese deciduous woodland',family:'temperate',biome:4,eco:683,lat:36,lon:138,area:'JAP'},
+ {id:'prairie-oklahoma',name:'Oklahoma mixed-grass prairie',family:'prairie',biome:8,eco:389,lat:36.5736504415,lon:-98.3419281896,area:'OKL'},
+ {id:'prairie-pampas',name:'Humid Pampas grassland',family:'prairie',biome:8,eco:576,lat:-35,lon:-61,area:'AGE'},
+ {id:'prairie-mongolia',name:'Mongolian–Manchurian steppe',family:'prairie',biome:8,eco:734,lat:47,lon:107,area:'MON'},
+ {id:'dryforest-costa-rica',name:'Costa Rican seasonal dry woodland',family:'dryforest',biome:2,eco:527,lat:10.85,lon:-85.61,area:'COS'},
+ {id:'dryforest-nicaragua',name:'Nicaraguan seasonal dry woodland',family:'dryforest',biome:2,eco:527,lat:12.4,lon:-86.4,area:'NIC'},
+ {id:'dryforest-mexico',name:'Jalisco seasonal dry woodland',family:'dryforest',biome:2,eco:534,lat:19.5,lon:-104.9,area:'MXS'},
+ {"id":"boreal-finland","name":"Finnish taiga","family":"boreal","biome":6,"eco":717,"lat":66.5,"lon":26,"area":"FIN"},
+ {"id":"boreal-canada","name":"Canadian Shield forest","family":"boreal","biome":6,"eco":370,"lat":50.03395423650011,"lon":-79.9693233989495,"area":"ONT"},
+ {"id":"boreal-siberia","name":"East Siberian taiga","family":"boreal","biome":6,"eco":710,"lat":61.374604867000016,"lon":113.46115642698791,"area":"YAK"},
+ {"id":"tundra-alaska","name":"Alaskan coastal tundra","family":"tundra","biome":11,"eco":407,"lat":70.40569664550017,"lon":-155.5860519265899,"area":"ASK"},
+ {"id":"tundra-chukchi","name":"Chukchi tundra","family":"tundra","biome":11,"eco":772,"lat":66.5,"lon":179.5,"area":"MAG"},
+ {"id":"tundra-polar","name":"High-Arctic sparse tundra","family":"tundra","biome":11,"eco":778,"lat":79.8425808130001,"lon":22.698212507857455,"area":"SVA"},
+ {"id":"mangrove-florida","name":"Florida tidal mangrove","family":"mangrove","biome":14,"eco":612,"lat":25.2,"lon":-80.9,"area":"FLA"},
+ {"id":"mangrove-gabon","name":"Gabon tidal mangrove","family":"mangrove","biome":14,"eco":111,"lat":0.07135971000002428,"lon":9.73893832629247,"area":"GAB"},
+ {"id":"mangrove-sundarbans","name":"Sundarbans tidal mangrove","family":"mangrove","biome":14,"eco":323,"lat":22.160026979000122,"lon":89.11163382745804,"area":"BAN"},
+] as const;
+export type GeographicPilotSite=typeof geographicPilotSites[number];
+export interface PilotContext {
+ location:{lat:number;lon:number}|null;
+ ecoregion:{ECO_ID:number;BIOME_NUM:number}|null;
+ habitat?:string;
+ environment?:{unvalidated:string[]};
+ palette?:{scientificName:string|null;sources:string[];visual?:{presetId?:string}}[];
+ landCover?:{scientificName:string;renderEligible:boolean;growthForm:string}[];
+}
+export interface GeographicPilot {
+ schemaVersion:1;version:'geographic-pilot-v1';status:'experimental-unreviewed';
+ site:GeographicPilotSite;inputSeed:string;effectiveSeed:string;
+ eligibleTreeCandidates:{scientificName:string;sources:string[]}[];
+ renderedTreeIdentity:'regional-candidate-architecture'|'conditional-regional-trees'|'unnamed-seasonal-growth-forms'|'none';
+ limitations:string[];
+}
+export const pilotHabitat=(site:GeographicPilotSite)=>site.family==='mangrove'?'coastal':site.biome===8||site.biome===11?'grassland':'forest';
+export function geographicPilotUrl(id:string){
+ const site=geographicPilotSites.find(s=>s.id===id);if(!site)throw Error('Unknown pilot site');
+ const params=new URLSearchParams({lat:String(site.lat),lon:String(site.lon),habitat:pilotHabitat(site),seed:'29',density:site.biome===2?'24':'36',structure:'grove-1',appearance:'garden',wind:'0',mode:'painterly',conditional:site.id==='prairie-oklahoma'?'1':'0',geographicPilot:site.id});if(site.family==='mangrove')params.set('artPass','fidelity');return '/explore?'+params;
+}
+export function resolveGeographicPilot(r:PilotContext,search:string):{pilot:GeographicPilot|null;reason:string|null}{
+ const q=new URLSearchParams(search),id=q.get('geographicPilot');if(!id)return {pilot:null,reason:null};
+ const site=geographicPilotSites.find(s=>s.id===id),g=r.ecoregion,p=r.location;
+ if(q.getAll('geographicPilot').length!==1||!site||!p||!Number.isFinite(p.lat)||!Number.isFinite(p.lon)||!g||g.ECO_ID===0||g.BIOME_NUM!==site.biome||g.ECO_ID!==site.eco||Math.hypot(p.lat-site.lat,p.lon-site.lon)>.08)return {pilot:null,reason:'Pilot site is unknown or outside its tested ecoregion/location envelope; using the existing geographic fallback.'};
+ if(q.has('referenceScene')||['alpine','expansion','wave1'].some(k=>q.has(k)))return {pilot:null,reason:'Pilot and reference/study selectors cannot be combined; using the existing geographic fallback.'};
+ if((r.habitat&&r.habitat!==pilotHabitat(site))||r.environment?.unvalidated.length)return {pilot:null,reason:'Requested habitat or unmeasured environmental filters are unsupported by this pilot; using the existing geographic fallback.'};
+ const eligibleTreeCandidates=(r.palette??[]).filter(t=>t.scientificName&&t.sources.length&&site.family!=='tundra'&&(site.family!=='temperate'||/^(Quercus|Fagus|Acer|Fraxinus|Betula|Carpinus|Tilia)\s/.test(t.scientificName))&&(site.family!=='boreal'||/^(Picea|Pinus|Larix|Abies|Betula|Populus)\s/.test(t.scientificName))&&(site.family!=='mangrove'||['red-mangrove','avicennia','stilt-mangrove'].includes(t.visual?.presetId??''))).map(t=>({scientificName:t.scientificName!,sources:t.sources}));
+ if(['temperate','boreal','mangrove'].includes(site.family)&&!eligibleTreeCandidates.length)return {pilot:null,reason:'No supported tree architecture is backed by the resolved regional palette; using the existing geographic fallback.'};
+ const inputSeed=q.get('seed')??'29';
+ return {reason:null,pilot:{schemaVersion:1,version:'geographic-pilot-v1',status:'experimental-unreviewed',site,inputSeed,effectiveSeed:String(hashSeed(inputSeed+'|geographic-pilot-v1|'+site.id)),eligibleTreeCandidates,
+ renderedTreeIdentity:['temperate','boreal','mangrove'].includes(site.family)?'regional-candidate-architecture':site.family==='tundra'||site.family==='prairie'&&site.eco!==389?'none':site.family==='prairie'?'conditional-regional-trees':'unnamed-seasonal-growth-forms',
+ limitations:['Catalogue ranges establish botanical-country candidates, not occurrence at this point.','Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.','Reference lighting is a preview state, not an intrinsic regional climate or season.',
+ ...(site.family==='prairie'&&site.eco!==389?['No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported.']:[]),
+ ...(site.family==='tundra'?['No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology.']:[]),
+ ...(site.family==='mangrove'?['Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived.']:[]),
+ ...(site.family==='boreal'?['Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy.']:[]),
+ ...(site.family==='dryforest'?['The current catalogue cannot substantiate the accepted Guanacaste/gumbo-limbo pair. Rendered trees are explicitly unnamed seasonal growth forms, not named Ceiba or verified local flora.','Costa Rica’s fixed flowering state and location-conditioned matte are withheld. A geographically supported tree-profile adapter and local background asset remain necessary.']:[])]}};
+}

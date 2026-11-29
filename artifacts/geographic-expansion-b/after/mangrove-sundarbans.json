@@ -1,0 +1,187 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          54,
+          1.9466015473428777,
+          81
+        ],
+        "quaternion": [
+          -0.005938857434064381,
+          -0.38267552577435215,
+          -0.0024599552941897457,
+          0.9238604443126958
+        ],
+        "fov": 47
+      },
+      "calls": 20,
+      "triangles": 5664718,
+      "textures": 14
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          116,
+          39.94660154734288,
+          123
+        ],
+        "quaternion": [
+          -0.15954688985872342,
+          0.27664410784377025,
+          0.0466331749565013,
+          0.9464872817556552
+        ],
+        "fov": 47
+      },
+      "calls": 20,
+      "triangles": 5664718,
+      "textures": 14
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "mangrove",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "mangrove-sundarbans",
+          "name": "Sundarbans tidal mangrove",
+          "family": "mangrove",
+          "biome": 14,
+          "eco": 323,
+          "lat": 22.160026979000122,
+          "lon": 89.11163382745804,
+          "area": "BAN"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1972034471",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Avicennia marina",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "mangrove-sundarbans",
+        "name": "Sundarbans tidal mangrove",
+        "family": "mangrove",
+        "biome": 14,
+        "eco": 323,
+        "lat": 22.160026979000122,
+        "lon": 89.11163382745804,
+        "area": "BAN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1972034471",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Avicennia marina",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "mangrove-sundarbans",
+      "name": "Sundarbans tidal mangrove",
+      "family": "mangrove",
+      "biome": 14,
+      "eco": 323,
+      "lat": 22.160026979000122,
+      "lon": 89.11163382745804,
+      "area": "BAN"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1972034471",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Avicennia marina",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mangrove-sundarbans",
+    "name": "Sundarbans tidal mangrove",
+    "family": "mangrove",
+    "biome": 14,
+    "eco": 323,
+    "lat": 22.160026979000122,
+    "lon": 89.11163382745804,
+    "area": "BAN"
+  },
+  "query": "lat=22.160026979000122&lon=89.11163382745804&habitat=coastal&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=mangrove-sundarbans&artPass=fidelity",
+  "errors": []
+}

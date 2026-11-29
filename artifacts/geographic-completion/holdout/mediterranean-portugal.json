@@ -1,0 +1,216 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          16
+        ],
+        "quaternion": [
+          -0.06562197776538489,
+          0,
+          0,
+          0.997844555045604
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 1833508,
+      "textures": 9
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          58
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 1833508,
+      "textures": 9
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "mediterranean",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "mediterranean-portugal",
+          "name": "Southwest Iberian woodland",
+          "family": "mediterranean",
+          "biome": 12,
+          "eco": 805,
+          "lat": 38.36740321700009,
+          "lon": -8.271978633460105,
+          "area": "POR"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "2617877361",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Quercus ilex",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Quercus suber",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "mediterranean-portugal",
+        "name": "Southwest Iberian woodland",
+        "family": "mediterranean",
+        "biome": 12,
+        "eco": 805,
+        "lat": 38.36740321700009,
+        "lon": -8.271978633460105,
+        "area": "POR"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "2617877361",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Quercus ilex",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Quercus suber",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "mediterranean-portugal",
+      "name": "Southwest Iberian woodland",
+      "family": "mediterranean",
+      "biome": 12,
+      "eco": 805,
+      "lat": 38.36740321700009,
+      "lon": -8.271978633460105,
+      "area": "POR"
+    },
+    "inputSeed": "847193",
+    "effectiveSeed": "2617877361",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Quercus ilex",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Quercus suber",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [
+    {
+      "id": "herault-garrigue-v1",
+      "reason": "Location-conditioned reference asset outside its geographic pilot envelope"
+    }
+  ],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mediterranean-portugal",
+    "name": "Southwest Iberian woodland",
+    "family": "mediterranean",
+    "biome": 12,
+    "eco": 805,
+    "lat": 38.36740321700009,
+    "lon": -8.271978633460105,
+    "area": "POR"
+  },
+  "query": "lat=38.36740321700009&lon=-8.271978633460105&habitat=forest&seed=847193&density=36&structure=mediterranean-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=mediterranean-portugal",
+  "errors": []
+}

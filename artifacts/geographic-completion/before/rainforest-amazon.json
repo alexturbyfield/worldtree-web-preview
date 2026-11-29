@@ -1,0 +1,103 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.6678502085046538,
+          34
+        ],
+        "quaternion": [
+          0.02344389738762827,
+          0,
+          0,
+          0.9997251540674958
+        ],
+        "fov": 47
+      },
+      "calls": 9,
+      "triangles": 185112,
+      "textures": 11
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.66785020850465,
+          76
+        ],
+        "quaternion": [
+          -0.15852328077563432,
+          0.276694374440504,
+          0.04633398929703138,
+          0.9466592597344252
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 186192,
+      "textures": 11
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": {
+      "id": "rainforest",
+      "name": "Amazon rainforest",
+      "version": "accepted-v1"
+    },
+    "route": {
+      "kind": "profile",
+      "adapter": "amazon",
+      "sceneId": "rainforest"
+    },
+    "pilot": null,
+    "mode": "geographic",
+    "checkpoint": {
+      "id": "rainforest-accepted-v1",
+      "approvalRecord": "visual-lab/feedback/all-developed-regions-approved.json",
+      "exactSettings": false
+    },
+    "vegetationCoverage": "mixed",
+    "individualInspection": true,
+    "referenceLocation": {
+      "lat": -3.12,
+      "lon": -60.02
+    },
+    "evidence": "Regional candidates and/or unnamed growth forms; selected-point occurrence is not established.",
+    "limits": [
+      "Artistic approval applies to retained regional checkpoints, not global ecoregion coverage.",
+      "Synthetic terrain and materials are not measured land cover.",
+      "Reference lighting and matte camera envelopes remain adapter-specific.",
+      "Mobile performance and unreviewed variations are not approved."
+    ],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "rainforest-amazon",
+    "name": "Amazon moist forest",
+    "family": "rainforest",
+    "biome": 1,
+    "eco": 473,
+    "lat": -3.12,
+    "lon": -60.02,
+    "area": "BZN"
+  },
+  "query": "lat=-3.12&lon=-60.02&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

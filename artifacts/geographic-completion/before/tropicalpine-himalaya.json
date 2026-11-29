@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.000904070503091,
+          34
+        ],
+        "quaternion": [
+          0.005390702491958026,
+          0,
+          0,
+          0.9999854700577621
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 322748,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.00090407050309,
+          76
+        ],
+        "quaternion": [
+          -0.15974609538555623,
+          0.27663428673923396,
+          0.046691399759211785,
+          0.9464536806404578
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 322748,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tropicalpine-himalaya",
+    "name": "Himalayan subtropical pine",
+    "family": "tropicalpine",
+    "biome": 3,
+    "eco": 302,
+    "lat": 34.00749877650017,
+    "lon": 73.8393963929189,
+    "area": "WHM"
+  },
+  "query": "lat=34.00749877650017&lon=73.8393963929189&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

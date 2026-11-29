@@ -1,0 +1,163 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.3321777576260567,
+          34
+        ],
+        "quaternion": [
+          -0.027896423900651997,
+          0,
+          0,
+          0.999610819035866
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 1036628,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.332177757626056,
+          76
+        ],
+        "quaternion": [
+          -0.16095993621978968,
+          0.2765741702867191,
+          0.04704618732067587,
+          0.9462480031793579
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 1036628,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "tundra",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "tundra-chukchi",
+          "name": "Chukchi tundra",
+          "family": "tundra",
+          "biome": 11,
+          "eco": 772,
+          "lat": 66.5,
+          "lon": 179.5,
+          "area": "MAG"
+        },
+        "inputSeed": "62417",
+        "effectiveSeed": "3545176493",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "tundra-chukchi",
+        "name": "Chukchi tundra",
+        "family": "tundra",
+        "biome": 11,
+        "eco": 772,
+        "lat": 66.5,
+        "lon": 179.5,
+        "area": "MAG"
+      },
+      "inputSeed": "62417",
+      "effectiveSeed": "3545176493",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "tundra-chukchi",
+      "name": "Chukchi tundra",
+      "family": "tundra",
+      "biome": 11,
+      "eco": 772,
+      "lat": 66.5,
+      "lon": 179.5,
+      "area": "MAG"
+    },
+    "inputSeed": "62417",
+    "effectiveSeed": "3545176493",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tundra-chukchi",
+    "name": "Chukchi tundra",
+    "family": "tundra",
+    "biome": 11,
+    "eco": 772,
+    "lat": 66.5,
+    "lon": 179.5,
+    "area": "MAG"
+  },
+  "query": "lat=66.5&lon=179.5&habitat=grassland&seed=62417&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=tundra-chukchi",
+  "errors": []
+}

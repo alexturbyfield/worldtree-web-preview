@@ -1,0 +1,80 @@
+{
+  "key": "pinus-strobus",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=pine&structure=433&appearance=garden&wind=0&study=pinus-strobus-botanical",
+  "fit": {
+    "height": 11.799429893493652,
+    "width": 7.447625637054443,
+    "depth": 7.719269514083862
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24750
+    },
+    {
+      "view": "side",
+      "camera": [
+        37.82112797130211,
+        12.998535356556253,
+        -2.2692676782781267
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24750
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.487559159967437,
+        8.8748332666817,
+        24.79265266612395
+      ],
+      "target": [
+        0,
+        5.899714946746826,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 13454
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.487559159967437,
+        8.8748332666817,
+        24.79265266612395
+      ],
+      "target": [
+        0,
+        5.899714946746826,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 24750
+    }
+  ]
+}

@@ -27,7 +27,9 @@ type RegionalPass='fidelity'|'flooded-finish';
 function compose(recipe:SceneRecipe,biome:FieldBiome,presentation?:RegionalPass):SceneRecipe{
  const pass=presentation??(typeof location!=='undefined'?new URLSearchParams(location.search).get('artPass'):'');
  const plan=fieldPlan(biome,recipe.seed),r=randomSource(recipe.seed+'|field-canopy'),trees:SceneTree[]=[],canopyVariation=biome==='mangrove'&&typeof location!=='undefined'&&['variation','fidelity'].includes(pass||'');
- const eligible=recipe.trees.filter(t=>biome==='mangrove'?['red-mangrove','avicennia','stilt-mangrove'].includes(t.model.presetId):true);
+ const eligible=recipe.trees.filter(t=>biome==='mangrove'?
+  ['red-mangrove','avicennia','stilt-mangrove'].includes(t.model.presetId)||!!t.species.visual.atelierStudy&&
+   ['red-mangrove','avicennia','stilt-mangrove'].includes(t.species.visual.presetId):true);
  if(biome!=='desert'&&eligible.length){for(let attempt=0;attempt<16000&&trees.length<(biome==='mangrove'?95:24);attempt++){
   const near=trees.length<(biome==='mangrove'?38:5),x=plan.eye[0]+(r()-.5)*(near?85:650),z=plan.eye[2]+(r()-.5)*(near?85:650),f=landscapeField(biome,recipe.seed,x,z);
   const q=cameraSpace(plan,x,z);if(q.forward>0&&q.forward<35&&Math.abs(q.side)<7+q.forward*.12)continue;

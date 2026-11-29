@@ -1,0 +1,278 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.0033707290692054958,
+          0,
+          0,
+          0.9999943190766345
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 871678,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          38,
+          76
+        ],
+        "quaternion": [
+          -0.14225669339427574,
+          0.2709366497614252,
+          0.04052142593573312,
+          0.9511647486322844
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 871678,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "prairie",
+      "sceneId": null,
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "prairie-mongolia",
+          "name": "Mongolian–Manchurian steppe",
+          "family": "prairie",
+          "biome": 8,
+          "eco": 734,
+          "lat": 47,
+          "lon": 107,
+          "area": "MON"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1884459311",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "conditional-regional-trees",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "prairie-mongolia",
+        "name": "Mongolian–Manchurian steppe",
+        "family": "prairie",
+        "biome": 8,
+        "eco": 734,
+        "lat": 47,
+        "lon": 107,
+        "area": "MON"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1884459311",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "conditional-regional-trees",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "prairie-mongolia",
+      "name": "Mongolian–Manchurian steppe",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 734,
+      "lat": 47,
+      "lon": 107,
+      "area": "MON"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1884459311",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "conditional-regional-trees",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+    ]
+  },
+  "dryForest": null,
+  "prairie": {
+    "regionalPlants": [],
+    "communities": [
+      {
+        "x": -7.190340124070644,
+        "z": 22,
+        "rx": 3.41237031086348,
+        "rz": 7.9800799244549125
+      },
+      {
+        "x": 5.359163269167766,
+        "z": 19,
+        "rx": 4.406947525218129,
+        "rz": 7.978199715726078
+      },
+      {
+        "x": -9.547340538119897,
+        "z": 16,
+        "rx": 3.4332868431229144,
+        "rz": 5.431413698242977
+      },
+      {
+        "x": 8.926750571699813,
+        "z": 13,
+        "rx": 4.712540754815564,
+        "rz": 5.033514769747853
+      },
+      {
+        "x": -39.78688282286748,
+        "z": -32.341993720736355,
+        "rx": 18.233465120196342,
+        "rz": 8.365911977598444
+      },
+      {
+        "x": 16.496602319879457,
+        "z": -42.62141778552905,
+        "rx": 8.500822085887194,
+        "rz": 24.470415260642767
+      },
+      {
+        "x": -40.06705216341652,
+        "z": -48.12268720660359,
+        "rx": 10.742777554318309,
+        "rz": 16.800856155343354
+      },
+      {
+        "x": 22.689977435860783,
+        "z": -58.744340454693884,
+        "rx": 11.44224055390805,
+        "rz": 11.137613486265764
+      },
+      {
+        "x": -69.34580238629133,
+        "z": -75.40554510150105,
+        "rx": 15.68525369092822,
+        "rz": 24.80203811172396
+      },
+      {
+        "x": 12.559484264114872,
+        "z": -87.33128540636972,
+        "rx": 7.635732461698353,
+        "rz": 11.099381149047986
+      },
+      {
+        "x": -63.22900856821798,
+        "z": -94.95712624350563,
+        "rx": 9.084326358512044,
+        "rz": 11.96319199167192
+      },
+      {
+        "x": 17.13885547220707,
+        "z": -103.72838215855882,
+        "rx": 13.924756626598537,
+        "rz": 14.145101114409044
+      },
+      {
+        "x": -9.676703248172998,
+        "z": -111.33275604527444,
+        "rx": 17.958296696655452,
+        "rz": 18.134382569463924
+      },
+      {
+        "x": 49.721604159334674,
+        "z": -123.04461848642677,
+        "rx": 17.834225843660533,
+        "rz": 24.054171160096303
+      },
+      {
+        "x": -59.98488869611174,
+        "z": -137.23144183121622,
+        "rx": 18.028511966578662,
+        "rz": 11.601867226883769
+      },
+      {
+        "x": 32.08866075705737,
+        "z": -146.3148776437156,
+        "rx": 18.659913789480925,
+        "rz": 23.499442821601406
+      },
+      {
+        "x": -26.09602239425294,
+        "z": -157.17409033048898,
+        "rx": 9.537649256177247,
+        "rz": 20.985605391673744
+      },
+      {
+        "x": 18.38207379542291,
+        "z": -159.33983148960397,
+        "rx": 17.957209809683263,
+        "rz": 15.78998545743525
+      }
+    ],
+    "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+    "nearTerrainUnchangedWithin": 70,
+    "regionalShrubs": false,
+    "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+  },
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "prairie-mongolia",
+    "name": "Mongolian–Manchurian steppe",
+    "family": "prairie",
+    "biome": 8,
+    "eco": 734,
+    "lat": 47,
+    "lon": 107,
+    "area": "MON"
+  },
+  "query": "lat=47&lon=107&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=prairie-mongolia",
+  "errors": []
+}

@@ -1,0 +1,43 @@
+{
+  "key": "camphora-officinarum",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=camphora-officinarum-botanical",
+  "fit": {
+    "height": 10.168512344360352,
+    "width": 10.808057308197021,
+    "depth": 9.942164421081543
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28296
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 28296,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 66.60000000000036,
+    "p95FrameMs": 100.10000000000036,
+    "samples": 15
+  }
+}

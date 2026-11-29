@@ -1,0 +1,80 @@
+{
+  "key": "picea-obovata",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=spruce&structure=29&appearance=garden&wind=0&study=picea-obovata-botanical",
+  "fit": {
+    "height": 11.461343765258789,
+    "width": 5.819495916366577,
+    "depth": 6.329005718231201
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        3.656042370559204,
+        20.942084741118407,
+        60.93403950932007
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 35330
+    },
+    {
+      "view": "side",
+      "camera": [
+        60.93403950932007,
+        20.942084741118407,
+        -3.656042370559204
+      ],
+      "target": [
+        0,
+        13.629999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 35330
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.4449364975631274,
+        8.620544877755648,
+        24.082274959385458
+      ],
+      "target": [
+        0,
+        5.7306718826293945,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 17234
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.4449364975631274,
+        8.620544877755648,
+        24.082274959385458
+      ],
+      "target": [
+        0,
+        5.7306718826293945,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 35330
+    }
+  ]
+}

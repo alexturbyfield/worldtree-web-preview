@@ -1,0 +1,58 @@
+{
+  "url": "http://localhost:3001/lab?study=guanacaste-v1&structure=41&appearance=garden&habit=open",
+  "seed": 41,
+  "habitat": "open",
+  "resolution": [
+    640,
+    360
+  ],
+  "fov": 38,
+  "exposure": 1.15,
+  "views": [
+    {
+      "view": "front",
+      "calls": 2,
+      "triangles": 34314,
+      "position": [
+        2,
+        12,
+        53
+      ],
+      "target": [
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "view": "side",
+      "calls": 2,
+      "triangles": 34314,
+      "position": [
+        48,
+        15,
+        19
+      ],
+      "target": [
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "view": "branches",
+      "calls": 1,
+      "triangles": 20874,
+      "position": [
+        2,
+        12,
+        53
+      ],
+      "target": [
+        0,
+        8,
+        0
+      ]
+    }
+  ]
+}

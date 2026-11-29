@@ -1,0 +1,80 @@
+{
+  "key": "acer-macrophyllum",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=maple&structure=29&appearance=garden&wind=0&study=acer-macrophyllum-botanical",
+  "fit": {
+    "height": 6.646707534790039,
+    "width": 7.089497327804565,
+    "depth": 7.490557670593262
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.8082077194157659,
+        4.821797309101307,
+        13.470128656929433
+      ],
+      "target": [
+        0,
+        3.2053818702697754,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13020
+    },
+    {
+      "view": "side",
+      "camera": [
+        13.470128656929433,
+        4.821797309101307,
+        -0.8082077194157659
+      ],
+      "target": [
+        0,
+        3.2053818702697754,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13020
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.8082077194157659,
+        4.821797309101307,
+        13.470128656929433
+      ],
+      "target": [
+        0,
+        3.2053818702697754,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 3948
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8379532542037068,
+        4.999260275802433,
+        13.965887570061781
+      ],
+      "target": [
+        0,
+        3.3233537673950195,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 13020
+    }
+  ]
+}

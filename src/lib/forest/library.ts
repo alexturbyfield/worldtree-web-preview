@@ -2,21 +2,30 @@ import {randomSource} from './random';
 import * as THREE from 'three';
 import {createStudioStudy,studioDefaults,type StudioStudy,type StudioSettings} from '../studio/groups';
 import {batchSpecies} from '../studio/species-v1';
+import {guanacasteId} from '../studio/guanacaste';
 import {studioGeometry} from '../studio/geometry';
 import {studioFoliageMaterial} from '../studio/renderer';
 import type {Point} from './tree';
 import type {SceneTree} from './recipe';
+import type {SceneRecipe} from './recipe';
+import {defaultCanopy} from './canopy';
 
-const designs=new Set(['oak','douglas-v1',...Object.keys(batchSpecies)]);
+const designs=new Set(['oak','douglas-v1',guanacasteId,...Object.keys(batchSpecies)]);
+export const isDedicatedTreeStudy=(study:string)=>study==='cork-oak'||study==='oocarpa';
 const variants=new Map<string,StudioStudy>();
-export function librarySettings(presetId:string,structure:string,appearance:string):StudioSettings{
+export function sceneStudyPreset(study:string|null){
+  if(!study)return;
+  const preset=study.endsWith('-botanical')?study.slice(0,-'-botanical'.length):study;
+  if(designs.has(preset)||isDedicatedTreeStudy(preset))return preset;
+}
+export function librarySettings(presetId:string,structure:string,appearance:string,botanicalForm=false):StudioSettings{
   const conifer=presetId==='douglas-v1'||!!batchSpecies[presetId]?.conifer;
-  return {...studioDefaults,unified:true,mode:'trees',view:conifer?'conifer':'broadleaf',presetId,structure,appearance,palette:'sage',oakGrowth:'spreading',leafScale:1,asymmetry:.7,shape:.5,roundness:.3,branchSpread:.65,edgeBreakup:.3,evergreenStudy:presetId==='douglas-v1',crownGradient:.45,crownRim:.4};
+  return {...studioDefaults,unified:true,mode:'trees',view:conifer?'conifer':'broadleaf',presetId,structure,appearance,palette:'sage',oakGrowth:'spreading',leafScale:1,asymmetry:.7,shape:.5,roundness:.3,branchSpread:.65,edgeBreakup:.3,evergreenStudy:presetId==='douglas-v1',crownGradient:.45,crownRim:.4,...(botanicalForm?{botanicalForm:true}:{})};
 }
 /** Reuse the approved Atelier generator, in metres rather than its display scale. */
-export function sceneLibraryStudy(presetId:string,structure:string,appearance:string,sizeScale:number,controls?:{fluffiness:number;clumpOverlap:number;foliageDensity:number;foliageDetail:number;asymmetry:number}):StudioStudy|undefined{
+export function sceneLibraryStudy(presetId:string,structure:string,appearance:string,sizeScale:number,controls?:{fluffiness:number;clumpOverlap:number;foliageDensity:number;foliageDetail:number;asymmetry:number},botanicalForm=false):StudioStudy|undefined{
   if(!designs.has(presetId))return;
-  const q=librarySettings(presetId,structure,appearance);
+  const q=librarySettings(presetId,structure,appearance,botanicalForm);
   if(controls){q.size=1+(controls.fluffiness-.78)*.3;q.overlap=.72+(controls.clumpOverlap-.82)*.3;q.density=controls.foliageDensity;q.detail=controls.foliageDetail;q.asymmetry=controls.asymmetry;}
   const key=JSON.stringify(q);
   let study=variants.get(key);
@@ -26,6 +35,26 @@ export function sceneLibraryStudy(presetId:string,structure:string,appearance:st
   const d=study.model.dimensions,parameters=study.model.parameters;
   const model={...study.model,presetId,segments,parameters:{...parameters,height:parameters.height*sizeScale,crownRadius:parameters.crownRadius*sizeScale,trunkRadius:parameters.trunkRadius*sizeScale},dimensions:{height:d.height*sizeScale,crownWidth:d.crownWidth*sizeScale,crownDepth:d.crownDepth*sizeScale}};
   return {...study,model,segments,scale:sizeScale,offset:[0,0,0]};
+}
+
+/** Fit an approved specimen into the adapter's existing height and seed. */
+export function fitApprovedTree(tree:SceneTree,recipe:SceneRecipe,height:number,seed=tree.seed){
+  const preset=tree.species.visual.atelierStudy;
+  if(!preset||!tree.studio||tree.studio.model.presetId!==preset)return;
+  const {art}=recipe;
+  return sceneLibraryStudy(preset,seed,tree.appearanceSeed??recipe.appearanceSeed,
+    tree.studio.scale*height/tree.model.dimensions.height,{
+      ...art,fluffiness:art.fluffiness??defaultCanopy.fluffiness,
+      clumpOverlap:art.clumpOverlap??defaultCanopy.clumpOverlap,foliageDetail:art.foliageDetail??.65,
+    },true);
+}
+
+/** Keep the fitted silhouette and trunk structure in the repeated midground trees. */
+export function thinEncounterStudy(study:StudioStudy,stride:number):StudioStudy{
+  const segments=study.segments.filter(segment=>segment.depth<=1);
+  const fronds=study.fronds.filter(frond=>frond.groupId%stride===0);
+  return {...study,segments,fronds:fronds.length?fronds:study.fronds,lod:{groupStride:2,essentialSprays:1},
+    model:{...study.model,segments}};
 }
 /** Invisible picking volumes follow the real branch-owned groups, never the old canopy generator. */
 export function libraryPickClumps(study:StudioStudy){return study.groups.map((g,i)=>({id:i,position:g.center.map(v=>v*study.scale) as Point,scale:g.radii.map(v=>v*study.scale) as Point,rotation:0,variant:0,kind:'cloud' as const,color:'#6e9462',interior:false,attachmentIndex:g.branchIndex,attachmentPoint:g.anchor.map(v=>v*study.scale) as Point}));}
@@ -37,7 +66,7 @@ export function libraryFoliageBatch(trees:SceneTree[],presetId:string,appearance
     const study=tree.studio!;
     // Stable group thinning keeps crossed patches together. Performance/far changes no seeds.
     const fronds=far?study.fronds.filter(f=>f.essential||f.groupId%(study.lod?.groupStride??2)===0):study.fronds;
-    const geometry=studioGeometry([{...study,fronds}],[0]);
+    const geometry=studioGeometry([{...study,fronds}],[0],mobile&&!!tree.species.visual.atelierStudy&&!!batchSpecies[presetId]?.habit?.compactNeedles);
     // Colour metadata only: positions, normals, card layout and source seeds stay intact.
     const rand=randomSource(tree.seed+'|encounter-pigment'),hue=(rand()-.5)*.22,saturation=.92+rand()*.3,value=.86+rand()*.22;
     const accent=[0,5,12].includes(tree.index)?1:0,vertices=geometry.getAttribute('position').count;
@@ -56,7 +85,9 @@ export function libraryFoliageBatch(trees:SceneTree[],presetId:string,appearance
   for(const part of parts){for(const i of part.index!.array)indices[indexOffset++]=i+vertexOffset;vertexOffset+=part.getAttribute('position').count;part.dispose();}
   geometry.setIndex(new THREE.BufferAttribute(indices,1));geometry.computeBoundingBox();geometry.computeBoundingSphere();
   // Shared atlas seed, while vertex pigments retain each tree's independent appearance seed.
-  const material=shared??studioFoliageMaterial(librarySettings(presetId,'scene-atlas',appearance),mobile);material.wireframe=wireframe;
+  const material=shared??studioFoliageMaterial(librarySettings(presetId,'scene-atlas',appearance,trees.some(tree=>!!tree.species.visual.atelierStudy)),mobile);material.wireframe=wireframe;
   material.uniforms.crownMin.value.copy(geometry.boundingBox!.min);material.uniforms.crownMax.value.copy(geometry.boundingBox!.max);
-  return {mesh:new THREE.Mesh(geometry,material),texture:material.uniforms.foliageMap.value as THREE.Texture,cards:counts.reduce((a,b)=>a+b,0)};
+  const mesh=new THREE.Mesh(geometry,material);
+  if(trees.some(tree=>tree.species.visual.atelierStudy===presetId))mesh.name='atelier-study:'+presetId;
+  return {mesh,texture:material.uniforms.foliageMap.value as THREE.Texture,cards:counts.reduce((a,b)=>a+b,0)};
 }

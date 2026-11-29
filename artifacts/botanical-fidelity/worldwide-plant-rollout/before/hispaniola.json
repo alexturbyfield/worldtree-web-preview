@@ -1,0 +1,80 @@
+{
+  "query": "lat=19.03&lon=-70.92&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "tropicalpine",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:555",
+        "name": "Hispaniolan pine forests · biome art encounter",
+        "family": "tropicalpine",
+        "biome": 3,
+        "eco": 555,
+        "lat": 19.03,
+        "lon": -70.92,
+        "area": "DOM"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2686350098",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Pinus occidentalis",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314862-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Eligible local pines are used only when source-backed; otherwise the tree architecture is explicitly an unnamed conifer growth form. No Guatemalan species are imported."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Pinus occidentalis",
+      null
+    ],
+    [
+      "Ceiba pentandra",
+      null
+    ],
+    [
+      "Cojoba bahorucensis",
+      null
+    ]
+  ],
+  "sourceModels": [
+    "kapok",
+    "oak",
+    "pine"
+  ],
+  "position": [
+    0,
+    1.786774563356373,
+    34
+  ],
+  "quaternion": [
+    0.007247382566687263,
+    0,
+    0,
+    0.9999737373781032
+  ],
+  "fov": 47,
+  "calls": 13,
+  "triangles": 824576,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [],
+  "errors": []
+}

@@ -1,0 +1,43 @@
+{
+  "key": "rhizophora-stylosa",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=stilt-mangrove&structure=29&appearance=garden&wind=0&study=rhizophora-stylosa-botanical",
+  "fit": {
+    "height": 7.96483039855957,
+    "width": 6.400602579116821,
+    "depth": 5.165133953094482
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.0105856833189835,
+        6.0291917676389435,
+        16.84309472198306
+      ],
+      "target": [
+        0,
+        4.008020401000977,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22588
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 22588,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 33.40000000000009,
+    "p95FrameMs": 100,
+    "samples": 15
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "key": "larix-decidua",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=433&appearance=garden&wind=0&study=larix-decidua-botanical",
+  "fit": {
+    "height": 10.560050964355469,
+    "width": 5.965603828430176,
+    "depth": 6.306278228759766
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 31730
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 31730
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 17234
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.3313101296878682,
+        7.942645741553471,
+        22.18850216146447
+      ],
+      "target": [
+        0,
+        5.280025482177734,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 31730
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -27,
+          3.0083118739069357,
+          -81
+        ],
+        "quaternion": [
+          -0.0024599552941897453,
+          0.9238604443126958,
+          0.00593885743406438,
+          0.38267552577435204
+        ],
+        "fov": 47
+      },
+      "calls": 19,
+      "triangles": 895428,
+      "textures": 9
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          35,
+          41.00831187390693,
+          -39
+        ],
+        "quaternion": [
+          -0.16342981203099274,
+          0.27645040151138733,
+          0.04776809516185442,
+          0.9458245509227994
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 849044,
+      "textures": 9
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "desert",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "desert-mojave",
+          "name": "Mojave rockland",
+          "family": "desert",
+          "biome": 13,
+          "eco": 433,
+          "lat": 34,
+          "lon": -116.15,
+          "area": "CAL"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1783750542",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "desert-mojave",
+        "name": "Mojave rockland",
+        "family": "desert",
+        "biome": 13,
+        "eco": 433,
+        "lat": 34,
+        "lon": -116.15,
+        "area": "CAL"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1783750542",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "desert-mojave",
+      "name": "Mojave rockland",
+      "family": "desert",
+      "biome": 13,
+      "eco": 433,
+      "lat": 34,
+      "lon": -116.15,
+      "area": "CAL"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1783750542",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "desert-mojave",
+    "name": "Mojave rockland",
+    "family": "desert",
+    "biome": 13,
+    "eco": 433,
+    "lat": 34,
+    "lon": -116.15,
+    "area": "CAL"
+  },
+  "query": "lat=34&lon=-116.15&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=desert-mojave&artPass=fidelity",
+  "errors": []
+}

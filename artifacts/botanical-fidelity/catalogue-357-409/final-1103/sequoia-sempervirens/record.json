@@ -1,0 +1,80 @@
+{
+  "key": "sequoia-sempervirens",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=1103&appearance=garden&wind=0&study=sequoia-sempervirens-botanical",
+  "fit": {
+    "height": 33.27846145629883,
+    "width": 10.746580600738525,
+    "depth": 12.517197132110596
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23408
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23408
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 5712
+    },
+    {
+      "view": "habit",
+      "camera": [
+        4.19542983142241,
+        25.030090390994232,
+        69.92383052370683
+      ],
+      "target": [
+        0,
+        16.639230728149414,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 23408
+    }
+  ]
+}

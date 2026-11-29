@@ -1,0 +1,80 @@
+{
+  "key": "senegalia-senegal",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=acacia&structure=29&appearance=garden&wind=0&study=senegalia-senegal-botanical",
+  "fit": {
+    "height": 4.544538974761963,
+    "width": 5.892603635787964,
+    "depth": 5.7311224937438965
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26904
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26904
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.5729319671168076,
+        3.4181334216145967,
+        9.54886611861346
+      ],
+      "target": [
+        0,
+        2.2722694873809814,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 17040
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.5729319671168076,
+        3.4181334216145967,
+        9.54886611861346
+      ],
+      "target": [
+        0,
+        2.2722694873809814,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 26904
+    }
+  ]
+}

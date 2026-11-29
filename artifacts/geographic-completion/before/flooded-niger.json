@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          27,
+          1.9067563283370677,
+          0
+        ],
+        "quaternion": [
+          -0.006428172965279786,
+          0,
+          0,
+          0.9999793390827274
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          89,
+          39.90675632833707,
+          42
+        ],
+        "quaternion": [
+          -0.15940067855152307,
+          0.2766513082411895,
+          0.04659043957334636,
+          0.9465119166001634
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "flooded-niger",
+    "name": "Inner Niger flooded savanna",
+    "family": "flooded",
+    "biome": 9,
+    "eco": 71,
+    "lat": 15.217014018000043,
+    "lon": -4.285552269107671,
+    "area": "MLI"
+  },
+  "query": "lat=15.217014018000043&lon=-4.285552269107671&habitat=wetland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=flooded-finish",
+  "errors": []
+}

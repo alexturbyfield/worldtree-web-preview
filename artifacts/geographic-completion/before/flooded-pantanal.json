@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -18,
+          2.014316431440644,
+          54
+        ],
+        "quaternion": [
+          -0.0045454046943893735,
+          -0.7070921717118386,
+          -0.004545404694389373,
+          0.7070921717118386
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          44,
+          40.01431643144065,
+          96
+        ],
+        "quaternion": [
+          -0.1597952877628007,
+          0.27663185954736513,
+          0.046705777956972956,
+          0.946445376446842
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "flooded-pantanal",
+    "name": "Pantanal wetland mosaic",
+    "family": "flooded",
+    "biome": 9,
+    "eco": 584,
+    "lat": -18.759949358999904,
+    "lon": -56.39052109683886,
+    "area": "BZC"
+  },
+  "query": "lat=-18.759949358999904&lon=-56.39052109683886&habitat=wetland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=flooded-finish",
+  "errors": []
+}

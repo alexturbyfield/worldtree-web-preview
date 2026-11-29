@@ -1,0 +1,80 @@
+{
+  "key": "juniperus-procera",
+  "seed": "811",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=811&appearance=garden&wind=0&study=juniperus-procera-botanical",
+  "fit": {
+    "height": 12.829353332519531,
+    "width": 8.879913806915283,
+    "depth": 9.236904621124268
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18280
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18280
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 7784
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.617402047260908,
+        9.649480760781582,
+        26.9567007876818
+      ],
+      "target": [
+        0,
+        6.414676666259766,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 18280
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.6635999189737014,
+          34
+        ],
+        "quaternion": [
+          0.01085353273823393,
+          0,
+          0,
+          0.9999410986788673
+        ],
+        "fov": 47
+      },
+      "calls": 15,
+      "triangles": 692534,
+      "textures": 10
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.6635999189737,
+          76
+        ],
+        "quaternion": [
+          -0.1585076599106235,
+          0.27669513896092085,
+          0.04632942355130191,
+          0.9466618754013806
+        ],
+        "fov": 47
+      },
+      "calls": 15,
+      "triangles": 692534,
+      "textures": 10
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "boreal",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "boreal-finland",
+          "name": "Finnish taiga",
+          "family": "boreal",
+          "biome": 6,
+          "eco": 717,
+          "lat": 66.5,
+          "lon": 26,
+          "area": "FIN"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "1959858592",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Betula pendula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea obovata",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pubescens",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea abies",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Pinus sylvestris",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "boreal-finland",
+        "name": "Finnish taiga",
+        "family": "boreal",
+        "biome": 6,
+        "eco": 717,
+        "lat": 66.5,
+        "lon": 26,
+        "area": "FIN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1959858592",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Betula pendula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea obovata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pubescens",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea abies",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus sylvestris",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "boreal-finland",
+      "name": "Finnish taiga",
+      "family": "boreal",
+      "biome": 6,
+      "eco": 717,
+      "lat": 66.5,
+      "lon": 26,
+      "area": "FIN"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "1959858592",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Betula pendula",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Picea obovata",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Betula pubescens",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Picea abies",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Pinus sylvestris",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "boreal-finland",
+    "name": "Finnish taiga",
+    "family": "boreal",
+    "biome": 6,
+    "eco": 717,
+    "lat": 66.5,
+    "lon": 26,
+    "area": "FIN"
+  },
+  "query": "lat=66.5&lon=26&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=boreal-finland",
+  "errors": []
+}

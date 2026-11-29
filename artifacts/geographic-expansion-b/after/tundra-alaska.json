@@ -1,0 +1,163 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.5004841964020803,
+          34
+        ],
+        "quaternion": [
+          -0.015699084164581475,
+          0,
+          0,
+          0.9998767617843679
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 1016508,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.50048419640208,
+          76
+        ],
+        "quaternion": [
+          -0.15790786848136928,
+          0.2767244355333364,
+          0.04615411346733483,
+          0.9467621082724378
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 1016508,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "tundra",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "tundra-alaska",
+          "name": "Alaskan coastal tundra",
+          "family": "tundra",
+          "biome": 11,
+          "eco": 407,
+          "lat": 70.40569664550017,
+          "lon": -155.5860519265899,
+          "area": "ASK"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "3342236204",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "tundra-alaska",
+        "name": "Alaskan coastal tundra",
+        "family": "tundra",
+        "biome": 11,
+        "eco": 407,
+        "lat": 70.40569664550017,
+        "lon": -155.5860519265899,
+        "area": "ASK"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3342236204",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "tundra-alaska",
+      "name": "Alaskan coastal tundra",
+      "family": "tundra",
+      "biome": 11,
+      "eco": 407,
+      "lat": 70.40569664550017,
+      "lon": -155.5860519265899,
+      "area": "ASK"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "3342236204",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tundra-alaska",
+    "name": "Alaskan coastal tundra",
+    "family": "tundra",
+    "biome": 11,
+    "eco": 407,
+    "lat": 70.40569664550017,
+    "lon": -155.5860519265899,
+    "area": "ASK"
+  },
+  "query": "lat=70.40569664550017&lon=-155.5860519265899&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=tundra-alaska",
+  "errors": []
+}

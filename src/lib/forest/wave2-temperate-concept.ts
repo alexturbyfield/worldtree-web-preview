@@ -6,6 +6,8 @@ import type {StudioStudy,StudioFrond,FoliageGroup} from '../studio/groups';
 import {randomSource} from './random';
 import {expansionHeight,expansionFields,type ExpansionPlan} from './wave2-shared';
 import {rockGeometry} from './savanna-recipe';
+import {sceneLibraryStudy} from './library';
+import {defaultCanopy} from './canopy';
 
 /** Crown masses belong to real supported branch paths, with species-specific habit.
  * Existing leaf atlas reuse is a material approximation, never a new taxon identity. */
@@ -51,12 +53,23 @@ export function temperateArchitecture(source:SceneTree,height:number,radius:numb
 
 export function composeTemperateConcept(r:SceneRecipe,p:ExpansionPlan):SceneRecipe{
  const rand=randomSource(r.seed+'|connected-broadleaf-stand-v1'),pool=r.trees.filter(t=>/Quercus|Fagus|Acer|Fraxinus|Betula|Carpinus|Tilia/i.test(t.species.scientificName??'')),trees:SceneTree[]=[];
+ const approvedPines=r.trees.filter(t=>t.species.scientificName?.startsWith('Pinus ')&&t.species.visual.atelierStudy);
+ const pines=[...new Map(approvedPines.map(tree=>[tree.species.id,tree])).values()];
  for(let i=0;i<48&&pool.length;i++){
-  const source=pool[i%pool.length],near=i<12;let x:number,z:number;
+  // Place locally eligible pine forms on the sides of the same opening.
+  const pineIndex=i===4?0:i===7?1:-1;
+  const source=(pineIndex>=0?pines[pineIndex]:undefined)??pool[i%pool.length],near=i<12;let x:number,z:number;
   if(i<4){x=(i%2?1:-1)*(4.8+rand()*1.8);z=27-Math.floor(i/2)*12+rand()*2;}
   else if(i<12){x=(i%2?1:-1)*(5.0+rand()*11);z=12-(i-4)*4+rand()*3;}
   else{const row=Math.floor((i-12)/9),col=(i-12)%9;x=(col-4)*9+(rand()-.5)*5;z=-13-row*17+(rand()-.5)*7;}
-  const height=(near?14.8:13.5)*(.84+rand()*.28),width=(near?6.4:5.8)*(.86+rand()*.3),studio=temperateArchitecture(source,height,width,i,r.seed),species={...source.species,visual:{...source.species.visual,fallback:true,reason:'Species-conditioned connected woodland architecture; regional candidate retained, local occurrence unverified; leaf silhouette approximate.'}};
+  const height=(near?14.8:13.5)*(.84+rand()*.28),width=(near?6.4:5.8)*(.86+rand()*.3);
+  const approvedId=source.species.visual.atelierStudy;
+  const approved=approvedId&&source.studio?sceneLibraryStudy(approvedId,source.seed,source.appearanceSeed??r.appearanceSeed,
+   source.studio.scale*height/source.model.dimensions.height,{...r.art,
+    fluffiness:r.art.fluffiness??defaultCanopy.fluffiness,clumpOverlap:r.art.clumpOverlap??defaultCanopy.clumpOverlap,
+    foliageDetail:r.art.foliageDetail??.65},true):undefined;
+  const studio=approved??temperateArchitecture(source,height,width,i,r.seed);
+  const species=approved?source.species:{...source.species,visual:{...source.species.visual,fallback:true,reason:'Species-conditioned connected woodland architecture; regional candidate retained, local occurrence unverified; leaf silhouette approximate.'}};
   trees.push({...source,id:source.id+'-temperate-presentation-'+i,index:i,studio,model:studio.model,position:[x,expansionHeight(p,x,z),z],rotation:rand()*Math.PI*2,species});
  }
  return {...r,trees,purpose:'visual_laboratory',distribution:'Source-linked regional broadleaf candidates in a synthetic connected woodland gap; not measured abundance or tree locations.',limitations:[...r.limitations,'Concept broadleaf architecture and nonwoody functional forms remain studies, not verified local vegetation.']};

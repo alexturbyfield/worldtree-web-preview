@@ -1,0 +1,3281 @@
+{
+  "catalogueTaxa": 402,
+  "libraryModels": [
+    "oak",
+    "douglas-v1",
+    "avicennia",
+    "red-mangrove",
+    "stilt-mangrove",
+    "cacao",
+    "rubber",
+    "cecropia",
+    "pandanus",
+    "acai",
+    "mahogany",
+    "dipterocarp-alatus",
+    "dipterocarp-grandiflorus",
+    "kapok",
+    "ponderosa",
+    "cedar",
+    "silver-birch",
+    "ash",
+    "birch",
+    "maple",
+    "aspen",
+    "willow"
+  ],
+  "exactDesignMappings": 25,
+  "fallbackMappings": 377,
+  "records": [
+    {
+      "name": "Abies alba",
+      "genus": "Abies",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Abies amabilis",
+      "genus": "Abies",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Abies spectabilis",
+      "genus": "Abies",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Acacia aneura",
+      "genus": "Acacia",
+      "presetId": "acacia",
+      "fallback": true,
+      "reason": "Visual archetype fallback (umbrella-canopy); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Acer macrophyllum",
+      "genus": "Acer",
+      "presetId": "maple",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Acer palmatum",
+      "genus": "Acer",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Acer saccharum",
+      "genus": "Acer",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Adansonia digitata",
+      "genus": "Adansonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Adansonia grandidieri",
+      "genus": "Adansonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Adansonia gregorii",
+      "genus": "Adansonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Adansonia za",
+      "genus": "Adansonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Aesculus hippocastanum",
+      "genus": "Aesculus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Agathis australis",
+      "genus": "Agathis",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Agathis lanceolata",
+      "genus": "Agathis",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Albizia suluensis",
+      "genus": "Albizia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Allophylus brevipes",
+      "genus": "Allophylus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Allophylus grotei",
+      "genus": "Allophylus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Alluaudia procera",
+      "genus": "Alluaudia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Alnus glutipes",
+      "genus": "Alnus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Alstonia odontophora",
+      "genus": "Alstonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Amelanchier gaspensis",
+      "genus": "Amelanchier",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Angophora costata",
+      "genus": "Angophora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Araucaria angustifolia",
+      "genus": "Araucaria",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Araucaria heterophylla",
+      "genus": "Araucaria",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Arbutus canariensis",
+      "genus": "Arbutus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Arctostaphylos columbiana",
+      "genus": "Arctostaphylos",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Aria bristoliensis",
+      "genus": "Aria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Aria franconica",
+      "genus": "Aria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Aria leighensis",
+      "genus": "Aria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Aristogeitonia limoniifolia",
+      "genus": "Aristogeitonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Artemisia tridentata",
+      "genus": "Artemisia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Artocarpus altilis",
+      "genus": "Artocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Artocarpus hirsutus",
+      "genus": "Artocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Asimina manasota",
+      "genus": "Asimina",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Aspidosperma reductum",
+      "genus": "Aspidosperma",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Atraphaxis teretifolia",
+      "genus": "Atraphaxis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Austrocedrus chilensis",
+      "genus": "Austrocedrus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Avicennia marina",
+      "genus": "Avicennia",
+      "presetId": "avicennia",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Azadirachta indica",
+      "genus": "Azadirachta",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Baccharis halimifolia",
+      "genus": "Baccharis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Balanites aegyptiaca",
+      "genus": "Balanites",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Baphia speciosa",
+      "genus": "Baphia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Bauhinia lunarioides",
+      "genus": "Bauhinia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Beilschmiedia tawa",
+      "genus": "Beilschmiedia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Bertholletia excelsa",
+      "genus": "Bertholletia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Betula aculeata",
+      "genus": "Betula",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Betula duriuscula",
+      "genus": "Betula",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Betula papyrifera",
+      "genus": "Betula",
+      "presetId": "birch",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Betula pendula",
+      "genus": "Betula",
+      "presetId": "silver-birch",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Betula pubescens",
+      "genus": "Betula",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Blepharis dhofarensis",
+      "genus": "Blepharis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Bobea sandwicensis",
+      "genus": "Bobea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Boswellia sacra",
+      "genus": "Boswellia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Brachychiton rupestris",
+      "genus": "Brachychiton",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Brongniartia papyracea",
+      "genus": "Brongniartia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Bursera dubia",
+      "genus": "Bursera",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Buxus sempervirens",
+      "genus": "Buxus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Calliandra longipedicellata",
+      "genus": "Calliandra",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Callitropsis nootkatensis",
+      "genus": "Callitropsis",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Calpocalyx atlanticus",
+      "genus": "Calpocalyx",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Camellia assimiloides",
+      "genus": "Camellia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Camphora officinarum",
+      "genus": "Camphora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Canthium sarmentosum",
+      "genus": "Canthium",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Capparis canescens",
+      "genus": "Capparis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Caragana korshinskii",
+      "genus": "Caragana",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Caraipa parvifolia",
+      "genus": "Caraipa",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cardwellia sublimis",
+      "genus": "Cardwellia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Carmichaelia stevensonii",
+      "genus": "Carmichaelia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Carpinus hebestroma",
+      "genus": "Carpinus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cartrema floridanum",
+      "genus": "Cartrema",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Carya floridana",
+      "genus": "Carya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Caryodaphnopsis poilanei",
+      "genus": "Caryodaphnopsis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Casearia septandra",
+      "genus": "Casearia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cassipourea atanganae",
+      "genus": "Cassipourea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ceanothus parryi",
+      "genus": "Ceanothus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cecropia peltata",
+      "genus": "Cecropia",
+      "presetId": "cecropia",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cedrus atlantica",
+      "genus": "Cedrus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cedrus libani",
+      "genus": "Cedrus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ceiba pentandra",
+      "genus": "Ceiba",
+      "presetId": "kapok",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Celtis lindheimeri",
+      "genus": "Celtis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cercis occidentalis",
+      "genus": "Cercis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Chamaebuxus balansae",
+      "genus": "Chamaebuxus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Chamaecyparis obtusa",
+      "genus": "Chamaecyparis",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cheirodendron bastardianum",
+      "genus": "Cheirodendron",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Chytranthus ellipticus",
+      "genus": "Chytranthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cinnamomum filipedicellatum",
+      "genus": "Cinnamomum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cleistanthus pallidus",
+      "genus": "Cleistanthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Clermontia grandiflora",
+      "genus": "Clermontia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Clethra acuminata",
+      "genus": "Clethra",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cnidoscolus rupestris",
+      "genus": "Cnidoscolus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Coccothrinax viridescens",
+      "genus": "Coccothrinax",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cocos nucifera",
+      "genus": "Cocos",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cojoba bahorucensis",
+      "genus": "Cojoba",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Colophospermum mopane",
+      "genus": "Colophospermum",
+      "presetId": "acacia",
+      "fallback": true,
+      "reason": "Visual archetype fallback (umbrella-canopy); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Commidendrum rotundifolium",
+      "genus": "Commidendrum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Commidendrum spurium",
+      "genus": "Commidendrum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Convolvulus floridus",
+      "genus": "Convolvulus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cordia micronesica",
+      "genus": "Cordia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Corethrodendron scoparium",
+      "genus": "Corethrodendron",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cormus domestica",
+      "genus": "Cormus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cornus iberica",
+      "genus": "Cornus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Corylus maxima",
+      "genus": "Corylus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Corymbia calophylla",
+      "genus": "Corymbia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Corymbia maculata",
+      "genus": "Corymbia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cotinus coggygria",
+      "genus": "Cotinus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cotoneaster verokotschyi",
+      "genus": "Cotoneaster",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Crataegus taurica",
+      "genus": "Crataegus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Croton damayeshu",
+      "genus": "Croton",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cryptomeria japonica",
+      "genus": "Cryptomeria",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cupressus dupreziana",
+      "genus": "Cupressus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cyanea aculeatiflora",
+      "genus": "Cyanea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cyrtandra giffardii",
+      "genus": "Cyrtandra",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Cytisus aeolicus",
+      "genus": "Cytisus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dacrydium cupressinum",
+      "genus": "Dacrydium",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dalbergia manongarivensis",
+      "genus": "Dalbergia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dalea frutescens",
+      "genus": "Dalea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Damburneya mirafloris",
+      "genus": "Damburneya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Deinbollia cauliflora",
+      "genus": "Deinbollia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dendromecon harfordii",
+      "genus": "Dendromecon",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dermatophyllum arizonicum",
+      "genus": "Dermatophyllum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Descurainia millefolia",
+      "genus": "Descurainia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Didierea madagascariensis",
+      "genus": "Didierea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Diospyros sparsirama",
+      "genus": "Diospyros",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Diplotropis strigulosa",
+      "genus": "Diplotropis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dipterocarpus alatus",
+      "genus": "Dipterocarpus",
+      "presetId": "dipterocarp-alatus",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dipterocarpus grandiflorus",
+      "genus": "Dipterocarpus",
+      "presetId": "dipterocarp-grandiflorus",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dipterocarpus indicus",
+      "genus": "Dipterocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Discocalyx ladronica",
+      "genus": "Discocalyx",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dombeya longebracteolata",
+      "genus": "Dombeya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dracaena cinnabari",
+      "genus": "Dracaena",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Dryobalanops aromatica",
+      "genus": "Dryobalanops",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Drypetes tomentella",
+      "genus": "Drypetes",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Elaeagnus commutata",
+      "genus": "Elaeagnus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Elaeocarpus kusanoi",
+      "genus": "Elaeocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Elaeodendron brachycremastron",
+      "genus": "Elaeodendron",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Entandrophragma cylindricum",
+      "genus": "Entandrophragma",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ephedra fedtschenkoae",
+      "genus": "Ephedra",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eremosparton flaccidum",
+      "genus": "Eremosparton",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Erica scoparia",
+      "genus": "Erica",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eriolarynx iochromoides",
+      "genus": "Eriolarynx",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Erythrophysa septentrionalis",
+      "genus": "Erythrophysa",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Esenbeckia runyonii",
+      "genus": "Esenbeckia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eubotrys recurvus",
+      "genus": "Eubotrys",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eucalyptus camaldulensis",
+      "genus": "Eucalyptus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eucalyptus marginata",
+      "genus": "Eucalyptus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eucalyptus pilularis",
+      "genus": "Eucalyptus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eucalyptus regnans",
+      "genus": "Eucalyptus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eucalyptus saligna",
+      "genus": "Eucalyptus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eugenia funkiana",
+      "genus": "Eugenia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Euonymus maackii",
+      "genus": "Euonymus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Euphorbia smithii",
+      "genus": "Euphorbia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eurya zigzag",
+      "genus": "Eurya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Eusideroxylon zwageri",
+      "genus": "Eusideroxylon",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Euterpe precatoria",
+      "genus": "Euterpe",
+      "presetId": "acai",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fagus crenata",
+      "genus": "Fagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fagus grandifolia",
+      "genus": "Fagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fagus sylvatica",
+      "genus": "Fagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Faramea umbellifera",
+      "genus": "Faramea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ficus benghalensis",
+      "genus": "Ficus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ficus religiosa",
+      "genus": "Ficus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fitzroya cupressoides",
+      "genus": "Fitzroya",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fleurydora felicis",
+      "genus": "Fleurydora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fouquieria fasciculata",
+      "genus": "Fouquieria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Frangula purshiana",
+      "genus": "Frangula",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Fraxinus excelsior",
+      "genus": "Fraxinus",
+      "presetId": "ash",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Garcinia jelinekii",
+      "genus": "Garcinia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Gardenia actinocarpa",
+      "genus": "Gardenia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Garrya elliptica",
+      "genus": "Garrya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Genista etnensis",
+      "genus": "Genista",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Geoffroea subtropicalis",
+      "genus": "Geoffroea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Gilbertiodendron dewevrei",
+      "genus": "Gilbertiodendron",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ginkgo biloba",
+      "genus": "Ginkgo",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Gleditsia caspica",
+      "genus": "Gleditsia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Glochidion hylandii",
+      "genus": "Glochidion",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Goniothalamus carolinensis",
+      "genus": "Goniothalamus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Gonocytisus angulatus",
+      "genus": "Gonocytisus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Grewia cyclopetala",
+      "genus": "Grewia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Guaiacum officinale",
+      "genus": "Guaiacum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Guapira globosa",
+      "genus": "Guapira",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Gymnocladus dioicus",
+      "genus": "Gymnocladus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Halostachys caspica",
+      "genus": "Halostachys",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Haloxylon ammodendron",
+      "genus": "Haloxylon",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hamamelis vernalis",
+      "genus": "Hamamelis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Haptanthus hazlettii",
+      "genus": "Haptanthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hedlundia hornadensis",
+      "genus": "Hedlundia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hedlundia neopinnatifida",
+      "genus": "Hedlundia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Heptapleurum poomae",
+      "genus": "Heptapleurum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hernandia nukuhivensis",
+      "genus": "Hernandia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hesperocyparis abramsiana",
+      "genus": "Hesperocyparis",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hesperolaburnum platycarpum",
+      "genus": "Hesperolaburnum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Hevea brasiliensis",
+      "genus": "Hevea",
+      "presetId": "rubber",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Humiriastrum dentatum",
+      "genus": "Humiriastrum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ilex sugerokii",
+      "genus": "Ilex",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Illicium modestum",
+      "genus": "Illicium",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Indigofera sokotrana",
+      "genus": "Indigofera",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ivodea macrocarpa",
+      "genus": "Ivodea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ixora spathoidea",
+      "genus": "Ixora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Juglans hispanica",
+      "genus": "Juglans",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Juniperus procera",
+      "genus": "Juniperus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Koompassia excelsa",
+      "genus": "Koompassia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Laburnum alpinum",
+      "genus": "Laburnum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Lagerstroemia indica",
+      "genus": "Lagerstroemia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Larix decidua",
+      "genus": "Larix",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Larix gmelinii",
+      "genus": "Larix",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Larix sibirica",
+      "genus": "Larix",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Lasianthus glomeruliflorus",
+      "genus": "Lasianthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Leitneria pilosa",
+      "genus": "Leitneria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Leucospermum conocarpodendron",
+      "genus": "Leucospermum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Licaria hirsuta",
+      "genus": "Licaria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Liquidambar styraciflua",
+      "genus": "Liquidambar",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Liriodendron tulipifera",
+      "genus": "Liriodendron",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Lithocarpus yongfuensis",
+      "genus": "Lithocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Litsea catubigensiskos",
+      "genus": "Litsea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Lonicera kabylica",
+      "genus": "Lonicera",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Macaranga brachytricha",
+      "genus": "Macaranga",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Maclura pomifera",
+      "genus": "Maclura",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Macrolearia lyallii",
+      "genus": "Macrolearia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Madhuca montana",
+      "genus": "Madhuca",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Magnolia grandiflora",
+      "genus": "Magnolia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Malacothamnus nuttallii",
+      "genus": "Malacothamnus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Malus crescimannoi",
+      "genus": "Malus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Marila biflora",
+      "genus": "Marila",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Medemia argun",
+      "genus": "Medemia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Meiogyne amygdalina",
+      "genus": "Meiogyne",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Melaleuca similis",
+      "genus": "Melaleuca",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Melhania ebenus",
+      "genus": "Melhania",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Melicope kaalaensis",
+      "genus": "Melicope",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Metrosideros excelsa",
+      "genus": "Metrosideros",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Metrosideros polymorpha",
+      "genus": "Metrosideros",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Microdesmis afrodecandra",
+      "genus": "Microdesmis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Milicia excelsa",
+      "genus": "Milicia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Mimosa canahuensis",
+      "genus": "Mimosa",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Monoon patinatum",
+      "genus": "Monoon",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Morus nigra",
+      "genus": "Morus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Musschia wollastonii",
+      "genus": "Musschia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Mwasumbia alba",
+      "genus": "Mwasumbia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Myrcia proctorii",
+      "genus": "Myrcia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Myrica integra",
+      "genus": "Myrica",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Neea alumnorum",
+      "genus": "Neea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Neolitsea gilva",
+      "genus": "Neolitsea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Noronhia divaricata",
+      "genus": "Noronhia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Nothofagus antarctica",
+      "genus": "Nothofagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Nothofagus dombeyi",
+      "genus": "Nothofagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Nothofagus fusca",
+      "genus": "Nothofagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Nothofagus pumilio",
+      "genus": "Nothofagus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Notholithocarpus densiflorus",
+      "genus": "Notholithocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ocotea thouvenotii",
+      "genus": "Ocotea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Octoknema bakossiensis",
+      "genus": "Octoknema",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Oemleria cerasiformis",
+      "genus": "Oemleria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Oreopanax andreanus",
+      "genus": "Oreopanax",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ormosia saxatilis",
+      "genus": "Ormosia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ostrya carpinifolia",
+      "genus": "Ostrya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pachira aracamuniana",
+      "genus": "Pachira",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Paliurus spina-christi",
+      "genus": "Paliurus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pandanus tectorius",
+      "genus": "Pandanus",
+      "presetId": "pandanus",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Parkinsonia texana",
+      "genus": "Parkinsonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Parrotia persica",
+      "genus": "Parrotia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Parrotiopsis jacquemontiana",
+      "genus": "Parrotiopsis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Paxistima canbyi",
+      "genus": "Paxistima",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Persoonia toru",
+      "genus": "Persoonia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Phoenix dactylifera",
+      "genus": "Phoenix",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Phragmotheca prolifera",
+      "genus": "Phragmotheca",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Phylica arborea",
+      "genus": "Phylica",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Phyllanthus raivavensis",
+      "genus": "Phyllanthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Physocarpus capitatus",
+      "genus": "Physocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Picconia azorica",
+      "genus": "Picconia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Picea abies",
+      "genus": "Picea",
+      "presetId": "spruce",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Picea laxa",
+      "genus": "Picea",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Picea obovata",
+      "genus": "Picea",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Picea sitchensis",
+      "genus": "Picea",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pinus canariensis",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus halepensis",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus occidentalis",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus palustris",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus pinea",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus ponderosa",
+      "genus": "Pinus",
+      "presetId": "ponderosa",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pinus roxburghii",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus sibirica",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus strobus",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus sylvestris",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Pinus taeda",
+      "genus": "Pinus",
+      "presetId": "pine",
+      "fallback": true,
+      "reason": "Visual archetype fallback (central-leader-conifer); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Piper rigidomucronatum",
+      "genus": "Piper",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pistacia atlantica",
+      "genus": "Pistacia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pittosporum cacondense",
+      "genus": "Pittosporum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pladaroxylon leucadendron",
+      "genus": "Pladaroxylon",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Platycladus orientalis",
+      "genus": "Platycladus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Plerandra grayi",
+      "genus": "Plerandra",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Podocarpus latifolius",
+      "genus": "Podocarpus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Polyosma kamialiensis",
+      "genus": "Polyosma",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Polyscias farinosa",
+      "genus": "Polyscias",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Populus euphratica",
+      "genus": "Populus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Populus tremuloides",
+      "genus": "Populus",
+      "presetId": "aspen",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Prinsepia sinensis",
+      "genus": "Prinsepia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pritchardia pacifica",
+      "genus": "Pritchardia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Prosopis cineraria",
+      "genus": "Prosopis",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Protea lanceolata",
+      "genus": "Protea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Prunus serrulata",
+      "genus": "Prunus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pseudopanax discolor",
+      "genus": "Pseudopanax",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pseudotsuga menziesii",
+      "genus": "Pseudotsuga",
+      "presetId": "douglas-v1",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Psoralea peratica",
+      "genus": "Psoralea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Psychotria pleeana",
+      "genus": "Psychotria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pterocarpus angolensis",
+      "genus": "Pterocarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pterocarya fraxinifolia",
+      "genus": "Pterocarya",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pterospermum obtusifolium",
+      "genus": "Pterospermum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ptychosperma lineare",
+      "genus": "Ptychosperma",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Punjuba lehmannii",
+      "genus": "Punjuba",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Purshia tridentata",
+      "genus": "Purshia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pyrularia pubera",
+      "genus": "Pyrularia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Pyrus cossonii",
+      "genus": "Pyrus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Quercus falcata",
+      "genus": "Quercus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Quercus ilex",
+      "genus": "Quercus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Quercus robur",
+      "genus": "Quercus",
+      "presetId": "oak",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Quercus suber",
+      "genus": "Quercus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Quercus virginiana",
+      "genus": "Quercus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ravenala madagascariensis",
+      "genus": "Ravenala",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Reaumuria botschantzevii",
+      "genus": "Reaumuria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Remijia sipapoensis",
+      "genus": "Remijia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhamnus persicifolia",
+      "genus": "Rhamnus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhaphithamnus venustus",
+      "genus": "Rhaphithamnus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhizophora mangle",
+      "genus": "Rhizophora",
+      "presetId": "red-mangrove",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhizophora mucronata",
+      "genus": "Rhizophora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhizophora stylosa",
+      "genus": "Rhizophora",
+      "presetId": "stilt-mangrove",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhododendron sikkimense",
+      "genus": "Rhododendron",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rhus coriaria",
+      "genus": "Rhus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ribes bracteosum",
+      "genus": "Ribes",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rosa fujisanensis",
+      "genus": "Rosa",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Roystonea regia",
+      "genus": "Roystonea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rubroshorea leprosula",
+      "genus": "Rubroshorea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Rytigynia longipedicellata",
+      "genus": "Rytigynia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Salix babylonica",
+      "genus": "Salix",
+      "presetId": "willow",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Salix ionica",
+      "genus": "Salix",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Salix tenuijulis",
+      "genus": "Salix",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sambucus williamsii",
+      "genus": "Sambucus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sanguisorba menendezii",
+      "genus": "Sanguisorba",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Santalum austrocaledonicum",
+      "genus": "Santalum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sarcopteryx caudata",
+      "genus": "Sarcopteryx",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Saurauia chaparensis",
+      "genus": "Saurauia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sciodaphyllum tipuanicum",
+      "genus": "Sciodaphyllum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sclerocarya birrea",
+      "genus": "Sclerocarya",
+      "presetId": "acacia",
+      "fallback": true,
+      "reason": "Visual archetype fallback (umbrella-canopy); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Searsia pentaphylla",
+      "genus": "Searsia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Semecarpus kathalekanensis",
+      "genus": "Semecarpus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Senegalia senegal",
+      "genus": "Senegalia",
+      "presetId": "acacia",
+      "fallback": true,
+      "reason": "Visual archetype fallback (umbrella-canopy); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Sequoia sempervirens",
+      "genus": "Sequoia",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sequoiadendron giganteum",
+      "genus": "Sequoiadendron",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sesbania marchionica",
+      "genus": "Sesbania",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Shawia lineata",
+      "genus": "Shawia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Shorea robusta",
+      "genus": "Shorea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sideroxylon spinosum",
+      "genus": "Sideroxylon",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sindora beccariana",
+      "genus": "Sindora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sloanea dussii",
+      "genus": "Sloanea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sophora macnabiana",
+      "genus": "Sophora",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Sorbus faohraei",
+      "genus": "Sorbus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Spiraea virginiana",
+      "genus": "Spiraea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Spiraeanthus schrenkianus",
+      "genus": "Spiraeanthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Staphylea bolanderi",
+      "genus": "Staphylea",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Stemonurus grandifolius",
+      "genus": "Stemonurus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Strombocarpa abbreviata",
+      "genus": "Strombocarpa",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Styphnolobium affine",
+      "genus": "Styphnolobium",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Swartzia lanata",
+      "genus": "Swartzia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Swietenia macrophylla",
+      "genus": "Swietenia",
+      "presetId": "mahogany",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Swietenia mahagoni",
+      "genus": "Swietenia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Symplocos shilanensis",
+      "genus": "Symplocos",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Synsepalum tsounkpe",
+      "genus": "Synsepalum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Syringa josikaea",
+      "genus": "Syringa",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Syzygium thompsonii",
+      "genus": "Syzygium",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tabebuia rosea",
+      "genus": "Tabebuia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tabernaemontana mocquerysii",
+      "genus": "Tabernaemontana",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Talbotiella eketensis",
+      "genus": "Talbotiella",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tamarix negevensis",
+      "genus": "Tamarix",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Taxodium distichum",
+      "genus": "Taxodium",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Taxus brevifolia",
+      "genus": "Taxus",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tectona grandis",
+      "genus": "Tectona",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tepuianthus yapacanensis",
+      "genus": "Tepuianthus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Terminalia dhofarica",
+      "genus": "Terminalia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tetraclinis articulata",
+      "genus": "Tetraclinis",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Theobroma cacao",
+      "genus": "Theobroma",
+      "presetId": "cacao",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Thuja plicata",
+      "genus": "Thuja",
+      "presetId": "cedar",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tilia maximowicziana",
+      "genus": "Tilia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tsuga canadensis",
+      "genus": "Tsuga",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Tsuga heterophylla",
+      "genus": "Tsuga",
+      "presetId": "spruce",
+      "rendererPresetId": "douglas-v1",
+      "fallback": true,
+      "reason": "Conifer visual fallback using the approved chunky-bough Douglas-fir V1 template; not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ulmus elliptica",
+      "genus": "Ulmus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Vaccinium fraternum",
+      "genus": "Vaccinium",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Vachellia erioloba",
+      "genus": "Vachellia",
+      "presetId": "acacia",
+      "fallback": true,
+      "reason": "Visual archetype fallback (umbrella-canopy); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Vachellia tortilis",
+      "genus": "Vachellia",
+      "presetId": "acacia",
+      "fallback": false,
+      "reason": "Species design preset; dimensions are artistic, not measured traits.",
+      "dedicatedLibraryModel": false
+    },
+    {
+      "name": "Vangueria schliebenii",
+      "genus": "Vangueria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Vateria indica",
+      "genus": "Vateria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Vauquelinia angustifolia",
+      "genus": "Vauquelinia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Vepris dainellii",
+      "genus": "Vepris",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Viburnum wrightii",
+      "genus": "Viburnum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Wurdastom bullata",
+      "genus": "Wurdastom",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Xanthophyllum nigricans",
+      "genus": "Xanthophyllum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Xylopia niyomdhamii",
+      "genus": "Xylopia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Xylosma lifuana",
+      "genus": "Xylosma",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Yucca luminosa",
+      "genus": "Yucca",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Zelkova serrata",
+      "genus": "Zelkova",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Ziziphus hajarensis",
+      "genus": "Ziziphus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Zygocarpum dhofarense",
+      "genus": "Zygocarpum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "Zygophyllum darvasicum",
+      "genus": "Zygophyllum",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "× Amelasorbus jackii",
+      "genus": "Amelasorbus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "× Arsorbus thuringiaca",
+      "genus": "Arsorbus",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "× Pyraria irregularis",
+      "genus": "Pyraria",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    },
+    {
+      "name": "× Sorbaronia jackii",
+      "genus": "Sorbaronia",
+      "presetId": "oak",
+      "fallback": true,
+      "reason": "Visual archetype fallback (spreading-broadleaf); not a species-specific reconstruction.",
+      "dedicatedLibraryModel": true
+    }
+  ],
+  "warning": "Catalogue mappings are not verified local occurrences. Generic fallbacks are not species reconstructions. Custom regional models may supersede these mappings."
+}

@@ -1,0 +1,118 @@
+{
+  "encounters": {
+    "puget": {
+      "sunset": {
+        "calls": 27,
+        "triangles": 1258019,
+        "active": {
+          "preset": "sunset",
+          "elevation": 9,
+          "azimuth": 13
+        }
+      },
+      "moonlight": {
+        "calls": 27,
+        "triangles": 1258019,
+        "active": {
+          "preset": "moonlight",
+          "elevation": 16,
+          "azimuth": 18
+        }
+      }
+    },
+    "georgia": {
+      "sunset": {
+        "calls": 27,
+        "triangles": 1515168,
+        "active": {
+          "preset": "sunset",
+          "elevation": 9,
+          "azimuth": 13
+        }
+      },
+      "moonlight": {
+        "calls": 27,
+        "triangles": 1515168,
+        "active": {
+          "preset": "moonlight",
+          "elevation": 16,
+          "azimuth": 18
+        }
+      }
+    },
+    "mangrove": {
+      "sunset": {
+        "calls": 20,
+        "triangles": 4978370,
+        "active": {
+          "preset": "sunset",
+          "elevation": 9,
+          "azimuth": 13
+        }
+      },
+      "moonlight": {
+        "calls": 20,
+        "triangles": 4978370,
+        "active": {
+          "preset": "moonlight",
+          "elevation": 16,
+          "azimuth": 18
+        }
+      }
+    }
+  },
+  "protectedRGBMatches": [
+    "mangrove-hero.png",
+    "mangrove-inspection.png",
+    "puget-hero.png",
+    "puget-inspection.png",
+    "rainforest-hero.png",
+    "rainforest-inspection.png"
+  ],
+  "mobileUI": {
+    "original": {
+      "seed": "1",
+      "calls": 18,
+      "triangles": 1004132,
+      "adapter": "temperate",
+      "pixelRatio": 0.65,
+      "position": [
+        0,
+        1.998704728473927,
+        33.99999999999999
+      ],
+      "preset": "original"
+    },
+    "sunset": {
+      "seed": "1",
+      "calls": 18,
+      "triangles": 1002624,
+      "adapter": "temperate",
+      "pixelRatio": 0.65,
+      "position": [
+        0,
+        1.998704728473927,
+        33.99999999999999
+      ],
+      "preset": "sunset"
+    },
+    "moonlight": {
+      "seed": "1",
+      "calls": 18,
+      "triangles": 1002624,
+      "adapter": "temperate",
+      "pixelRatio": 0.65,
+      "position": [
+        0,
+        1.998704728473927,
+        33.99999999999999
+      ],
+      "preset": "moonlight"
+    },
+    "packagedPreset": "moonlight",
+    "diagramMoonlight": true
+  },
+  "holdout": "georgia-moonlight-holdout.png",
+  "typeScriptNoEmit": true,
+  "environmentRegistryTests": 8
+}

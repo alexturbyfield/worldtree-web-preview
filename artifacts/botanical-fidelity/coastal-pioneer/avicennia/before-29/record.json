@@ -1,0 +1,62 @@
+{
+  "url": "http://localhost:3001/lab?species=avicennia&structure=29&appearance=garden",
+  "specimen": "avicennia",
+  "seed": "29",
+  "resolution": [
+    640,
+    360
+  ],
+  "views": [
+    {
+      "view": "front",
+      "position": [
+        0.539,
+        3.087,
+        8.869000000000002
+      ],
+      "target": [
+        0,
+        2.45,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40704
+    },
+    {
+      "view": "side",
+      "position": [
+        8.771,
+        3.087,
+        1.225
+      ],
+      "target": [
+        0,
+        2.45,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 40704
+    },
+    {
+      "view": "wood",
+      "position": [
+        0.539,
+        3.087,
+        8.869000000000002
+      ],
+      "target": [
+        0,
+        2.45,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 32064
+    }
+  ]
+}

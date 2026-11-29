@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -27,
+          3.0083118739069357,
+          -81
+        ],
+        "quaternion": [
+          -0.0024599552941897453,
+          0.9238604443126958,
+          0.00593885743406438,
+          0.38267552577435204
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          35,
+          41.00831187390693,
+          -39
+        ],
+        "quaternion": [
+          -0.16342981203099274,
+          0.27645040151138733,
+          0.04776809516185442,
+          0.9458245509227994
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "desert-mojave",
+    "name": "Mojave rockland",
+    "family": "desert",
+    "biome": 13,
+    "eco": 433,
+    "lat": 34,
+    "lon": -116.15,
+    "area": "CAL"
+  },
+  "query": "lat=34&lon=-116.15&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=fidelity",
+  "errors": []
+}

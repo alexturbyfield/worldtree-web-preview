@@ -1,0 +1,80 @@
+{
+  "key": "colophospermum-mopane",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=acacia&structure=29&appearance=garden&wind=0&study=colophospermum-mopane-botanical",
+  "fit": {
+    "height": 6.409521102905273,
+    "width": 6.902064561843872,
+    "depth": 7.295199155807495
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 34752
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 34752
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.8080510595591393,
+        4.820862670570915,
+        13.46751765931899
+      ],
+      "target": [
+        0,
+        3.2047605514526367,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 20352
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8080510595591393,
+        4.820862670570915,
+        13.46751765931899
+      ],
+      "target": [
+        0,
+        3.2047605514526367,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 34752
+    }
+  ]
+}

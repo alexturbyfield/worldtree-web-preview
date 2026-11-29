@@ -1,0 +1,58 @@
+{
+  "url": "http://localhost:3001/explore?lat=10.85&lon=-85.61&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=dryforest&drySeason=flowering&referenceScene=tropical-dry-forest&autoEnvironment=bounded-auto-v1",
+  "seed": 29,
+  "habitat": "retained",
+  "resolution": [
+    640,
+    360
+  ],
+  "fov": 38,
+  "exposure": 1.15,
+  "views": [
+    {
+      "view": "front",
+      "calls": 2,
+      "triangles": 207480,
+      "position": [
+        2,
+        12,
+        53
+      ],
+      "target": [
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "view": "side",
+      "calls": 2,
+      "triangles": 207480,
+      "position": [
+        48,
+        15,
+        19
+      ],
+      "target": [
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "view": "branches",
+      "calls": 1,
+      "triangles": 5880,
+      "position": [
+        2,
+        12,
+        53
+      ],
+      "target": [
+        0,
+        8,
+        0
+      ]
+    }
+  ]
+}

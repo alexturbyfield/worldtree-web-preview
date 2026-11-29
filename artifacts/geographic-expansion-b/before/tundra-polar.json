@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.2644246064728026,
+          34
+        ],
+        "quaternion": [
+          -0.027295514261857785,
+          0,
+          0,
+          0.9996274080382055
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.2644246064728,
+          76
+        ],
+        "quaternion": [
+          -0.16071187592441755,
+          0.27658649373529565,
+          0.04697368299819052,
+          0.9462901656075982
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tundra-polar",
+    "name": "High-Arctic sparse tundra",
+    "family": "tundra",
+    "biome": 11,
+    "eco": 778,
+    "lat": 79.8425808130001,
+    "lon": 22.698212507857455,
+    "area": "SVA"
+  },
+  "query": "lat=79.8425808130001&lon=22.698212507857455&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

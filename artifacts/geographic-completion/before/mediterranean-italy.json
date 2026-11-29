@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          16
+        ],
+        "quaternion": [
+          -0.06562197776538489,
+          0,
+          0,
+          0.997844555045604
+        ],
+        "fov": 47
+      },
+      "calls": 6,
+      "triangles": 257126,
+      "textures": 7
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.7,
+          58
+        ],
+        "quaternion": [
+          -0.15864142630254027,
+          0.27668858962333825,
+          0.04636852147143735,
+          0.9466394680391773
+        ],
+        "fov": 47
+      },
+      "calls": 6,
+      "triangles": 257126,
+      "textures": 7
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mediterranean-italy",
+    "name": "Italian sclerophyll woodland",
+    "family": "mediterranean",
+    "biome": 12,
+    "eco": 795,
+    "lat": 42.60179595000011,
+    "lon": 11.949126036466533,
+    "area": "ITA"
+  },
+  "query": "lat=42.60179595000011&lon=11.949126036466533&habitat=forest&seed=29&density=36&structure=mediterranean-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

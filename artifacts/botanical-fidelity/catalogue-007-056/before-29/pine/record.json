@@ -1,0 +1,63 @@
+{
+  "key": "pine",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&editor=previous",
+  "fit": {
+    "height": 10.847077369689941,
+    "width": 1.1328293681144714,
+    "depth": 0.771137148141861
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.367495671045528,
+        8.158530026936027,
+        22.79159451742547
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 516
+    },
+    {
+      "view": "side",
+      "camera": [
+        22.79159451742547,
+        8.158530026936027,
+        -1.367495671045528
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 516
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.367495671045528,
+        8.158530026936027,
+        22.79159451742547
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 516
+    }
+  ]
+}

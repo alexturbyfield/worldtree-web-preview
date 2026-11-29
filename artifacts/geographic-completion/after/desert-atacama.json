@@ -1,0 +1,166 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          54,
+          3.003443154367357,
+          9
+        ],
+        "quaternion": [
+          0.0024599552941897444,
+          0.9238604443126958,
+          0.005938857434064377,
+          -0.3826755257743521
+        ],
+        "fov": 47
+      },
+      "calls": 17,
+      "triangles": 897832,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          116,
+          41.00344315436736,
+          51
+        ],
+        "quaternion": [
+          -0.1634120634766489,
+          0.2764512978374778,
+          0.04776290752428485,
+          0.9458276175387904
+        ],
+        "fov": 47
+      },
+      "calls": 17,
+      "triangles": 897832,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "desert",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "desert-atacama",
+          "name": "Atacama rockland study",
+          "family": "desert",
+          "biome": 13,
+          "eco": 598,
+          "lat": -22.359061640499903,
+          "lon": -69.33837508798246,
+          "area": "CLN"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "3432260780",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "desert-atacama",
+        "name": "Atacama rockland study",
+        "family": "desert",
+        "biome": 13,
+        "eco": 598,
+        "lat": -22.359061640499903,
+        "lon": -69.33837508798246,
+        "area": "CLN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3432260780",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "desert-atacama",
+      "name": "Atacama rockland study",
+      "family": "desert",
+      "biome": 13,
+      "eco": 598,
+      "lat": -22.359061640499903,
+      "lon": -69.33837508798246,
+      "area": "CLN"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "3432260780",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "none",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "desert-atacama",
+    "name": "Atacama rockland study",
+    "family": "desert",
+    "biome": 13,
+    "eco": 598,
+    "lat": -22.359061640499903,
+    "lon": -69.33837508798246,
+    "area": "CLN"
+  },
+  "query": "lat=-22.359061640499903&lon=-69.33837508798246&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=desert-atacama&artPass=fidelity",
+  "errors": []
+}

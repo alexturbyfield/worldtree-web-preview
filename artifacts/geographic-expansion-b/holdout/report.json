@@ -1,0 +1,665 @@
+[
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.6382303284253106,
+            34
+          ],
+          "quaternion": [
+            0.013084978087929383,
+            0,
+            0,
+            0.9999143880095128
+          ],
+          "fov": 47
+        },
+        "calls": 15,
+        "triangles": 682836,
+        "textures": 10
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.63823032842531,
+            76
+          ],
+          "quaternion": [
+            -0.15841441210685603,
+            0.2766997011079474,
+            0.04630216860981576,
+            0.9466774839540867
+          ],
+          "fov": 47
+        },
+        "calls": 15,
+        "triangles": 682836,
+        "textures": 10
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "boreal",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "boreal-siberia",
+            "name": "East Siberian taiga",
+            "family": "boreal",
+            "biome": 6,
+            "eco": 710,
+            "lat": 61.374604867000016,
+            "lon": 113.46115642698791,
+            "area": "YAK"
+          },
+          "inputSeed": "62417",
+          "effectiveSeed": "2079279858",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Larix sibirica",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262455-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Picea obovata",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Larix gmelinii",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77092562-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Pinus sibirica",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77095028-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Betula pubescens",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Betula pendula",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Pinus sylvestris",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "regional-candidate-architecture",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "boreal-siberia",
+          "name": "East Siberian taiga",
+          "family": "boreal",
+          "biome": 6,
+          "eco": 710,
+          "lat": 61.374604867000016,
+          "lon": 113.46115642698791,
+          "area": "YAK"
+        },
+        "inputSeed": "62417",
+        "effectiveSeed": "2079279858",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Larix sibirica",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262455-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea obovata",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Larix gmelinii",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77092562-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Pinus sibirica",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77095028-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pubescens",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pendula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Pinus sylvestris",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "boreal-siberia",
+        "name": "East Siberian taiga",
+        "family": "boreal",
+        "biome": 6,
+        "eco": 710,
+        "lat": 61.374604867000016,
+        "lon": 113.46115642698791,
+        "area": "YAK"
+      },
+      "inputSeed": "62417",
+      "effectiveSeed": "2079279858",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Larix sibirica",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262455-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea obovata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Larix gmelinii",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77092562-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus sibirica",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77095028-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pubescens",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pendula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus sylvestris",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "boreal-siberia",
+      "name": "East Siberian taiga",
+      "family": "boreal",
+      "biome": 6,
+      "eco": 710,
+      "lat": 61.374604867000016,
+      "lon": 113.46115642698791,
+      "area": "YAK"
+    },
+    "query": "lat=61.374604867000016&lon=113.46115642698791&habitat=forest&seed=62417&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=boreal-siberia",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            2.3321777576260567,
+            34
+          ],
+          "quaternion": [
+            -0.027896423900651997,
+            0,
+            0,
+            0.999610819035866
+          ],
+          "fov": 47
+        },
+        "calls": 16,
+        "triangles": 1036628,
+        "textures": 5
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            40.332177757626056,
+            76
+          ],
+          "quaternion": [
+            -0.16095993621978968,
+            0.2765741702867191,
+            0.04704618732067587,
+            0.9462480031793579
+          ],
+          "fov": 47
+        },
+        "calls": 16,
+        "triangles": 1036628,
+        "textures": 5
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "tundra",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "tundra-chukchi",
+            "name": "Chukchi tundra",
+            "family": "tundra",
+            "biome": 11,
+            "eco": 772,
+            "lat": 66.5,
+            "lon": 179.5,
+            "area": "MAG"
+          },
+          "inputSeed": "62417",
+          "effectiveSeed": "3545176493",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "none",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "tundra-chukchi",
+          "name": "Chukchi tundra",
+          "family": "tundra",
+          "biome": 11,
+          "eco": 772,
+          "lat": 66.5,
+          "lon": 179.5,
+          "area": "MAG"
+        },
+        "inputSeed": "62417",
+        "effectiveSeed": "3545176493",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "tundra-chukchi",
+        "name": "Chukchi tundra",
+        "family": "tundra",
+        "biome": 11,
+        "eco": 772,
+        "lat": 66.5,
+        "lon": 179.5,
+        "area": "MAG"
+      },
+      "inputSeed": "62417",
+      "effectiveSeed": "3545176493",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No named moss, lichen, sedge or heath catalogue is available here. Sparse polar-desert coverage follows the existing source-classification adapter, not measured soil or phenology."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "tundra-chukchi",
+      "name": "Chukchi tundra",
+      "family": "tundra",
+      "biome": 11,
+      "eco": 772,
+      "lat": 66.5,
+      "lon": 179.5,
+      "area": "MAG"
+    },
+    "query": "lat=66.5&lon=179.5&habitat=grassland&seed=62417&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=tundra-chukchi",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            90,
+            2.1198376808444457,
+            -36
+          ],
+          "quaternion": [
+            -0.005938857434064381,
+            0.3826755257743522,
+            0.002459955294189746,
+            0.9238604443126958
+          ],
+          "fov": 47
+        },
+        "calls": 20,
+        "triangles": 5670838,
+        "textures": 14
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            152,
+            40.11983768084445,
+            6
+          ],
+          "quaternion": [
+            -0.1601821678516215,
+            0.27661274377467354,
+            0.04681885723344864,
+            0.9463799753223627
+          ],
+          "fov": 47
+        },
+        "calls": 20,
+        "triangles": 5670838,
+        "textures": 14
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "mangrove",
+        "sceneId": null,
+        "variant": "rebuild",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "mangrove-sundarbans",
+            "name": "Sundarbans tidal mangrove",
+            "family": "mangrove",
+            "biome": 14,
+            "eco": 323,
+            "lat": 22.160026979000122,
+            "lon": 89.11163382745804,
+            "area": "BAN"
+          },
+          "inputSeed": "62417",
+          "effectiveSeed": "1827811824",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Avicennia marina",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "regional-candidate-architecture",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "mangrove-sundarbans",
+          "name": "Sundarbans tidal mangrove",
+          "family": "mangrove",
+          "biome": 14,
+          "eco": 323,
+          "lat": 22.160026979000122,
+          "lon": 89.11163382745804,
+          "area": "BAN"
+        },
+        "inputSeed": "62417",
+        "effectiveSeed": "1827811824",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Avicennia marina",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "mangrove-sundarbans",
+        "name": "Sundarbans tidal mangrove",
+        "family": "mangrove",
+        "biome": 14,
+        "eco": 323,
+        "lat": 22.160026979000122,
+        "lon": 89.11163382745804,
+        "area": "BAN"
+      },
+      "inputSeed": "62417",
+      "effectiveSeed": "1827811824",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Avicennia marina",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "mangrove-sundarbans",
+      "name": "Sundarbans tidal mangrove",
+      "family": "mangrove",
+      "biome": 14,
+      "eco": 323,
+      "lat": 22.160026979000122,
+      "lon": 89.11163382745804,
+      "area": "BAN"
+    },
+    "query": "lat=22.160026979000122&lon=89.11163382745804&habitat=coastal&seed=62417&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=mangrove-sundarbans&artPass=fidelity",
+    "errors": []
+  }
+]

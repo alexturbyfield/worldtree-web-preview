@@ -1,0 +1,43 @@
+{
+  "key": "medemia-argun",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=medemia-argun-botanical",
+  "fit": {
+    "height": 6.878497123718262,
+    "width": 3.372325301170349,
+    "depth": 3.1226680278778076
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 1192
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 1192,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 16.700000000000045,
+    "p95FrameMs": 16.799999999999955,
+    "samples": 15
+  }
+}

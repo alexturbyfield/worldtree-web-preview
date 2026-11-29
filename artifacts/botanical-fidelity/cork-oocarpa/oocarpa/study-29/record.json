@@ -1,0 +1,43 @@
+{
+  "url": "http://localhost:3001/lab?study=oocarpa&structure=29&version=study",
+  "seed": "29",
+  "version": "study",
+  "records": [
+    {
+      "view": "front",
+      "calls": 2,
+      "triangles": 24360,
+      "position": [
+        0,
+        14.520000000000001,
+        45.099999999999994
+      ],
+      "fov": 38,
+      "exposure": 1.12
+    },
+    {
+      "view": "side",
+      "calls": 2,
+      "triangles": 24360,
+      "position": [
+        45.099999999999994,
+        14.520000000000001,
+        9.470999999999998
+      ],
+      "fov": 38,
+      "exposure": 1.12
+    },
+    {
+      "view": "scaffold",
+      "calls": 1,
+      "triangles": 16920,
+      "position": [
+        0,
+        14.520000000000001,
+        45.099999999999994
+      ],
+      "fov": 38,
+      "exposure": 1.12
+    }
+  ]
+}

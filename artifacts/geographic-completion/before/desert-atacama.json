@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          54,
+          3.003443154367357,
+          9
+        ],
+        "quaternion": [
+          0.0024599552941897444,
+          0.9238604443126958,
+          0.005938857434064377,
+          -0.3826755257743521
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          116,
+          41.00344315436736,
+          51
+        ],
+        "quaternion": [
+          -0.1634120634766489,
+          0.2764512978374778,
+          0.04776290752428485,
+          0.9458276175387904
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "desert-atacama",
+    "name": "Atacama rockland study",
+    "family": "desert",
+    "biome": 13,
+    "eco": 598,
+    "lat": -22.359061640499903,
+    "lon": -69.33837508798246,
+    "area": "CLN"
+  },
+  "query": "lat=-22.359061640499903&lon=-69.33837508798246&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=fidelity",
+  "errors": []
+}

@@ -1,0 +1,80 @@
+{
+  "key": "diplotropis-strigulosa",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=diplotropis-strigulosa-botanical",
+  "fit": {
+    "height": 10.51542854309082,
+    "width": 6.288619518280029,
+    "depth": 6.745171308517456
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.7735493845621546,
+        15.887098769124309,
+        46.225823076035915
+      ],
+      "target": [
+        0,
+        10.34,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28296
+    },
+    {
+      "view": "side",
+      "camera": [
+        46.225823076035915,
+        15.887098769124309,
+        -2.7735493845621546
+      ],
+      "target": [
+        0,
+        10.34,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28296
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.7735493845621546,
+        15.887098769124309,
+        46.225823076035915
+      ],
+      "target": [
+        0,
+        10.34,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15408
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.3256845620044027,
+        7.909083395554216,
+        22.09474270007338
+      ],
+      "target": [
+        0,
+        5.25771427154541,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 28296
+    }
+  ]
+}

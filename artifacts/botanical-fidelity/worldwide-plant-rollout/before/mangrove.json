@@ -1,0 +1,70 @@
+{
+  "query": "lat=22.160026979&lon=89.1116338275&habitat=coastal&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "mangrove",
+    "sceneId": null,
+    "variant": "rebuild",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:323",
+        "name": "Sundarbans mangroves · biome art encounter",
+        "family": "mangrove",
+        "biome": 14,
+        "eco": 323,
+        "lat": 22.160026979,
+        "lon": 89.1116338275,
+        "area": "BAN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3031665411",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Avicennia marina",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Country-native supported mangrove root profiles only. Tide, salinity and shoreline are unmeasured; water color remains environment-derived."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Avicennia marina",
+      null
+    ]
+  ],
+  "sourceModels": [
+    "avicennia"
+  ],
+  "position": [
+    63,
+    2.0720502780443995,
+    72
+  ],
+  "quaternion": [
+    -0.005938857434064379,
+    0.3826755257743522,
+    0.0024599552941897453,
+    0.9238604443126958
+  ],
+  "fov": 47,
+  "calls": 20,
+  "triangles": 5641414,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [],
+  "errors": []
+}

@@ -1,0 +1,271 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.6390717472856093,
+          34
+        ],
+        "quaternion": [
+          0.013049880995570251,
+          0,
+          0,
+          0.9999148466774566
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 681014,
+      "textures": 11
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.63907174728561,
+          76
+        ],
+        "quaternion": [
+          -0.1584175050315468,
+          0.27669954983091777,
+          0.046303072625546546,
+          0.9466769663873632
+        ],
+        "fov": 47
+      },
+      "calls": 16,
+      "triangles": 681014,
+      "textures": 11
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "boreal",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "boreal-canada",
+          "name": "Canadian Shield forest",
+          "family": "boreal",
+          "biome": 6,
+          "eco": 370,
+          "lat": 50.03395423650011,
+          "lon": -79.9693233989495,
+          "area": "ONT"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "2695764206",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Betula pendula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Pinus strobus",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:197100-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea laxa",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195881-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula papyrifera",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:32197-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Populus tremuloides",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "boreal-canada",
+        "name": "Canadian Shield forest",
+        "family": "boreal",
+        "biome": 6,
+        "eco": 370,
+        "lat": 50.03395423650011,
+        "lon": -79.9693233989495,
+        "area": "ONT"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2695764206",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Betula pendula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus strobus",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:197100-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea laxa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195881-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula papyrifera",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:32197-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Populus tremuloides",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "boreal-canada",
+      "name": "Canadian Shield forest",
+      "family": "boreal",
+      "biome": 6,
+      "eco": 370,
+      "lat": 50.03395423650011,
+      "lon": -79.9693233989495,
+      "area": "ONT"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "2695764206",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Betula pendula",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Pinus strobus",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:197100-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Picea laxa",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195881-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Betula papyrifera",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:32197-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Populus tremuloides",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Genus-level conifer architecture and birch/aspen alternatives are approximations. Country-native range does not establish the local canopy or needle anatomy."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "boreal-canada",
+    "name": "Canadian Shield forest",
+    "family": "boreal",
+    "biome": 6,
+    "eco": 370,
+    "lat": 50.03395423650011,
+    "lon": -79.9693233989495,
+    "area": "ONT"
+  },
+  "query": "lat=50.03395423650011&lon=-79.9693233989495&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=boreal-canada",
+  "errors": []
+}

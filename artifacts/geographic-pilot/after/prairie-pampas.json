@@ -1,0 +1,278 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.7,
+          34
+        ],
+        "quaternion": [
+          0.0033707290692054958,
+          0,
+          0,
+          0.9999943190766345
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 889250,
+      "textures": 8
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          38,
+          76
+        ],
+        "quaternion": [
+          -0.14225669339427574,
+          0.2709366497614252,
+          0.04052142593573312,
+          0.9511647486322844
+        ],
+        "fov": 47
+      },
+      "calls": 14,
+      "triangles": 889250,
+      "textures": 8
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "prairie",
+      "sceneId": null,
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "prairie-pampas",
+          "name": "Humid Pampas grassland",
+          "family": "prairie",
+          "biome": 8,
+          "eco": 576,
+          "lat": -35,
+          "lon": -61,
+          "area": "AGE"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "3986101559",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "conditional-regional-trees",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "prairie-pampas",
+        "name": "Humid Pampas grassland",
+        "family": "prairie",
+        "biome": 8,
+        "eco": 576,
+        "lat": -35,
+        "lon": -61,
+        "area": "AGE"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3986101559",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "conditional-regional-trees",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "prairie-pampas",
+      "name": "Humid Pampas grassland",
+      "family": "prairie",
+      "biome": 8,
+      "eco": 576,
+      "lat": -35,
+      "lon": -61,
+      "area": "AGE"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "3986101559",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "conditional-regional-trees",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "No regional nonwoody catalogue is loaded here: grasses and forbs remain unnamed functional forms; no Oklahoma shrubs or trees are imported."
+    ]
+  },
+  "dryForest": null,
+  "prairie": {
+    "regionalPlants": [],
+    "communities": [
+      {
+        "x": -7.235184261808172,
+        "z": 22,
+        "rx": 5.754992529982701,
+        "rz": 5.556722821202129
+      },
+      {
+        "x": 6.535118430620059,
+        "z": 19,
+        "rx": 5.041772316209972,
+        "rz": 7.641404144233093
+      },
+      {
+        "x": -9.528501236345619,
+        "z": 16,
+        "rx": 5.828480885596946,
+        "rz": 5.393190287286416
+      },
+      {
+        "x": 8.127837198553607,
+        "z": 13,
+        "rx": 3.4642150418367237,
+        "rz": 9.763875727076083
+      },
+      {
+        "x": -40.668509416049346,
+        "z": -28.69897888926789,
+        "rx": 13.703723917715251,
+        "rz": 10.65061348141171
+      },
+      {
+        "x": 64.49747710931115,
+        "z": -44.05583996279165,
+        "rx": 7.106162425130606,
+        "rz": 16.460154669126496
+      },
+      {
+        "x": -15.054994117002934,
+        "z": -50.23628705134615,
+        "rx": 14.429566680453718,
+        "rz": 8.256229521241039
+      },
+      {
+        "x": 18.443812567042187,
+        "z": -59.06076939729974,
+        "rx": 15.907317125238478,
+        "rz": 19.65608714101836
+      },
+      {
+        "x": -29.937405995791778,
+        "z": -70.62869827914983,
+        "rx": 13.871438203379512,
+        "rz": 14.57164015690796
+      },
+      {
+        "x": 58.36649400857277,
+        "z": -78.31681475695223,
+        "rx": 10.19439857173711,
+        "rz": 15.188419149955735
+      },
+      {
+        "x": -25.5111822495237,
+        "z": -95.3083037440665,
+        "rx": 16.89130585361272,
+        "rz": 9.056626845151186
+      },
+      {
+        "x": 9.165301585802808,
+        "z": -104.55038662953302,
+        "rx": 9.510578044690192,
+        "rz": 24.323282247409225
+      },
+      {
+        "x": -16.570744078839198,
+        "z": -116.48675539484248,
+        "rx": 9.914183052256703,
+        "rz": 11.493627339368686
+      },
+      {
+        "x": 55.24782333616167,
+        "z": -123.27096954872832,
+        "rx": 15.47593545448035,
+        "rz": 17.63449079846032
+      },
+      {
+        "x": -19.65322987618856,
+        "z": -130.50305336201563,
+        "rx": 8.089480953291059,
+        "rz": 20.41932673775591
+      },
+      {
+        "x": 44.483717340976,
+        "z": -139.0528257698752,
+        "rx": 15.514860585331917,
+        "rz": 15.182429266162217
+      },
+      {
+        "x": -51.45643452857621,
+        "z": -149.15833822172135,
+        "rx": 17.2329678311944,
+        "rz": 14.192040553782135
+      },
+      {
+        "x": 53.452350365463644,
+        "z": -158.3319757245481,
+        "rx": 13.771284661255777,
+        "rz": 13.693102879915386
+      }
+    ],
+    "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+    "nearTerrainUnchangedWithin": 70,
+    "regionalShrubs": false,
+    "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+  },
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "prairie-pampas",
+    "name": "Humid Pampas grassland",
+    "family": "prairie",
+    "biome": 8,
+    "eco": 576,
+    "lat": -35,
+    "lon": -61,
+    "area": "AGE"
+  },
+  "query": "lat=-35&lon=-61&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=prairie-pampas",
+  "errors": []
+}

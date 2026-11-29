@@ -1,0 +1,80 @@
+{
+  "key": "vachellia-erioloba",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=acacia&structure=29&appearance=garden&wind=0&study=vachellia-erioloba-botanical",
+  "fit": {
+    "height": 6.56973123550415,
+    "width": 8.502097606658936,
+    "depth": 8.549082279205322
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21432
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21432
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.8282488193168772,
+        4.94136325638583,
+        13.804146988614622
+      ],
+      "target": [
+        0,
+        3.284865617752075,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 12864
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.8282488193168772,
+        4.94136325638583,
+        13.804146988614622
+      ],
+      "target": [
+        0,
+        3.284865617752075,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21432
+    }
+  ]
+}

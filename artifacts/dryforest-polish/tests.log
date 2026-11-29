@@ -1,0 +1,26 @@
+(node:2160) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ catalogue-backed pilot location: woodland-europe (12.7183ms)
+✔ catalogue-backed pilot location: woodland-appalachia (55.4457ms)
+✔ catalogue-backed pilot location: woodland-japan (7.0281ms)
+✔ catalogue-backed pilot location: prairie-oklahoma (28.8684ms)
+✔ catalogue-backed pilot location: prairie-pampas (1.8546ms)
+✔ catalogue-backed pilot location: prairie-mongolia (1.8348ms)
+✔ catalogue-backed pilot location: dryforest-costa-rica (19.5234ms)
+✔ catalogue-backed pilot location: dryforest-nicaragua (19.1496ms)
+✔ catalogue-backed pilot location: dryforest-mexico (6.8115ms)
+✔ pilot rejects unsupported location, missing data, filters and conflicting selectors (6.8725ms)
+✔ every protected reference remains outside the pilot and retains its checkpoint (2.8284ms)
+(node:21396) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ Wave1 preview is explicit and cannot override RESOLVE biome data (1.8713ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 686.6614

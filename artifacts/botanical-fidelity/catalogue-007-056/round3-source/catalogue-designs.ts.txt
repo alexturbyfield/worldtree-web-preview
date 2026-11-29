@@ -1,0 +1,100 @@
+import type {SpeciesDesign} from './species-v1';
+
+/** Catalogue-only adult specimens. Dimensions select an artistic individual, in metres.
+ * The ecological resolver continues to disclose the original mapped fallback. */
+export type Blade = 'fan'|'star'|'tulip'|'maple'|'heart'|'lance'|'oval'|'bipinnate'|'oak';
+export interface SpecimenForm {
+  blade?:Blade;
+  // Each whorl has several limbs around the same leader node.
+  whorls?:{levels:number;arms:number;upperWidth:number;rise:number;hanging:number;spray:number};
+  bole?:{top:number;swelling:number;firstArm:number;rise:number};
+  pillarRoots?:boolean;
+  lowerLeader?:boolean;
+  seedPreset?:string;
+  sprayScale?:number;
+  crownFill?:boolean;
+  leaderBend?:number;
+}
+
+export function catalogueDesigns(base:Record<string,SpeciesDesign>):Record<string,SpeciesDesign>{
+  const designs:Record<string,SpeciesDesign>={};
+  function add(name:string,profile:SpeciesDesign,details:Partial<SpeciesDesign>){
+    const id=name.toLowerCase().replace(/ /g,'-');
+    designs[id]={...profile,...details,name:name+' · botanical study',scientificName:name};
+  }
+  function broad(name:string,height:number,radius:number,trunk:number,baseHeight:number,
+    width:[number,number,number],rise:number,blade:Blade,bark:string,extra:Partial<SpeciesDesign>={}){
+    const emergent=base.mahogany.emergent!;
+    add(name,base.mahogany,{height,radius,trunk,base:baseHeight,branches:13,bark,
+      habit:{blade,crownFill:true},emergent:{...emergent,buttressCount:0,buttressReach:0,leaderTop:.92,
+        limb:.49,forks:3,clusterSize:Math.max(.8,radius*.29),rise,secondaryRise:.48,
+        architecture:{...emergent.architecture!,radiusProfile:width,dominance:.20,
+          apicalBias:.16,curvature:.12,occupancy:.91}},...extra});
+  }
+  function tiers(name:string,height:number,radius:number,trunk:number,baseHeight:number,
+    levels:number,arms:number,upperWidth:number,rise:number,hanging:number,spray:number,
+    template:SpeciesDesign,extra:SpecimenForm={}){
+    add(name,template,{height,radius,trunk,base:baseHeight,
+      habit:{whorls:{levels,arms,upperWidth,rise,hanging,spray},...extra}});
+  }
+  function baobab(name:string,height:number,radius:number,trunk:number,top:number,
+    swelling:number,firstArm:number,rise:number,bark:string){
+    add(name,base.baobab,{height,radius,trunk,bark,habit:{bole:{top,swelling,firstArm,rise}}});
+  }
+  add('Avicennia marina',base.avicennia,{habit:{lowerLeader:true,seedPreset:'avicennia'},roots:{...base.avicennia.roots!,count:32}});
+  add('Rhizophora mangle',base['red-mangrove'],{habit:{seedPreset:'red-mangrove'},roots:{kind:'prop',count:17,
+    structuralCount:12,reach:3.2,height:4.4,branching:.78}});
+  add('Rhizophora mucronata',base['red-mangrove'],{height:15,radius:6.5,trunk:.56,
+    base:.32,roots:{kind:'prop',count:19,structuralCount:12,reach:3.7,height:5.2}});
+  add('Rhizophora stylosa',base['stilt-mangrove'],{habit:{seedPreset:'stilt-mangrove'},base:.44,
+    roots:{...base['stilt-mangrove'].roots!,count:17,structuralCount:8,reach:3.25}});
+  add('Cecropia peltata',base.cecropia,{habit:{seedPreset:'cecropia'}});
+  add('Pandanus tectorius',base.pandanus,{habit:{seedPreset:'pandanus'}});
+  baobab('Adansonia grandidieri',24,8.8,2.05,.83,.035,.88,.025,'#a88974');
+  baobab('Adansonia gregorii',12,7.4,2.05,.60,.48,.54,.23,'#948b7f');
+  baobab('Adansonia za',20,7.4,1.38,.73,.13,.74,.27,'#968e80');
+  tiers('Araucaria angustifolia',23,8,.60,.68,4,6,.63,.45,.12,1.50,base.ponderosa);
+  tiers('Araucaria heterophylla',23,6.1,.45,.15,8,5,.035,.04,.15,1.15,base.cedar);
+  tiers('Tsuga heterophylla',23,5.3,.48,.14,9,5,.025,.03,.62,1.14,base.cedar,{leaderBend:1.05});
+  tiers('Abies alba',22,5.0,.55,.19,9,5,.13,.12,.10,1.28,base.cedar);
+  tiers('Austrocedrus chilensis',15,3.65,.37,.13,8,5,.10,.29,.08,1.08,base.cedar);
+  tiers('Taxodium distichum',20,5.8,.66,.16,8,5,.14,.19,.27,1.29,base.cedar);
+  tiers('Pinus taeda',22,5.7,.50,.45,6,4,.43,.23,.13,1.52,base.ponderosa);
+  tiers('Pinus sylvestris',18,5.6,.48,.52,5,4,.52,.30,.14,1.34,base.ponderosa);
+  broad('Agathis australis',23,7.1,1.14,.61,[.82,1,.52],.53,'oval','#929182');
+  broad('Ficus benghalensis',13,8.5,.95,.27,[1.06,1.06,.66],.15,'oval','#a09b85',
+    {habit:{blade:'oval',pillarRoots:true}});
+  broad('Ficus religiosa',17,7,.66,.38,[1,.98,.55],.35,'heart','#928b7a');
+  broad('Salix nigra',13,5.8,.50,.22,[.85,1,.63],.41,'lance','#766950',
+    {branching:{leaders:2,forkHeight:.19,leaderSpread:1.65,secondaryStart:.21}});
+  broad('Prunus serrulata',9,4.6,.32,.25,[.53,.93,.87],.59,'oval','#7d6c62');
+  broad('Fagus sylvatica',18,7.3,.75,.22,[.72,1,.42],.40,'oval','#a6a297');
+  broad('Ginkgo biloba',16,4.8,.45,.30,[.83,.98,.34],.72,'fan','#958d7c');
+  broad('Liquidambar styraciflua',18,5.0,.48,.19,[1,.80,.12],.44,'star','#8e8071');
+  broad('Liriodendron tulipifera',22,5.9,.60,.34,[.91,1,.24],.49,'tulip','#918777');
+  broad('Zelkova serrata',15,6.6,.59,.23,[.58,1.02,.91],.62,'oval','#9b8b78',
+    {branching:{leaders:3,forkHeight:.24,leaderSpread:1.65,secondaryStart:.28}});
+  broad('Acer saccharum',17,6.5,.57,.24,[.75,1,.55],.48,'maple','#928574');
+  broad('Angophora costata',15,6.7,.55,.31,[.89,1,.64],.39,'lance','#bd8069',
+    {branching:{leaders:2,forkHeight:.29,leaderSpread:2.1,secondaryStart:.27}});
+  broad('Artocarpus hirsutus',22,6.0,.69,.51,[.85,1,.51],.31,'oval','#868377');
+  broad('Quercus falcata',18,7.4,.70,.31,[.78,1.12,.62],.42,'oak','#817363');
+  broad('Salix tenuijulis',3.2,1.45,.048,.075,[.65,1,.48],.84,'lance','#9b926e',
+    {habit:{blade:'lance',crownFill:true},branching:{leaders:6,forkHeight:.045,leaderSpread:.68,secondaryStart:.26}});
+  broad('Vachellia tortilis',8,6,.48,.23,[1.04,1.14,.83],.10,'bipinnate','#857965',
+    {branching:{leaders:3,forkHeight:.26,leaderSpread:1.55,secondaryStart:.38}});
+  tiers('Pinus ponderosa',23,5.1,.62,.52,5,4,.48,.28,.17,1.65,base.ponderosa);
+  tiers('Picea abies',21,4.7,.46,.12,9,6,.032,.10,.82,1.19,base.cedar);
+  for(const [name,key,branches,scale] of [
+    ['Betula papyrifera','birch',14,1.48],['Populus tremuloides','aspen',18,1.42],
+    ['Fraxinus excelsior','ash',13,1.36],['Acer macrophyllum','maple',14,1.41],
+    ['Betula pendula','silver-birch',18,1.20]
+  ] as const){
+    add(name,base[key],{branches,habit:{seedPreset:key,sprayScale:scale}});
+  }
+  // Mature umbrella thorn carries most sprays beyond the first major fork.
+  const thorn=designs['vachellia-tortilis'];
+  thorn.base=.50;thorn.emergent={...thorn.emergent!,leaderTop:.70,clusterSize:1.02,
+    secondaryRise:.19,architecture:{...thorn.emergent!.architecture!,leafInterval:[.60,.99],apicalBias:.06}};
+  return designs;
+}

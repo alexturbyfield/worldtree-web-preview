@@ -1,0 +1,80 @@
+{
+  "key": "cedrus-libani",
+  "seed": "557",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=557&appearance=garden&wind=0&study=cedrus-libani-botanical",
+  "fit": {
+    "height": 9.077876091003418,
+    "width": 9.08940076828003,
+    "depth": 8.825387477874756
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21260
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21260
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 11564
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.1444517111515466,
+        6.827841467804802,
+        19.074195185859114
+      ],
+      "target": [
+        0,
+        4.538938045501709,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21260
+    }
+  ]
+}

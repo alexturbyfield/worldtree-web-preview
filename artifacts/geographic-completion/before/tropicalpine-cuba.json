@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.0130753142744555,
+          34
+        ],
+        "quaternion": [
+          0.005308148775636374,
+          0,
+          0,
+          0.9999859116790474
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 221732,
+      "textures": 5
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.01307531427445,
+          76
+        ],
+        "quaternion": [
+          -0.1597907358975838,
+          0.27663208417236423,
+          0.04670444751469842,
+          0.9464461449602453
+        ],
+        "fov": 47
+      },
+      "calls": 4,
+      "triangles": 221732,
+      "textures": 5
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tropicalpine-cuba",
+    "name": "Cuban pine forest",
+    "family": "tropicalpine",
+    "biome": 3,
+    "eco": 554,
+    "lat": 22.43424454550015,
+    "lon": -84.18066863974116,
+    "area": "CUB"
+  },
+  "query": "lat=22.43424454550015&lon=-84.18066863974116&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

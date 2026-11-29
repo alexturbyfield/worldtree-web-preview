@@ -1,0 +1,321 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.6678502085046538,
+          34
+        ],
+        "quaternion": [
+          0.02344389738762827,
+          0,
+          0,
+          0.9997251540674958
+        ],
+        "fov": 47
+      },
+      "calls": 21,
+      "triangles": 811924,
+      "textures": 19
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.66785020850465,
+          76
+        ],
+        "quaternion": [
+          -0.15852328077563432,
+          0.276694374440504,
+          0.04633398929703138,
+          0.9466592597344252
+        ],
+        "fov": 47
+      },
+      "calls": 21,
+      "triangles": 811924,
+      "textures": 19
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "rainforest",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "rainforest-amazon",
+          "name": "Amazon moist forest",
+          "family": "rainforest",
+          "biome": 1,
+          "eco": 473,
+          "lat": -3.12,
+          "lon": -60.02,
+          "area": "BZN"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "3274617932",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Swietenia macrophylla",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:246905-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Hevea brasiliensis",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Swartzia lanata",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77128829-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Euterpe precatoria",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666949-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Cecropia peltata",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850956-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Theobroma cacao",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320783-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Bertholletia excelsa",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:591270-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "rainforest-amazon",
+        "name": "Amazon moist forest",
+        "family": "rainforest",
+        "biome": 1,
+        "eco": 473,
+        "lat": -3.12,
+        "lon": -60.02,
+        "area": "BZN"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3274617932",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Swietenia macrophylla",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:246905-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Hevea brasiliensis",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Swartzia lanata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77128829-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Euterpe precatoria",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666949-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Cecropia peltata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850956-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Theobroma cacao",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320783-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Bertholletia excelsa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:591270-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "rainforest-amazon",
+      "name": "Amazon moist forest",
+      "family": "rainforest",
+      "biome": 1,
+      "eco": 473,
+      "lat": -3.12,
+      "lon": -60.02,
+      "area": "BZN"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "3274617932",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Swietenia macrophylla",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:246905-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Hevea brasiliensis",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Swartzia lanata",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77128829-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Euterpe precatoria",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666949-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Cecropia peltata",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850956-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Theobroma cacao",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320783-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      },
+      {
+        "scientificName": "Bertholletia excelsa",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:591270-1",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": {
+    "family": "rainforest",
+    "sourceBiome": 1,
+    "treeIdentity": "regional-candidate-architecture",
+    "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+  },
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "rainforest-amazon",
+    "name": "Amazon moist forest",
+    "family": "rainforest",
+    "biome": 1,
+    "eco": 473,
+    "lat": -3.12,
+    "lon": -60.02,
+    "area": "BZN"
+  },
+  "query": "lat=-3.12&lon=-60.02&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=rainforest-amazon",
+  "errors": []
+}

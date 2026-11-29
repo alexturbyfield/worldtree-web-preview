@@ -1,0 +1,80 @@
+{
+  "key": "pinus-sylvestris",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=pine&structure=311&appearance=garden&wind=0&study=pinus-sylvestris-botanical",
+  "fit": {
+    "height": 8.370857238769531,
+    "width": 7.042712926864624,
+    "depth": 7.410437822341919
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.367495671045528,
+        8.158530026936027,
+        22.79159451742547
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14280
+    },
+    {
+      "view": "side",
+      "camera": [
+        22.79159451742547,
+        8.158530026936027,
+        -1.367495671045528
+      ],
+      "target": [
+        0,
+        5.423538684844971,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14280
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.055317542856677,
+        6.29606370509812,
+        17.58862571427795
+      ],
+      "target": [
+        0,
+        4.185428619384766,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 7784
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.055317542856677,
+        6.29606370509812,
+        17.58862571427795
+      ],
+      "target": [
+        0,
+        4.185428619384766,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 14280
+    }
+  ]
+}

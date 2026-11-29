@@ -1,0 +1,80 @@
+{
+  "key": "rhizophora-stylosa",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=stilt-mangrove&structure=29&appearance=garden&wind=0&study=rhizophora-stylosa-botanical",
+  "fit": {
+    "height": 7.96483039855957,
+    "width": 6.400602579116821,
+    "depth": 5.165133953094482
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.0105856833189835,
+        6.0291917676389435,
+        16.84309472198306
+      ],
+      "target": [
+        0,
+        4.008020401000977,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22588
+    },
+    {
+      "view": "side",
+      "camera": [
+        16.84309472198306,
+        6.0291917676389435,
+        -1.0105856833189835
+      ],
+      "target": [
+        0,
+        4.008020401000977,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22588
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.0105856833189835,
+        6.0291917676389435,
+        16.84309472198306
+      ],
+      "target": [
+        0,
+        4.008020401000977,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 14524
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.004129565912129,
+        5.990674331104043,
+        16.735492765202153
+      ],
+      "target": [
+        0,
+        3.982415199279785,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 22588
+    }
+  ]
+}

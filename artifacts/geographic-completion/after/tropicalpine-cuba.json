@@ -1,0 +1,171 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          2.0130753142744555,
+          34
+        ],
+        "quaternion": [
+          0.005308148775636374,
+          0,
+          0,
+          0.9999859116790474
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 708628,
+      "textures": 7
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          40.01307531427445,
+          76
+        ],
+        "quaternion": [
+          -0.1597907358975838,
+          0.27663208417236423,
+          0.04670444751469842,
+          0.9464461449602453
+        ],
+        "fov": 47
+      },
+      "calls": 10,
+      "triangles": 708628,
+      "textures": 7
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "tropicalpine",
+      "sceneId": null,
+      "variant": "original",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "tropicalpine-cuba",
+          "name": "Cuban pine forest",
+          "family": "tropicalpine",
+          "biome": 3,
+          "eco": 554,
+          "lat": 22.43424454550015,
+          "lon": -84.18066863974116,
+          "area": "CUB"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "3550858274",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "tropicalpine-cuba",
+        "name": "Cuban pine forest",
+        "family": "tropicalpine",
+        "biome": 3,
+        "eco": 554,
+        "lat": 22.43424454550015,
+        "lon": -84.18066863974116,
+        "area": "CUB"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "3550858274",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "tropicalpine-cuba",
+      "name": "Cuban pine forest",
+      "family": "tropicalpine",
+      "biome": 3,
+      "eco": 554,
+      "lat": 22.43424454550015,
+      "lon": -84.18066863974116,
+      "area": "CUB"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "3550858274",
+    "eligibleTreeCandidates": [],
+    "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": {
+    "family": "tropicalpine",
+    "sourceBiome": 3,
+    "treeIdentity": "unnamed-conifer-growth-forms",
+    "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+  },
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "tropicalpine-cuba",
+    "name": "Cuban pine forest",
+    "family": "tropicalpine",
+    "biome": 3,
+    "eco": 554,
+    "lat": 22.43424454550015,
+    "lon": -84.18066863974116,
+    "area": "CUB"
+  },
+  "query": "lat=22.43424454550015&lon=-84.18066863974116&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=tropicalpine-cuba",
+  "errors": []
+}

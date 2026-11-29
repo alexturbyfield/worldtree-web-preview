@@ -1,0 +1,187 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          27,
+          1.9520398298600896,
+          90
+        ],
+        "quaternion": [
+          3.262494003349296e-19,
+          0.9999793390827275,
+          0.006428172965279786,
+          -5.0752003949672715e-17
+        ],
+        "fov": 47
+      },
+      "calls": 20,
+      "triangles": 2486114,
+      "textures": 14
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          89,
+          39.95203982986009,
+          132
+        ],
+        "quaternion": [
+          -0.15956684281204597,
+          0.2766431247038836,
+          0.046639006906995684,
+          0.9464839181221182
+        ],
+        "fov": 47
+      },
+      "calls": 20,
+      "triangles": 2486114,
+      "textures": 14
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "wave",
+      "adapter": "mangrove",
+      "sceneId": null,
+      "variant": "rebuild",
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "mangrove-florida",
+          "name": "Florida tidal mangrove",
+          "family": "mangrove",
+          "biome": 14,
+          "eco": 612,
+          "lat": 25.2,
+          "lon": -80.9,
+          "area": "FLA"
+        },
+        "inputSeed": "29",
+        "effectiveSeed": "2730051665",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Rhizophora mangle",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+        ]
+      }
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "mangrove-florida",
+        "name": "Florida tidal mangrove",
+        "family": "mangrove",
+        "biome": 14,
+        "eco": 612,
+        "lat": 25.2,
+        "lon": -80.9,
+        "area": "FLA"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2730051665",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Rhizophora mangle",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+      ]
+    },
+    "mode": "pilot",
+    "checkpoint": null,
+    "vegetationCoverage": "adapter-generated",
+    "individualInspection": false,
+    "referenceLocation": null,
+    "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+    "limits": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+    ],
+    "notices": []
+  },
+  "pilot": {
+    "schemaVersion": 1,
+    "version": "geographic-pilot-v1",
+    "status": "experimental-unreviewed",
+    "site": {
+      "id": "mangrove-florida",
+      "name": "Florida tidal mangrove",
+      "family": "mangrove",
+      "biome": 14,
+      "eco": 612,
+      "lat": 25.2,
+      "lon": -80.9,
+      "area": "FLA"
+    },
+    "inputSeed": "29",
+    "effectiveSeed": "2730051665",
+    "eligibleTreeCandidates": [
+      {
+        "scientificName": "Rhizophora mangle",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2",
+          "https://doi.org/10.34885/egs6-cp24"
+        ]
+      }
+    ],
+    "renderedTreeIdentity": "regional-candidate-architecture",
+    "limitations": [
+      "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+      "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+      "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+      "Country-native candidates with compatible root profiles only; tidal levels, salinity and current shoreline are synthetic, not measured. Water optics remain environment-derived."
+    ]
+  },
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "mangrove-florida",
+    "name": "Florida tidal mangrove",
+    "family": "mangrove",
+    "biome": 14,
+    "eco": 612,
+    "lat": 25.2,
+    "lon": -80.9,
+    "area": "FLA"
+  },
+  "query": "lat=25.2&lon=-80.9&habitat=coastal&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=mangrove-florida&artPass=fidelity",
+  "errors": []
+}

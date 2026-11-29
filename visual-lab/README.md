@@ -1,5 +1,11 @@
 # Wildloom Visual Learning Lab
 
+Use the composed biome encounter and its authored hero camera for location previews and visual reviews. This is the user's standing art-direction preference for scenes worldwide. The Georgia Piedmont comparison uses the worldwide temperate encounter, with the approved Atelier tree models integrated into the existing woodland composition. [Georgia encounter and camera record](../artifacts/botanical-fidelity/scene-integration/georgia-worldwide-encounter.json)
+
+The worldwide plant rollout connects the approved library to source-backed rainforest, conifer, boreal, tropical pine, mangrove, Mediterranean, dry woodland and conditional prairie encounters. The saved hero comparisons and mobile-layout costs are recorded alongside the six exact protected-view matches. [Rollout evidence](../artifacts/botanical-fidelity/worldwide-plant-rollout/README.md)
+
+Forest Explorer offers Sunset and Moonlight under Time of day. Both presets preserve the authored hero camera and scene seeds. [Matched renders and verification](../artifacts/time-of-day/README.md)
+
 ## All developed regional checkpoints accepted
 
 [Human batch approval](feedback/all-developed-regions-approved.json): 15 regional recipe directions cover all 14 existing RESOLVE biome families at prototype level. This supersedes pending artistic-review labels for retained checkpoints; historical critiques remain intact. Regional recipes stay opt-in. Global ecological routing, multi-region robustness and physical-mobile performance remain separate work.
@@ -327,3 +333,7 @@ For the consolidated accepted scene inventory, canonical reference picker and fr
 For new tasks use [the efficient visual-development protocol](../AGENTS.md#efficient-visual-development-and-learning). It supersedes fixed-three-candidate guidance: choose a focused fix, sweep, distinct representations, broad composition or minimal architecture prototypes according to uncertainty. Historical catalog experiments remain preserved, including their fixed candidate counts and stop records. Do not reset budgets.
 
 Load permanent rules, reusable skills/grammar and task-specific evidence. Critique actual images before implementation justification. Record attribution, hypothesis confidence, strategy, artistic/reusable value, capture inputs, decisions, source freeze and unseen final seed. Reuse the existing harness/controller. Shared changes require affected/protected biome captures. Efficiency never justifies skipping meaningful experiments, visual inspection or honest evaluation.
+
+## Botanical fidelity
+
+The [species queue and current review checkpoint](tree-refinement/progress.md) connect catalogue evidence, Tree Atelier studies and human decisions.

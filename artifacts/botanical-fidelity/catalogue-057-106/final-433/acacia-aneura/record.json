@@ -1,0 +1,80 @@
+{
+  "key": "acacia-aneura",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=acacia&structure=433&appearance=garden&wind=0&study=acacia-aneura-botanical",
+  "fit": {
+    "height": 3.8798747062683105,
+    "width": 3.236037254333496,
+    "depth": 3.481576681137085
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 27264
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 27264
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.48913745926130653,
+        2.918212271656768,
+        8.152290987688444
+      ],
+      "target": [
+        0,
+        1.9399373531341553,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 17616
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.48913745926130653,
+        2.918212271656768,
+        8.152290987688444
+      ],
+      "target": [
+        0,
+        1.9399373531341553,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 27264
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          0,
+          1.8092182607311988,
+          34
+        ],
+        "quaternion": [
+          0.02219191195509899,
+          0,
+          0,
+          0.9997537291972344
+        ],
+        "fov": 47
+      },
+      "calls": 6,
+      "triangles": 335564,
+      "textures": 7
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          62,
+          39.8092182607312,
+          76
+        ],
+        "quaternion": [
+          -0.15904261617240018,
+          0.27666891289722356,
+          0.046485783283363113,
+          0.9465721477150272
+        ],
+        "fov": 47
+      },
+      "calls": 6,
+      "triangles": 335564,
+      "textures": 7
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "rainforest-borneo",
+    "name": "Borneo lowland forest",
+    "family": "rainforest",
+    "biome": 1,
+    "eco": 219,
+    "lat": 1.49259730950007,
+    "lon": 112.82353468527072,
+    "area": "BOR"
+  },
+  "query": "lat=1.49259730950007&lon=112.82353468527072&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0",
+  "errors": []
+}

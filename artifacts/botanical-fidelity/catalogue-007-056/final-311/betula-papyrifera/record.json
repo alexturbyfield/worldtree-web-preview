@@ -1,0 +1,80 @@
+{
+  "key": "betula-papyrifera",
+  "seed": "311",
+  "url": "http://localhost:3001/lab?species=birch&structure=311&appearance=garden&wind=0&study=betula-papyrifera-botanical",
+  "fit": {
+    "height": 7.8163323402404785,
+    "width": 4.263582944869995,
+    "depth": 3.9389606714248657
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.9597964495935468,
+        5.72618131051827,
+        15.996607493225781
+      ],
+      "target": [
+        0,
+        3.8065884113311768,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 30852
+    },
+    {
+      "view": "side",
+      "camera": [
+        15.996607493225781,
+        5.72618131051827,
+        -0.9597964495935468
+      ],
+      "target": [
+        0,
+        3.8065884113311768,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 30852
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.9597964495935468,
+        5.72618131051827,
+        15.996607493225781
+      ],
+      "target": [
+        0,
+        3.8065884113311768,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 11844
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.9854083523548749,
+        5.878982874829989,
+        16.423472539247918
+      ],
+      "target": [
+        0,
+        3.9081661701202393,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 30852
+    }
+  ]
+}

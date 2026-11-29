@@ -1,0 +1,119 @@
+{
+  "url": "http://localhost:3001/explore?lat=33.75&lon=-84.39&habitat=forest&seed=1&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "camera": {
+    "models": [
+      "fagus-grandifolia",
+      "quercus-falcata",
+      "acer-saccharum",
+      "pinus-palustris",
+      "pinus-taeda"
+    ],
+    "depth": {
+      "saplings": 15,
+      "skippedForMatureWood": 7,
+      "forestPatches": 210,
+      "atlas": [
+        2048,
+        2048
+      ],
+      "source": "Scaled presentation copies of existing eligible broadleaf sources; not measured regeneration or local occurrence evidence",
+      "limitations": "Source-baked patch foliage has a fixed reference key; cylindrical cards approximate distant parallax and inspection."
+    },
+    "calls": 27,
+    "triangles": 1516676,
+    "position": [
+      0,
+      1.9987047284739181,
+      34
+    ],
+    "quaternion": [
+      -0.00014024709295553514,
+      0,
+      0,
+      0.9999999901653766
+    ],
+    "fov": 47,
+    "sourceSize": [
+      715,
+      416
+    ]
+  },
+  "pines": [
+    {
+      "scientificName": "Pinus palustris",
+      "model": "pinus-palustris",
+      "approvedStudy": "pinus-palustris"
+    },
+    {
+      "scientificName": "Pinus taeda",
+      "model": "pinus-taeda",
+      "approvedStudy": "pinus-taeda"
+    },
+    {
+      "scientificName": "Pinus taeda",
+      "model": "pinus-taeda",
+      "approvedStudy": "pinus-taeda"
+    },
+    {
+      "scientificName": "Pinus taeda",
+      "model": "pinus-taeda",
+      "approvedStudy": "pinus-taeda"
+    }
+  ],
+  "approvedPlants": 18,
+  "plants": 18,
+  "route": {
+    "kind": "wave",
+    "adapter": "temperate",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:330",
+        "name": "Appalachian Piedmont forests · biome art encounter",
+        "family": "temperate",
+        "biome": 4,
+        "eco": 330,
+        "lat": 33.75,
+        "lon": -84.39,
+        "area": "GEO"
+      },
+      "inputSeed": "1",
+      "effectiveSeed": "77308162",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Acer saccharum",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56795-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Quercus falcata",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:215831-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Fagus grandifolia",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295597-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day."
+      ]
+    }
+  },
+  "errors": []
+}

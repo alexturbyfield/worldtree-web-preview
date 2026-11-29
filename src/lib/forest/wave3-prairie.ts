@@ -73,7 +73,7 @@ export function composePrairieTrees(r:SceneRecipe):SceneRecipe['trees']{
 
 /** Isolated prairie representation study; not a globally promoted recipe. */
 export const prairieStudy={id:'prairie',biome:8,
- compose:(r:SceneRecipe):SceneRecipe=>({...r,trees:composePrairieTrees(r).map(finishPrairieTree),purpose:'visual_laboratory',distribution:'Opt-in prairie volume and functional-form construction study; canonical source retained, woody plants not categorically excluded from the biome.',limitations:[...r.limitations,'Prairie terrain and community fields are synthetic art direction, not observed soils, elevation or population data. No named grass/forb species asserted.']}),
+ compose:(r:SceneRecipe):SceneRecipe=>({...r,trees:composePrairieTrees(r).map(tree=>tree.species.visual.atelierStudy?tree:finishPrairieTree(tree)),purpose:'visual_laboratory',distribution:'Opt-in prairie volume and functional-form construction study; canonical source retained, woody plants not categorically excluded from the biome.',limitations:[...r.limitations,'Prairie terrain and community fields are synthetic art direction, not observed soils, elevation or population data. No named grass/forb species asserted.']}),
  camera:(r:SceneRecipe)=>prairiePlan(r).camera,
  mount:(scene:T.Scene,r:SceneRecipe,sun:T.DirectionalLight,fill:T.DirectionalLight)=>{
   const plan=prairiePlan(r),base=mountExpansionBase(scene,r,plan,sun,fill,palette,{concept:true,canopy:false,sunDirection:[-70,33,25],surfaceArtwork:{texture:palette.texture!,worldScale:5.5}});

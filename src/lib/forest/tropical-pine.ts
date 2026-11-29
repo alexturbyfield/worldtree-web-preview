@@ -15,18 +15,22 @@ import {mountLandscapeMatte,type LandscapeMatteAsset} from './landscape-matte';
 const palette={ground:['#48563d','#8a8651','#c7ae73'] as [string,string,string],soil:'#97714b',air:'#92aaa7',sun:'#ffe0a6',foliage:['#314d3b','#73854b','#b5bd72'] as [string,string,string]};
 const camera={position:[0,1.7,34] as Point,target:[1,-3,-100] as Point};
 const evidence='https://digi.usac.edu.gt/bvirtual/informes/puirna/INF-2019-35.pdf';
+export function regionalPineModel(seed:string,name:string,size:number,framing:boolean){
+ const model=borealTree(seed,name,size,framing),rand=randomSource(seed+'|crown-breaks');
+  // Preserve branch attachment while breaking regular whorls. Maximinoi retains a higher crown.
+  const stem=model.segments.filter(s=>s.depth===0),groups:Segment[][]=[];let current:Segment[]=[];for(const segment of model.segments.filter(s=>s.depth>0)){if(segment.depth===1&&current.length&&current.at(-1)!.depth!==1){groups.push(current);current=[];}current.push(segment);}if(current.length)groups.push(current);
+  const kept:Segment[]=[...stem];for(const group of groups){const root=new T.Vector3(...group[0].a);if(rand()<.17||name==='Pinus maximinoi'&&root.y/model.parameters.height<.57)continue;const stretch=.72+rand()*.48;for(const s of group){const warp=(point:Point):Point=>[root.x+(point[0]-root.x)*stretch,point[1],root.z+(point[2]-root.z)*stretch];kept.push({...s,a:warp(s.a),b:warp(s.b)});}}
+  let path=0;const segments=kept.map((s,index)=>{if(s.depth>0&&(index===0||kept[index-1].depth!==1||s.depth!==1))path++;const tangent=new T.Vector3(...s.b).sub(new T.Vector3(...s.a)).normalize().toArray() as Point;return {...s,pathId:s.depth===0?0:path,tangentA:tangent,tangentB:tangent};});
+ return {...model,segments};
+}
 /** Isolated premontane stand, not a global species-presence rule. */
 export const tropicalPineStudy={id:'tropicalpine',biome:3,camera:()=>camera,compose:(r:SceneRecipe):SceneRecipe=>({...r,trees:[],purpose:'visual_laboratory'}),
  mount:(scene:T.Scene,r:SceneRecipe,sun:T.DirectionalLight,fill:T.DirectionalLight)=>{
  const p=makeExpansionPlan('tropicalpine',3,r.seed,1);p.heightMode='woodland-slope';p.camera=camera;const height=(x:number,z:number)=>expansionHeight(p,x,z),rng=randomSource(r.seed+'|tropical-pine-stand-v1'),trees:SceneTree[]=[];
  const roles=[[-4.7,23,1.3],[7.3,14,1.2],[-8,-6,1.0],[8,-29,1.05],[-19,-31,.9],[22,-49,1.0],[-7,-67,.85],[16,-82,.9]];
  for(let i=0;i<68;i++){
-  const [rx,rz,size]=roles[i]??[(rng()-.5)*100,-10-rng()*125,.62+rng()*.45],x=rx+(rng()-.5),z=rz+(rng()-.5)*2,name=i%3===1?'Pinus maximinoi':'Pinus oocarpa',seed=r.seed+'|tropical-pine-'+i,model=borealTree(seed,name,size,i<2),rand=randomSource(seed+'|crown-breaks');
-  // Preserve branch attachment while breaking regular whorls. Maximinoi retains a higher crown.
-  const stem=model.segments.filter(s=>s.depth===0),groups:Segment[][]=[];let current:Segment[]=[];for(const segment of model.segments.filter(s=>s.depth>0)){if(segment.depth===1&&current.length&&current.at(-1)!.depth!==1){groups.push(current);current=[];}current.push(segment);}if(current.length)groups.push(current);
-  const kept:Segment[]=[...stem];for(const group of groups){const root=new T.Vector3(...group[0].a);if(rand()<.17||name==='Pinus maximinoi'&&root.y/model.parameters.height<.57)continue;const stretch=.72+rand()*.48;for(const s of group){const warp=(point:Point):Point=>[root.x+(point[0]-root.x)*stretch,point[1],root.z+(point[2]-root.z)*stretch];kept.push({...s,a:warp(s.a),b:warp(s.b)});}}
-  let path=0;const segments=kept.map((s,index)=>{if(s.depth>0&&(index===0||kept[index-1].depth!==1||s.depth!==1))path++;const tangent=new T.Vector3(...s.b).sub(new T.Vector3(...s.a)).normalize().toArray() as Point;return {...s,pathId:s.depth===0?0:path,tangentA:tangent,tangentB:tangent};});
-  trees.push({id:'tropical-pine-'+i,index:i,seed,revision:0,position:[x,height(x,z),z],rotation:rng()*6.283,model:{...model,segments},species:{id:name,scientificName:name,commonName:name,confidence:'documented regional candidate',evidenceLevel:'regional_field_study',origin:'Guatemalan university pine/oak field study; selected-point occurrence unverified',sources:[evidence],visual:mapVisual(name,'pine')}});
+  const [rx,rz,size]=roles[i]??[(rng()-.5)*100,-10-rng()*125,.62+rng()*.45],x=rx+(rng()-.5),z=rz+(rng()-.5)*2,name=i%3===1?'Pinus maximinoi':'Pinus oocarpa',seed=r.seed+'|tropical-pine-'+i,model=regionalPineModel(seed,name,size,i<2);
+  trees.push({id:'tropical-pine-'+i,index:i,seed,revision:0,position:[x,height(x,z),z],rotation:rng()*6.283,model,species:{id:name,scientificName:name,commonName:name,confidence:'documented regional candidate',evidenceLevel:'regional_field_study',origin:'Guatemalan university pine/oak field study; selected-point occurrence unverified',sources:[evidence],visual:mapVisual(name,'pine')}});
  }
  const recipe={...r,trees},base=mountExpansionBase(scene,recipe,p,sun,fill,palette,{canopy:false,sunDirection:[-30,40,8],surfaceArtwork:{texture:'/assets/tropical-pine/floor-albedo.webp',worldScale:2.4}}),cache=new Map<string,T.Texture>();
  const load=(path:string,data=false)=>{let t=cache.get(path);if(!t){t=base.load(path);if(data)t.colorSpace=T.NoColorSpace;cache.set(path,t);}return t;};

@@ -1,0 +1,43 @@
+{
+  "key": "avicennia-marina",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=avicennia&structure=29&appearance=garden&wind=0&study=avicennia-marina-botanical",
+  "fit": {
+    "height": 3.523172616958618,
+    "width": 6.111292481422424,
+    "depth": 6.206424951553345
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.6177450901979346,
+        3.5384901803958693,
+        10.29575150329891
+      ],
+      "target": [
+        0,
+        2.303,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 32472
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 32472,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 66.70000000000073,
+    "p95FrameMs": 116.69999999999982,
+    "samples": 15
+  }
+}

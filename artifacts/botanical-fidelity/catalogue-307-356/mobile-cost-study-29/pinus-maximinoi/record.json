@@ -1,0 +1,43 @@
+{
+  "key": "pinus-maximinoi",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=pine&structure=29&appearance=garden&wind=0&study=pinus-maximinoi-botanical",
+  "fit": {
+    "height": 14.018857955932617,
+    "width": 7.959073066711426,
+    "depth": 7.724923610687256
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.2692676782781267,
+        12.998535356556253,
+        37.82112797130211
+      ],
+      "target": [
+        0,
+        8.459999999999999,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 21136
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 21136,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 16.700000000000045,
+    "p95FrameMs": 33.299999999999955,
+    "samples": 15
+  }
+}

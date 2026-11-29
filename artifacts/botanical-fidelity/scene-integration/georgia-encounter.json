@@ -1,0 +1,51 @@
+{
+  "url": "http://localhost:3001/explore?lat=33.75&lon=-84.39&habitat=forest&seed=1&density=18&structure=grove-1&appearance=garden&wind=0&encounter=1&camera=human",
+  "camera": {
+    "position": [
+      57.99999999999999,
+      39.00000000000001,
+      70
+    ],
+    "quaternion": [
+      -0.14930087017227406,
+      0.3348029095503932,
+      0.053816645229985305,
+      0.9288272339991883
+    ],
+    "fov": 47,
+    "sourceSize": [
+      715,
+      416
+    ]
+  },
+  "pines": [
+    {
+      "scientificName": "Pinus palustris",
+      "model": "pinus-palustris",
+      "approvedStudy": "pinus-palustris"
+    },
+    {
+      "scientificName": "Pinus taeda",
+      "model": "pinus-taeda",
+      "approvedStudy": "pinus-taeda"
+    },
+    {
+      "scientificName": "Pinus taeda",
+      "model": "pinus-taeda",
+      "approvedStudy": "pinus-taeda"
+    },
+    {
+      "scientificName": "Pinus taeda",
+      "model": "pinus-taeda",
+      "approvedStudy": "pinus-taeda"
+    }
+  ],
+  "approvedPlants": 18,
+  "plants": 18,
+  "route": {
+    "kind": "generic",
+    "adapter": "generic",
+    "sceneId": null
+  },
+  "errors": []
+}

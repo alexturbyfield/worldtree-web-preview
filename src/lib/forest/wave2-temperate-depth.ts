@@ -28,17 +28,42 @@ function stand(trees:SceneTree[],appearance:string,bounce=false){
  return {group,dispose:()=>{for(const f of resources){f.mesh.geometry.dispose();f.mesh.material.dispose();f.texture.dispose();}wood.dispose();material.dispose();}};
 }
 
+function overlapsMatureWood(sapling:SceneTree,trees:SceneTree[]){
+ const [x,y,z]=sapling.position;
+ const {height,crownWidth,crownDepth}=sapling.model.dimensions;
+ const clearance=Math.hypot(crownWidth,crownDepth)*.5;
+ return trees.some(tree=>{
+  const cosine=Math.cos(tree.rotation),sine=Math.sin(tree.rotation);
+  const dx=x-tree.position[0],dz=z-tree.position[2];
+  const localX=dx*cosine+dz*sine,localZ=-dx*sine+dz*cosine;
+  const ground=y-tree.position[1],top=ground+height;
+  return tree.model.segments.some(({a,b,r0,r1,depth})=>{
+   if(depth>1||Math.min(a[1],b[1])>top||Math.max(a[1],b[1])<ground)return false;
+   const vertical=b[1]-a[1];
+   const t0=vertical?T.MathUtils.clamp((ground-a[1])/vertical,0,1):0;
+   const t1=vertical?T.MathUtils.clamp((top-a[1])/vertical,0,1):1;
+   const sx=b[0]-a[0],sz=b[2]-a[2],lengthSquared=sx*sx+sz*sz;
+   const along=lengthSquared?((localX-a[0])*sx+(localZ-a[2])*sz)/lengthSquared:0;
+   const t=T.MathUtils.clamp(along,Math.min(t0,t1),Math.max(t0,t1));
+   return Math.hypot(localX-a[0]-sx*t,localZ-a[2]-sz*t)<clearance+Math.max(r0,r1);
+  });
+ });
+}
+
 /** A layered forest interior rather than a ring of isolated full-height trees.
  * Four mixed-height stand patches are baked with the existing foliage renderer;
  * real source-linked saplings bridge them to the near stand. No painted horizon,
  * new species, screen-space vignette, or modifications to mature-tree records. */
 export function mountTemperateDepth(scene:T.Scene,recipe:SceneRecipe,plan:ExpansionPlan){
  const sources=recipe.trees.filter(t=>t.studio);if(!sources.length)return()=>{};
+ const usesApprovedStudies=sources.some(tree=>tree.species.visual.atelierStudy===tree.model.presetId);
  const r=randomSource(recipe.seed+'|temperate-depth-v1'),root=new T.Group();root.name='temperate-layered-forest-depth';scene.add(root);
  const saplings:SceneTree[]=[];
- for(let i=0;i<22;i++){
+ const saplingCandidates=22;
+ for(let i=0;i<saplingCandidates;i++){
   const z=23-i*3.3+(r()-.5)*5,x=(i%2?1:-1)*(5.8+r()*10),source=sources[(i*7)%sources.length],scale=(2.3+r()*3.0)/source.model.dimensions.height;
-  saplings.push(specimen(source,[x,expansionHeight(plan,x,z)-.05,z],scale,1000+i));
+  const sapling=specimen(source,[x,expansionHeight(plan,x,z)-.05,z],scale,1000+i);
+  if(!usesApprovedStudies||!overlapsMatureWood(sapling,sources))saplings.push(sapling);
  }
  const near=stand(saplings,recipe.appearanceSeed,true);near.group.name='temperate-source-linked-saplings';root.add(near.group);
  const tiles:number[]=[],count=210,geo=new T.PlaneGeometry(1,1),mat=new T.MeshBasicMaterial({alphaTest:.28,side:T.DoubleSide,fog:true}),o=new T.Object3D();
@@ -89,6 +114,6 @@ export function mountTemperateDepth(scene:T.Scene,recipe:SceneRecipe,plan:Expans
    target=rt;mat.map=rt.texture;mat.needsUpdate=true;
   }finally{renderer.setRenderTarget(oldTarget);renderer.setViewport(viewport);renderer.setScissor(scissor);renderer.setScissorTest(scissorTest);renderer.setClearColor(clear,alpha);baking=false;}
  };
- scene.userData.temperateDepth={saplings:saplings.length,forestPatches:count,atlas:[2048,2048],source:'Scaled presentation copies of existing eligible broadleaf sources; not measured regeneration or local occurrence evidence',limitations:'Source-baked patch foliage has a fixed reference key; cylindrical cards approximate distant parallax and inspection.'};
+ scene.userData.temperateDepth={saplings:saplings.length,skippedForMatureWood:saplingCandidates-saplings.length,forestPatches:count,atlas:[2048,2048],source:'Scaled presentation copies of existing eligible broadleaf sources; not measured regeneration or local occurrence evidence',limitations:'Source-baked patch foliage has a fixed reference key; cylindrical cards approximate distant parallax and inspection.'};
  return()=>{scene.remove(root);near.dispose();target?.dispose();geo.dispose();mat.dispose();};
 }

@@ -1,0 +1,80 @@
+{
+  "key": "sciodaphyllum-tipuanicum",
+  "seed": "1103",
+  "url": "http://localhost:3001/lab?species=oak&structure=1103&appearance=garden&wind=0&study=sciodaphyllum-tipuanicum-botanical",
+  "fit": {
+    "height": 1.3188302516937256,
+    "width": 1.176466554403305,
+    "depth": 1.2792999148368835
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 3886
+    },
+    {
+      "view": "side",
+      "camera": [
+        29.416432866568307,
+        10.109971943988196,
+        -1.7649859719940983
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 3886
+    },
+    {
+      "view": "wood",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 1582
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.16626549240577654,
+        0.9919461106584159,
+        2.771091540096276
+      ],
+      "target": [
+        0,
+        0.6594151258468628,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 3886
+    }
+  ]
+}

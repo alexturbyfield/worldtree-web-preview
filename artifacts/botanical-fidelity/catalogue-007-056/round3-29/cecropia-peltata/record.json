@@ -1,0 +1,80 @@
+{
+  "key": "cecropia-peltata",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=cecropia&structure=29&appearance=garden&wind=0&study=cecropia-peltata-botanical",
+  "fit": {
+    "height": 7.456981658935547,
+    "width": 4.784693717956543,
+    "depth": 4.8960959911346436
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        0.9605707917321524,
+        5.730801064512889,
+        16.009513195535874
+      ],
+      "target": [
+        0,
+        3.809659481048584,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 2544
+    },
+    {
+      "view": "side",
+      "camera": [
+        16.009513195535874,
+        5.730801064512889,
+        -0.9605707917321524
+      ],
+      "target": [
+        0,
+        3.809659481048584,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 2544
+    },
+    {
+      "view": "wood",
+      "camera": [
+        0.9605707917321524,
+        5.730801064512889,
+        16.009513195535874
+      ],
+      "target": [
+        0,
+        3.809659481048584,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 2352
+    },
+    {
+      "view": "habit",
+      "camera": [
+        0.9401048586741801,
+        5.6087005468161335,
+        15.668414311236337
+      ],
+      "target": [
+        0,
+        3.7284908294677734,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 2544
+    }
+  ]
+}

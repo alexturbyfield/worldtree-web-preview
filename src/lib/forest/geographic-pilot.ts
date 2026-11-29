@@ -59,7 +59,7 @@ export interface RegionalRecipeSelection {
  growthFormFallback?:'broadleaf'|'conifer'|'mangrove';
  site:{id:string;name:string;family:GeographicPilotSite['family'];biome:number;eco:number;lat:number;lon:number;area:string|null};inputSeed:string;effectiveSeed:string;
  eligibleTreeCandidates:{scientificName:string;sources:string[]}[];
- renderedTreeIdentity:'regional-candidate-architecture'|'conditional-regional-trees'|'unnamed-seasonal-growth-forms'|'none'|'unnamed-conifer-growth-forms'|'unnamed-broadleaf-growth-forms'|'unnamed-mangrove-growth-forms';
+ renderedTreeIdentity:'regional-candidate-architecture'|'mixed-regional-and-unnamed'|'conditional-regional-trees'|'unnamed-seasonal-growth-forms'|'none'|'unnamed-conifer-growth-forms'|'unnamed-broadleaf-growth-forms'|'unnamed-mangrove-growth-forms';
  limitations:string[];
 }
 export interface GeographicPilot extends RegionalRecipeSelection {version:'geographic-pilot-v1';site:GeographicPilotSite}

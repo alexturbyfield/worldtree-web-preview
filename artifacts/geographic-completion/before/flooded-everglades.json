@@ -1,0 +1,87 @@
+{
+  "views": [
+    {
+      "view": "hero",
+      "camera": {
+        "position": [
+          -18,
+          1.8392752266456482,
+          54
+        ],
+        "quaternion": [
+          -0.004545404694389373,
+          0.7070921717118387,
+          0.004545404694389374,
+          0.7070921717118385
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    },
+    {
+      "view": "inspection",
+      "camera": {
+        "position": [
+          44,
+          39.83927522664565,
+          96
+        ],
+        "quaternion": [
+          -0.15915297775820017,
+          0.2766634911498931,
+          0.0465180403279451,
+          0.9465535981969
+        ],
+        "fov": 47
+      },
+      "calls": 2,
+      "triangles": 2060,
+      "textures": 3
+    }
+  ],
+  "selection": {
+    "schemaVersion": 1,
+    "requestedReference": null,
+    "selectedScene": null,
+    "route": {
+      "kind": "generic",
+      "adapter": "generic",
+      "sceneId": null
+    },
+    "pilot": null,
+    "mode": "generic",
+    "checkpoint": null,
+    "vegetationCoverage": "canonical",
+    "individualInspection": true,
+    "referenceLocation": null,
+    "evidence": "Existing geographic/ecological fallback; no reference-scene approval is inferred.",
+    "limits": [],
+    "notices": []
+  },
+  "pilot": null,
+  "dryForest": null,
+  "prairie": null,
+  "matte": null,
+  "regionalTransfer": null,
+  "andean": null,
+  "withheldMattes": [],
+  "render": {
+    "exposure": 1.12,
+    "toneMapping": 4,
+    "pixelRatio": 1
+  },
+  "site": {
+    "id": "flooded-everglades",
+    "name": "Everglades grassland mosaic",
+    "family": "flooded",
+    "biome": 9,
+    "eco": 581,
+    "lat": 26.20995741900012,
+    "lon": -80.93838259249979,
+    "area": "FLA"
+  },
+  "query": "lat=26.20995741900012&lon=-80.93838259249979&habitat=wetland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&artPass=flooded-finish",
+  "errors": []
+}

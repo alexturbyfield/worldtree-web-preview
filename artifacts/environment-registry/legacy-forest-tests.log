@@ -1,0 +1,158 @@
+(node:8024) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ Douglas-fir: deterministic custom tree geometry and bounded complexity (20.5334ms)
+✔ Norway spruce: deterministic custom tree geometry and bounded complexity (10.5641ms)
+✔ Scots pine: deterministic custom tree geometry and bounded complexity (7.9771ms)
+✔ Oak: deterministic custom tree geometry and bounded complexity (3.9442ms)
+✔ Acacia: deterministic custom tree geometry and bounded complexity (3.5301ms)
+✔ Ponderosa pine: deterministic custom tree geometry and bounded complexity (3.4185ms)
+✔ Western red cedar: deterministic custom tree geometry and bounded complexity (5.6931ms)
+✔ Grey mangrove: deterministic custom tree geometry and bounded complexity (1.7955ms)
+✔ Red mangrove: deterministic custom tree geometry and bounded complexity (1.7653ms)
+✔ Stilt-root mangrove: deterministic custom tree geometry and bounded complexity (1.8492ms)
+✔ Cacao: deterministic custom tree geometry and bounded complexity (2.8613ms)
+✔ Rubber tree: deterministic custom tree geometry and bounded complexity (1.8867ms)
+✖ Cecropia: deterministic custom tree geometry and bounded complexity (5.7562ms)
+✖ Screw pine: deterministic custom tree geometry and bounded complexity (1.4363ms)
+✖ Forest acai palm: deterministic custom tree geometry and bounded complexity (1.1218ms)
+✔ Bigleaf mahogany: deterministic custom tree geometry and bounded complexity (4.8313ms)
+✔ Dipterocarpus alatus: deterministic custom tree geometry and bounded complexity (5.4927ms)
+✔ Dipterocarpus grandiflorus: deterministic custom tree geometry and bounded complexity (4.7541ms)
+✔ Kapok: deterministic custom tree geometry and bounded complexity (5.0475ms)
+✔ Silver birch: deterministic custom tree geometry and bounded complexity (6.2707ms)
+✔ European ash: deterministic custom tree geometry and bounded complexity (4.8435ms)
+✔ Paper birch: deterministic custom tree geometry and bounded complexity (5.8138ms)
+✔ Bigleaf maple: deterministic custom tree geometry and bounded complexity (5.32ms)
+✔ Quaking aspen: deterministic custom tree geometry and bounded complexity (5.4224ms)
+✔ Weeping willow: deterministic custom tree geometry and bounded complexity (6.3656ms)
+✖ Douglas-fir chunky V1: deterministic custom tree geometry and bounded complexity (1.432ms)
+✖ all five requested species map to their own design presets; other taxa are labelled fallbacks (1.0149ms)
+✔ scene recipe uses only selected ecological candidates, retaining confidence and synthetic metadata (545.2941ms)
+✔ individual regeneration changes one tree shape without moving it or modifying its siblings (402.4526ms)
+✔ ocean, tundra, ice, desert and unsourced environmental filters do not invent a forest (2.6103ms)
+✔ biome growth forms have no invented scientific identity and conditional habitat needs opt-in (1539.9294ms)
+✔ urban candidates retain provisional planting status rather than being upgraded to native evidence (650.4978ms)
+✔ a preset does not introduce species absent from the regional catalog (1202.5439ms)
+✔ direct scene links round-trip environmental constraints and individual revisions (2.4907ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 29
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5061.5326
+
+✖ failing tests:
+
+test at tests\forest.test.ts:12:3
+✖ Cecropia: deterministic custom tree geometry and bounded complexity (5.7562ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(a.segments.length>40&&a.segments.length<=420)
+  
+      at TestContext.<anonymous> (C:\Users\aturb\Documents\Codex\2026-11-21\worldtree-build-and-deploy-mobile-web\tests\forest.test.ts:15:12)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\forest.test.ts:12:3
+✖ Screw pine: deterministic custom tree geometry and bounded complexity (1.4363ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(a.segments.length>40&&a.segments.length<=420)
+  
+      at TestContext.<anonymous> (C:\Users\aturb\Documents\Codex\2026-11-21\worldtree-build-and-deploy-mobile-web\tests\forest.test.ts:15:12)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\forest.test.ts:12:3
+✖ Forest acai palm: deterministic custom tree geometry and bounded complexity (1.1218ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(a.segments.length>40&&a.segments.length<=420)
+  
+      at TestContext.<anonymous> (C:\Users\aturb\Documents\Codex\2026-11-21\worldtree-build-and-deploy-mobile-web\tests\forest.test.ts:15:12)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\forest.test.ts:12:3
+✖ Douglas-fir chunky V1: deterministic custom tree geometry and bounded complexity (1.432ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(a.segments.length>40&&a.segments.length<=420)
+  
+      at TestContext.<anonymous> (C:\Users\aturb\Documents\Codex\2026-11-21\worldtree-build-and-deploy-mobile-web\tests\forest.test.ts:15:12)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\forest.test.ts:26:1
+✖ all five requested species map to their own design presets; other taxa are labelled fallbacks (1.0149ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      fallback: false,
+  +   presetId: 'douglas-v1',
+  -   presetId: 'douglas',
+      reason: null
+    }
+  
+      at TestContext.<anonymous> (C:\Users\aturb\Documents\Codex\2026-11-21\worldtree-build-and-deploy-mobile-web\tests\forest.test.ts:27:186)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { presetId: 'douglas-v1', fallback: false, reason: null },
+    expected: { presetId: 'douglas', fallback: false, reason: null },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import cp from 'node:child_process';
+import {studioDefaults,createStudioStudy} from '../../src/lib/studio/groups';
+import {studioGeometry} from '../../src/lib/studio/geometry';
+import {resolveVegetation} from '../../src/lib/vegetation';
+import {createSceneRecipe} from '../../src/lib/forest/recipe';
+const sources=['src/lib/studio/groups.ts','src/lib/studio/geometry.ts','src/lib/studio/conifer-foliage.ts','src/lib/forest/recipe.ts','src/lib/forest/library.ts','src/lib/forest/presets.ts'];
+const unchanged=sources.map(path=>({path,identicalToHEAD:fs.readFileSync(path).equals(cp.execFileSync('git',['show','HEAD:'+path]))}));
+const study=createStudioStudy('conifer',{...studioDefaults,mode:'trees'}),g=studioGeometry([study],[0]);
+const profile=resolveVegetation({lat:47.6062,lon:-122.3321,geography:{ECO_ID:353,ECO_NAME:'Puget lowland forests',BIOME_NUM:5,BIOME_NAME:'Temperate Conifer Forests',REALM:'Nearctic'},botanicalArea:{code:'WAS',name:'Washington'}});
+const a=createSceneRecipe(profile,{seed:'placement-1',density:4}),b=createSceneRecipe(profile,{seed:'placement-2',density:4});
+const result={unchanged,conifer:{actualIndices:g.index!.count,oldTestExpectedIndices:study.fronds.length*24,reason:'Existing layered-bough geometry is not one nine-vertex card per source frond.'},placement:{density:4,firstFourA:a.trees.map(t=>t.species.scientificName),firstFourB:b.trees.map(t=>t.species.scientificName),reason:'Existing spatial species patches change species assignments when placement seed changes; comparing entire models is not a valid placement-only invariant.'},fullRun:{tests:47,passed:45,failed:2,failures:['Legacy conifer card-count assertion','36-tree model deep comparison exhausted array allocation while formatting a large mismatch']}};
+fs.writeFileSync('artifacts/tree-quality/legacy-check.json',JSON.stringify(result,null,2));g.dispose();console.log(JSON.stringify(result));

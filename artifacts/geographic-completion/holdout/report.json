@@ -1,0 +1,1827 @@
+[
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.6535122650747611,
+            34
+          ],
+          "quaternion": [
+            0.025168274735149834,
+            0,
+            0,
+            0.9996832288014317
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 1053436,
+        "textures": 12
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.65351226507476,
+            76
+          ],
+          "quaternion": [
+            -0.1584705836932931,
+            0.27669695324466465,
+            0.04631858672627182,
+            0.946668082641803
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 1053436,
+        "textures": 12
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "rainforest",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "rainforest-borneo",
+            "name": "Borneo lowland forest",
+            "family": "rainforest",
+            "biome": 1,
+            "eco": 219,
+            "lat": 1.49259730950007,
+            "lon": 112.82353468527072,
+            "area": "BOR"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "4108463318",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Sindora beccariana",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Koompassia excelsa",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Rubroshorea leprosula",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Xanthophyllum nigricans",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Dryobalanops aromatica",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Eusideroxylon zwageri",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Stemonurus grandifolius",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Madhuca montana",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Dipterocarpus grandiflorus",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "regional-candidate-architecture",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "rainforest-borneo",
+          "name": "Borneo lowland forest",
+          "family": "rainforest",
+          "biome": 1,
+          "eco": 219,
+          "lat": 1.49259730950007,
+          "lon": 112.82353468527072,
+          "area": "BOR"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "4108463318",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Sindora beccariana",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Koompassia excelsa",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Rubroshorea leprosula",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Xanthophyllum nigricans",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Dryobalanops aromatica",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Eusideroxylon zwageri",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Stemonurus grandifolius",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Madhuca montana",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Dipterocarpus grandiflorus",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "rainforest-borneo",
+        "name": "Borneo lowland forest",
+        "family": "rainforest",
+        "biome": 1,
+        "eco": 219,
+        "lat": 1.49259730950007,
+        "lon": 112.82353468527072,
+        "area": "BOR"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "4108463318",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Sindora beccariana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518586-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Koompassia excelsa",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501262-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Rubroshorea leprosula",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77298395-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Xanthophyllum nigricans",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871235-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Dryobalanops aromatica",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320807-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Eusideroxylon zwageri",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464565-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Stemonurus grandifolius",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608433-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Madhuca montana",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:787518-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Dipterocarpus grandiflorus",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320683-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Uses a portable layered-forest adapter with actual regional candidates and labelled architecture approximations; no Amazon species list is imported. Tidal root taxa are excluded from this inland forest rendering pool."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": {
+      "family": "rainforest",
+      "sourceBiome": 1,
+      "treeIdentity": "regional-candidate-architecture",
+      "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+    },
+    "andean": null,
+    "withheldMattes": [],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "rainforest-borneo",
+      "name": "Borneo lowland forest",
+      "family": "rainforest",
+      "biome": 1,
+      "eco": 219,
+      "lat": 1.49259730950007,
+      "lon": 112.82353468527072,
+      "area": "BOR"
+    },
+    "query": "lat=1.49259730950007&lon=112.82353468527072&habitat=forest&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=rainforest-borneo",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.771796501450414,
+            34
+          ],
+          "quaternion": [
+            0.007669167971259368,
+            0,
+            0,
+            0.9999705914988845
+          ],
+          "fov": 47
+        },
+        "calls": 10,
+        "triangles": 764644,
+        "textures": 7
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.77179650145042,
+            76
+          ],
+          "quaternion": [
+            -0.15890518502667103,
+            0.2766756590880737,
+            0.04644561421037815,
+            0.9465952285747274
+          ],
+          "fov": 47
+        },
+        "calls": 10,
+        "triangles": 764644,
+        "textures": 7
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "tropicalpine",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "tropicalpine-himalaya",
+            "name": "Himalayan subtropical pine",
+            "family": "tropicalpine",
+            "biome": 3,
+            "eco": 302,
+            "lat": 34.00749877650017,
+            "lon": 73.8393963929189,
+            "area": "WHM"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "2458133758",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "tropicalpine-himalaya",
+          "name": "Himalayan subtropical pine",
+          "family": "tropicalpine",
+          "biome": 3,
+          "eco": 302,
+          "lat": 34.00749877650017,
+          "lon": 73.8393963929189,
+          "area": "WHM"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "2458133758",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "tropicalpine-himalaya",
+        "name": "Himalayan subtropical pine",
+        "family": "tropicalpine",
+        "biome": 3,
+        "eco": 302,
+        "lat": 34.00749877650017,
+        "lon": 73.8393963929189,
+        "area": "WHM"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "2458133758",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "unnamed-conifer-growth-forms",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "The catalogue lacks eligible local pine taxa at these trial points. Where necessary, trees are explicitly unnamed conifer growth forms supported only by the source biome, not Guatemalan species imported to another country."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": {
+      "family": "tropicalpine",
+      "sourceBiome": 3,
+      "treeIdentity": "unnamed-conifer-growth-forms",
+      "limits": "Existing geometry/needle/forest-floor representations are approximations; no geographically conditioned foreign matte, no verified local cover or tree dimensions"
+    },
+    "andean": null,
+    "withheldMattes": [],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "tropicalpine-himalaya",
+      "name": "Himalayan subtropical pine",
+      "family": "tropicalpine",
+      "biome": 3,
+      "eco": 302,
+      "lat": 34.00749877650017,
+      "lon": 73.8393963929189,
+      "area": "WHM"
+    },
+    "query": "lat=34.00749877650017&lon=73.8393963929189&habitat=forest&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=tropicalpine-himalaya",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.626155433086825,
+            34
+          ],
+          "quaternion": [
+            0.011647399177172769,
+            0,
+            0,
+            0.9999321667455285
+          ],
+          "fov": 47
+        },
+        "calls": 15,
+        "triangles": 692632,
+        "textures": 10
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.62615543308682,
+            76
+          ],
+          "quaternion": [
+            -0.15837002495299765,
+            0.2767018717790827,
+            0.04628919490714108,
+            0.9466849105088704
+          ],
+          "fov": 47
+        },
+        "calls": 15,
+        "triangles": 692632,
+        "textures": 10
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "conifer",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "conifer-alps",
+            "name": "Alps conifer forest",
+            "family": "conifer",
+            "biome": 5,
+            "eco": 689,
+            "lat": 46.094221942500155,
+            "lon": 10.609839209495618,
+            "area": "ITA"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "3144451718",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Pinus pinea",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Picea abies",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Pinus sylvestris",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Abies alba",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Betula pubescens",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "regional-candidate-architecture",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "conifer-alps",
+          "name": "Alps conifer forest",
+          "family": "conifer",
+          "biome": 5,
+          "eco": 689,
+          "lat": 46.094221942500155,
+          "lon": 10.609839209495618,
+          "area": "ITA"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "3144451718",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Pinus pinea",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Picea abies",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Pinus sylvestris",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Abies alba",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Betula pubescens",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "conifer-alps",
+        "name": "Alps conifer forest",
+        "family": "conifer",
+        "biome": 5,
+        "eco": 689,
+        "lat": 46.094221942500155,
+        "lon": 10.609839209495618,
+        "area": "ITA"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "3144451718",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Pinus pinea",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Picea abies",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Pinus sylvestris",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Abies alba",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Betula pubescens",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": null,
+    "andean": null,
+    "withheldMattes": [],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "conifer-alps",
+      "name": "Alps conifer forest",
+      "family": "conifer",
+      "biome": 5,
+      "eco": 689,
+      "lat": 46.094221942500155,
+      "lon": 10.609839209495618,
+      "area": "ITA"
+    },
+    "query": "lat=46.094221942500155&lon=10.609839209495618&habitat=forest&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=conifer-alps",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            0.05620526029552742,
+            0,
+            0,
+            0.9984192349484818
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 823298,
+        "textures": 8
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.7,
+            76
+          ],
+          "quaternion": [
+            -0.15864142630254027,
+            0.27668858962333825,
+            0.04636852147143735,
+            0.9466394680391773
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 823298,
+        "textures": 8
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "savanna",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "savanna-arnhem",
+            "name": "Arnhem Land savanna",
+            "family": "savanna",
+            "biome": 7,
+            "eco": 181,
+            "lat": -12.848173361499903,
+            "lon": 133.41901648916127,
+            "area": "NTA"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "4052081865",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "none",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "savanna-arnhem",
+          "name": "Arnhem Land savanna",
+          "family": "savanna",
+          "biome": 7,
+          "eco": 181,
+          "lat": -12.848173361499903,
+          "lon": 133.41901648916127,
+          "area": "NTA"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "4052081865",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "savanna-arnhem",
+        "name": "Arnhem Land savanna",
+        "family": "savanna",
+        "biome": 7,
+        "eco": 181,
+        "lat": -12.848173361499903,
+        "lon": 133.41901648916127,
+        "area": "NTA"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "4052081865",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "dryForest": null,
+    "prairie": {
+      "regionalPlants": [],
+      "communities": [
+        {
+          "x": -6.087043600855395,
+          "z": 22,
+          "rx": 3.6433734060265124,
+          "rz": 6.755273746093735
+        },
+        {
+          "x": 8.719362884294242,
+          "z": 19,
+          "rx": 5.944522546604276,
+          "rz": 7.692120478022844
+        },
+        {
+          "x": -7.691447262186557,
+          "z": 16,
+          "rx": 4.716551709221676,
+          "rz": 9.730199187761173
+        },
+        {
+          "x": 9.582927108276635,
+          "z": 13,
+          "rx": 5.364698434481397,
+          "rz": 9.920210428535938
+        },
+        {
+          "x": -44.42567618191242,
+          "z": -35.484564820770174,
+          "rx": 8.840889506973326,
+          "rz": 15.92036770679988
+        },
+        {
+          "x": 16.753324082586914,
+          "z": -46.60001696506515,
+          "rx": 18.864028990268707,
+          "rz": 20.832325784722343
+        },
+        {
+          "x": -64.18902985961176,
+          "z": -55.350777089595795,
+          "rx": 17.334886853583157,
+          "rz": 19.056162634398788
+        },
+        {
+          "x": 16.30158766848035,
+          "z": -65.38469977863133,
+          "rx": 13.988244047388434,
+          "rz": 23.770729676121846
+        },
+        {
+          "x": -65.57637312193401,
+          "z": -68.66694588400424,
+          "rx": 12.232452197931707,
+          "rz": 20.81351062725298
+        },
+        {
+          "x": 70.07296844711527,
+          "z": -87.64320681523532,
+          "rx": 14.559350130148232,
+          "rz": 11.814172023441643
+        },
+        {
+          "x": -9.642211321974173,
+          "z": -88.74130478547886,
+          "rx": 11.08159851655364,
+          "rz": 9.047518555773422
+        },
+        {
+          "x": 34.445130086736754,
+          "z": -102.16228728136048,
+          "rx": 18.74187424313277,
+          "rz": 15.091306138085201
+        },
+        {
+          "x": -60.68787566246465,
+          "z": -108.67654680693522,
+          "rx": 18.18227668106556,
+          "rz": 13.797561281593516
+        },
+        {
+          "x": 17.058561654761434,
+          "z": -119.64882204961032,
+          "rx": 13.64259523153305,
+          "rz": 21.25746104400605
+        },
+        {
+          "x": -31.30301303206943,
+          "z": -130.48104273108765,
+          "rx": 7.477662891149521,
+          "rz": 8.034244657028466
+        },
+        {
+          "x": 34.52159795537591,
+          "z": -141.57573184883222,
+          "rx": 18.852349104359746,
+          "rz": 12.137775028822944
+        },
+        {
+          "x": -71.2772730095312,
+          "z": -150.48031308874488,
+          "rx": 9.861191059462726,
+          "rz": 20.530751606449485
+        },
+        {
+          "x": 61.18976208474487,
+          "z": -160.15969416312873,
+          "rx": 9.979460084810853,
+          "rz": 22.97244229586795
+        }
+      ],
+      "representation": "Existing meadow blades, seedheads, forbs and regional low-shrub growth forms; continuous broad terrain shoulders and shared pigments.",
+      "nearTerrainUnchangedWithin": 70,
+      "regionalShrubs": false,
+      "ecology": "Synthetic habitat communities; regional growth-form support does not verify point occurrences."
+    },
+    "matte": null,
+    "regionalTransfer": null,
+    "andean": null,
+    "withheldMattes": [],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "savanna-arnhem",
+      "name": "Arnhem Land savanna",
+      "family": "savanna",
+      "biome": 7,
+      "eco": 181,
+      "lat": -12.848173361499903,
+      "lon": 133.41901648916127,
+      "area": "NTA"
+    },
+    "query": "lat=-12.848173361499903&lon=133.41901648916127&habitat=grassland&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=savanna-arnhem",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            -36,
+            2.239725179624821,
+            0
+          ],
+          "quaternion": [
+            -0.0024599552941897453,
+            0.9238604443126958,
+            0.00593885743406438,
+            0.38267552577435204
+          ],
+          "fov": 47
+        },
+        "calls": 11,
+        "triangles": 1299374,
+        "textures": 10
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            26,
+            40.23972517962482,
+            42
+          ],
+          "quaternion": [
+            -0.16062142009733668,
+            0.27659098264710613,
+            0.046947244109824655,
+            0.94630552359939
+          ],
+          "fov": 47
+        },
+        "calls": 11,
+        "triangles": 1299374,
+        "textures": 10
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "flooded",
+        "sceneId": null,
+        "variant": "rebuild",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "flooded-pantanal",
+            "name": "Pantanal wetland mosaic",
+            "family": "flooded",
+            "biome": 9,
+            "eco": 584,
+            "lat": -18.759949358999904,
+            "lon": -56.39052109683886,
+            "area": "BZC"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "1714865546",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "none",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "flooded-pantanal",
+          "name": "Pantanal wetland mosaic",
+          "family": "flooded",
+          "biome": 9,
+          "eco": 584,
+          "lat": -18.759949358999904,
+          "lon": -56.39052109683886,
+          "area": "BZC"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "1714865546",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "flooded-pantanal",
+        "name": "Pantanal wetland mosaic",
+        "family": "flooded",
+        "biome": 9,
+        "eco": 584,
+        "lat": -18.759949358999904,
+        "lon": -56.39052109683886,
+        "area": "BZC"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "1714865546",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": null,
+    "andean": null,
+    "withheldMattes": [],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "flooded-pantanal",
+      "name": "Pantanal wetland mosaic",
+      "family": "flooded",
+      "biome": 9,
+      "eco": 584,
+      "lat": -18.759949358999904,
+      "lon": -56.39052109683886,
+      "area": "BZC"
+    },
+    "query": "lat=-18.759949358999904&lon=-56.39052109683886&habitat=wetland&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=flooded-pantanal&artPass=flooded-finish",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            34
+          ],
+          "quaternion": [
+            -0.03714499174327802,
+            -0.008145735650401822,
+            -0.0003027923110738257,
+            0.999276640823712
+          ],
+          "fov": 47
+        },
+        "calls": 10,
+        "triangles": 2133040,
+        "textures": 14
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.7,
+            76
+          ],
+          "quaternion": [
+            -0.15864142630254027,
+            0.27668858962333825,
+            0.04636852147143735,
+            0.9466394680391773
+          ],
+          "fov": 47
+        },
+        "calls": 10,
+        "triangles": 2133040,
+        "textures": 14
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "montane",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "montane-ethiopia",
+            "name": "Ethiopian montane moorland",
+            "family": "montane",
+            "biome": 10,
+            "eco": 80,
+            "lat": 10.969166666500087,
+            "lon": 39.235833333500096,
+            "area": "ETH"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "2354986161",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "none",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "montane-ethiopia",
+          "name": "Ethiopian montane moorland",
+          "family": "montane",
+          "biome": 10,
+          "eco": 80,
+          "lat": 10.969166666500087,
+          "lon": 39.235833333500096,
+          "area": "ETH"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "2354986161",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "montane-ethiopia",
+        "name": "Ethiopian montane moorland",
+        "family": "montane",
+        "biome": 10,
+        "eco": 80,
+        "lat": 10.969166666500087,
+        "lon": 39.235833333500096,
+        "area": "ETH"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "2354986161",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": null,
+    "andean": {
+      "seed": "2354986161",
+      "region": "Ethiopian montane moorlands",
+      "ecology": {
+        "system": "Montane functional-form transfer; no named Andean plants imported",
+        "trees": "withheld",
+        "rosettes": "withheld",
+        "lowCover": "Unnamed tussocks, cushions and low shrubs"
+      },
+      "instances": {
+        "grass": [
+          1700,
+          4300
+        ],
+        "rocks": 360,
+        "cushions": 550,
+        "rosettes": 0,
+        "trees": 0
+      },
+      "approval": "experimental-unreviewed"
+    },
+    "withheldMattes": [
+      {
+        "id": "cordillera-blanca-puna-v1",
+        "reason": "Location-conditioned reference asset outside its geographic pilot envelope"
+      }
+    ],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "montane-ethiopia",
+      "name": "Ethiopian montane moorland",
+      "family": "montane",
+      "biome": 10,
+      "eco": 80,
+      "lat": 10.969166666500087,
+      "lon": 39.235833333500096,
+      "area": "ETH"
+    },
+    "query": "lat=10.969166666500087&lon=39.235833333500096&habitat=grassland&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=montane-ethiopia",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            16
+          ],
+          "quaternion": [
+            -0.06562197776538489,
+            0,
+            0,
+            0.997844555045604
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 1833508,
+        "textures": 9
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            62,
+            39.7,
+            58
+          ],
+          "quaternion": [
+            -0.15864142630254027,
+            0.27668858962333825,
+            0.04636852147143735,
+            0.9466394680391773
+          ],
+          "fov": 47
+        },
+        "calls": 14,
+        "triangles": 1833508,
+        "textures": 9
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "mediterranean",
+        "sceneId": null,
+        "variant": "original",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "mediterranean-portugal",
+            "name": "Southwest Iberian woodland",
+            "family": "mediterranean",
+            "biome": 12,
+            "eco": 805,
+            "lat": 38.36740321700009,
+            "lon": -8.271978633460105,
+            "area": "POR"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "2617877361",
+          "eligibleTreeCandidates": [
+            {
+              "scientificName": "Quercus ilex",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            },
+            {
+              "scientificName": "Quercus suber",
+              "sources": [
+                "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+                "https://doi.org/10.34885/egs6-cp24"
+              ]
+            }
+          ],
+          "renderedTreeIdentity": "regional-candidate-architecture",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "mediterranean-portugal",
+          "name": "Southwest Iberian woodland",
+          "family": "mediterranean",
+          "biome": 12,
+          "eco": 805,
+          "lat": 38.36740321700009,
+          "lon": -8.271978633460105,
+          "area": "POR"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "2617877361",
+        "eligibleTreeCandidates": [
+          {
+            "scientificName": "Quercus ilex",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          },
+          {
+            "scientificName": "Quercus suber",
+            "sources": [
+              "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+              "https://doi.org/10.34885/egs6-cp24"
+            ]
+          }
+        ],
+        "renderedTreeIdentity": "regional-candidate-architecture",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "mediterranean-portugal",
+        "name": "Southwest Iberian woodland",
+        "family": "mediterranean",
+        "biome": 12,
+        "eco": 805,
+        "lat": 38.36740321700009,
+        "lon": -8.271978633460105,
+        "area": "POR"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "2617877361",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Quercus ilex",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Quercus suber",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Only resolved cork/holm oak candidates are used; Hérault background assets are withheld outside their location envelope."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": null,
+    "andean": null,
+    "withheldMattes": [
+      {
+        "id": "herault-garrigue-v1",
+        "reason": "Location-conditioned reference asset outside its geographic pilot envelope"
+      }
+    ],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "mediterranean-portugal",
+      "name": "Southwest Iberian woodland",
+      "family": "mediterranean",
+      "biome": 12,
+      "eco": 805,
+      "lat": 38.36740321700009,
+      "lon": -8.271978633460105,
+      "area": "POR"
+    },
+    "query": "lat=38.36740321700009&lon=-8.271978633460105&habitat=forest&seed=847193&density=36&structure=mediterranean-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=mediterranean-portugal",
+    "errors": []
+  },
+  {
+    "views": [
+      {
+        "view": "hero",
+        "camera": {
+          "position": [
+            -36,
+            3.3491701236705036,
+            -18
+          ],
+          "quaternion": [
+            -0.0045454046943893735,
+            0.7070921717118387,
+            0.004545404694389375,
+            0.7070921717118385
+          ],
+          "fov": 47
+        },
+        "calls": 17,
+        "triangles": 897096,
+        "textures": 8
+      },
+      {
+        "view": "inspection",
+        "camera": {
+          "position": [
+            26,
+            41.349170123670504,
+            24
+          ],
+          "quaternion": [
+            -0.16467106091269343,
+            0.27638746803017433,
+            0.04813089368657757,
+            0.9456092355125814
+          ],
+          "fov": 47
+        },
+        "calls": 17,
+        "triangles": 897096,
+        "textures": 8
+      }
+    ],
+    "selection": {
+      "schemaVersion": 1,
+      "requestedReference": null,
+      "selectedScene": null,
+      "route": {
+        "kind": "wave",
+        "adapter": "desert",
+        "sceneId": null,
+        "variant": "rebuild",
+        "pilot": {
+          "schemaVersion": 1,
+          "version": "geographic-pilot-v1",
+          "status": "experimental-unreviewed",
+          "site": {
+            "id": "desert-namib",
+            "name": "Namib rockland study",
+            "family": "desert",
+            "biome": 13,
+            "eco": 103,
+            "lat": -23.976386401999946,
+            "lon": 15.074216811019252,
+            "area": "NAM"
+          },
+          "inputSeed": "847193",
+          "effectiveSeed": "2260185762",
+          "eligibleTreeCandidates": [],
+          "renderedTreeIdentity": "none",
+          "limitations": [
+            "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+            "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+            "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+            "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+          ]
+        }
+      },
+      "pilot": {
+        "schemaVersion": 1,
+        "version": "geographic-pilot-v1",
+        "status": "experimental-unreviewed",
+        "site": {
+          "id": "desert-namib",
+          "name": "Namib rockland study",
+          "family": "desert",
+          "biome": 13,
+          "eco": 103,
+          "lat": -23.976386401999946,
+          "lon": 15.074216811019252,
+          "area": "NAM"
+        },
+        "inputSeed": "847193",
+        "effectiveSeed": "2260185762",
+        "eligibleTreeCandidates": [],
+        "renderedTreeIdentity": "none",
+        "limitations": [
+          "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+          "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+          "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+          "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+        ]
+      },
+      "mode": "pilot",
+      "checkpoint": null,
+      "vegetationCoverage": "adapter-generated",
+      "individualInspection": false,
+      "referenceLocation": null,
+      "evidence": "Geographic pilot: regional catalogue candidates and explicitly unnamed functional forms; no point-occurrence or artistic approval.",
+      "limits": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ],
+      "notices": []
+    },
+    "pilot": {
+      "schemaVersion": 1,
+      "version": "geographic-pilot-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "desert-namib",
+        "name": "Namib rockland study",
+        "family": "desert",
+        "biome": 13,
+        "eco": 103,
+        "lat": -23.976386401999946,
+        "lon": 15.074216811019252,
+        "area": "NAM"
+      },
+      "inputSeed": "847193",
+      "effectiveSeed": "2260185762",
+      "eligibleTreeCandidates": [],
+      "renderedTreeIdentity": "none",
+      "limitations": [
+        "Catalogue ranges establish botanical-country candidates, not occurrence at this point.",
+        "Synthetic terrain, moisture fields and population patterns are artistic hypotheses; no DEM or land-cover survey is available.",
+        "Reference lighting is a preview state, not an intrinsic regional climate or season.",
+        "Ground cover is an unnamed functional-form transfer, not a surveyed regional flora. Unsupported local trees are withheld. Rock, soil and hydrology fields are synthetic."
+      ]
+    },
+    "dryForest": null,
+    "prairie": null,
+    "matte": null,
+    "regionalTransfer": null,
+    "andean": null,
+    "withheldMattes": [],
+    "render": {
+      "exposure": 1.12,
+      "toneMapping": 4,
+      "pixelRatio": 1
+    },
+    "site": {
+      "id": "desert-namib",
+      "name": "Namib rockland study",
+      "family": "desert",
+      "biome": 13,
+      "eco": 103,
+      "lat": -23.976386401999946,
+      "lon": 15.074216811019252,
+      "area": "NAM"
+    },
+    "query": "lat=-23.976386401999946&lon=15.074216811019252&habitat=grassland&seed=847193&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&conditional=0&geographicPilot=desert-namib&artPass=fidelity",
+    "errors": []
+  }
+]

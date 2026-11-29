@@ -1,0 +1,43 @@
+{
+  "key": "symplocos-shilanensis",
+  "seed": "29",
+  "url": "http://localhost:3001/lab?species=oak&structure=29&appearance=garden&wind=0&study=symplocos-shilanensis-botanical",
+  "fit": {
+    "height": 3.0600225925445557,
+    "width": 2.3231828212738037,
+    "depth": 1.8778085708618164
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        1.7649859719940983,
+        10.109971943988196,
+        29.416432866568307
+      ],
+      "target": [
+        0,
+        6.58,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 17904
+    }
+  ],
+  "mobile": {
+    "calls": 2,
+    "triangles": 17904,
+    "pixelRatio": 0.85,
+    "buffer": [
+      331,
+      186
+    ],
+    "shadows": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "medianFrameMs": 33.399999999999636,
+    "p95FrameMs": 50.100000000000364,
+    "samples": 15
+  }
+}

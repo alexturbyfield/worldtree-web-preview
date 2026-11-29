@@ -1,0 +1,83 @@
+{
+  "query": "lat=36.5736504415&lon=-98.3419281896&habitat=grassland&conditional=1&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "prairie",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:389",
+        "name": "Central-Southern US mixed grasslands · biome art encounter",
+        "family": "prairie",
+        "biome": 8,
+        "eco": 389,
+        "lat": 36.5736504415,
+        "lon": -98.3419281896,
+        "area": "OKL"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "1819198395",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Populus deltoides",
+          "sources": [
+            "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+          ]
+        },
+        {
+          "scientificName": "Salix nigra",
+          "sources": [
+            "https://edit.sc.egov.usda.gov/catalogs/esd/078C/R078CY095OK"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "conditional-regional-trees",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Oklahoma plants are regional ecological-site candidates, not point observations. Bottomland trees require the explicit conditional study toggle; no local drainage is measured."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Populus deltoides",
+      "populus-deltoides"
+    ],
+    [
+      "Salix nigra",
+      "salix-nigra"
+    ]
+  ],
+  "sourceModels": [
+    "salix-nigra",
+    "populus-deltoides"
+  ],
+  "position": [
+    0,
+    1.7,
+    34
+  ],
+  "quaternion": [
+    0.05620526029552742,
+    0,
+    0,
+    0.9984192349484818
+  ],
+  "fov": 47,
+  "calls": 33,
+  "triangles": 1093100,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [
+    "salix-nigra",
+    "populus-deltoides"
+  ],
+  "errors": []
+}

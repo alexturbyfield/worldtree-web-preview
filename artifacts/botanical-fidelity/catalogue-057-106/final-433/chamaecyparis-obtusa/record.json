@@ -1,0 +1,80 @@
+{
+  "key": "chamaecyparis-obtusa",
+  "seed": "433",
+  "url": "http://localhost:3001/lab?species=douglas-v1&structure=433&appearance=garden&wind=0&study=chamaecyparis-obtusa-botanical",
+  "fit": {
+    "height": 9.838817596435547,
+    "width": 6.193197250366211,
+    "depth": 6.120207071304321
+  },
+  "views": [
+    {
+      "view": "front",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 36240
+    },
+    {
+      "view": "side",
+      "camera": [
+        33.61878041893521,
+        11.554253650272225,
+        -2.0171268251361125
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 36240
+    },
+    {
+      "view": "wood",
+      "camera": [
+        2.0171268251361125,
+        11.554253650272225,
+        33.61878041893521
+      ],
+      "target": [
+        0,
+        7.52,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 1,
+      "triangles": 15344
+    },
+    {
+      "view": "habit",
+      "camera": [
+        1.2403839313369596,
+        7.400176660891693,
+        20.67306552228266
+      ],
+      "target": [
+        0,
+        4.919408798217773,
+        0
+      ],
+      "fov": 38,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 36240
+    }
+  ]
+}

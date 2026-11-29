@@ -1,0 +1,119 @@
+{
+  "query": "lat=38.367403217&lon=-8.271978633&habitat=forest&conditional=0&seed=29&density=18&structure=grove-1&appearance=garden&wind=0&autoEnvironment=global-auto-v1",
+  "route": {
+    "kind": "wave",
+    "adapter": "mediterranean",
+    "sceneId": null,
+    "variant": "original",
+    "regional": {
+      "schemaVersion": 1,
+      "version": "global-auto-v1",
+      "status": "experimental-unreviewed",
+      "site": {
+        "id": "auto:global:805",
+        "name": "Southwest Iberian Mediterranean sclerophyllous and mixed forests · biome art encounter",
+        "family": "mediterranean",
+        "biome": 12,
+        "eco": 805,
+        "lat": 38.367403217,
+        "lon": -8.271978633,
+        "area": "POR"
+      },
+      "inputSeed": "29",
+      "effectiveSeed": "2414840825",
+      "eligibleTreeCandidates": [
+        {
+          "scientificName": "Quercus suber",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        },
+        {
+          "scientificName": "Quercus ilex",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1",
+            "https://doi.org/10.34885/egs6-cp24"
+          ]
+        }
+      ],
+      "renderedTreeIdentity": "regional-candidate-architecture",
+      "limitations": [
+        "Global biome art recipe; geographic terrain, current land cover and local abundance are unmeasured.",
+        "Missing compatible catalogue entries use explicitly unnamed biome growth forms, not invented species.",
+        "Country-native candidates are not verified at this point. Tree anatomy and unnamed low-cover forms remain approximations.",
+        "The selected encounter remains artistically unreviewed; reference lighting is not inferred local weather or time of day.",
+        "Only source-backed Quercus ilex/suber candidates feed the existing oak composition. Shrubs and ground cover are unnamed functional forms; limestone terrain and habitat fields remain synthetic.",
+        "The Hérault matte is withheld outside its existing 0.08-degree source-location envelope. No local topography, lithology or coast is inferred from this shared garrigue recipe."
+      ]
+    }
+  },
+  "palette": [
+    [
+      "Betula pendula",
+      "betula-pendula"
+    ],
+    [
+      "Pinus pinea",
+      "pinus-pinea"
+    ],
+    [
+      "Quercus suber",
+      null
+    ],
+    [
+      "Buxus sempervirens",
+      "buxus-sempervirens"
+    ],
+    [
+      "Erica scoparia",
+      "erica-scoparia"
+    ],
+    [
+      "Betula pubescens",
+      "betula-pubescens"
+    ],
+    [
+      "Quercus robur",
+      null
+    ],
+    [
+      "Quercus ilex",
+      "quercus-ilex"
+    ],
+    [
+      "Rhus coriaria",
+      "rhus-coriaria"
+    ]
+  ],
+  "sourceModels": [
+    "rhus-coriaria",
+    "oak",
+    "erica-scoparia",
+    "betula-pubescens",
+    "quercus-ilex",
+    "pinus-pinea",
+    "buxus-sempervirens"
+  ],
+  "position": [
+    0,
+    1.7,
+    16
+  ],
+  "quaternion": [
+    -0.06562197776538489,
+    0,
+    0,
+    0.997844555045604
+  ],
+  "fov": 47,
+  "calls": 29,
+  "triangles": 2603624,
+  "pixelRatio": 1,
+  "shadows": true,
+  "models": [
+    "quercus-ilex"
+  ],
+  "cork": "Quercus suber",
+  "errors": []
+}

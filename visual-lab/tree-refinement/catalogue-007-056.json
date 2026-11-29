@@ -1,0 +1,3191 @@
+[
+  {
+    "index": 1,
+    "id": "wcvp:18454",
+    "name": "Avicennia marina",
+    "base": "avicennia",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Pencil roots and a low, spreading crown.",
+    "observation": "The side fork competed evenly with the main stem. Lowering that leader opens an asymmetric crown and leaves the root field visible.",
+    "remaining": "The pencil roots are very small at encounter distance.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/avicennia",
+    "after": "final-29/avicennia-marina",
+    "reference": {
+      "name": "Avicennia marina",
+      "photo": "https://static.inaturalist.org/photos/198944722/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/198944722",
+      "caption": "(c) Ori Fragman-Sapir, all rights reserved, uploaded by Ori Fragman-Sapir",
+      "account": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Avicennia~marina&page=nswfl"
+    },
+    "trialImages": {
+      "1": "round1-29/avicennia-marina",
+      "2": "round2-29/avicennia-marina",
+      "3": "round3-29/avicennia-marina"
+    },
+    "selectedRound": 2,
+    "atelier": "species=avicennia&structure=29&appearance=garden&wind=0&study=avicennia-marina-botanical",
+    "holdout": "final-311/avicennia-marina",
+    "mobile": {
+      "before": {
+        "triangles": 40704,
+        "calls": 2,
+        "medianFrameMs": 66.69999999999982,
+        "p95FrameMs": 83.40000000000009,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 32472,
+        "calls": 2,
+        "medianFrameMs": 66.70000000000073,
+        "p95FrameMs": 116.69999999999982,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.8,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/avicennia-marina/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 27046,
+        "frontTriangles": 32328,
+        "previousFrontTriangles": 40704
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 25899,
+        "frontTriangles": 32472,
+        "previousFrontTriangles": 32328
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 32472,
+        "previousFrontTriangles": 32472
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "id": "wcvp:2707099",
+    "name": "Cecropia peltata",
+    "base": "cecropia",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "Broad, deeply lobed leaves gathered at branch ends.",
+    "observation": "The baseline already has long bare internodes and terminal hand-shaped leaves. Changing their lift gave almost the same silhouette. Retain the original.",
+    "remaining": "The pale undersides and variation among terminal umbrellas remain weak.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/cecropia",
+    "after": null,
+    "reference": {
+      "name": "Cecropia peltata",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/8010572/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/8010572",
+      "caption": "(c) ceph0761, some rights reserved (CC BY-NC), uploaded by ceph0761",
+      "account": "https://www.srs.fs.usda.gov/pubs/misc/ag_654/volume_2/cecropia/peltata.htm",
+      "additionalAccount": "https://apps.lucidcentral.org/rainforest/pdf/entities/cecropia_peltata.pdf"
+    },
+    "trialImages": {
+      "3": "round3-29/cecropia-peltata"
+    },
+    "selectedRound": null,
+    "atelier": "species=cecropia&structure=29&appearance=garden&wind=0",
+    "roundDecisions": [
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 8181,
+        "frontTriangles": 2544,
+        "previousFrontTriangles": 4952
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "id": "wcvp:285436",
+    "name": "Pandanus tectorius",
+    "base": "pandanus",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "A forked screw-pine on prop roots with spiral tufts of strap leaves.",
+    "observation": "Broad overlapping straps hid the separate rosettes. Narrower, more numerous blades expose the forks and distinguish arching older leaves from upright new growth.",
+    "remaining": "Several terminal fans overlap in the front view.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/pandanus",
+    "after": "final-29/pandanus-tectorius",
+    "reference": {
+      "name": "Pandanus tectorius",
+      "account": "https://plants.ces.ncsu.edu/plants/pandanus-tectorius/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Pandanus_tectorius_n_xGiNs3Cj3PYy.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/pandanus-tectorius/",
+      "caption": "Native habitat Marshman~commonswiki CC BY-SA 3.0 Download Image"
+    },
+    "trialImages": {
+      "3": "round3-29/pandanus-tectorius"
+    },
+    "selectedRound": 3,
+    "atelier": "species=pandanus&structure=29&appearance=garden&wind=0&study=pandanus-tectorius-botanical",
+    "holdout": "final-311/pandanus-tectorius",
+    "mobile": {
+      "before": {
+        "triangles": 4280,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999932,
+        "p95FrameMs": 16.800000000000068,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 5032,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.18,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/pandanus-tectorius/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 3,
+        "decision": "Retain",
+        "frontChangedPixels": 37816,
+        "frontTriangles": 5432,
+        "previousFrontTriangles": 4840
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "id": "wcvp:2523199",
+    "name": "Rhizophora mangle",
+    "base": "red-mangrove",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Arched prop roots supporting a spreading, leathery-leaved crown.",
+    "observation": "The original had a few widely spaced legs. Denser, branching arches give the trunk a convincing network of supports at ground level.",
+    "remaining": "The outer root tips repeat their curvature.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/red-mangrove",
+    "after": "final-29/rhizophora-mangle",
+    "reference": {
+      "name": "Rhizophora mangle",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/125165299/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/125165299",
+      "caption": "(c) James St. John, some rights reserved (CC BY)",
+      "account": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30061148-2/general-information"
+    },
+    "trialImages": {
+      "1": "round1-29/rhizophora-mangle",
+      "2": "round2-29/rhizophora-mangle",
+      "3": "round3-29/rhizophora-mangle"
+    },
+    "selectedRound": 2,
+    "atelier": "species=red-mangrove&structure=29&appearance=garden&wind=0&study=rhizophora-mangle-botanical",
+    "holdout": "final-311/rhizophora-mangle",
+    "mobile": {
+      "before": {
+        "triangles": 20464,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.09999999999991,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 22814,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 100,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.11,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/rhizophora-mangle/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 43754,
+        "frontTriangles": 23214,
+        "previousFrontTriangles": 20464
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 44497,
+        "frontTriangles": 22814,
+        "previousFrontTriangles": 23214
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 22814,
+        "previousFrontTriangles": 22814
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "id": "wcvp:2523185",
+    "name": "Rhizophora stylosa",
+    "base": "stilt-mangrove",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Stilt roots beneath a comparatively upright mangrove crown.",
+    "observation": "The baseline crown floated high above a narrow group of stilts. Widening the supports and lowering the first crown attachments connects those masses.",
+    "remaining": "Its leaves and shoot tips still resemble the other Rhizophora at this scale.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/stilt-mangrove",
+    "after": "final-29/rhizophora-stylosa",
+    "reference": {
+      "name": "Rhizophora stylosa",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/50696995/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/50696995",
+      "caption": "no rights reserved, uploaded by 葉子",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/5/2/5200"
+    },
+    "trialImages": {
+      "2": "round2-29/rhizophora-stylosa",
+      "3": "round3-29/rhizophora-stylosa"
+    },
+    "selectedRound": 2,
+    "atelier": "species=stilt-mangrove&structure=29&appearance=garden&wind=0&study=rhizophora-stylosa-botanical",
+    "holdout": "final-311/rhizophora-stylosa",
+    "mobile": {
+      "before": {
+        "triangles": 21538,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 50.09999999999991,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 22588,
+        "calls": 2,
+        "medianFrameMs": 33.40000000000009,
+        "p95FrameMs": 100,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.05,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/rhizophora-stylosa/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 14869,
+        "frontTriangles": 22588,
+        "previousFrontTriangles": 21538
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 22588,
+        "previousFrontTriangles": 22588
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "id": "wcvp:2921604",
+    "name": "Salix babylonica",
+    "base": "willow",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "Slender pendulous shoots hanging from spreading scaffold branches.",
+    "observation": "The existing weeping willow already shows a continuous curtain with gaps through to the trunk. Keep it.",
+    "remaining": "The longest strands fall in repeated parallel arcs.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/willow",
+    "after": null,
+    "reference": {
+      "name": "Salix babylonica",
+      "account": "https://plants.ces.ncsu.edu/plants/salix-babylonica/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/salix_babylonica_Ettore_Balocchi_ccby20.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/salix-babylonica/",
+      "caption": "Ettore Balocchi CC BY 2.0 Download Image"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=willow&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 7,
+    "id": "wcvp:2621139",
+    "name": "Adansonia grandidieri",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A long cylindrical bole ending in a short, nearly level crown of heavy limbs.",
+    "observation": "The mapped oak spread from a short stem. The new trunk holds its width well above mid-height and carries a distinct cap of short branches.",
+    "remaining": "The cap is open and the foliage sparse compared with some leaf-on trees.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/adansonia-grandidieri",
+    "reference": {
+      "name": "Adansonia grandidieri",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/233598/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/233598",
+      "caption": "(c) Bernard Gagnon, some rights reserved (CC BY-SA)",
+      "account": "https://cites.unia.es/file.php/1/files/id_material/Succulent-Plants_ID_guide_swedish_epa.pdf"
+    },
+    "trialImages": {
+      "1": "round1-29/adansonia-grandidieri",
+      "2": "round2-29/adansonia-grandidieri",
+      "3": "round3-29/adansonia-grandidieri"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=adansonia-grandidieri-botanical",
+    "holdout": "final-311/adansonia-grandidieri",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 14878,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 83.40000000000009,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.3,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/adansonia-grandidieri/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 17770,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 15462,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 16682
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 16682
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "id": "wcvp:2621140",
+    "name": "Adansonia gregorii",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A squat swollen bottle trunk supporting a spreading upper fork.",
+    "observation": "The oak had neither swelling nor a visible high fork. The retained silhouette widens through the belly and splits into a low collection of heavy arms.",
+    "remaining": "The transition from pale trunk to fine sprays is abrupt.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/adansonia-gregorii",
+    "reference": {
+      "name": "Adansonia gregorii",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/57661603/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/57661603",
+      "caption": "(c) Dr. Ryne D. Rutherford, some rights reserved (CC BY-NC), uploaded by Dr. Ryne D. Rutherford",
+      "account": "https://www.cpbr.gov.au/stamps/stamp-adanson-greg-05.html"
+    },
+    "trialImages": {
+      "1": "round1-29/adansonia-gregorii",
+      "2": "round2-29/adansonia-gregorii",
+      "3": "round3-29/adansonia-gregorii"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=adansonia-gregorii-botanical",
+    "holdout": "final-311/adansonia-gregorii",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 14878,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000273,
+        "p95FrameMs": 33.40000000000009,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.3,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/adansonia-gregorii/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 11565,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 2600,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 16682
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 16682
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "id": "wcvp:2621156",
+    "name": "Adansonia za",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A tall, slightly tapering trunk and a more rounded crown with ascending arms.",
+    "observation": "The generic oak concealed the long bole. The study separates the upright limbs and has less belly than the Australian boab.",
+    "remaining": "Leaf clusters remain widely separated and similar in size.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/adansonia-za",
+    "reference": {
+      "name": "Adansonia za",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/59569869/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/59569869",
+      "caption": "(c) Vitaly Alyonkin, some rights reserved (CC BY-NC), uploaded by Vitaly Alyonkin",
+      "account": "https://prota.prota4u.org/protav8.asp?p=Adansonia+za"
+    },
+    "trialImages": {
+      "1": "round1-29/adansonia-za",
+      "2": "round2-29/adansonia-za",
+      "3": "round3-29/adansonia-za"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=adansonia-za-botanical",
+    "holdout": "final-311/adansonia-za",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 14878,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.40000000000009,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.3,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/adansonia-za/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 14312,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 3088,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 16682
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 16682,
+        "previousFrontTriangles": 16682
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "id": "wcvp:14337",
+    "name": "Araucaria angustifolia",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "An adult Paraná pine with a long bare trunk and high umbrella of upturned limbs.",
+    "observation": "The Douglas-fir cone extended nearly to ground level. The first-round fine tufts leave a legible upper whorl above a clear stem. Later sprays obscured the ends.",
+    "remaining": "The crown still resolves into separate tufts close up.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": "final-29/araucaria-angustifolia",
+    "reference": {
+      "name": "Araucaria angustifolia",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/77746471/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/77746471",
+      "caption": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY), uploaded by Carlos Otávio Gussoni",
+      "account": "https://www.conifers.org/ar/Araucaria_angustifolia.php"
+    },
+    "trialImages": {
+      "1": "round1-29/araucaria-angustifolia",
+      "2": "round2-29/araucaria-angustifolia",
+      "3": "round3-29/araucaria-angustifolia"
+    },
+    "selectedRound": 1,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=araucaria-angustifolia-botanical",
+    "holdout": "final-311/araucaria-angustifolia",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 14416,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.299999999999955,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.75,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/araucaria-angustifolia/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "frontChangedPixels": 8607,
+        "frontTriangles": 17072,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Revert",
+        "frontChangedPixels": 6567,
+        "frontTriangles": 18032,
+        "previousFrontTriangles": 17072
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 9362,
+        "frontTriangles": 17456,
+        "previousFrontTriangles": 18032
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "id": "wcvp:14360",
+    "name": "Araucaria heterophylla",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Whorls of horizontal limbs stacked around a straight leader.",
+    "observation": "Douglas-fir lacked the distinct tier spacing. The fuller final whorls restore volume and keep the Norfolk Island pine's strongly tapering silhouette.",
+    "remaining": "Tier widths diminish more regularly than in the reference.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": "final-29/araucaria-heterophylla",
+    "reference": {
+      "name": "Araucaria heterophylla",
+      "account": "https://plants.ces.ncsu.edu/plants/araucaria-heterophylla/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Araucaria_heterophyl_x844CRN7tfwQ.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/araucaria-heterophylla/",
+      "caption": "Native habitat James St. John CC BY-SA 3.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/araucaria-heterophylla",
+      "2": "round2-29/araucaria-heterophylla",
+      "3": "round3-29/araucaria-heterophylla"
+    },
+    "selectedRound": 3,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=araucaria-heterophylla-botanical",
+    "holdout": "final-311/araucaria-heterophylla",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 27056,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999864,
+        "p95FrameMs": 50.100000000000136,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.41,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/araucaria-heterophylla/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 4886,
+        "frontTriangles": 28240,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "frontChangedPixels": 4911,
+        "frontTriangles": 29840,
+        "previousFrontTriangles": 28240
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "frontChangedPixels": 8349,
+        "frontTriangles": 31440,
+        "previousFrontTriangles": 29840
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "id": "wcvp:2809652",
+    "name": "Ficus benghalensis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A broad crown supported on descending aerial roots that become additional trunks.",
+    "observation": "The oak had one central support. Several columns now reach the ground beneath lateral branches, visible through the crown from the side.",
+    "remaining": "There are fewer outward-expanding pillars than in the mature native-habitat photograph.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/ficus-benghalensis",
+    "reference": {
+      "name": "Ficus benghalensis",
+      "account": "https://plants.ces.ncsu.edu/plants/ficus-benghalensis/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Ficus_benghalensis_f_bJxhJ2GU4x8M.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/ficus-benghalensis/",
+      "caption": "Ficus benghalensis -form in native setting — Siddarth Machado",
+      "imageId": "41257"
+    },
+    "trialImages": {
+      "1": "round1-29/ficus-benghalensis",
+      "2": "round2-29/ficus-benghalensis",
+      "3": "round3-29/ficus-benghalensis"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=ficus-benghalensis-botanical",
+    "holdout": "final-311/ficus-benghalensis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 27840,
+        "calls": 2,
+        "medianFrameMs": 66.59999999999991,
+        "p95FrameMs": 66.80000000000018,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.57,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/ficus-benghalensis/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 14637,
+        "frontTriangles": 26424,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 15993,
+        "frontTriangles": 27840,
+        "previousFrontTriangles": 26424
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 27840,
+        "previousFrontTriangles": 27840
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "id": "wcvp:2812027",
+    "name": "Ficus religiosa",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A spreading sacred fig carrying heart-shaped blades with a long narrow tip.",
+    "observation": "The oak outline concealed leaf identity. A wider upper crown and dedicated leaf silhouette give the branch tips a different drift.",
+    "remaining": "The leaf tip is chiefly a close-view cue. The whole crown remains generic in outline.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/ficus-religiosa",
+    "reference": {
+      "name": "Ficus religiosa",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/119134047/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/119134047",
+      "caption": "(c) Hua Wan, some rights reserved (CC BY-NC), uploaded by Hua Wan",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2915"
+    },
+    "trialImages": {
+      "1": "round1-29/ficus-religiosa",
+      "2": "round2-29/ficus-religiosa",
+      "3": "round3-29/ficus-religiosa"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=ficus-religiosa-botanical",
+    "holdout": "final-311/ficus-religiosa",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 66.70000000000005,
+        "p95FrameMs": 100.00000000000023,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/ficus-religiosa/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 12937,
+        "frontTriangles": 24504,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 9548,
+        "frontTriangles": 28440,
+        "previousFrontTriangles": 24504
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28440,
+        "previousFrontTriangles": 28440
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "id": "wcvp:2523209",
+    "name": "Rhizophora mucronata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Broad leathery leaves and conspicuous stilt roots beneath the trunk.",
+    "observation": "The mapped oak had no exposed stilt roots. The new arch geometry supports a taller mangrove trunk and open spreading crown.",
+    "remaining": "The shared foliage does little to separate it from red mangrove at a distance.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/rhizophora-mucronata",
+    "reference": {
+      "name": "Rhizophora mucronata",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/64482527/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/64482527",
+      "caption": "(c) Norbert Sauberer, some rights reserved (CC BY-NC), uploaded by Norbert Sauberer",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/4/6/4639"
+    },
+    "trialImages": {
+      "1": "round1-29/rhizophora-mucronata",
+      "2": "round2-29/rhizophora-mucronata",
+      "3": "round3-29/rhizophora-mucronata"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=rhizophora-mucronata-botanical",
+    "holdout": "final-311/rhizophora-mucronata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 23314,
+        "calls": 2,
+        "medianFrameMs": 33.399999999999864,
+        "p95FrameMs": 66.70000000000005,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.48,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/rhizophora-mucronata/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 9224,
+        "frontTriangles": 24114,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 1485,
+        "frontTriangles": 23314,
+        "previousFrontTriangles": 24114
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 23314,
+        "previousFrontTriangles": 23314
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "id": "wcvp:2918721",
+    "name": "Salix ionica",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "A shrub or small tree about 3–6 m tall in the original description.",
+    "observation": "The oak conflicts with the documented stature. The type illustration resolves twigs and reproductive structures, but I found no authenticated photograph showing the mature habit. Leave the mapping explicitly provisional.",
+    "remaining": "A georeferenced mature plant with its entire crown and basal stems in view would resolve the main gap.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": null,
+    "reference": {
+      "name": "Salix ionica",
+      "photoIssue": "The original species account includes a type drawing. An authenticated mature-habit photograph was not located.",
+      "account": "https://herbmedit.org/storage/2187/13-419.pdf",
+      "illustration": "https://herbmedit.org/storage/2187/13-419.pdf#page=3"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 16,
+    "id": "regional:Salix nigra",
+    "name": "Salix nigra",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "An often low-forking willow with a spreading crown and slender, narrow leaves.",
+    "observation": "The oak hid the fork and used thick leaf clusters. Two low leaders and lance-shaped sprays give this willow a less symmetrical crown.",
+    "remaining": "Lower limbs and fine peripheral shoots are still too uniform.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/salix-nigra",
+    "reference": {
+      "name": "Salix nigra",
+      "account": "https://plants.ces.ncsu.edu/plants/salix-nigra/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Salix_nigra_bruce_marlin_ccbysa20.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/salix-nigra/",
+      "caption": "Form Bruce Marlin CC BY-SA 2.0 DE Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/salix-nigra",
+      "2": "round2-29/salix-nigra",
+      "3": "round3-29/salix-nigra"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=salix-nigra-botanical",
+    "holdout": "final-311/salix-nigra",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 34176,
+        "calls": 2,
+        "medianFrameMs": 66.70000000000027,
+        "p95FrameMs": 166.70000000000027,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.7,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/salix-nigra/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 8512,
+        "frontTriangles": 29184,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 5616,
+        "frontTriangles": 34176,
+        "previousFrontTriangles": 29184
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 34176,
+        "previousFrontTriangles": 34176
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "id": "wcvp:2919520",
+    "name": "Salix tenuijulis",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A shrub up to four metres tall with slender shoots and narrow blades.",
+    "observation": "The oak represented a large single tree. The study uses several stems from near ground level and narrow foliage over a small footprint.",
+    "remaining": "The photograph establishes the leaves. The mature whole-shrub outline remains provisional.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/salix-tenuijulis",
+    "reference": {
+      "name": "Salix tenuijulis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/308026255/medium.jpg",
+      "photoPage": "https://www.inaturalist.org/photos/308026255",
+      "caption": "(c) Urgamal Magsar, some rights reserved (CC BY), uploaded by Urgamal Magsar",
+      "account": "https://www.iplant.cn/foc/pdf/Salicaceae.pdf#page=142"
+    },
+    "trialImages": {
+      "2": "round2-29/salix-tenuijulis",
+      "3": "round3-29/salix-tenuijulis"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=salix-tenuijulis-botanical",
+    "holdout": "final-311/salix-tenuijulis",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 59304,
+        "calls": 2,
+        "medianFrameMs": 150,
+        "p95FrameMs": 250,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.22,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/salix-tenuijulis/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 7573,
+        "frontTriangles": 59304,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 59304,
+        "previousFrontTriangles": 59304
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "id": "wcvp:378596",
+    "name": "Taxodium distichum",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A tapering deciduous conifer with fine lateral foliage and a widened lower trunk.",
+    "observation": "The mapped Douglas-fir supplied an inappropriate dense evergreen crown. Tiers now read on a single tall leader with a fuller base.",
+    "remaining": "The leaf sprays are still coarse. A fluted butt and site-dependent knees are unresolved.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": "final-29/taxodium-distichum",
+    "reference": {
+      "name": "Taxodium distichum",
+      "account": "https://plants.ces.ncsu.edu/plants/taxodium-distichum/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Taxodium_distichum_1_wQaAkDnCW2vO.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/taxodium-distichum/",
+      "caption": "Taxodium distichum — Liné1",
+      "imageId": "32228"
+    },
+    "trialImages": {
+      "1": "round1-29/taxodium-distichum",
+      "2": "round2-29/taxodium-distichum",
+      "3": "round3-29/taxodium-distichum"
+    },
+    "selectedRound": 3,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=taxodium-distichum-botanical",
+    "holdout": "final-311/taxodium-distichum",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 27056,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.100000000000364,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.41,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/taxodium-distichum/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 5835,
+        "frontTriangles": 28240,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Revise",
+        "frontChangedPixels": 6868,
+        "frontTriangles": 29840,
+        "previousFrontTriangles": 28240
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "frontChangedPixels": 9685,
+        "frontTriangles": 31440,
+        "previousFrontTriangles": 29840
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "id": "wcvp:2961630",
+    "name": "Prunus serrulata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Spreading or ascending cherry scaffolds with a vase-like crown.",
+    "observation": "The oak spread too low and wide. A shorter trunk with ascending forks raises the outline and groups the upper sprays.",
+    "remaining": "This is a leaf-on individual. Cultivar and flowering-season silhouettes vary.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/prunus-serrulata",
+    "reference": {
+      "name": "Prunus serrulata",
+      "account": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Prunus_serrulata_flf_BN8V8V6Sm78I.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/",
+      "caption": "Form — Jim Robbins",
+      "imageId": "16563"
+    },
+    "trialImages": {
+      "1": "round1-29/prunus-serrulata",
+      "2": "round2-29/prunus-serrulata",
+      "3": "round3-29/prunus-serrulata"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=prunus-serrulata-botanical",
+    "holdout": "final-311/prunus-serrulata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28584,
+        "calls": 2,
+        "medianFrameMs": 50.09999999999991,
+        "p95FrameMs": 66.80000000000018,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.59,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/prunus-serrulata/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 7629,
+        "frontTriangles": 24648,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 4125,
+        "frontTriangles": 28584,
+        "previousFrontTriangles": 24648
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28584,
+        "previousFrontTriangles": 28584
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "id": "wcvp:379395",
+    "name": "Tsuga heterophylla",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A slender tapering hemlock with hanging shoot tips and a nodding leader.",
+    "observation": "The fir fallback ended in a stiff central spear. The second-round fans hang below the limbs and the leader bends. Heavier final brushes obscured those tips.",
+    "remaining": "Edge-on fans can look thin against the sky.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": "final-29/tsuga-heterophylla",
+    "reference": {
+      "name": "Tsuga heterophylla",
+      "account": "https://plants.ces.ncsu.edu/plants/tsuga-heterophylla/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Tsuga_heterophylla_f_cISJEEy1WQUI.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/tsuga-heterophylla/",
+      "caption": "Form MPF CC-BY-SA 2.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/tsuga-heterophylla",
+      "2": "round2-29/tsuga-heterophylla",
+      "3": "round3-29/tsuga-heterophylla"
+    },
+    "selectedRound": 2,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=tsuga-heterophylla-botanical",
+    "holdout": "final-311/tsuga-heterophylla",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28606,
+        "calls": 2,
+        "medianFrameMs": 33.30000000000018,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.49,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/tsuga-heterophylla/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 5466,
+        "frontTriangles": 31730,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 7193,
+        "frontTriangles": 33530,
+        "previousFrontTriangles": 31730
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 9710,
+        "frontTriangles": 35330,
+        "previousFrontTriangles": 33530
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "id": "wcvp:83891",
+    "name": "Fagus sylvatica",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A rounded deciduous beech crown on relatively smooth grey bark.",
+    "observation": "The gnarled oak trunk and low spread dominated the baseline. The taller, smooth grey scaffold and compact oval leaves read more like beech.",
+    "remaining": "Some sprays form a continuous mass. The cultivar photograph informs habit only.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/fagus-sylvatica",
+    "reference": {
+      "name": "Fagus sylvatica",
+      "account": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Fagus_sylvatica_Rose_Oi7IBDKHGzIJ.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+      "caption": "Fagus sylvatica 'Roseomarginata' Tree Jim Robbins CC BY-NC-ND 4.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/fagus-sylvatica",
+      "2": "round2-29/fagus-sylvatica",
+      "3": "round3-29/fagus-sylvatica"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=fagus-sylvatica-botanical",
+    "holdout": "final-311/fagus-sylvatica",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.70000000000005,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/fagus-sylvatica/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 13493,
+        "frontTriangles": 24360,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 10739,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 24360
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "id": "wcvp:334053",
+    "name": "Ginkgo biloba",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "Ascending ginkgo branches bearing fan-shaped blades.",
+    "observation": "The oak had an undifferentiated broadleaf crown. Upright branches and a fan-blade atlas distinguish the upper sprays.",
+    "remaining": "Short shoots and fan notches are hard to resolve in the full-tree view.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/ginkgo-biloba",
+    "reference": {
+      "name": "Ginkgo biloba",
+      "account": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/ginkgo_biloba_Ginkgo_CZ-ccby201_qVmuCju.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+      "caption": "Ginkgo biloba Ginkgo CZ CC BY 2.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/ginkgo-biloba",
+      "2": "round2-29/ginkgo-biloba",
+      "3": "round3-29/ginkgo-biloba"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=ginkgo-biloba-botanical",
+    "holdout": "final-311/ginkgo-biloba",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28440,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.100000000000136,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/ginkgo-biloba/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 10040,
+        "frontTriangles": 24504,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 5444,
+        "frontTriangles": 28440,
+        "previousFrontTriangles": 24504
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28440,
+        "previousFrontTriangles": 28440
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "id": "wcvp:500221",
+    "name": "Liquidambar styraciflua",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A straight leader and pyramidal crown carrying star-shaped sweetgum leaves.",
+    "observation": "The spreading oak obscured the central axis. The tapered crown keeps that axis legible and the star-blade cutout separates the foliage in closer views.",
+    "remaining": "Crown edges show a few overly regular branch clusters.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/liquidambar-styraciflua",
+    "reference": {
+      "name": "Liquidambar styraciflua",
+      "account": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Liquidambar_styracif_aOBjeErM4kYA.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+      "caption": "Fall color form Jim Robbins CC BY-NC-ND 4.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/liquidambar-styraciflua",
+      "2": "round2-29/liquidambar-styraciflua",
+      "3": "round3-29/liquidambar-styraciflua"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=liquidambar-styraciflua-botanical",
+    "holdout": "final-311/liquidambar-styraciflua",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.09999999999991,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/liquidambar-styraciflua/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 9445,
+        "frontTriangles": 24360,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 5615,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 24360
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "id": "wcvp:113859",
+    "name": "Liriodendron tulipifera",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A strong, long tuliptree trunk, upright crown and blunt, notched leaf tips.",
+    "observation": "The oak divided too low. The new crown sits higher and the leaf texture has the characteristic truncated tip.",
+    "remaining": "The reference trunk is more massive. Individual leaf notches are small at this distance.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/liriodendron-tulipifera",
+    "reference": {
+      "name": "Liriodendron tulipifera",
+      "account": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Liriodendron_tulipif_SLZPI2b5kt0Q.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+      "caption": "Liriodendron tulipifera (Asheville, NC) — Jim Robbins",
+      "imageId": "19524"
+    },
+    "trialImages": {
+      "1": "round1-29/liriodendron-tulipifera",
+      "2": "round2-29/liriodendron-tulipifera",
+      "3": "round3-29/liriodendron-tulipifera"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=liriodendron-tulipifera-botanical",
+    "holdout": "final-311/liriodendron-tulipifera",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.09999999999991,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/liriodendron-tulipifera/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 13879,
+        "frontTriangles": 24360,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 8572,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 24360
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "id": "wcvp:380129",
+    "name": "Pinus taeda",
+    "base": "pine",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "An adult loblolly pine with a raised crown and needles clustered along the outer shoots.",
+    "observation": "The previous pine had a smooth, closed crown. Fine terminal tufts and visible space between tiers give the retained first study a more open scaffold.",
+    "remaining": "Some bare limbs are overexposed and the tuft spacing repeats.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "wide-before-29/pine",
+    "after": "wide-final-29/pinus-taeda",
+    "reference": {
+      "name": "Pinus taeda",
+      "account": "https://plants.ces.ncsu.edu/plants/pinus-taeda/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Pinus-taeda--Chris-M-Morris--CC-BY.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/pinus-taeda/",
+      "caption": "Growing in a stand Chris M. Morris CC BY 2.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/pinus-taeda",
+      "2": "round2-29/pinus-taeda",
+      "3": "round3-29/pinus-taeda"
+    },
+    "selectedRound": 1,
+    "atelier": "species=pine&structure=29&appearance=garden&wind=0&study=pinus-taeda-botanical",
+    "holdout": "final-311/pinus-taeda",
+    "mobile": {
+      "before": {
+        "triangles": 460,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          487,
+          273
+        ]
+      },
+      "after": {
+        "triangles": 14416,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 31.34,
+      "qualification": "Atelier study only. Large increase over the inexpensive previous-renderer mesh.",
+      "capture": "mobile-wide-final-29/pinus-taeda/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "frontChangedPixels": 38092,
+        "frontTriangles": 17072,
+        "previousFrontTriangles": 516
+      },
+      {
+        "round": 2,
+        "decision": "Revert",
+        "frontChangedPixels": 11032,
+        "frontTriangles": 18032,
+        "previousFrontTriangles": 17072
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 15211,
+        "frontTriangles": 17456,
+        "previousFrontTriangles": 18032
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "id": "wcvp:172729",
+    "name": "Quercus falcata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A southern red oak with a spreading rounded crown and long-lobed leaves.",
+    "observation": "The generic oak sat low and compact. Raising the clear stem and separating the larger side limbs opens the crown and gives the foliage a lobed outline.",
+    "remaining": "Variation in lobe depth and the characteristic terminal lobe are approximate.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/quercus-falcata",
+    "reference": {
+      "name": "Quercus falcata",
+      "account": "https://plants.ces.ncsu.edu/plants/quercus-falcata/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Quercus_falcata_form_AtDht4ltwwPk.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/quercus-falcata/",
+      "caption": "Form Altairisfar CC BY-SA 3.0 Download Image"
+    },
+    "trialImages": {
+      "2": "round2-29/quercus-falcata",
+      "3": "round3-29/quercus-falcata"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=quercus-falcata-botanical",
+    "holdout": "final-311/quercus-falcata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.70000000000005,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/quercus-falcata/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 15602,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "id": "wcvp:2469914",
+    "name": "Zelkova serrata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A vase-like zelkova whose ascending scaffold divides above a short trunk.",
+    "observation": "The baseline oak had a low horizontal spread. Several rising leaders now carry a widening upper fan.",
+    "remaining": "The upper foliage can merge and hide the individual forks.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/zelkova-serrata",
+    "reference": {
+      "name": "Zelkova serrata",
+      "account": "https://plants.ces.ncsu.edu/plants/zelkova-serrata/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Zelkova_serrata_Gree_DYRPIMbBoNbP.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/zelkova-serrata/",
+      "caption": "Zelkova serrata 'Green Vase' Jim Robbins CC BY-NC-ND 4.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/zelkova-serrata",
+      "2": "round2-29/zelkova-serrata",
+      "3": "round3-29/zelkova-serrata"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=zelkova-serrata-botanical",
+    "holdout": "final-311/zelkova-serrata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 36696,
+        "calls": 2,
+        "medianFrameMs": 66.60000000000014,
+        "p95FrameMs": 66.70000000000027,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.75,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/zelkova-serrata/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 12098,
+        "frontTriangles": 31008,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 8713,
+        "frontTriangles": 36696,
+        "previousFrontTriangles": 31008
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 36696,
+        "previousFrontTriangles": 36696
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "id": "wcvp:2615900",
+    "name": "Acer macrophyllum",
+    "base": "maple",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Large palmate leaves on spreading branches of bigleaf maple.",
+    "observation": "The existing maple had the right scaffold but sparse groups at the ends. Larger sprays fill visible holes while keeping the large-leaf character.",
+    "remaining": "The leaf masses are still dense at the top.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/maple",
+    "after": "final-29/acer-macrophyllum",
+    "reference": {
+      "name": "Acer macrophyllum",
+      "account": "https://plants.ces.ncsu.edu/plants/acer-macrophyllum/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Acer_macrophyllum_fm_E6Vmma955o3j.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/acer-macrophyllum/",
+      "caption": "Acer macrophyllum Jim Robbins CC BY-NC-ND 4.0 Download Image"
+    },
+    "trialImages": {
+      "2": "round2-29/acer-macrophyllum",
+      "3": "round3-29/acer-macrophyllum"
+    },
+    "selectedRound": 2,
+    "atelier": "species=maple&structure=29&appearance=garden&wind=0&study=acer-macrophyllum-botanical",
+    "holdout": "final-311/acer-macrophyllum",
+    "mobile": {
+      "before": {
+        "triangles": 8584,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 16.700000000000045,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 11892,
+        "calls": 2,
+        "medianFrameMs": 33.30000000000018,
+        "p95FrameMs": 50.09999999999991,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.39,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/acer-macrophyllum/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 33755,
+        "frontTriangles": 13020,
+        "previousFrontTriangles": 9944
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 13020,
+        "previousFrontTriangles": 13020
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "id": "wcvp:379633",
+    "name": "Pseudotsuga menziesii",
+    "base": "douglas-v1",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "A strongly tapering Douglas-fir with readable tiers and drooping side branchlets.",
+    "observation": "The mapped Douglas-fir already supplies the leader, taper and branch-tier spacing. Retain the existing model.",
+    "remaining": "The resolution of the individual branchlet tips varies with viewing angle.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/douglas-v1",
+    "after": null,
+    "reference": {
+      "name": "Pseudotsuga menziesii",
+      "account": "https://plants.ces.ncsu.edu/plants/pseudotsuga-menziesii/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Pseudotsuga_menziesi_Zrj1BxO8MhFj.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/pseudotsuga-menziesii/",
+      "caption": "Form Crusier CC BY 3.0 Download Image"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 30,
+    "id": "wcvp:378546",
+    "name": "Thuja plicata",
+    "base": "cedar",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "Flattened sprays on a tapering western redcedar, with drooping lateral tips.",
+    "observation": "The cedar already separates the hanging sprays enough to reveal a narrow leader. Retain the existing scaffold and texture.",
+    "remaining": "The lower crown is more open than in dense field-grown specimens.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/cedar",
+    "after": null,
+    "reference": {
+      "name": "Thuja plicata",
+      "account": "https://plants.ces.ncsu.edu/plants/thuja-plicata/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Thuja_plicata_form_W_jTlCMZkxjGzR.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/thuja-plicata/",
+      "caption": "Form Walcoford CC BY-SA 4.0 Download Image"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=cedar&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 31,
+    "id": "wcvp:21582",
+    "name": "Betula pendula",
+    "base": "silver-birch",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Slender white stems carrying light hanging branchlets.",
+    "observation": "The original silver birch was very transparent. Slightly larger, more numerous sprays preserve the white stems while giving the crown more substance.",
+    "remaining": "Dark twig tips remain fine and parts of the upper crown look wispy.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/silver-birch",
+    "after": "final-29/betula-pendula",
+    "reference": {
+      "name": "Betula pendula",
+      "account": "https://plants.ces.ncsu.edu/plants/betula-pendula/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Betula_pendula_Perci_gi5SvNpxFUrH.jpg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/betula-pendula/",
+      "caption": "form Percita CC-BY-SA 2.0 Download Image"
+    },
+    "trialImages": {
+      "2": "round2-29/betula-pendula",
+      "3": "round3-29/betula-pendula"
+    },
+    "selectedRound": 2,
+    "atelier": "species=silver-birch&structure=29&appearance=garden&wind=0&study=betula-pendula-botanical",
+    "holdout": "final-311/betula-pendula",
+    "mobile": {
+      "before": {
+        "triangles": 21420,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.39999999999998,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 21580,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.40000000000009,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.01,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/betula-pendula/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 10104,
+        "frontTriangles": 23876,
+        "previousFrontTriangles": 25380
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 23876,
+        "previousFrontTriangles": 23876
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "id": "wcvp:380406",
+    "name": "Picea abies",
+    "base": "spruce",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "A conical Norway spruce with hanging secondary branchlets along its larger limbs.",
+    "observation": "The existing spruce had a cone of open, crisscrossed shoots. The second-round fans expose the downward sweep of the secondary branchlets and preserve finer edges than the last brush trial.",
+    "remaining": "The landscape photograph includes other plants. Pendulous structure is better supported by the description than by this particular image.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "wide-before-29/spruce",
+    "after": "wide-final-29/picea-abies",
+    "reference": {
+      "name": "Picea abies",
+      "account": "https://plants.ces.ncsu.edu/plants/picea-abies/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Picea_abies_Norway_S_LvzsS3aiGNBN.jfif",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/picea-abies/",
+      "caption": "Picea abies in the landscape — cultivar413",
+      "imageId": "12797"
+    },
+    "trialImages": {
+      "2": "round2-29/picea-abies",
+      "3": "round3-29/picea-abies"
+    },
+    "selectedRound": 2,
+    "atelier": "species=spruce&structure=29&appearance=garden&wind=0&study=picea-abies-botanical",
+    "holdout": "final-311/picea-abies",
+    "mobile": {
+      "before": {
+        "triangles": 996,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          487,
+          273
+        ]
+      },
+      "after": {
+        "triangles": 34276,
+        "calls": 2,
+        "medianFrameMs": 33.30000000000007,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 34.41,
+      "qualification": "Atelier study only. Large increase over the inexpensive previous-renderer mesh.",
+      "capture": "mobile-wide-final-29/picea-abies/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 19612,
+        "frontTriangles": 40172,
+        "previousFrontTriangles": 1052
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 3263,
+        "frontTriangles": 42332,
+        "previousFrontTriangles": 40172
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "id": "wcvp:174750",
+    "name": "Quercus robur",
+    "base": "oak",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "Stout limbs spreading from a relatively short trunk into a wide, irregular oak crown.",
+    "observation": "The mapped oak already reads as a broad open-grown individual, particularly in the side view. Keep the scaffold.",
+    "remaining": "The crown is compact and low compared with the large reference specimen.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/oak",
+    "after": null,
+    "reference": {
+      "name": "Quercus robur",
+      "account": "https://plants.ces.ncsu.edu/plants/quercus-robur/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Quercus_robur_form_P_UnT1nhYxVeT2.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/quercus-robur/",
+      "caption": "Form Peter O'connor aka anemo CC-BY-SA 2.0 Download Image"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 34,
+    "id": "wcvp:369664",
+    "name": "Fraxinus excelsior",
+    "base": "ash",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "An airy common ash crown with pinnate foliage at the ends of ascending branches.",
+    "observation": "The original separated sprays into small dots with large holes. Larger compound sprays connect the upper canopy while retaining views of the forks.",
+    "remaining": "Individual leaflets diminish quickly at this resolution.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/ash",
+    "after": "final-29/fraxinus-excelsior",
+    "reference": {
+      "name": "Fraxinus excelsior",
+      "account": "https://landscapeplants.oregonstate.edu/plants/fraxinus-excelsior",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/frex911B.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/fraxinus-excelsior",
+      "caption": "plant habit"
+    },
+    "trialImages": {
+      "2": "round2-29/fraxinus-excelsior",
+      "3": "round3-29/fraxinus-excelsior"
+    },
+    "selectedRound": 2,
+    "atelier": "species=ash&structure=29&appearance=garden&wind=0&study=fraxinus-excelsior-botanical",
+    "holdout": "final-311/fraxinus-excelsior",
+    "mobile": {
+      "before": {
+        "triangles": 8224,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999932,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 10334,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.40000000000009,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.26,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/fraxinus-excelsior/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 19906,
+        "frontTriangles": 11386,
+        "previousFrontTriangles": 9584
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 11386,
+        "previousFrontTriangles": 11386
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "id": "wcvp:98927",
+    "name": "Hevea brasiliensis",
+    "base": "rubber",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "A relatively straight rubber tree with leaves in groups of three.",
+    "observation": "The existing high stem and trifoliate rendering already carry the strongest identifying cues in the reference. Retain the model.",
+    "remaining": "The branching rhythm of this single individual remains simplified.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/rubber",
+    "after": null,
+    "reference": {
+      "name": "Hevea brasiliensis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/60706943/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/60706943",
+      "caption": "(c) Cheongweei Gan, some rights reserved (CC BY-SA), uploaded by Cheongweei Gan",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2953"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=rubber&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 36,
+    "id": "wcvp:380126",
+    "name": "Pinus sylvestris",
+    "base": "pine",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "An older Scots pine with a long exposed trunk and an irregular upper crown.",
+    "observation": "The previous generic pine looked smoothly domed. The first-round fine tufts give the high, gapped scaffold a clearer outline than the chunky later brushes.",
+    "remaining": "Orange upper bark and variation among adult crowns need further work.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "wide-before-29/pine",
+    "after": "wide-final-29/pinus-sylvestris",
+    "reference": {
+      "name": "Pinus sylvestris",
+      "account": "https://plants.ces.ncsu.edu/plants/pinus-sylvestris/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Pinus_sylvestris_fm__2i4ShBm0YrnF.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/pinus-sylvestris/",
+      "caption": "Full Form — Jim Robbins",
+      "imageId": "19280"
+    },
+    "trialImages": {
+      "1": "round1-29/pinus-sylvestris",
+      "2": "round2-29/pinus-sylvestris",
+      "3": "round3-29/pinus-sylvestris"
+    },
+    "selectedRound": 1,
+    "atelier": "species=pine&structure=29&appearance=garden&wind=0&study=pinus-sylvestris-botanical",
+    "holdout": "final-311/pinus-sylvestris",
+    "mobile": {
+      "before": {
+        "triangles": 460,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.700000000000273,
+        "buffer": [
+          487,
+          273
+        ]
+      },
+      "after": {
+        "triangles": 12056,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999932,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 26.21,
+      "qualification": "Atelier study only. Large increase over the inexpensive previous-renderer mesh.",
+      "capture": "mobile-wide-final-29/pinus-sylvestris/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Retain",
+        "frontChangedPixels": 36723,
+        "frontTriangles": 14280,
+        "previousFrontTriangles": 516
+      },
+      {
+        "round": 2,
+        "decision": "Revert",
+        "frontChangedPixels": 8788,
+        "frontTriangles": 15080,
+        "previousFrontTriangles": 14280
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 11766,
+        "frontTriangles": 14600,
+        "previousFrontTriangles": 15080
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "id": "wcvp:2609119",
+    "name": "Vachellia tortilis",
+    "base": "acacia",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "An umbrella thorn with spreading, nearly level upper limbs and a clear opening below.",
+    "observation": "The legacy canopy read as a continuous round-edged disc. The new low-forking scaffold carries broken sprays around its outer margin and keeps the underside open.",
+    "remaining": "Some terminal patches line up along one flat band.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "wide-before-29/acacia",
+    "after": "wide-final-29/vachellia-tortilis",
+    "reference": {
+      "name": "Vachellia tortilis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/10402562/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/10402562",
+      "caption": "(c) David Renoult, some rights reserved (CC BY-NC), uploaded by David Renoult",
+      "account": "https://pza.sanbi.org/vachellia-tortilis"
+    },
+    "trialImages": {
+      "2": "round2-29/vachellia-tortilis",
+      "3": "round3-29/vachellia-tortilis"
+    },
+    "selectedRound": 3,
+    "atelier": "species=acacia&structure=29&appearance=garden&wind=0&study=vachellia-tortilis-botanical",
+    "holdout": "final-311/vachellia-tortilis",
+    "mobile": {
+      "before": {
+        "triangles": 1294,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          487,
+          273
+        ]
+      },
+      "after": {
+        "triangles": 37992,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.70000000000005,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 29.36,
+      "qualification": "Atelier study only. Large increase over the inexpensive previous-renderer mesh.",
+      "capture": "mobile-wide-final-29/vachellia-tortilis/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Revise",
+        "frontChangedPixels": 123066,
+        "frontTriangles": 37992,
+        "previousFrontTriangles": 1686
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "frontChangedPixels": 32359,
+        "frontTriangles": 37992,
+        "previousFrontTriangles": 37992
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "id": "wcvp:21557",
+    "name": "Betula papyrifera",
+    "base": "birch",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Pale paper-birch bark supporting an airy crown of small leaves.",
+    "observation": "The existing narrow leaf clumps left large openings. Larger sprays give the crown a continuous outline without obscuring the white stem.",
+    "remaining": "Papery peeling bark remains a texture approximation.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/birch",
+    "after": "final-29/betula-papyrifera",
+    "reference": {
+      "name": "Betula papyrifera",
+      "account": "https://plants.ces.ncsu.edu/plants/betula-papyrifera/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Betula_papyrifera_fo_ffHEIoyjAfp0.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/betula-papyrifera/",
+      "caption": "form Joshua Mayer CC-BY-SA 2.0 Download Image"
+    },
+    "trialImages": {
+      "2": "round2-29/betula-papyrifera",
+      "3": "round3-29/betula-papyrifera"
+    },
+    "selectedRound": 2,
+    "atelier": "species=birch&structure=29&appearance=garden&wind=0&study=betula-papyrifera-botanical",
+    "holdout": "final-311/betula-papyrifera",
+    "mobile": {
+      "before": {
+        "triangles": 13944,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999932,
+        "p95FrameMs": 16.700000000000045,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 27468,
+        "calls": 2,
+        "medianFrameMs": 49.899999999999864,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.97,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/betula-papyrifera/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 13398,
+        "frontTriangles": 30852,
+        "previousFrontTriangles": 16584
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 30852,
+        "previousFrontTriangles": 30852
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "id": "wcvp:2772115",
+    "name": "Dipterocarpus alatus",
+    "base": "dipterocarp-alatus",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "A tall straight bole supporting a high, spreading dipterocarp crown.",
+    "observation": "The existing dipterocarp already has a clear trunk below a high irregular crown. Retain the contrast between trunk and foliage.",
+    "remaining": "The small-scale render cannot resolve leaf venation or resin details.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/dipterocarp-alatus",
+    "after": null,
+    "reference": {
+      "name": "Dipterocarpus alatus",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/212741669/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/212741669",
+      "caption": "(c) Wangworn Sankamethawee, some rights reserved (CC BY-NC), uploaded by Wangworn Sankamethawee",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/4/0/4009"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=dipterocarp-alatus&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 40,
+    "id": "wcvp:2772169",
+    "name": "Dipterocarpus grandiflorus",
+    "base": "dipterocarp-grandiflorus",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "A tall dipterocarp with large, strongly veined leaves and a high crown.",
+    "observation": "The model already separates the long straight stem from its elevated crown and uses large leaf masses. Retain it.",
+    "remaining": "Field identification from alatus also relies on characters such as fruit and leaf details beyond this view.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/dipterocarp-grandiflorus",
+    "after": null,
+    "reference": {
+      "name": "Dipterocarpus grandiflorus",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/36173010/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/36173010",
+      "caption": "(c) Randi Agusti, some rights reserved (CC BY-NC), uploaded by Randi Agusti",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2857"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=dipterocarp-grandiflorus&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 41,
+    "id": "wcvp:380358",
+    "name": "Pinus ponderosa",
+    "base": "ponderosa",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Long bare lower trunk, upper whorls and terminal clusters of ponderosa needles.",
+    "observation": "The original showed disconnected sparse foliage above an exposed stem. More volume on outer shoots keeps the crown readable in side view.",
+    "remaining": "The retained brush looks chunky at some tips.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/ponderosa",
+    "after": "final-29/pinus-ponderosa",
+    "reference": {
+      "name": "Pinus ponderosa",
+      "account": "https://plants.ces.ncsu.edu/plants/pinus-ponderosa/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Pinus_ponderosa_fm1__RnwaRJjBwq1F.jpe",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/pinus-ponderosa/",
+      "caption": "Form Jim Robbins CC BY-NC-ND 4.0 Download Image"
+    },
+    "trialImages": {
+      "2": "round2-29/pinus-ponderosa",
+      "3": "round3-29/pinus-ponderosa"
+    },
+    "selectedRound": 3,
+    "atelier": "species=ponderosa&structure=29&appearance=garden&wind=0&study=pinus-ponderosa-botanical",
+    "holdout": "final-311/pinus-ponderosa",
+    "mobile": {
+      "before": {
+        "triangles": 10312,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 12376,
+        "calls": 2,
+        "medianFrameMs": 16.699999999999818,
+        "p95FrameMs": 33.30000000000018,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.2,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/pinus-ponderosa/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Revise",
+        "frontChangedPixels": 9432,
+        "frontTriangles": 15080,
+        "previousFrontTriangles": 11672
+      },
+      {
+        "round": 3,
+        "decision": "Retain",
+        "frontChangedPixels": 16295,
+        "frontTriangles": 14600,
+        "previousFrontTriangles": 15080
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "id": "wcvp:2917451",
+    "name": "Populus tremuloides",
+    "base": "aspen",
+    "fallback": false,
+    "outcome": "Revised study",
+    "target": "Pale stems, small rounded leaves and an open trembling-aspen crown.",
+    "observation": "The original single specimen had few separated foliage patches. Enlarged sprays give it a more readable crown at encounter scale.",
+    "remaining": "The photograph includes several stems. This specimen represents one stem within such a stand.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/aspen",
+    "after": "final-29/populus-tremuloides",
+    "reference": {
+      "name": "Populus tremuloides",
+      "account": "https://plants.ces.ncsu.edu/plants/populus-tremuloides/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Populus_tremuloides__3gx0aOXWvN6w.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/populus-tremuloides/",
+      "caption": "Form christina_thibeault CC BY-NC 4.0 Download Image"
+    },
+    "trialImages": {
+      "2": "round2-29/populus-tremuloides",
+      "3": "round3-29/populus-tremuloides"
+    },
+    "selectedRound": 2,
+    "atelier": "species=aspen&structure=29&appearance=garden&wind=0&study=populus-tremuloides-botanical",
+    "holdout": "final-311/populus-tremuloides",
+    "mobile": {
+      "before": {
+        "triangles": 9024,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 16.799999999999955,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 11860,
+        "calls": 2,
+        "medianFrameMs": 16.700000000000045,
+        "p95FrameMs": 33.30000000000007,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.31,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/populus-tremuloides/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 7209,
+        "frontTriangles": 13292,
+        "previousFrontTriangles": 10704
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 13292,
+        "previousFrontTriangles": 13292
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "id": "wcvp:2601504",
+    "name": "Swietenia macrophylla",
+    "base": "mahogany",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "A tall trunk and a spreading mahogany crown carrying pinnate leaves.",
+    "observation": "The high branching and pinnate sprays of the baseline already agree with the account and leaf photograph. Keep them.",
+    "remaining": "The mature open-grown crown is more variable than this one seeded silhouette.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/mahogany",
+    "after": null,
+    "reference": {
+      "name": "Swietenia macrophylla",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/38634940/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/38634940",
+      "caption": "no rights reserved, uploaded by 葉子",
+      "account": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3150"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=mahogany&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 44,
+    "id": "wcvp:2519807",
+    "name": "Theobroma cacao",
+    "base": "cacao",
+    "fallback": false,
+    "outcome": "Retain existing",
+    "target": "A small understory tree with a jorquette and pods borne on older wood.",
+    "observation": "The current cacao already has a low division and conspicuous pods on the trunk. Keep the existing species geometry.",
+    "remaining": "The canopy leaves can obscure the first fork from the front.",
+    "reviewer": "Codex visual inspection",
+    "severity": "minor",
+    "before": "before-29/cacao",
+    "after": null,
+    "reference": {
+      "name": "Theobroma cacao",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/306622911/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/306622911",
+      "caption": "(c) Mikaeel, some rights reserved (CC BY-NC), uploaded by Mikaeel",
+      "account": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2074"
+    },
+    "trialImages": {},
+    "selectedRound": null,
+    "atelier": "species=cacao&structure=29&appearance=garden&wind=0",
+    "roundDecisions": []
+  },
+  {
+    "index": 45,
+    "id": "wcvp:381621",
+    "name": "Abies alba",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "A relatively even silver-fir crown with flatter, often layered foliage.",
+    "observation": "The fir fallback has the broad conifer habit. The trial exaggerated spacing in the fine versions and turned terminal sprays into coarse brushes in the last. Reject the study.",
+    "remaining": "A flatter, denser spray with a readable rachis is still needed.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": null,
+    "reference": {
+      "name": "Abies alba",
+      "account": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Abies_alba-Hornbeam__oDwD42eK5xr1.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+      "caption": "Abies alba Hornbeam Arts CC BY-NC 2.0 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/abies-alba",
+      "2": "round2-29/abies-alba",
+      "3": "round3-29/abies-alba"
+    },
+    "selectedRound": null,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0",
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revert",
+        "frontChangedPixels": 5334,
+        "frontTriangles": 31730,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Revert",
+        "frontChangedPixels": 5441,
+        "frontTriangles": 33530,
+        "previousFrontTriangles": 31730
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 8380,
+        "frontTriangles": 35330,
+        "previousFrontTriangles": 33530
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "id": "wcvp:2616387",
+    "name": "Acer saccharum",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A rounded sugar-maple crown with ascending limbs and palmate, lobed leaves.",
+    "observation": "The oak scaffold spread very low. A taller upright form and maple blades bring the major branches and crown closer to the habit photograph.",
+    "remaining": "The canopy is still fairly uniform and the lobe shape is subtle at distance.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/acer-saccharum",
+    "reference": {
+      "name": "Acer saccharum",
+      "account": "https://plants.ces.ncsu.edu/plants/acer-saccharum/",
+      "photo": "https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Acer_saccharum_Bruce_xUEiSRKQCPn5.jpeg",
+      "photoPage": "https://plants.ces.ncsu.edu/plants/acer-saccharum/",
+      "caption": "form Bruce Marlin CC BY-SA 2.5 Download Image"
+    },
+    "trialImages": {
+      "1": "round1-29/acer-saccharum",
+      "2": "round2-29/acer-saccharum",
+      "3": "round3-29/acer-saccharum"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=acer-saccharum-botanical",
+    "holdout": "final-311/acer-saccharum",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 66.70000000000027,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/acer-saccharum/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 12487,
+        "frontTriangles": 24360,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 9217,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 24360
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "id": "wcvp:4506",
+    "name": "Agathis australis",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A mature kauri with a thick columnar clear bole and a broad elevated head.",
+    "observation": "Douglas-fir tapered to a pointed summit. The new column supports a high rounded crown and carries broad foliage.",
+    "remaining": "The trunk needs more adult girth and patchy bark detail.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": "final-29/agathis-australis",
+    "reference": {
+      "name": "Agathis australis",
+      "account": "https://landscapeplants.oregonstate.edu/plants/agathis-australis",
+      "photo": "https://landscapeplants.oregonstate.edu/sites/plantid7/files/plantimage/agaus984.jpg",
+      "photoPage": "https://landscapeplants.oregonstate.edu/plants/agathis-australis",
+      "caption": "plant habit and trunk"
+    },
+    "trialImages": {
+      "1": "round1-29/agathis-australis",
+      "2": "round2-29/agathis-australis",
+      "3": "round3-29/agathis-australis"
+    },
+    "selectedRound": 2,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0&study=agathis-australis-botanical",
+    "holdout": "final-311/agathis-australis",
+    "mobile": {
+      "before": {
+        "triangles": 19184,
+        "calls": 2,
+        "medianFrameMs": 33.299999999999955,
+        "p95FrameMs": 33.399999999999864,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.09999999999991,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 1.47,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/agathis-australis/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 9484,
+        "frontTriangles": 24360,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 7271,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 24360
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "id": "wcvp:9056",
+    "name": "Angophora costata",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A smooth, pinkish trunk with irregular spreading, angled limbs.",
+    "observation": "The oak was dark and compact. Warm smooth bark and two diverging leaders make the branch forks readable through the crown.",
+    "remaining": "The trunks in field photographs often have stronger twists.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/angophora-costata",
+    "reference": {
+      "name": "Angophora costata",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/344592307/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/344592307",
+      "caption": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA), uploaded by Michael Keogh",
+      "account": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Angophora~costata&page=nswfl"
+    },
+    "trialImages": {
+      "1": "round1-29/angophora-costata",
+      "2": "round2-29/angophora-costata",
+      "3": "round3-29/angophora-costata"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=angophora-costata-botanical",
+    "holdout": "final-311/angophora-costata",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 33456,
+        "calls": 2,
+        "medianFrameMs": 66.59999999999991,
+        "p95FrameMs": 66.70000000000027,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.69,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/angophora-costata/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 11043,
+        "frontTriangles": 28464,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 7667,
+        "frontTriangles": 33456,
+        "previousFrontTriangles": 28464
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 33456,
+        "previousFrontTriangles": 33456
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "id": "wcvp:2653984",
+    "name": "Artocarpus hirsutus",
+    "base": "oak",
+    "fallback": true,
+    "outcome": "Revised study",
+    "target": "A tall wild jack with a straight stem and large simple blades at shoot ends.",
+    "observation": "The generic oak began branching low. A high clear stem and oval outer foliage better match the Western Ghats account.",
+    "remaining": "The crown still resembles other emergent broadleaves at long range.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/oak",
+    "after": "final-29/artocarpus-hirsutus",
+    "reference": {
+      "name": "Artocarpus hirsutus",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/42028687/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/42028687",
+      "caption": "(c) Siddarth Machado, some rights reserved (CC BY), uploaded by Siddarth Machado",
+      "account": "https://biotik.org/india/species/a/artohirs/artohirs_en.html",
+      "additionalAccount": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=3433"
+    },
+    "trialImages": {
+      "1": "round1-29/artocarpus-hirsutus",
+      "2": "round2-29/artocarpus-hirsutus",
+      "3": "round3-29/artocarpus-hirsutus"
+    },
+    "selectedRound": 2,
+    "atelier": "species=oak&structure=29&appearance=garden&wind=0&study=artocarpus-hirsutus-botanical",
+    "holdout": "final-311/artocarpus-hirsutus",
+    "mobile": {
+      "before": {
+        "triangles": 48800,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "after": {
+        "triangles": 28296,
+        "calls": 2,
+        "medianFrameMs": 50,
+        "p95FrameMs": 50.100000000000136,
+        "buffer": [
+          331,
+          186
+        ]
+      },
+      "triangleRatio": 0.58,
+      "qualification": "Isolated Atelier specimen. Physical-device performance remains unmeasured.",
+      "capture": "mobile-final-29/artocarpus-hirsutus/record.json"
+    },
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revise",
+        "frontChangedPixels": 13850,
+        "frontTriangles": 24360,
+        "previousFrontTriangles": 48800
+      },
+      {
+        "round": 2,
+        "decision": "Retain",
+        "frontChangedPixels": 7346,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 24360
+      },
+      {
+        "round": 3,
+        "decision": "No further visual change in this view",
+        "frontChangedPixels": 0,
+        "frontTriangles": 28296,
+        "previousFrontTriangles": 28296
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "id": "wcvp:382241",
+    "name": "Austrocedrus chilensis",
+    "base": "douglas-v1",
+    "fallback": true,
+    "outcome": "Unresolved",
+    "target": "A narrow to pyramidal Chilean cedar with flattened sprays and variable stem habit.",
+    "observation": "The fir fallback gives only a rough cone. The trial's coarse dense sprays masked the branch planes and did not capture the photographed multi-stem individual. Reject it.",
+    "remaining": "A verified second whole-tree view and a scale-leaf spray study would help resolve the crown.",
+    "reviewer": "Codex visual inspection",
+    "severity": "major",
+    "before": "before-29/douglas-v1",
+    "after": null,
+    "reference": {
+      "name": "Austrocedrus chilensis",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/31588853/medium.jpeg",
+      "photoPage": "https://www.inaturalist.org/photos/31588853",
+      "caption": "(c) Benito Rosende, some rights reserved (CC BY-NC), uploaded by Benito Rosende",
+      "account": "https://threatenedconifers.rbge.org.uk/conifers/austrocedrus-chilensis"
+    },
+    "trialImages": {
+      "1": "round1-29/austrocedrus-chilensis",
+      "2": "round2-29/austrocedrus-chilensis",
+      "3": "round3-29/austrocedrus-chilensis"
+    },
+    "selectedRound": null,
+    "atelier": "species=douglas-v1&structure=29&appearance=garden&wind=0",
+    "roundDecisions": [
+      {
+        "round": 1,
+        "decision": "Revert",
+        "frontChangedPixels": 3089,
+        "frontTriangles": 28240,
+        "previousFrontTriangles": 24016
+      },
+      {
+        "round": 2,
+        "decision": "Revert",
+        "frontChangedPixels": 2949,
+        "frontTriangles": 29840,
+        "previousFrontTriangles": 28240
+      },
+      {
+        "round": 3,
+        "decision": "Revert",
+        "frontChangedPixels": 4170,
+        "frontTriangles": 31440,
+        "previousFrontTriangles": 29840
+      }
+    ]
+  }
+]
