@@ -1,0 +1,42 @@
+{
+  "sourceBaseline": "f1fb08e",
+  "protectedPixels": {
+    "puget": true,
+    "river": true
+  },
+  "matchedCameras": {
+    "puget sunset": true,
+    "georgia mobile": true,
+    "moonlit river": true
+  },
+  "holdout": {
+    "seed": "117",
+    "view": "river",
+    "light": "moonlight"
+  },
+  "humanApproval": null,
+  "softwareWebGLMobile": {
+    "calls": [
+      19,
+      21
+    ],
+    "triangles": [
+      1008196,
+      1008200
+    ],
+    "gatherSize": [
+      240,
+      135
+    ],
+    "volumeSteps": 9,
+    "physicalDevice": false
+  },
+  "control": {
+    "modes": 4,
+    "url": true,
+    "seed": "29",
+    "exported": "both",
+    "reset": true,
+    "errors": []
+  }
+}
