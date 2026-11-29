@@ -1,0 +1,48 @@
+{
+  "baselineCommit": "8e8e890",
+  "camera": "Authored encounter hero at original pose",
+  "reviewer": "Primary agent interpreting rendered screenshots",
+  "humanApproval": null,
+  "protectedPixels": {
+    "puget": {
+      "before": "baseline/puget-original-final.png",
+      "after": "final/puget-original.png",
+      "identical": true
+    },
+    "georgia": {
+      "before": "baseline/georgia-original-final.png",
+      "after": "transfer/georgia-original.png",
+      "identical": true
+    },
+    "sundarbans": {
+      "before": "baseline/mangrove-original.png",
+      "after": "transfer/mangrove-original.png",
+      "identical": true
+    },
+    "sundarbansBlockedSnow": {
+      "before": "transfer/mangrove-original.png",
+      "after": "transfer/mangrove-snow.png",
+      "identical": true
+    }
+  },
+  "mobile": {
+    "browser": "Chromium with a 390×844 touch layout and software WebGL",
+    "physicalDevice": false,
+    "original": 27,
+    "rain": 28,
+    "snow": 28,
+    "rainLines": 1080,
+    "snowPoints": 790,
+    "sceneTrianglesOriginal": 1516676,
+    "sceneTrianglesWeather": 1515168
+  },
+  "typecheck": "passed",
+  "environmentRegistryTests": "8 passed",
+  "holdout": {
+    "seed": "83",
+    "location": "Georgia Piedmont",
+    "original": "holdout/georgia-original.png",
+    "snow": "holdout/georgia-snow.png",
+    "inspection": "Ground and upper crowns show snow, with visible green understory and layered distant tree silhouettes."
+  }
+}

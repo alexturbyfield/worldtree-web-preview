@@ -6,6 +6,8 @@ The worldwide plant rollout connects the approved library to source-backed rainf
 
 Forest Explorer offers Sunset and Moonlight under Time of day. Both presets preserve the authored hero camera and scene seeds. [Matched renders and verification](../artifacts/time-of-day/README.md)
 
+Forest Explorer also offers Rain, Fog and climate-gated Snow under Weather. [Weather renders, capture settings and climate provenance](../artifacts/weather/README.md)
+
 ## All developed regional checkpoints accepted
 
 [Human batch approval](feedback/all-developed-regions-approved.json): 15 regional recipe directions cover all 14 existing RESOLVE biome families at prototype level. This supersedes pending artistic-review labels for retained checkpoints; historical critiques remain intact. Regional recipes stay opt-in. Global ecological routing, multi-region robustness and physical-mobile performance remain separate work.
