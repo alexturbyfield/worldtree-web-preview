@@ -1,0 +1,28 @@
+{
+  "riverCameraMatched": true,
+  "motion": {
+    "frames": 16,
+    "intervalSeconds": 0.25,
+    "changedPixelBoundsAtOneSecond": [
+      57,
+      208,
+      640,
+      276
+    ],
+    "boundsFormat": "left, top, right, bottom; only the water region changed"
+  },
+  "protectedViews": {
+    "lake": true,
+    "original": true
+  },
+  "typecheck": "passed",
+  "holdoutSeed": "112",
+  "pugetDrawCalls": [
+    21,
+    22
+  ],
+  "mobileSoftwareWebGLDrawCalls": [
+    22,
+    16
+  ]
+}

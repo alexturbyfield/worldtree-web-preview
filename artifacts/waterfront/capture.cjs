@@ -15,6 +15,7 @@ async function capture() {
   fs.mkdirSync(target, {recursive: true});
   const queue = (process.argv[2] || 'puget:original,puget:lake,puget:river,puget:ocean').split(',');
   const mobile = process.argv[3] === 'mobile';
+  const frameTimes = (process.env.WILDLOOM_WATERFRONT_FRAMES || '2.75').split(',').map(Number);
   const browser = await chromium.launch({args: ['--enable-unsafe-swiftshader']});
   const page = await browser.newPage({viewport: mobile ? {width:390,height:844} : {width:1440,height:900},
     deviceScaleFactor: mobile ? 2 : 1, isMobile: mobile, hasTouch: mobile, reducedMotion: 'reduce'});
@@ -59,7 +60,7 @@ async function capture() {
       });
       await page.waitForFunction(preset => window.__visual?.s.userData.labAssetsReady !== false &&
         (preset === 'original' ? !!window.__visual : window.__visual?.s.userData.waterfront?.reflections), active, {timeout:90000});
-      const result = await page.evaluate(({mobile}) => {
+      const result = await page.evaluate(({mobile,frameTimes}) => {
         const {r,s,c} = window.__visual, eye = s.userData.recipeEye;
         r.setPixelRatio(mobile ? .85 : 1);
         r.setSize(640,360,false);
@@ -68,20 +69,26 @@ async function capture() {
         c.updateProjectionMatrix();
         c.updateMatrixWorld();
         s.userData.weather?.setTime(2.75);
-        s.userData.waterfront?.setTime(2.75);
         r.shadowMap.needsUpdate = true;
-        r.render(s,c);
+        const images = frameTimes.map(time => {
+          s.userData.waterfront?.setTime(time);
+          r.render(s,c);
+          return r.domElement.toDataURL();
+        });
         const {mode:preset,level,reflections} = s.userData.waterfront ?? {};
-        return {image:r.domElement.toDataURL(), preset, level, reflections, route:s.userData.environmentSelection?.route?.adapter,
+        return {images, preset, level, reflections, route:s.userData.environmentSelection?.route?.adapter,
           position:c.position.toArray(), quaternion:c.quaternion.toArray(), fov:c.fov,
           calls:r.info.render.calls, triangles:r.info.render.triangles, points:r.info.render.points, lines:r.info.render.lines,
           available:[...document.querySelectorAll('select[aria-label="Waterfront"] option')].map(option=>option.value),
-          pixelRatio:r.getPixelRatio(), time:2.75};
-      }, {mobile});
+          pixelRatio:r.getPixelRatio(), time:frameTimes.length === 1 ? frameTimes[0] : frameTimes};
+      }, {mobile,frameTimes});
       if ((result.preset ?? 'original') !== active || errors.length) throw Error(JSON.stringify({active,actual:result.preset,errors}));
       const id = [name, weather, mobile ? 'mobile' : ''].filter(Boolean).join('-');
-      fs.writeFileSync(target + '/' + id + '.png', Buffer.from(result.image.split(',')[1], 'base64'));
-      delete result.image;
+      result.images.forEach((image,i) => {
+        const suffix = result.images.length > 1 ? '-frame-' + String(i).padStart(2,'0') : '';
+        fs.writeFileSync(target + '/' + id + suffix + '.png', Buffer.from(image.split(',')[1], 'base64'));
+      });
+      delete result.images;
       fs.writeFileSync(target + '/' + id + '.json', JSON.stringify({url:page.url(),...result}, null, 2) + '\n');
       console.log(id, result.route, result.calls, result.triangles, result.reflections);
     }

@@ -4,23 +4,34 @@ import {hashSeed,randomSource} from './random';
 import type {CameraView} from './render-types';
 import type {Waterfront} from './waterfront-settings';
 
+const lakeFarShore = (s: number, phase: number) => 244 + 24 * Math.sin(s * .017 + phase) + 14 * Math.cos(s * .028 - phase);
+const riverCenter = (side: number, phase: number) =>
+  54 - .30 * side + 4.5 * Math.sin(.055 * side + phase) + 21 / (1 + Math.exp((side + 30) / 7));
+const riverHalfWidth = (side: number) =>
+  T.MathUtils.lerp(6.8,21.5,T.MathUtils.smoothstep(side,-36,26)) + .85 * Math.cos(side * .067);
+
 const banks = {
   lake: {
-    distance: (s: number, f: number, phase: number) => (Math.hypot((s - 21) / 25, (f - 32) / 17) - 1) * 17 + .55 * Math.sin(s * .33 + f * .21 + phase),
-    glsl: '(length((p-vec2(21.,32.))/vec2(25.,17.))-1.)*17.+.55*sin(p.x*.33+p.y*.21+shorePhase)',
-    shelf: 3.4, pigment: '#b7a37b', shallow: '#4c9990', deep: '#185c80', agitation: .64,
+    distance: (s: number, f: number, phase: number) => Math.max(
+      39 + 59 / (1 + Math.exp((s + 24) / 6.5)) + Math.max(0, -s - 26) * 3.4 + 2.4 * Math.sin(s * .11 + phase) - f,
+      f - lakeFarShore(s, phase),
+    ),
+    glsl: 'max(39.+59./(1.+exp((p.x+24.)/6.5))+max(0.,-p.x-26.)*3.4+2.4*sin(p.x*.11+shorePhase)-p.y,p.y-(244.+24.*sin(p.x*.017+shorePhase)+14.*cos(p.x*.028-shorePhase)))',
+    shelf: 4.2, pigment: '#b7a37b', shallow: '#4f9f9b', deep: '#175f8c', agitation: .81,
   },
   river: {
-    distance: (s: number, f: number, phase: number) => Math.abs(s - (23 - .47 * f + 4.6 * Math.sin(f * .099 + phase))) - (4.7 + 1.45 * Math.cos(f * .08)),
-    glsl: 'abs(p.x-(23.-.47*p.y+4.6*sin(p.y*.099+shorePhase)))-(4.7+1.45*cos(p.y*.08))',
-    shelf: 2.8, pigment: '#a99873', shallow: '#4c9b94', deep: '#115a80', agitation: .92,
+    distance: (s: number, f: number, phase: number) => Math.abs(f - riverCenter(s,phase)) - riverHalfWidth(s),
+    glsl: 'abs(p.y-riverCenter(p.x))-riverHalfWidth(p.x)',
+    shelf: 3.2, pigment: '#a99873', shallow: '#479997', deep: '#155b75', agitation: .98,
   },
   ocean: {
-    distance: (s: number, f: number, phase: number) => 26 + 77 / (1 + Math.exp((s + 21) / 5.8)) + Math.max(0, -s - 23) * 4.3 + 3.4 * Math.sin(s * .105 + phase) - f,
-    glsl: '26.+77./(1.+exp((p.x+21.)/5.8))+max(0.,-p.x-23.)*4.3+3.4*sin(p.x*.105+shorePhase)-p.y',
+    distance: (s: number, f: number, phase: number) => 34 + 77 / (1 + Math.exp((s + 24) / 5.8)) + Math.max(0, -s - 26) * 4.3 + 3.4 * Math.sin(s * .105 + phase) - f,
+    glsl: '34.+77./(1.+exp((p.x+24.)/5.8))+max(0.,-p.x-26.)*4.3+3.4*sin(p.x*.105+shorePhase)-p.y',
     shelf: 6.5, pigment: '#e1ba79', shallow: '#38b6b2', deep: '#1b73aa', agitation: 1.5,
   },
 };
+
+const staging = {center: 9, halfWidth: 8.2, halfDepth: 12.6, clearance: 12};
 
 function visible(mesh: T.Object3D): boolean {
   return mesh.visible && (!mesh.parent || visible(mesh.parent));
@@ -30,6 +41,44 @@ function terrainMesh(mesh: T.Mesh) {
   const material = mesh.material;
   return material instanceof T.MeshStandardMaterial && !material.transparent && !material.alphaTest &&
     (/(terrain|substrate|alluvial-fan)/.test(mesh.name) || (mesh.receiveShadow && mesh.geometry.type === 'PlaneGeometry'));
+}
+
+function addOppositeLakeShore(
+  scene: T.Scene, pointAt: (side: number, forward: number) => T.Vector3, level: number, scale: number, phase: number,
+) {
+  const strips = [-5, 0, 6, 12, 13, 17, 29, 42, 46, 48, 125];
+  const columns = 192;
+  const positions: number[] = [], colors: number[] = [], indices: number[] = [];
+  const bank = new T.Color('#688b8f'), woodland = new T.Color('#527678'), canopy = new T.Color('#648a88');
+  const pigment = new T.Color();
+  for (let column = 0; column <= columns; column++) {
+    const s = (column / columns - .5) * 950;
+    const shore = lakeFarShore(s / scale, phase) * scale;
+    for (let row = 0; row < strips.length; row++) {
+      const depth = strips[row], point = pointAt(s, shore + depth);
+      // A continuous low canopy mass sits over the flat bank. Small silhouette
+      // variation suggests distance without implying individual specimens.
+      const cover = T.MathUtils.smoothstep(depth, 12, 17) * (1 - T.MathUtils.smoothstep(depth, 42, 48));
+      const crown = 4.4 + .65 * Math.sin(s * .27 + phase) + .51 * Math.cos(s * .56 - row * .6);
+      const y = level + Math.min(depth * .15, .9) + cover * crown;
+      positions.push(point.x, y, point.z);
+      pigment.copy(bank).lerp(woodland,T.MathUtils.smoothstep(depth, 0, 9))
+        .lerp(canopy,cover * .54)
+        .multiplyScalar(1 + cover * (.035 * Math.sin(s * .41 + row) + .02 * Math.cos(s * .73 - row)));
+      colors.push(pigment.r,pigment.g,pigment.b);
+      if (column && row) {
+        const b = column * strips.length + row, a = b - strips.length;
+        indices.push(a - 1,b - 1,a,b - 1,b,a);
+      }
+    }
+  }
+  const geometry = new T.BufferGeometry();
+  geometry.setAttribute('position',new T.Float32BufferAttribute(positions,3));
+  geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+  geometry.setIndex(indices);
+  const land = new T.Mesh(geometry, new T.MeshBasicMaterial({vertexColors:true, side:T.DoubleSide, fog:false}));
+  land.name = 'waterfront-opposite-lake-shore';
+  scene.add(land);
 }
 
 function dressShore(
@@ -87,29 +136,66 @@ export function shapeWaterfront(scene: T.Scene, view: CameraView, eyeY: number, 
   const basis = new T.Vector4(-forward.z, forward.x, forward.x, forward.z);
   const origin = new T.Vector2(x, z);
   const shoreScale = {value: 1};
+  function stageUnits(s: number, f: number) {
+    return Math.hypot(s / staging.halfWidth, (f - staging.center) / staging.halfDepth);
+  }
   const distance = (px: number, pz: number) => {
     const dx = px - x, dz = pz - z;
     const scale = shoreScale.value;
-    return bank.distance((dx * basis.x + dz * basis.y) / scale, (dx * basis.z + dz * basis.w) / scale, phase) * scale;
+    const side = dx * basis.x + dz * basis.y, ahead = dx * basis.z + dz * basis.w;
+    return Math.max(bank.distance(side / scale, ahead / scale, phase) * scale, (1 - stageUnits(side, ahead)) * staging.clearance);
+  };
+  const stageFootprint = (px: number, pz: number) => {
+    const dx = px - x, dz = pz - z;
+    return stageUnits(dx * basis.x + dz * basis.y, dx * basis.z + dz * basis.w) < .88;
+  };
+  const treeInWaterView = (px: number, pz: number, shoreDistance: number) => {
+    const dx = px - x, dz = pz - z;
+    const ahead = dx * basis.z + dz * basis.w, side = dx * basis.x + dz * basis.y;
+    return ahead > 23 && ahead < 53 && side > -4 && side < 16 && shoreDistance < 5.2;
   };
   const uniforms = {shoreOrigin: {value: origin}, shoreBasis: {value: basis}, shorePhase: {value: phase}, shoreScale};
   const shoreShader = /* glsl */`
     uniform vec2 shoreOrigin;
     uniform vec4 shoreBasis;
     uniform float shorePhase, shoreScale;
-    float shoreDistance(vec2 world) {
+    ${mode === 'river' ? `
+    float riverCenter(float side) {
+      return 54.-.30*side+4.5*sin(.055*side+shorePhase)+21./(1.+exp((side+30.)/7.));
+    }
+    float riverHalfWidth(float side) {
+      return mix(6.8,21.5,smoothstep(-36.,26.,side))+.85*cos(side*.067);
+    }
+    ` : ''}
+    vec2 shoreSite(vec2 world) {
       vec2 q = world - shoreOrigin;
-      vec2 p = vec2(dot(q, shoreBasis.xy), dot(q, shoreBasis.zw)) / shoreScale;
-      return (${bank.glsl}) * shoreScale;
+      return vec2(dot(q, shoreBasis.xy),dot(q, shoreBasis.zw));
+    }
+    float shoreDistance(vec2 world) {
+      vec2 site = shoreSite(world);
+      vec2 p = site / shoreScale;
+      float pad = length((site - vec2(0., ${staging.center.toFixed(2)})) / vec2(${staging.halfWidth}, ${staging.halfDepth}));
+      return max((${bank.glsl}) * shoreScale, (1. - pad) * ${staging.clearance.toFixed(2)});
     }`;
   const terrains: T.Mesh[] = [], dressings: T.InstancedMesh[] = [], ridges: T.Mesh[] = [];
+  if (mode === 'lake' || mode === 'river') {
+    // These woodland meshes bake several trees into one batch. They cannot
+    // follow the new shore through the renderer's individual tree filter.
+    for (const name of ['temperate-source-linked-saplings','temperate-integrated-root-contact']) {
+      const batch = scene.getObjectByName(name);
+      if (batch) batch.visible = false;
+    }
+  }
   scene.updateMatrixWorld(true);
   scene.traverse(object => {
     if (!(object instanceof T.Mesh) || !visible(object)) return;
     if (object instanceof Reflector || /alpine-stream/.test(object.name)) object.visible = false;
     else if (object instanceof T.InstancedMesh) dressings.push(object);
     else if (terrainMesh(object)) terrains.push(object);
-    else if (mode === 'ocean' && object.name === 'encounter-landscape-ridge') ridges.push(object);
+    else if (object.name === 'encounter-landscape-ridge') {
+      if (mode === 'lake') object.visible = false;
+      else if (mode === 'ocean') ridges.push(object);
+    }
   });
   const ray = new T.Raycaster(new T.Vector3(), new T.Vector3(0, -1, 0));
   const pointAt = (s: number, f: number) => new T.Vector3(x + s * basis.x + f * basis.z, 0, z + s * basis.y + f * basis.w);
@@ -173,6 +259,9 @@ export function shapeWaterfront(scene: T.Scene, view: CameraView, eyeY: number, 
   const transform = new T.Matrix4(), local = new T.Vector3();
   for (const mesh of dressings) {
     inverse.copy(mesh.matrixWorld).invert();
+    if (!mesh.geometry.boundingBox) mesh.geometry.computeBoundingBox();
+    const bounds = mesh.geometry.boundingBox;
+    const heightInModel = bounds ? bounds.max.y - bounds.min.y : 0;
     let kept = 0;
     const color = new T.Color();
     for (let i = 0; i < mesh.count; i++) {
@@ -180,6 +269,7 @@ export function shapeWaterfront(scene: T.Scene, view: CameraView, eyeY: number, 
       point.setFromMatrixPosition(transform).applyMatrix4(mesh.matrixWorld);
       const d = distance(point.x, point.z);
       if (d < (mode === 'ocean' ? 4.3 : .95)) continue;
+      if (stageFootprint(point.x, point.z) && heightInModel * transform.getMaxScaleOnAxis() > .44) continue;
       if (d < bank.shelf) {
         point.y = height(point.y, d);
         transform.setPosition(local.copy(point).applyMatrix4(inverse));
@@ -193,13 +283,16 @@ export function shapeWaterfront(scene: T.Scene, view: CameraView, eyeY: number, 
     mesh.computeBoundingSphere();
   }
   dressShore(scene,mode,seed,pointAt,distance,groundAt,level);
-  return {distance, height, level, mode, origin, forward, bank, uniforms, shoreShader};
+  if (mode === 'lake') addOppositeLakeShore(scene,pointAt,level,shoreScale.value,phase);
+  return {distance, height, level, mode, origin, forward, bank, uniforms, shoreShader, stageFootprint, treeInWaterView};
 }
 
 export function mountWaterfront(scene: T.Scene, shore: ReturnType<typeof shapeWaterfront>, mobile: boolean, animate: boolean) {
   const {mode, origin, forward, level, bank, uniforms, shoreShader} = shore;
   const ocean = mode === 'ocean';
-  const span = ocean ? 1460 : mode === 'river' ? 190 : 110;
+  const lake = mode === 'lake';
+  const river = mode === 'river';
+  const span = ocean ? 1460 : lake ? 690 : 190;
   const water = new Reflector(new T.PlaneGeometry(span, span), {
     textureWidth: mobile ? 384 : 640, textureHeight: mobile ? 192 : 320, multisample: 0, clipBias: .002,
   });
@@ -231,26 +324,46 @@ export function mountWaterfront(scene: T.Scene, shore: ReturnType<typeof shapeWa
       float d = -shoreDistance(waterWorld.xz);
       if(d < -.10) discard;
       vec2 p = waterWorld.xz;
-      vec3 eye = normalize(cameraPosition-waterWorld);
-      float drift = shoreClock * ${mode === 'river' ? '1.4' : '.85'};
+      vec3 toEye = cameraPosition-waterWorld;
+      vec3 eye = normalize(toEye);
+      float separation = length(toEye);
+      float drift = shoreClock * .85;
+      ${river ? `
+      // River coordinates advect the surface through the bend. The center
+      // carries the fastest current, with a slower margin along each bank.
+      vec2 reach = shoreSite(p)/shoreScale;
+      float crossChannel = reach.y-riverCenter(reach.x);
+      float edge = abs(crossChannel)/riverHalfWidth(reach.x);
+      float speed = mix(2.10,.42,smoothstep(.25,1.,edge));
+      vec2 flow = vec2(crossChannel*shoreScale,reach.x*shoreScale-shoreClock*speed);
+      float wave = sin(flow.x*2.7+flow.y*.58+sin(flow.y*.44)*1.1);
+      float crossing = cos(flow.x*1.74-flow.y*1.16);
+      vec2 cells = flow * vec2(.51,.16);
+      float strokeSeed = fract(sin(dot(floor(cells),vec2(127.1,311.7)))*43758.5453);
+      vec2 strokeUv = fract(cells)-vec2(.27+strokeSeed*.43,.5);
+      float currentStreak = (1.-smoothstep(.1,1.,length(strokeUv*vec2(7.3,2.3))))
+        * smoothstep(.39,.88,strokeSeed) * smoothstep(.22,2.6,d);
+      ` : `
       float wave = sin(p.x*.90+p.y*2.5+sin(p.x*.37)*1.6+drift);
       float crossing = cos(p.x*1.91-p.y*1.73-drift*.68);
+      `}
       vec2 ripples = vec2(crossing,.73*wave+.27*crossing);
       vec3 normal = normalize(vec3(ripples.x*.021*shoreTexture,1.,ripples.y*.035*shoreTexture));
       vec4 reflectUv = vUv;
       reflectUv.xy += ripples * vec2(.0014,.0023) * shoreTexture * reflectUv.w * smoothstep(.04,.9,d);
-      vec3 reflected = texture2DProj(tDiffuse,reflectUv).rgb${ocean ? '*vec3(.43,.67,.86)' : ''};
-      vec3 water = mix(shoreShallows,shoreDeep,smoothstep(.02,${ocean ? '24.' : '5.5'},d));
-      float mirrored = ${ocean ? '.22+.36' : '.28+.65'}*pow(1.-max(0.,dot(normal,eye)),3.2);
+      vec3 reflected = texture2DProj(tDiffuse,reflectUv).rgb${ocean ? '*vec3(.43,.67,.86)' : lake ? '*vec3(.64,.82,.96)' : '*vec3(.76,.88,.94)'};
+      vec3 water = mix(shoreShallows,shoreDeep,smoothstep(.02,${ocean ? '24.' : lake ? '15.' : '5.5'},d));
+      float mirrored = ${ocean ? '.22+.36' : lake ? '.24+.48' : '.21+.47'}*pow(1.-max(0.,dot(normal,eye)),3.2);
       water = mix(water,reflected,mirrored);
       water += max(0.,wave*.65+crossing*.35-.82)*shoreLight*.11;
+      ${river ? `float streakVisibility = mix(1.,.34,smoothstep(52.,112.,separation));
+      water = mix(water,vec3(.62,.83,.85)*shoreLight,currentStreak*streakVisibility*.47);` : ''}
       ${ocean ? `float breaker = sin((d + .52*sin(p.x*.65+p.y*.21))*1.44-drift*2.0);
       float broken = .23+.77*smoothstep(-.4,.6,sin(p.x*1.15+p.y*.30)+.45*crossing);
       float foam = smoothstep(.68,.99,breaker) * (1.-smoothstep(1.,9.5,d)) * broken;
       foam = max(foam,(1.-smoothstep(.02,.30,d))*.48);
       water = mix(water,vec3(.64,.84,.84)*shoreLight,foam*.79);` : ''}
-      float separation = length(cameraPosition-waterWorld);
-      water = mix(water,shoreAir,smoothstep(${ocean ? '160.,730.' : '42.,170.'},separation)*${ocean ? '.53' : '.37'});
+      water = mix(water,shoreAir,smoothstep(${ocean ? '160.,730.' : lake ? '95.,320.' : '42.,170.'},separation)*${ocean ? '.53' : '.37'});
       gl_FragColor = vec4(water,1.);
       #include <tonemapping_fragment>
       #include <colorspace_fragment>

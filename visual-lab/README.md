@@ -8,7 +8,11 @@ Forest Explorer offers Sunset and Moonlight under Time of day. Both presets pres
 
 Forest Explorer also offers Rain, Fog and climate-gated Snow under Weather. [Weather renders, capture settings and climate provenance](../artifacts/weather/README.md)
 
-The Waterfront control offers a lake basin, a river bend and an ocean shore in composed encounters. [Waterfront comparisons and capture notes](../artifacts/waterfront/README.md)
+The Waterfront control offers a large lake with a distant opposite shore, a river bend and an ocean shore in composed encounters. [Lake scale review](../artifacts/waterfront/open-lake/README.md) · [Waterfront comparisons](../artifacts/waterfront/README.md)
+
+Waterfront compositions reserve a dry foreground for a character and frame the water behind it. [Staging review](../artifacts/waterfront/staging.md)
+
+The wider river curves through the midground with a downstream current. [River review and motion capture](../artifacts/waterfront/river-current/README.md)
 
 ## All developed regional checkpoints accepted
 

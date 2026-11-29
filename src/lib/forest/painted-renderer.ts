@@ -54,7 +54,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
   renderer.domElement.setAttribute('aria-label','Interactive painterly trees. Drag to orbit, pinch to zoom, tap a tree to inspect.');renderer.domElement.setAttribute('role','img');host.appendChild(renderer.domElement);
   const scene=new THREE.Scene();scene.userData.environmentSelection=environmentSelection;scene.background=new THREE.Color(lab?'#e3e9dd':'#dde7de');scene.fog=new THREE.Fog(lab?'#e3e9dd':'#dde7de',lab?110:95,lab?260:230);
-  const camera=new THREE.PerspectiveCamera(lab?38:47,1,.2,alpine?3500:wave?2500:waterfront==='ocean'?1150:350),controls=new OrbitControls(camera,renderer.domElement);
+  const camera=new THREE.PerspectiveCamera(lab?38:47,1,.2,alpine?3500:wave?2500:waterfront==='ocean'?1150:waterfront==='lake'?650:350),controls=new OrbitControls(camera,renderer.domElement);
   const specimen=lab?options.specimen:undefined;
   const model=specimen??recipe.trees[0]?.model,treeHeight=model?.dimensions.height??18;
   camera.position.set(...(lab?[treeHeight*1.05,treeHeight*.65,treeHeight*1.5]:[58,39,70]) as [number,number,number]);
@@ -108,7 +108,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const shore=waterfront==='original'?undefined:shapeWaterfront(scene,shoreView,heroEyeHeight,waterfront,recipe.seed);
   if(shore){
     if(!authoredShoreView){camera.position.fromArray(shoreView.position);controls.target.fromArray(shoreView.target);}
-    const trees=recipe.trees.filter(tree=>shore.distance(tree.position[0],tree.position[2])>(waterfront==='ocean'?5.6:1.65));
+    const trees=recipe.trees.filter(tree=>{
+      const [x,,z]=tree.position,distance=shore.distance(x,z);
+      return distance>(waterfront==='ocean'?5.6:1.65)&&!shore.stageFootprint(x,z)&&!shore.treeInWaterView(x,z,distance);
+    });
     recipe={...recipe,trees:trees.map(tree=>({...tree,position:[tree.position[0],shore.height(tree.position[1],shore.distance(tree.position[0],tree.position[2])),tree.position[2]]}))};
   }
   if(scene.userData.environmentArt){sun.color.set('#ffe1a4');sun.intensity=4.1;fill.color.set('#779cb9');fill.intensity=.42;scene.children.forEach(o=>{if(o instanceof THREE.HemisphereLight)o.intensity=1.15;});scene.fog=new THREE.Fog('#c5d9cc',76,175);}
