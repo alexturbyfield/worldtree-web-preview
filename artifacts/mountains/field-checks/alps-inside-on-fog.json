@@ -1,0 +1,56 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.020700&lon=7.749100&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=234.85&weather=fog",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.0207,
+      "lon": 7.7491
+    },
+    "elevation": 1610.5758639774226,
+    "heading": 235,
+    "rangeKm": 12,
+    "features": [
+      {
+        "id": "ne-r712-0",
+        "name": "Alps",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 120,
+        "mountainElevationMeters": 1729.195947336519,
+        "relativeElevationMeters": 118.6200833590965,
+        "angularHeightDegrees": 16.287808559651186,
+        "observerElevationMeters": 1610.5758639774226,
+        "atmosphereAmount": 0.19926259708319194,
+        "visibilityScore": 0.8007374017650576,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true,
+        "highestVisibleElevationMeters": 3234.7902590702506
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Alps",
+        "path": "M3429.0 -330.7L3254.6 -233.5L2875.9 -271.3L2592.2 -203.1L1815.2 149.7L1650.1 350.6L799.6 151.7L553.1 146.1L352.2 226.7L57.3 475.7L-26.7 618.7L-52.7 804.0L2.9 1185.3L-9.8 1332.3L-108.3 1442.5L-348.8 1556.1L-683.6 1585.7L-835.2 1522.1L-986.5 1383.0L-1078.6 1167.2L-1078.0 917.7L-961.4 525.9L-773.3 225.2L-443.5 -167.2L-36.9 -541.2L213.6 -706.7L673.1 -913.4L1542.0 -1184.9L1775.8 -1225.2L3241.8 -1379.3L3539.8 -1450.5L3630.4 -1417.4L3704.7 -1342.9L3659.0 -1079.8L3420.8 -824.0L3382.8 -729.6L3441.2 -470.2L3429.0 -330.7Z"
+      }
+    ],
+    "triangles": 10626,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7061956381297774,
+    34
+  ],
+  "rotation": [
+    0.010157594726757091,
+    0,
+    0,
+    0.9999484103039351
+  ],
+  "fov": 47,
+  "calls": 31,
+  "triangles": 1539172,
+  "route": "conifer"
+}

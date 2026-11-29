@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=24.541392&lon=110.783526&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=325.12",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 24.541392,
+      "lon": 110.783526
+    },
+    "elevation": 254.53443256342985,
+    "heading": 325,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r554-0",
+        "name": "Nanling Mountains",
+        "archetype": "karst-limestone",
+        "realDistanceKm": 0.58,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 332.3076923076923,
+        "mountainElevationMeters": 322.1348297563488,
+        "relativeElevationMeters": 67.60039719291893,
+        "angularHeightDegrees": 6.479326075377067,
+        "observerElevationMeters": 254.53443256342985,
+        "atmosphereAmount": 0.006516098652678326,
+        "visibilityScore": 0.9931820859562431,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Nanling Mountains",
+        "path": "M168.9 119.4L162.1 121.1L142.0 132.5L127.9 131.8L112.4 121.6L75.9 112.9L71.0 104.7L70.4 94.3L60.7 88.3L60.1 81.0L68.1 69.2L71.7 55.9L80.3 49.3L86.0 47.6L122.7 47.6L128.7 49.7L137.0 56.2L180.5 62.3L187.8 64.7L197.0 71.6L198.4 79.1L190.1 84.4L184.5 100.7L168.9 119.4Z"
+      }
+    ],
+    "triangles": 15912,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7045079117685829,
+    34.00000000000001
+  ],
+  "rotation": [
+    0.024692390346035785,
+    0,
+    0,
+    0.9996950964464111
+  ],
+  "fov": 47,
+  "calls": 22,
+  "triangles": 1526612,
+  "route": "rainforest"
+}

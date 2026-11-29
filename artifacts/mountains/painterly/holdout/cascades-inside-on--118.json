@@ -1,0 +1,75 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.785000&lon=-121.737000&habitat=forest&seed=118&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=346.57",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.785,
+      "lon": -121.737
+    },
+    "elevation": 1639.0437211186088,
+    "heading": 347,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r678-0",
+        "name": "Cascade Range",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 353.0769230769231,
+        "mountainElevationMeters": 1701.589099604164,
+        "relativeElevationMeters": 62.54537848555515,
+        "angularHeightDegrees": 8.645123174195176,
+        "observerElevationMeters": 1639.0437211186088,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964045477937179,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true,
+        "highestVisibleElevationMeters": 4276.040500212042
+      },
+      {
+        "id": "ne-p466",
+        "name": "Mount Rainier",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 7.6217204742834275,
+        "footprintDistanceKm": 7.6217204742834275,
+        "bearingDegrees": 346.57015663691504,
+        "mountainElevationMeters": 4389,
+        "relativeElevationMeters": 2749.956278881391,
+        "angularHeightDegrees": 19.78547618464603,
+        "observerElevationMeters": 1639.0437211186088,
+        "atmosphereAmount": 0.06596938640181593,
+        "visibilityScore": 0.9340306135838715,
+        "snow": 1,
+        "lod": "Near",
+        "inside": false,
+        "highestVisibleElevationMeters": 4389,
+        "summitScreened": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Cascade Range",
+        "path": "M154.4 -36.2L147.6 -22.7L148.2 -17.4L146.5 -13.0L143.3 -9.4L144.4 35.3L142.9 47.7L138.7 56.2L134.7 58.0L130.3 72.8L125.2 82.4L123.0 96.2L109.7 149.9L99.2 226.8L101.8 241.5L107.4 247.1L109.5 255.3L109.6 271.7L111.3 278.4L119.6 293.2L116.3 299.3L104.4 303.7L99.2 308.9L85.6 271.8L81.9 237.1L82.1 222.1L79.7 205.9L69.5 175.8L77.8 153.2L83.4 142.9L83.5 132.2L76.4 120.2L76.7 95.4L88.1 81.6L91.1 71.3L93.5 55.8L90.1 42.8L82.6 26.4L79.1 24.0L76.7 17.6L71.3 14.2L78.2 11.3L85.9 13.6L97.7 11.8L106.4 3.3L107.4 -9.1L103.7 -17.6L103.1 -21.9L106.8 -24.3L109.2 -31.5L108.5 -34.2L110.0 -38.5L119.8 -39.8L137.3 -36.0L144.0 -44.1L148.0 -46.4L156.1 -47.3L156.2 -43.1L154.4 -36.2Z"
+      }
+    ],
+    "triangles": 25308,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.9271304997176069,
+    33.99999999999999
+  ],
+  "rotation": [
+    0.011694719135367048,
+    0,
+    0,
+    0.9999316144338797
+  ],
+  "fov": 47,
+  "calls": 27,
+  "triangles": 1251794,
+  "route": "conifer"
+}

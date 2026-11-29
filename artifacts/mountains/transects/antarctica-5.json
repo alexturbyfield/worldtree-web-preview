@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=-78.508637&lon=-85.826497&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=112.21",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -78.508637,
+      "lon": -85.826497
+    },
+    "elevation": 2787.4750000577988,
+    "heading": 112,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r771-0",
+        "name": "Ellsworth Mountains",
+        "archetype": "polar-ice",
+        "realDistanceKm": 1.25,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 83.07692307692308,
+        "mountainElevationMeters": 2919.5589781942203,
+        "relativeElevationMeters": 132.0839781364216,
+        "angularHeightDegrees": 5.946559147841232,
+        "observerElevationMeters": 2787.4750000577988,
+        "atmosphereAmount": 0.011130288261093302,
+        "visibilityScore": 0.9882850000245755,
+        "snow": 1,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Ellsworth Mountains",
+        "path": "M143.5 190.3L128.2 181.3L103.4 127.5L90.9 101.9L87.7 70.5L90.7 51.8L102.5 42.3L111.7 54.2L114.4 75.1L113.9 74.1L114.3 79.5L117.1 87.9L115.0 86.3L113.5 89.7L114.4 94.6L116.3 100.0L125.7 111.2L127.9 117.9L128.0 121.2L129.3 124.7L131.5 124.9L137.9 141.7L134.9 141.4L153.9 156.5L149.9 180.7L143.5 190.3Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481460105,
+    4.074233465272065,
+    35.972895438511316
+  ],
+  "rotation": [
+    -0.01570551549728784,
+    0.015144432218165872,
+    0.00023790775244710545,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 20092,
+  "route": "generic"
+}

@@ -1,0 +1,50 @@
+{
+  "url": "http://localhost:3001/explore?lat=32.668055&lon=51.081398&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=250.54",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 32.668055,
+      "lon": 51.081398
+    },
+    "elevation": 1936.0330976319383,
+    "heading": 251,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "local-ancient-rounded-forest",
+        "name": "Local terrain",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 2.44,
+        "footprintDistanceKm": 2.44,
+        "bearingDegrees": 242.30769230769232,
+        "mountainElevationMeters": 2072.987586804443,
+        "relativeElevationMeters": 136.9544891725045,
+        "angularHeightDegrees": 3.1608141511693506,
+        "observerElevationMeters": 1936.0330976319383,
+        "atmosphereAmount": 0.021611195695370844,
+        "visibilityScore": 0.9595693817248493,
+        "snow": 0,
+        "lod": "Near",
+        "inside": false
+      }
+    ],
+    "outlines": [],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.641049361272761,
+    34
+  ],
+  "rotation": [
+    0.0043764301193102905,
+    0,
+    0,
+    0.9999904233838495
+  ],
+  "fov": 47,
+  "calls": 24,
+  "triangles": 1041736,
+  "route": "temperate"
+}

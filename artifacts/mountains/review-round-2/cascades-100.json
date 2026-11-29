@@ -1,0 +1,117 @@
+{
+  "url": "http://localhost:3001/explore?lat=47.620500&lon=-122.447444&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=148.50",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 47.6205,
+      "lon": -122.447444
+    },
+    "elevation": 0,
+    "heading": 149,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r569-0",
+        "name": "Pacific Coast Ranges",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 54.3092774309742,
+        "footprintDistanceKm": 32.124344548492296,
+        "bearingDegrees": 288.46153846153845,
+        "mountainElevationMeters": 1860.6216885445065,
+        "relativeElevationMeters": 1860.6216885445065,
+        "angularHeightDegrees": 1.7158743380771617,
+        "observerElevationMeters": 0,
+        "atmosphereAmount": 0.3850987992521787,
+        "visibilityScore": 0.5429046160517598,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "ne-r678-0",
+        "name": "Cascade Range",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 37.14380922558159,
+        "footprintDistanceKm": 26.55977362893916,
+        "bearingDegrees": 110.76923076923077,
+        "mountainElevationMeters": 593.1338781602127,
+        "relativeElevationMeters": 593.1338781602127,
+        "angularHeightDegrees": 0.7451667412797597,
+        "observerElevationMeters": 0,
+        "atmosphereAmount": 0.2829368844465632,
+        "visibilityScore": 0.4345555199273788,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "local-high-alpine-glaciated",
+        "name": "Local terrain",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 25.40380997592757,
+        "footprintDistanceKm": 25.40380997592757,
+        "bearingDegrees": 251.53846153846155,
+        "mountainElevationMeters": 290.4982388322041,
+        "relativeElevationMeters": 290.4982388322041,
+        "angularHeightDegrees": 0.5370811792054834,
+        "observerElevationMeters": 0,
+        "atmosphereAmount": 0.20345339985668076,
+        "visibilityScore": 0.38949736061158485,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p466",
+        "name": "Mount Rainier",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 99.99998781529601,
+        "footprintDistanceKm": 99.99998781529601,
+        "bearingDegrees": 148.49550936526612,
+        "mountainElevationMeters": 4389,
+        "relativeElevationMeters": 4389,
+        "angularHeightDegrees": 2.0615512142096444,
+        "observerElevationMeters": 0,
+        "atmosphereAmount": 0.591562086870181,
+        "visibilityScore": 0.3773940576531934,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p442",
+        "name": "Mount Baker",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 136.9540465340723,
+        "footprintDistanceKm": 136.9540465340723,
+        "bearingDegrees": 19.838226328235407,
+        "mountainElevationMeters": 3286,
+        "relativeElevationMeters": 3286,
+        "angularHeightDegrees": 0.7575139913951439,
+        "observerElevationMeters": 0,
+        "atmosphereAmount": 0.7066262023810652,
+        "visibilityScore": 0.17956098930195255,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      }
+    ],
+    "triangles": 12460,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481422357,
+    4.074233465272095,
+    35.97289543851227
+  ],
+  "rotation": [
+    -0.015705515497287846,
+    0.015144432218165685,
+    0.00023790775244710252,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 14520,
+  "route": "generic"
+}

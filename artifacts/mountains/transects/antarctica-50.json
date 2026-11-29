@@ -1,0 +1,89 @@
+{
+  "url": "http://localhost:3001/explore?lat=-78.349748&lon=-87.682241&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=114.02",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -78.349748,
+      "lon": -87.682241
+    },
+    "elevation": 2001.951832281605,
+    "heading": 114,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r771-0",
+        "name": "Ellsworth Mountains",
+        "archetype": "polar-ice",
+        "realDistanceKm": 37.14380922558159,
+        "footprintDistanceKm": 5.219311299162043,
+        "bearingDegrees": 80.76923076923077,
+        "mountainElevationMeters": 3682.393705431572,
+        "relativeElevationMeters": 1680.441873149967,
+        "angularHeightDegrees": 2.4195831114006987,
+        "observerElevationMeters": 2001.951832281605,
+        "atmosphereAmount": 0.2829368844465632,
+        "visibilityScore": 0.6822259436536375,
+        "snow": 1,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p103",
+        "name": "Vinson Massif",
+        "archetype": "polar-ice",
+        "realDistanceKm": 50.000012254116015,
+        "footprintDistanceKm": 50.000012254116015,
+        "bearingDegrees": 114.02313097882262,
+        "mountainElevationMeters": 4892,
+        "relativeElevationMeters": 2890.0481677183952,
+        "angularHeightDegrees": 3.0794967905945017,
+        "observerElevationMeters": 2001.951832281605,
+        "atmosphereAmount": 0.36090863021330166,
+        "visibilityScore": 0.6254831168180158,
+        "snow": 1,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "local-polar-ice",
+        "name": "Local terrain",
+        "archetype": "polar-ice",
+        "realDistanceKm": 8.127109322348979,
+        "footprintDistanceKm": 8.127109322348979,
+        "bearingDegrees": 138.46153846153845,
+        "mountainElevationMeters": 2144.5452406088443,
+        "relativeElevationMeters": 142.59340832723933,
+        "angularHeightDegrees": 0.9563254470552673,
+        "observerElevationMeters": 2001.951832281605,
+        "atmosphereAmount": 0.07018663369081002,
+        "visibilityScore": 0.6188053548315906,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Ellsworth Mountains",
+        "path": "M152.4 197.0L137.3 187.5L114.3 132.9L102.6 107.0L100.4 75.5L104.0 56.9L116.1 47.8L124.9 59.9L127.0 80.9L126.5 79.9L126.8 85.3L129.2 93.8L127.2 92.1L125.6 95.5L126.3 100.5L128.1 105.9L137.1 117.4L139.1 124.1L139.1 127.5L140.3 131.0L142.4 131.3L148.3 148.3L145.4 147.9L163.8 163.6L159.1 187.6L152.4 197.0Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481422357,
+    4.074233465272095,
+    35.97289543851227
+  ],
+  "rotation": [
+    -0.015705515497287846,
+    0.015144432218165685,
+    0.00023790775244710252,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 20092,
+  "route": "generic"
+}

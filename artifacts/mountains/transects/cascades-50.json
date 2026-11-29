@@ -1,0 +1,144 @@
+{
+  "url": "http://localhost:3001/explore?lat=47.251925&lon=-122.061026&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=152.78",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 47.251925,
+      "lon": -122.061026
+    },
+    "elevation": 170.57904144000634,
+    "heading": 153,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r678-0",
+        "name": "Cascade Range",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 15.307892699426208,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 94.61538461538461,
+        "mountainElevationMeters": 954.1374486989266,
+        "relativeElevationMeters": 783.5584072589203,
+        "angularHeightDegrees": 2.854777441567677,
+        "observerElevationMeters": 170.57904144000634,
+        "atmosphereAmount": 0.12809014681059905,
+        "visibilityScore": 0.8473229419664225,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": true
+      },
+      {
+        "id": "ne-p466",
+        "name": "Mount Rainier",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 49.99997393640726,
+        "footprintDistanceKm": 49.99997393640726,
+        "bearingDegrees": 152.77980745917478,
+        "mountainElevationMeters": 4389,
+        "relativeElevationMeters": 4218.420958559994,
+        "angularHeightDegrees": 4.594030395625153,
+        "observerElevationMeters": 170.57904144000634,
+        "atmosphereAmount": 0.36090841093929393,
+        "visibilityScore": 0.6370422654730973,
+        "snow": 1,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "ne-r569-0",
+        "name": "Pacific Coast Ranges",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 102.2947469416388,
+        "footprintDistanceKm": 59.54041598818076,
+        "bearingDegrees": 309.2307692307692,
+        "mountainElevationMeters": 1798.1116931284798,
+        "relativeElevationMeters": 1627.5326516884734,
+        "angularHeightDegrees": 0.4504209701678729,
+        "observerElevationMeters": 170.57904144000634,
+        "atmosphereAmount": 0.599868882547674,
+        "visibilityScore": 0.1722632176264763,
+        "snow": 0,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "local-high-alpine-glaciated",
+        "name": "Local terrain",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 32.72582310623929,
+        "footprintDistanceKm": 32.72582310623929,
+        "bearingDegrees": 353.0769230769231,
+        "mountainElevationMeters": 319.70300238648747,
+        "relativeElevationMeters": 149.12396094648113,
+        "angularHeightDegrees": 0.11093993616436187,
+        "observerElevationMeters": 170.57904144000634,
+        "atmosphereAmount": 0.25400179406017787,
+        "visibilityScore": 0.09659858556579008,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p421",
+        "name": "Mount Olympus",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 139.07322913633968,
+        "footprintDistanceKm": 139.07322913633968,
+        "bearingDegrees": 297.1957489718484,
+        "mountainElevationMeters": 2429,
+        "relativeElevationMeters": 2258.420958559994,
+        "angularHeightDegrees": 0.3040651158872556,
+        "observerElevationMeters": 170.57904144000634,
+        "atmosphereAmount": 0.7121406286950758,
+        "visibilityScore": 0.0910194783967604,
+        "snow": 0.33811899999999995,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p442",
+        "name": "Mount Baker",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 170.61745183641847,
+        "footprintDistanceKm": 170.61745183641847,
+        "bearingDegrees": 6.110557655196601,
+        "mountainElevationMeters": 3286,
+        "relativeElevationMeters": 3115.420958559994,
+        "angularHeightDegrees": 0.2779711555778697,
+        "observerElevationMeters": 170.57904144000634,
+        "atmosphereAmount": 0.782973337213386,
+        "visibilityScore": 0.06216514102322411,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Cascade Range",
+        "path": "M161.1 -21.2L154.3 -7.7L154.9 -2.4L153.3 2.0L150.1 5.7L151.4 50.3L150.0 62.7L145.8 71.2L141.8 73.1L137.5 87.9L132.4 97.5L130.2 111.3L117.2 165.1L107.0 242.0L109.6 256.7L115.3 262.3L117.4 270.5L117.6 286.9L119.3 293.6L127.6 308.4L124.4 314.5L112.5 318.9L107.3 324.1L93.6 287.1L89.8 252.4L89.8 237.4L87.4 221.3L77.1 191.2L85.3 168.5L90.9 158.2L90.9 147.5L83.7 135.6L84.0 110.7L95.3 96.9L98.2 86.6L100.6 71.0L97.1 58.1L89.6 41.7L86.0 39.3L83.6 32.9L78.2 29.5L85.1 26.6L92.8 28.9L104.7 27.1L113.3 18.5L114.2 6.1L110.5 -2.4L109.9 -6.7L113.6 -9.1L115.9 -16.3L115.2 -19.0L116.7 -23.3L126.5 -24.7L144.0 -20.9L150.7 -29.0L154.6 -31.3L162.7 -32.4L162.9 -28.1L161.1 -21.2Z"
+      },
+      {
+        "name": "Pacific Coast Ranges",
+        "path": "M43.5 55.0L58.3 60.6L75.2 61.8L82.3 64.8L82.4 74.6L76.4 84.8L76.2 87.4L81.0 85.8L77.8 86.0L79.7 80.9L82.1 78.7L81.9 89.0L78.5 94.6L82.9 94.6L86.8 135.7L86.8 149.4L79.0 156.5L76.8 174.7L73.3 184.0L72.5 204.7L69.8 221.9L72.1 234.9L92.2 277.4L92.0 293.3L88.8 303.7L82.9 310.2L83.4 325.8L91.0 351.1L100.0 365.6L101.8 389.2L97.6 390.9L91.4 388.3L89.1 389.5L89.5 398.3L88.2 398.6L77.3 390.8L76.4 385.5L79.0 388.9L74.8 380.1L66.9 372.4L58.9 359.9L56.2 350.4L56.6 339.7L55.4 334.6L53.1 328.9L43.4 318.2L42.5 311.6L48.3 299.3L51.0 280.4L41.9 237.6L45.7 217.9L49.3 215.3L47.1 215.7L50.7 206.6L52.3 186.8L56.8 157.7L57.8 141.3L56.4 124.2L63.5 125.5L67.0 124.3L69.7 126.6L73.8 126.7L68.3 122.7L55.5 121.9L55.5 111.6L57.6 117.2L59.0 109.8L55.0 107.0L54.2 103.1L60.3 100.0L54.4 97.5L53.7 100.1L49.1 77.0L43.0 64.9L43.5 55.0Z"
+      }
+    ],
+    "triangles": 22572,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7737746638290242,
+    34
+  ],
+  "rotation": [
+    0.009953974596890194,
+    0,
+    0,
+    0.9999504579676559
+  ],
+  "fov": 47,
+  "calls": 26,
+  "triangles": 1454722,
+  "route": "conifer"
+}

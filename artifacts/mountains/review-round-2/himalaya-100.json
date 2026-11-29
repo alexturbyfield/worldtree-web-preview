@@ -1,0 +1,66 @@
+{
+  "url": "http://localhost:3001/explore?lat=27.111599&lon=86.697733&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=12.89",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 27.111599,
+      "lon": 86.697733
+    },
+    "elevation": 704.5346814075405,
+    "heading": 13,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r669-0",
+        "name": "Siwalik Hills",
+        "archetype": "tropical-green-highland",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 55.38461538461539,
+        "mountainElevationMeters": 782.8288542696761,
+        "relativeElevationMeters": 78.29417286213561,
+        "angularHeightDegrees": 10.837052981564753,
+        "observerElevationMeters": 704.5346814075405,
+        "atmosphereAmount": 0.004498417948189948,
+        "visibilityScore": 0.9955002790303539,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-r716-0",
+        "name": "Himalayas",
+        "archetype": "extreme-high-asian",
+        "realDistanceKm": 10.469545406783013,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 327.6923076923077,
+        "mountainElevationMeters": 1312.5860325796266,
+        "relativeElevationMeters": 608.0513511720861,
+        "angularHeightDegrees": 3.267022095561839,
+        "observerElevationMeters": 704.5346814075405,
+        "atmosphereAmount": 0.1113098113053651,
+        "visibilityScore": 0.8737213433949547,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": true
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    2.011400559208458,
+    34
+  ],
+  "rotation": [
+    0.021013237953707718,
+    0,
+    0,
+    0.999779197538487
+  ],
+  "fov": 47,
+  "calls": 16,
+  "triangles": 1525564,
+  "route": "rainforest"
+}

@@ -20,6 +20,8 @@ import {readWeather} from './weather-settings';
 import {mountWaterfront,shapeWaterfront} from './waterfront';
 import {readWaterfront} from './waterfront-settings';
 import {mountSceneLighting,readLightingEffects} from './scene-lighting';
+import {mountMountains} from './scene-mountains';
+import {mountainMode} from './mountain-geography';
 import {treeExperiment,treeStudyRendering} from './tree-experiment';
 import {brushTexture,treeBarkTexture,paintedWoodGeometry} from './paint-assets';
 import {generateCanopy,defaultCanopy} from './canopy';
@@ -196,6 +198,13 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const weatherPreset=lab?'original':readWeather(location.search,recipe);
   const weather=mountSceneWeather(scene,renderer,sun,fill,opening,weatherPreset,recipe.seed,mobile);
   const water=shore?mountWaterfront(scene,shore,mobile,!matchMedia('(prefers-reduced-motion: reduce)').matches):undefined;
+  const sceneParams=new URLSearchParams(location.search);
+  const geographicView=!lab && options.environment!==false && (foundations||sceneParams.get('encounter')==='1'||sceneParams.has('autoEnvironment')||sceneParams.get('mountains')==='on')
+    && mountainMode(sceneParams,!!environmentSelection.checkpoint?.exactSettings,foundations)==='on';
+  if(geographicView&&!view&&!authoredShoreView){
+    camera.position.fromArray(shoreView.position);controls.target.fromArray(shoreView.target);
+  }
+  const mountains=geographicView?mountMountains(scene,camera,recipe,shoreView,mobile,weatherPreset,timeOfDay,sceneParams,sun):undefined;
   const lightingPreset=lab?'original':readLightingEffects(location.search);
   const lightingEffects=mountSceneLighting(renderer,scene,camera,sun,lightingPreset,mobile);
   const ring=new THREE.Mesh(new THREE.RingGeometry(.95,1.22,32),new THREE.MeshBasicMaterial({color:'#ffdb8b',side:THREE.DoubleSide,depthTest:false}));ring.rotation.x=-Math.PI/2;ring.visible=false;ring.renderOrder=10;scene.add(ring);
@@ -242,8 +251,8 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);renderer.domElement.addEventListener('pointercancel',pointerCancel);renderer.domElement.addEventListener('webglcontextlost',lost);
   const pinnedView=environmentSelection.selectedScene?environmentById(environmentSelection.selectedScene.id)?.reference.camera:undefined;
   let reportedReferenceMatch:boolean|undefined;
-  const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=lightingPreset==='original'&&waterfront==='original'&&timeOfDay==='original'&&weatherPreset==='original'&&!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
-  let lastArtRevision=-1;
+  const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=!geographicView&&lightingPreset==='original'&&waterfront==='original'&&timeOfDay==='original'&&weatherPreset==='original'&&!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
+  let lastArtRevision=-1,reportedMountainStatus:string|undefined;
   function animate(){
     if(scene.userData.recipeShadowDirty){renderer.shadowMap.needsUpdate=true;scene.userData.recipeShadowDirty=false;}
     if(lastArtRevision!==(scene.userData.artRevision??0)){lastArtRevision=scene.userData.artRevision??0;dirty=true;}
@@ -252,8 +261,9 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     libraryMaterials.forEach(m=>{m.uniforms.windTime.value=(elapsed-start)/1000;m.uniforms.windAmplitude.value=windEnabled?.045:0;});
     const far=alpine?camera.position.y-alpineHeight(alpine.alpinePlan,camera.position.x,camera.position.z)>25:!lab&&camera.position.distanceTo(controls.target)>(mobile?76:125);lods.forEach((g,i)=>g.visible=far?i===1:i===0);
     if(far!==lastFar){renderer.shadowMap.needsUpdate=true;lastFar=far;}
+    mountains?.updateHeading();
     const now=performance.now(),renderStart=now;if(lightingEffects)lightingEffects.render();else renderer.render(scene,camera);reportReferenceView();if(stopped)return;const cpu=performance.now()-renderStart;frameCount++;
-    if(now-lastReport>180||frameCount===1){lastReport=now;onStats({calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,quality,lod:far?'distant':'detailed',frames:frameCount,camera:camera.position.toArray().map(n=>n.toFixed(2)).join(','),buildMs,renderCpuMs:cpu,geometries:renderer.info.memory.geometries,textureCount:renderer.info.memory.textures,foliageCards:cardCounts[far?1:0]??0,foliageMasses:clumpCounts[far?1:0]??0,wind:windEnabled,atlasSize:foliageResources[0]?`${foliageResources[0].atlas.width} × ${foliageResources[0].atlas.height}`:undefined});}
+    if(now-lastReport>180||frameCount===1||reportedMountainStatus!==scene.userData.mountains?.status){reportedMountainStatus=scene.userData.mountains?.status;lastReport=now;onStats({mountains:scene.userData.mountains,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,quality,lod:far?'distant':'detailed',frames:frameCount,camera:camera.position.toArray().map(n=>n.toFixed(2)).join(','),buildMs,renderCpuMs:cpu,geometries:renderer.info.memory.geometries,textureCount:renderer.info.memory.textures,foliageCards:cardCounts[far?1:0]??0,foliageMasses:clumpCounts[far?1:0]??0,wind:windEnabled,atlasSize:foliageResources[0]?`${foliageResources[0].atlas.width} × ${foliageResources[0].atlas.height}`:undefined});}
     if(measurement){
       if(measurement.previous)measurement.intervals.push(now-measurement.previous);measurement.previous=now;measurement.cpu.push(cpu);
       if(now-measurement.start>=5000){
@@ -282,7 +292,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     focus(index:number){const t=recipe.trees.find(t=>t.index===index);if(!t)return;controls.target.set(t.position[0],t.position[1]+t.model.dimensions.height*.45,t.position[2]);camera.position.set(t.position[0]+16,t.position[1]+t.model.dimensions.height*.7,t.position[2]+24);controls.update();dirty=true;},
     benchmark():Promise<BenchmarkResult|null>{if(stopped||measurement)return Promise.resolve(null);return new Promise(resolve=>{measurement={start:performance.now(),previous:0,intervals:[],cpu:[],resolve};controls.autoRotate=true;controls.autoRotateSpeed=2;dirty=true;});},
     dispose(){
-      lightingEffects?.dispose();water?.dispose();weather.dispose();disposeTimeOfDay();disposeEncounter();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
+      mountains?.dispose();lightingEffects?.dispose();water?.dispose();weather.dispose();disposeTimeOfDay();disposeEncounter();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
       renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);renderer.domElement.removeEventListener('pointercancel',pointerCancel);renderer.domElement.removeEventListener('webglcontextlost',lost);
       const geometries=new Set<THREE.BufferGeometry>(),allMaterials=new Set<THREE.Material>([woodMaterial,...foliageResources.map(r=>r.material)]);
       scene.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.LineSegments){geometries.add(o.geometry);if(o instanceof THREE.Mesh&&o.customDepthMaterial)allMaterials.add(o.customDepthMaterial);(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>allMaterials.add(m));}if(o instanceof THREE.InstancedMesh)o.dispose();});

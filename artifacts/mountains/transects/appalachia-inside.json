@@ -1,0 +1,72 @@
+{
+  "url": "http://localhost:3001/explore?lat=35.750000&lon=-82.274000&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=26.67",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 35.75,
+      "lon": -82.274
+    },
+    "elevation": 1902.019037037175,
+    "heading": 27,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r262-0",
+        "name": "Blue Ridge Mountains",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 1.836868840700534,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 27.692307692307693,
+        "mountainElevationMeters": 2037.5734259039696,
+        "relativeElevationMeters": 135.55438886679462,
+        "angularHeightDegrees": 4.158287422202693,
+        "observerElevationMeters": 1902.019037037175,
+        "atmosphereAmount": 0.016313084451830995,
+        "visibilityScore": 0.9782487140817407,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p445",
+        "name": "Mount Mitchell",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 1.836868840700534,
+        "footprintDistanceKm": 1.836868840700534,
+        "bearingDegrees": 26.673400194613464,
+        "mountainElevationMeters": 2037,
+        "relativeElevationMeters": 134.98096296282506,
+        "angularHeightDegrees": 4.140500775319954,
+        "observerElevationMeters": 1902.019037037175,
+        "atmosphereAmount": 0.016313084451830995,
+        "visibilityScore": 0.9781264507474621,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Blue Ridge Mountains",
+        "path": "M71.0 124.8L47.3 128.9L41.2 127.0L33.7 121.1L34.5 107.3L44.7 96.0L61.7 83.8L86.0 75.2L100.4 63.3L122.3 49.8L135.3 44.5L145.6 43.0L162.1 35.8L178.4 15.6L191.5 -7.4L195.1 -18.8L206.4 -22.2L214.4 -22.2L212.0 -15.6L201.6 0.0L196.0 11.5L186.2 23.6L165.3 42.9L152.1 59.2L138.4 66.9L127.9 82.6L107.1 106.5L93.8 109.8L71.0 124.8Z"
+      }
+    ],
+    "triangles": 17710,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7600753530981368,
+    34.000000000000014
+  ],
+  "rotation": [
+    0.0019222260688741767,
+    0,
+    0,
+    0.9999981525217635
+  ],
+  "fov": 47,
+  "calls": 29,
+  "triangles": 1616610,
+  "route": "temperate"
+}

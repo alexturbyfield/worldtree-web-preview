@@ -1,0 +1,128 @@
+{
+  "url": "http://localhost:3001/explore?lat=47.6062&lon=-122.3321&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=36&mode=painterly&camera=human&mountains=on&cameraHeading=152.56&encounter=1&conditional=0&composition=C&groundLighting=B&illumination=on&waterfront=lake",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "elevation": 39.749120000122794,
+    "heading": 153,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r569-0",
+        "name": "Pacific Coast Ranges",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 62.16529409127307,
+        "footprintDistanceKm": 40.79320494447263,
+        "bearingDegrees": 286.15384615384613,
+        "mountainElevationMeters": 1783.794527819322,
+        "relativeElevationMeters": 1744.0454078191992,
+        "angularHeightDegrees": 1.3256690789447425,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.42686710573371767,
+        "visibilityScore": 0.46384001240174516,
+        "snow": 0,
+        "lod": "Ultra distant",
+        "inside": false,
+        "highestVisibleElevationMeters": 1788.016603983503
+      },
+      {
+        "id": "ne-r678-0",
+        "name": "Cascade Range",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 94.35820602713311,
+        "footprintDistanceKm": 17.774423785930143,
+        "bearingDegrees": 152.55790895041355,
+        "mountainElevationMeters": 4389.000000000032,
+        "relativeElevationMeters": 4349.250879999909,
+        "angularHeightDegrees": 2.212780184258725,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.5703988146531345,
+        "visibilityScore": 0.4025729500302129,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false,
+        "highestVisibleElevationMeters": 4389.000000000032
+      },
+      {
+        "id": "ne-p466",
+        "name": "Mount Rainier",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 94.35820602713312,
+        "footprintDistanceKm": 94.35820602713312,
+        "bearingDegrees": 152.55790895041355,
+        "mountainElevationMeters": 4389,
+        "relativeElevationMeters": 4349.250879999877,
+        "angularHeightDegrees": 2.212780184258705,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.5703988146531347,
+        "visibilityScore": 0.40257295003021204,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false,
+        "highestVisibleElevationMeters": 4389
+      },
+      {
+        "id": "local-high-alpine-glaciated",
+        "name": "Local terrain",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 33.00416007976648,
+        "footprintDistanceKm": 33.00416007976648,
+        "bearingDegrees": 258.46153846153845,
+        "mountainElevationMeters": 292.59095356554326,
+        "relativeElevationMeters": 252.84183356542047,
+        "angularHeightDegrees": 0.2875590862908509,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.2558587098141052,
+        "visibilityScore": 0.22468531357438093,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false,
+        "highestVisibleElevationMeters": 292.59095356554326
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Cascade Range",
+        "path": "M166.7 -9.8L160.0 3.7L160.6 9.0L159.0 13.4L155.8 17.1L157.3 61.7L155.9 74.1L151.7 82.6L147.7 84.5L143.5 99.3L138.4 108.9L136.3 122.8L123.5 176.6L113.5 253.5L116.2 268.2L121.9 273.8L124.0 282.0L124.2 298.4L126.0 305.1L134.4 319.8L131.2 325.9L119.3 330.4L114.1 335.6L100.3 298.7L96.3 264.0L96.3 249.0L93.9 232.9L83.4 202.8L91.6 180.2L97.1 169.8L97.1 159.1L89.9 147.2L90.1 122.3L101.3 108.5L104.2 98.1L106.5 82.6L103.0 69.6L95.4 53.3L91.9 50.9L89.4 44.5L84.0 41.2L90.9 38.3L98.6 40.5L110.4 38.6L119.0 30.0L119.9 17.7L116.2 9.1L115.5 4.9L119.3 2.4L121.6 -4.8L120.8 -7.5L122.3 -11.8L132.1 -13.2L149.6 -9.5L156.3 -17.6L160.2 -20.0L168.3 -21.0L168.5 -16.8L166.7 -9.8Z"
+      },
+      {
+        "name": "Pacific Coast Ranges",
+        "path": "M49.3 66.8L64.2 72.3L81.1 73.4L88.2 76.4L88.3 86.3L82.4 96.4L82.2 99.1L87.0 97.4L83.8 97.7L85.7 92.5L88.0 90.3L87.9 100.6L84.5 106.2L88.9 106.3L92.9 147.3L93.0 161.0L85.2 168.1L83.1 186.3L79.6 195.6L78.9 216.4L76.2 233.6L78.6 246.6L98.9 289.0L98.7 304.9L95.5 315.3L89.6 321.8L90.2 337.4L97.9 362.7L106.9 377.1L108.8 400.8L104.6 402.5L98.4 399.9L96.1 401.1L96.5 409.9L95.3 410.2L84.3 402.4L83.4 397.2L85.9 400.6L81.8 391.8L73.9 384.0L65.8 371.6L63.0 362.1L63.4 351.4L62.2 346.3L59.9 340.6L50.1 329.9L49.3 323.3L55.0 311.0L57.6 292.2L48.4 249.4L52.1 229.6L55.7 227.1L53.6 227.4L57.1 218.3L58.6 198.5L63.0 169.4L63.9 153.0L62.6 135.9L69.7 137.2L73.1 136.0L75.8 138.2L79.9 138.3L74.4 134.4L61.6 133.7L61.6 123.3L63.7 128.9L65.1 121.5L61.1 118.7L60.2 114.8L66.3 111.7L60.4 109.2L59.7 111.8L55.1 88.7L48.9 76.7L49.3 66.8Z"
+      }
+    ],
+    "triangles": 22908,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0.01045391827706954,
+    7.707058230656985,
+    34.282255793480886
+  ],
+  "rotation": [
+    -0.015704626550489445,
+    0.01850671755262297,
+    0.00029072675123710626,
+    0.9997053473840646
+  ],
+  "fov": 47,
+  "calls": 21,
+  "triangles": 310865,
+  "route": "puget",
+  "cost": {
+    "off": {
+      "calls": 19,
+      "triangles": 265049,
+      "submissionMs": 0.6666666666666666
+    },
+    "on": {
+      "calls": 20,
+      "triangles": 287957,
+      "submissionMs": 0.5333333214124044
+    },
+    "shadow": true,
+    "dpr": 1
+  }
+}

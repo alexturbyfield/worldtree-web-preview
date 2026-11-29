@@ -1,0 +1,66 @@
+{
+  "url": "http://localhost:3001/explore?lat=-78.439479&lon=-86.657475&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&encounter=1&camera=human&mountains=on&cameraHeading=113.02",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -78.439479,
+      "lon": -86.657475
+    },
+    "elevation": 2204.4918391199876,
+    "heading": 113,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r771-0",
+        "name": "Ellsworth Mountains",
+        "archetype": "polar-ice",
+        "realDistanceKm": 15.307892699426208,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 71.53846153846153,
+        "mountainElevationMeters": 4009.6413494628387,
+        "relativeElevationMeters": 1805.149510342851,
+        "angularHeightDegrees": 6.6470605744038265,
+        "observerElevationMeters": 2204.4918391199876,
+        "atmosphereAmount": 0.12809014681059905,
+        "visibilityScore": 0.8716950728990736,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": true
+      },
+      {
+        "id": "ne-p103",
+        "name": "Vinson Massif",
+        "archetype": "polar-ice",
+        "realDistanceKm": 24.99998824489695,
+        "footprintDistanceKm": 24.99998824489695,
+        "bearingDegrees": 113.01925129508106,
+        "mountainElevationMeters": 4892,
+        "relativeElevationMeters": 2687.5081608800124,
+        "angularHeightDegrees": 6.016092259518157,
+        "observerElevationMeters": 2204.4918391199876,
+        "atmosphereAmount": 0.20056796758643247,
+        "visibilityScore": 0.7989986842531134,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "triangles": 16422,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481464546,
+    4.074233465272063,
+    35.97289543851126
+  ],
+  "rotation": [
+    -0.01570551549728784,
+    0.01514443221816588,
+    0.00023790775244710553,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 18482,
+  "route": "generic"
+}

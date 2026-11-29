@@ -1,0 +1,50 @@
+{
+  "url": "http://localhost:3001/explore?lat=-24.281201&lon=132.600950&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=347.92",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -24.281201,
+      "lon": 132.60095
+    },
+    "elevation": 643.526560000013,
+    "heading": 348,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "local-red-desert",
+        "name": "Local terrain",
+        "archetype": "red-desert",
+        "realDistanceKm": 10.469545406783013,
+        "footprintDistanceKm": 10.469545406783013,
+        "bearingDegrees": 346.15384615384613,
+        "mountainElevationMeters": 794.3308659770196,
+        "relativeElevationMeters": 150.8043059770066,
+        "angularHeightDegrees": 0.7687654148538503,
+        "observerElevationMeters": 643.526560000013,
+        "atmosphereAmount": 0.07728601375249589,
+        "visibilityScore": 0.5697512303974902,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    72,
+    3.38383563661161,
+    -18
+  ],
+  "rotation": [
+    -0.004545404694389396,
+    -0.7070921717118386,
+    -0.004545404694389396,
+    0.7070921717118386
+  ],
+  "fov": 47,
+  "calls": 26,
+  "triangles": 1545380,
+  "route": "desert"
+}

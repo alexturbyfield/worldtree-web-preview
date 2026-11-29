@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.287797&lon=8.126689&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=226.34",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.287797,
+      "lon": 8.126689
+    },
+    "elevation": 2553.577703757581,
+    "heading": 226,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r712-0",
+        "name": "Alps",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 341.53846153846155,
+        "mountainElevationMeters": 2714.763233523353,
+        "relativeElevationMeters": 161.18552976577212,
+        "angularHeightDegrees": 21.727905207656452,
+        "observerElevationMeters": 2553.577703757581,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964247446073162,
+        "snow": 0.6384762524042589,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Alps",
+        "path": "M261.5 79.0L252.6 83.9L233.3 81.9L218.8 85.3L179.0 103.1L170.5 113.3L127.2 103.0L114.6 102.6L104.3 106.7L89.2 119.3L84.8 126.6L83.5 136.1L86.2 155.6L85.5 163.1L80.5 168.7L68.2 174.4L51.1 175.8L43.3 172.6L35.6 165.4L31.0 154.4L31.1 141.6L37.1 121.6L46.8 106.3L63.7 86.4L84.6 67.4L97.4 59.0L121.0 48.6L165.4 34.9L177.3 32.9L252.2 25.4L267.5 21.8L272.1 23.5L275.8 27.3L273.5 40.8L261.2 53.8L259.3 58.6L262.2 71.8L261.5 79.0Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.841761010003257,
+    34.000000000001066
+  ],
+  "rotation": [
+    0.010783628437683258,
+    0,
+    0,
+    0.999941854988438
+  ],
+  "fov": 47,
+  "calls": 30,
+  "triangles": 1533434,
+  "route": "conifer"
+}

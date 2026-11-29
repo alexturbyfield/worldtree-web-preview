@@ -1,0 +1,106 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.597274&lon=8.600102&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=226.68",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.597274,
+      "lon": 8.600102
+    },
+    "elevation": 2555.536600511996,
+    "heading": 227,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r712-0",
+        "name": "Alps",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 115.38461538461539,
+        "mountainElevationMeters": 2632.7875228092485,
+        "relativeElevationMeters": 77.2509222972526,
+        "angularHeightDegrees": 10.689816876937108,
+        "observerElevationMeters": 2555.536600511996,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964231768333116,
+        "snow": 0.5072244198919582,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p373",
+        "name": "Finsteraarhorn",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 36.494741655566735,
+        "footprintDistanceKm": 36.494741655566735,
+        "bearingDegrees": 260.1218516545111,
+        "mountainElevationMeters": 4274,
+        "relativeElevationMeters": 1718.4633994880041,
+        "angularHeightDegrees": 2.5277369748281644,
+        "observerElevationMeters": 2555.536600511996,
+        "atmosphereAmount": 0.27875728630114593,
+        "visibilityScore": 0.6906333949488164,
+        "snow": 1,
+        "lod": "Distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p357",
+        "name": "Monte Rosa",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 92.14388879027742,
+        "footprintDistanceKm": 92.14388879027742,
+        "bearingDegrees": 217.78585833060652,
+        "mountainElevationMeters": 4634,
+        "relativeElevationMeters": 2078.463399488004,
+        "angularHeightDegrees": 0.8760440112340598,
+        "observerElevationMeters": 2555.536600511996,
+        "atmosphereAmount": 0.5617959622435817,
+        "visibilityScore": 0.291615495852211,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p332",
+        "name": "Matterhorn",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 99.99997380485797,
+        "footprintDistanceKm": 99.99997380485797,
+        "bearingDegrees": 226.6805313879019,
+        "mountainElevationMeters": 4478,
+        "relativeElevationMeters": 1922.4633994880041,
+        "angularHeightDegrees": 0.6500916499830585,
+        "observerElevationMeters": 2555.536600511996,
+        "atmosphereAmount": 0.5915620356309759,
+        "visibilityScore": 0.2272154788317176,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Alps",
+        "path": "M250.9 90.0L242.0 94.8L222.6 92.7L208.1 96.0L168.3 113.6L159.7 123.8L116.4 113.2L103.8 112.8L93.5 116.8L78.3 129.3L74.0 136.6L72.5 146.0L75.2 165.5L74.4 173.0L69.3 178.6L57.0 184.3L39.9 185.6L32.2 182.3L24.5 175.1L19.9 164.0L20.1 151.3L26.3 131.3L36.0 116.1L53.1 96.2L74.1 77.4L86.9 69.1L110.5 58.8L155.0 45.4L167.0 43.4L241.9 36.3L257.2 32.9L261.8 34.6L265.5 38.4L263.1 51.9L250.8 64.8L248.8 69.6L251.6 82.9L250.9 90.0Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7064792841192515,
+    33.99999999999999
+  ],
+  "rotation": [
+    0.01227844385477193,
+    0,
+    0,
+    0.9999246170669593
+  ],
+  "fov": 47,
+  "calls": 31,
+  "triangles": 1545296,
+  "route": "conifer"
+}

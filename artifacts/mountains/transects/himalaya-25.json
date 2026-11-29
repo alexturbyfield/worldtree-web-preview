@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=27.768976&lon=86.867842&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=12.97",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 27.768976,
+      "lon": 86.867842
+    },
+    "elevation": 4999.479532667749,
+    "heading": 13,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r716-0",
+        "name": "Himalayas",
+        "archetype": "extreme-high-asian",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 263.0769230769231,
+        "mountainElevationMeters": 5201.548503574707,
+        "relativeElevationMeters": 202.06897090695838,
+        "angularHeightDegrees": 26.587158303438144,
+        "observerElevationMeters": 4999.479532667749,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964247446089086,
+        "snow": 1,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Himalayas",
+        "path": "M44.1 44.5L115.0 46.4L133.9 40.2L259.9 43.7L285.7 49.5L292.8 47.8L300.6 41.3L314.3 36.2L328.3 27.3L338.0 17.2L345.0 18.1L349.6 24.0L348.9 25.9L330.5 36.8L326.2 43.1L329.1 50.9L341.4 61.0L343.3 70.3L316.8 98.3L302.2 106.4L240.2 118.0L179.3 118.4L156.2 110.4L126.6 119.1L55.6 106.1L36.3 96.8L13.0 92.2L-3.0 83.5L-28.8 79.5L-39.8 68.3L-166.9 -29.4L-207.1 -75.2L-210.3 -81.8L-210.6 -92.4L-208.4 -96.4L-187.7 -117.3L-157.4 -120.2L-154.4 -118.6L33.2 39.7L44.1 44.5Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481422357,
+    4.074233465272095,
+    35.97289543851227
+  ],
+  "rotation": [
+    -0.015705515497287846,
+    0.015144432218165685,
+    0.00023790775244710252,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 20092,
+  "route": "generic"
+}

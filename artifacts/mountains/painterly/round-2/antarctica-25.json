@@ -1,0 +1,88 @@
+{
+  "url": "http://localhost:3001/explore?lat=-78.439479&lon=-86.657475&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=113.02",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -78.439479,
+      "lon": -86.657475
+    },
+    "elevation": 2204,
+    "heading": 113,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r771-0",
+        "name": "Ellsworth Mountains",
+        "archetype": "polar-ice",
+        "realDistanceKm": 14.582823260897927,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 73.84615384615384,
+        "mountainElevationMeters": 3721.4907138143208,
+        "relativeElevationMeters": 1517.4907138143208,
+        "angularHeightDegrees": 5.865902316271615,
+        "observerElevationMeters": 2204,
+        "atmosphereAmount": 0.12241095749164177,
+        "visibilityScore": 0.8770150847472006,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": true,
+        "highestVisibleElevationMeters": 4896.28238343367
+      },
+      {
+        "id": "ne-p103",
+        "name": "Vinson Massif",
+        "archetype": "polar-ice",
+        "realDistanceKm": 24.99998824489695,
+        "footprintDistanceKm": 24.99998824489695,
+        "bearingDegrees": 113.01925129508106,
+        "mountainElevationMeters": 4892,
+        "relativeElevationMeters": 2688,
+        "angularHeightDegrees": 6.017206235423853,
+        "observerElevationMeters": 2204,
+        "atmosphereAmount": 0.20056796758643247,
+        "visibilityScore": 0.7989992872574452,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false,
+        "highestVisibleElevationMeters": 4892
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Ellsworth Mountains",
+        "path": "M147.5 193.2L132.3 184.0L108.3 129.8L96.1 104.1L93.4 72.6L96.6 53.9L108.6 44.7L117.6 56.6L120.1 77.6L119.6 76.6L119.9 82.0L122.5 90.4L120.5 88.8L118.9 92.2L119.7 97.1L121.6 102.5L130.8 113.9L132.9 120.6L133.0 123.9L134.2 127.4L136.4 127.7L142.5 144.6L139.6 144.2L158.3 159.6L154.0 183.7L147.5 193.2Z"
+      }
+    ],
+    "triangles": 20608,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481422357,
+    4.074233465272095,
+    35.97289543851227
+  ],
+  "rotation": [
+    -0.015705515497287846,
+    0.015144432218165685,
+    0.00023790775244710252,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 22668,
+  "route": "generic",
+  "cost": {
+    "off": {
+      "calls": 2,
+      "triangles": 2060,
+      "submissionMs": 0.19999998807907104
+    },
+    "on": {
+      "calls": 3,
+      "triangles": 22668,
+      "submissionMs": 0.20000000794728598
+    },
+    "shadow": true,
+    "dpr": 1
+  }
+}

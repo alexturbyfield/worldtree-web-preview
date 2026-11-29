@@ -1,0 +1,66 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.020700&lon=7.749100&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&encounter=1&camera=human&mountains=on&cameraHeading=234.85",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.0207,
+      "lon": 7.7491
+    },
+    "elevation": 1909.2273600000206,
+    "heading": 235,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r712-0",
+        "name": "Alps",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 0.65,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 286.15384615384613,
+        "mountainElevationMeters": 1966.0787315653524,
+        "relativeElevationMeters": 56.851371565331874,
+        "angularHeightDegrees": 4.845440367006773,
+        "observerElevationMeters": 1909.2273600000206,
+        "atmosphereAmount": 0.005803296017578785,
+        "visibilityScore": 0.9918684127551957,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p332",
+        "name": "Matterhorn",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 8.551847439776903,
+        "footprintDistanceKm": 8.551847439776903,
+        "bearingDegrees": 234.85219744992338,
+        "mountainElevationMeters": 4478,
+        "relativeElevationMeters": 2568.772639999979,
+        "angularHeightDegrees": 16.66221304676348,
+        "observerElevationMeters": 1909.2273600000206,
+        "atmosphereAmount": 0.0737161568117295,
+        "visibilityScore": 0.9262838423538978,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "triangles": 16406,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481464546,
+    4.074233465272063,
+    35.97289543851126
+  ],
+  "rotation": [
+    -0.01570551549728784,
+    0.01514443221816588,
+    0.00023790775244710553,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 12,
+  "triangles": 656902,
+  "route": "generic"
+}

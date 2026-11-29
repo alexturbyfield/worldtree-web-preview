@@ -1,0 +1,72 @@
+{
+  "url": "http://localhost:3001/explore?lat=-23.489632&lon=132.416220&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=347.99",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -23.489632,
+      "lon": 132.41622
+    },
+    "elevation": 907.0493479633856,
+    "heading": 348,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r217-0",
+        "name": "MacDonnell Ranges",
+        "archetype": "red-desert",
+        "realDistanceKm": 1,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 316.15384615384613,
+        "mountainElevationMeters": 998.0075363015897,
+        "relativeElevationMeters": 90.95818833820408,
+        "angularHeightDegrees": 5.0953448576024964,
+        "observerElevationMeters": 907.0493479633856,
+        "atmosphereAmount": 0.007653414204812803,
+        "visibilityScore": 0.99064613845947,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p528",
+        "name": "Mount Zeil",
+        "archetype": "red-desert",
+        "realDistanceKm": 9.999939936932273,
+        "footprintDistanceKm": 9.999939936932273,
+        "bearingDegrees": 347.99203635275387,
+        "mountainElevationMeters": 1531,
+        "relativeElevationMeters": 623.9506520366144,
+        "angularHeightDegrees": 3.51501776672096,
+        "observerElevationMeters": 907.0493479633856,
+        "atmosphereAmount": 0.07395093269595754,
+        "visibilityScore": 0.9146086208225743,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "MacDonnell Ranges",
+        "path": "M192.5 78.7L193.5 83.2L191.1 87.5L183.6 93.7L168.3 100.8L152.0 102.4L106.1 100.6L53.0 94.7L40.7 89.0L35.7 83.2L35.0 79.2L36.1 74.5L37.8 73.7L86.7 80.4L135.6 80.3L179.5 73.7L186.6 74.7L192.5 78.7Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -27,
+    3.2589163100590497,
+    90
+  ],
+  "rotation": [
+    -0.002459955294189758,
+    0.9238604443126958,
+    0.00593885743406441,
+    0.3826755257743521
+  ],
+  "fov": 47,
+  "calls": 25,
+  "triangles": 1497872,
+  "route": "desert"
+}

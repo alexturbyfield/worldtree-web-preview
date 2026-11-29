@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=27.549874&lon=86.810913&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=12.95",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 27.549874,
+      "lon": 86.810913
+    },
+    "elevation": 2744.811534227018,
+    "heading": 13,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r716-0",
+        "name": "Himalayas",
+        "archetype": "extreme-high-asian",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 320.7692307692308,
+        "mountainElevationMeters": 2845.63210288765,
+        "relativeElevationMeters": 100.82056866063203,
+        "angularHeightDegrees": 13.909956114677989,
+        "observerElevationMeters": 2744.811534227018,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964247166079457,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Himalayas",
+        "path": "M45.8 37.4L116.6 39.2L135.5 33.0L261.5 36.5L287.3 42.3L294.5 40.6L302.2 34.1L315.9 29.0L329.9 20.0L339.6 10.0L346.6 10.9L351.3 16.8L350.5 18.7L332.1 29.5L327.9 35.9L330.7 43.7L343.0 53.7L345.0 63.1L318.4 91.1L303.9 99.1L241.8 110.8L180.9 111.2L157.8 103.3L128.2 112.0L57.2 99.0L37.9 89.7L14.7 85.0L-1.3 76.4L-27.1 72.4L-38.2 61.2L-165.3 -36.4L-205.6 -82.2L-208.7 -88.8L-209.1 -99.3L-206.9 -103.3L-186.2 -124.3L-155.9 -127.2L-152.9 -125.6L34.8 32.6L45.8 37.4Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7997622156104067,
+    34
+  ],
+  "rotation": [
+    0.011221527555422942,
+    0,
+    0,
+    0.9999370366774715
+  ],
+  "fov": 47,
+  "calls": 23,
+  "triangles": 988624,
+  "route": "conifer"
+}

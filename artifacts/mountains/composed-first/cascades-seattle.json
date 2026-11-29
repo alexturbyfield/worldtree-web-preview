@@ -1,0 +1,100 @@
+{
+  "url": "http://localhost:3001/explore?lat=47.606200&lon=-122.332100&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=152.56",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "elevation": 39.749120000122794,
+    "heading": 153,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r569-0",
+        "name": "Pacific Coast Ranges",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 61.641029884155714,
+        "footprintDistanceKm": 40.79320494447263,
+        "bearingDegrees": 286.15384615384613,
+        "mountainElevationMeters": 1739.3176076536724,
+        "relativeElevationMeters": 1699.5684876535497,
+        "angularHeightDegrees": 1.3003741817218701,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.42417029852522226,
+        "visibilityScore": 0.46249513237927337,
+        "snow": 0,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p466",
+        "name": "Mount Rainier",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 94.35820602713312,
+        "footprintDistanceKm": 94.35820602713312,
+        "bearingDegrees": 152.55790895041355,
+        "mountainElevationMeters": 4389,
+        "relativeElevationMeters": 4349.250879999877,
+        "angularHeightDegrees": 2.212780184258705,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.5703988146531347,
+        "visibilityScore": 0.40257295003021204,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-r678-0",
+        "name": "Cascade Range",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 94.35820602713311,
+        "footprintDistanceKm": 17.774423785930143,
+        "bearingDegrees": 152.55790895041355,
+        "mountainElevationMeters": 4386.144898025844,
+        "relativeElevationMeters": 4346.395778025721,
+        "angularHeightDegrees": 2.211051411561173,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.5703988146531345,
+        "visibilityScore": 0.4025144797827638,
+        "snow": 1,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "local-high-alpine-glaciated",
+        "name": "Local terrain",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 32.72582310623929,
+        "footprintDistanceKm": 32.72582310623929,
+        "bearingDegrees": 258.46153846153845,
+        "mountainElevationMeters": 291.30059780986664,
+        "relativeElevationMeters": 251.55147780974386,
+        "angularHeightDegrees": 0.2902595767503461,
+        "observerElevationMeters": 39.749120000122794,
+        "atmosphereAmount": 0.25400179406017787,
+        "visibilityScore": 0.22700088335497215,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false
+      }
+    ],
+    "triangles": 18356,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7689915855838028,
+    34
+  ],
+  "rotation": [
+    0.009592364178232771,
+    0,
+    0,
+    0.9999539922163779
+  ],
+  "fov": 47,
+  "calls": 26,
+  "triangles": 1451648,
+  "route": "conifer"
+}

@@ -1,0 +1,72 @@
+{
+  "url": "http://localhost:3001/explore?lat=-23.841468&lon=132.498044&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=347.96",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": -23.841468,
+      "lon": 132.498044
+    },
+    "elevation": 648.0223828992023,
+    "heading": 348,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r217-0",
+        "name": "MacDonnell Ranges",
+        "archetype": "red-desert",
+        "realDistanceKm": 13.487130131653046,
+        "footprintDistanceKm": 7.6703871694557275,
+        "bearingDegrees": 343.84615384615387,
+        "mountainElevationMeters": 869.1576741083306,
+        "relativeElevationMeters": 221.13529120912835,
+        "angularHeightDegrees": 0.8713610702052924,
+        "observerElevationMeters": 648.0223828992023,
+        "atmosphereAmount": 0.09843183201159711,
+        "visibilityScore": 0.5982038908420163,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": false
+      },
+      {
+        "id": "local-red-desert",
+        "name": "Local terrain",
+        "archetype": "red-desert",
+        "realDistanceKm": 17.374458213848747,
+        "footprintDistanceKm": 17.374458213848747,
+        "bearingDegrees": 170.76923076923077,
+        "mountainElevationMeters": 887.7441368817733,
+        "relativeElevationMeters": 239.72175398257104,
+        "angularHeightDegrees": 0.7066544472180957,
+        "observerElevationMeters": 648.0223828992023,
+        "atmosphereAmount": 0.12495974577899183,
+        "visibilityScore": 0.5132908092936815,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "MacDonnell Ranges",
+        "path": "M190.0 67.2L191.0 71.6L188.7 75.9L181.1 82.2L165.8 89.2L149.5 90.9L103.6 89.2L50.5 83.3L38.3 77.5L33.2 71.8L32.6 67.7L33.6 63.1L35.4 62.2L84.3 68.9L133.1 68.8L177.1 62.2L184.1 63.1L190.0 67.2Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -54,
+    3.165673244191391,
+    -81
+  ],
+  "rotation": [
+    -0.00593885743406441,
+    -0.38267552577435215,
+    -0.002459955294189758,
+    0.9238604443126958
+  ],
+  "fov": 47,
+  "calls": 25,
+  "triangles": 1499732,
+  "route": "desert"
+}

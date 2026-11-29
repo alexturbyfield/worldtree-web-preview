@@ -1,0 +1,89 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.007616&lon=7.705181&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=226.03",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.007616,
+      "lon": 7.705181
+    },
+    "elevation": 2000.6999565418846,
+    "heading": 226,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r712-0",
+        "name": "Alps",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 189.23076923076923,
+        "mountainElevationMeters": 2216.8545497664077,
+        "relativeElevationMeters": 216.15459322452307,
+        "angularHeightDegrees": 28.187685346481523,
+        "observerElevationMeters": 2000.6999565418846,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964247446089118,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p332",
+        "name": "Matterhorn",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 5.000028824645963,
+        "footprintDistanceKm": 5.000028824645963,
+        "bearingDegrees": 226.03304550293268,
+        "mountainElevationMeters": 4478,
+        "relativeElevationMeters": 2477.3000434581154,
+        "angularHeightDegrees": 26.306734471273195,
+        "observerElevationMeters": 2000.6999565418846,
+        "atmosphereAmount": 0.0437836000245625,
+        "visibilityScore": 0.9562163999754325,
+        "snow": 1,
+        "lod": "Near",
+        "inside": false
+      },
+      {
+        "id": "ne-p357",
+        "name": "Monte Rosa",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 14.78789920239864,
+        "footprintDistanceKm": 14.78789920239864,
+        "bearingDegrees": 120.48482107824844,
+        "mountainElevationMeters": 4634,
+        "relativeElevationMeters": 2633.3000434581154,
+        "angularHeightDegrees": 10.018869139138546,
+        "observerElevationMeters": 2000.6999565418846,
+        "atmosphereAmount": 0.12402097952089108,
+        "visibilityScore": 0.8759758321053401,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Alps",
+        "path": "M271.0 68.9L262.1 73.9L242.7 72.0L228.2 75.5L188.6 93.5L180.2 103.8L136.7 93.7L124.1 93.4L113.9 97.5L98.8 110.2L94.5 117.5L93.2 127.0L96.1 146.5L95.4 154.0L90.4 159.6L78.1 165.4L61.0 166.9L53.3 163.7L45.6 156.6L40.8 145.6L40.9 132.8L46.8 112.8L56.4 97.5L73.2 77.4L94.0 58.3L106.8 49.8L130.2 39.3L174.6 25.4L186.5 23.3L261.4 15.4L276.6 11.8L281.2 13.4L285.0 17.3L282.7 30.7L270.5 43.8L268.6 48.6L271.6 61.8L271.0 68.9Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7061956381297774,
+    34
+  ],
+  "rotation": [
+    0.010157594726757091,
+    0,
+    0,
+    0.9999484103039351
+  ],
+  "fov": 47,
+  "calls": 31,
+  "triangles": 1548086,
+  "route": "conifer"
+}

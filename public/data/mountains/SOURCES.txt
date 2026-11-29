@@ -1,0 +1,35 @@
+Wildloom geographic mountain terrain (atlas v1)
+
+Global surface elevations
+NOAA National Centers for Environmental Information (2022), ETOPO 2022,
+60 arc-second ice-surface product. DOI 10.25921/fd45-gt74.
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif
+Global heights are quantized to 8 m. Completely submerged tiles are omitted.
+
+High-detail patches
+The 15 landmark and Guilin patches are sampled from Copernicus GLO-90
+to approximately 111 m spacing and quantized to 4 m. Outside those patches
+the global one-arc-minute grid supplies the relief. Antarctic heights refer
+to the surface of the ice. All tiles are served by Wildloom.
+produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
+https://registry.opendata.aws/copernicus-dem/
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+Names and geographic context
+Natural Earth 1:10m Physical Labels, public domain. Approximate range label
+areas identify terrain sections. They are unsuitable for precise boundaries.
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/
+Landmark coordinates and summit elevations for fourteen peaks are supplemented
+by Wikidata (CC0). Each supplemented summit carries its source in atlas.json.
+
+Resolution, atmosphere and settings
+Observer elevation defaults to the sampled surface. observerElevation supplies
+metres above sea level independently of the ecological elevation filter.
+cameraHeading is the authored encounter's forward bearing, clockwise from true
+north. Orbiting changes the view bearing while the mesh stays fixed in world
+space. month=1 through 12 controls the modeled snow season (default July).
+mountainScaleExaggeration defaults to 1 and accepts 0.85 through 1.15.
+The first 850 m of geographic relief blends into the synthetic encounter stage.
+Visibility estimates model a spherical earth and sampled intervening ridges.
+Haze, vegetation, rock, snow and sub-grid relief are artistic approximations.

@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=32.380000&lon=50.120000&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=246.58",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 32.38,
+      "lon": 50.12
+    },
+    "elevation": 3007.7158618175254,
+    "heading": 247,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r664-0",
+        "name": "Zagros Mountains",
+        "archetype": "dry-folded",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 309.2307692307692,
+        "mountainElevationMeters": 3232.936657284306,
+        "relativeElevationMeters": 225.2207954667806,
+        "angularHeightDegrees": 29.18279852294344,
+        "observerElevationMeters": 3007.7158618175254,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964247446089122,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Zagros Mountains",
+        "path": "M239.7 270.6L231.0 271.6L214.4 268.6L189.5 258.5L177.4 250.3L138.9 211.0L132.4 198.5L114.1 177.4L107.8 164.9L95.1 149.1L72.2 104.3L63.1 92.8L56.8 87.1L30.2 71.8L10.0 56.0L0.8 37.7L-6.0 1.0L-6.5 -8.4L-1.7 -20.8L3.5 -25.1L9.6 -26.2L16.0 -24.2L22.2 -19.2L39.4 1.5L61.9 24.4L75.6 44.0L100.2 68.8L117.5 89.7L127.8 105.6L179.9 170.0L186.3 182.3L190.7 187.0L223.8 202.0L266.5 213.7L281.3 222.3L285.1 228.5L283.8 239.5L276.3 248.3L253.9 265.0L239.7 270.6Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.8395892096428468,
+    33.999999999999986
+  ],
+  "rotation": [
+    0.0011868607292373188,
+    0,
+    0,
+    0.9999992956805566
+  ],
+  "fov": 47,
+  "calls": 24,
+  "triangles": 1049952,
+  "route": "temperate"
+}

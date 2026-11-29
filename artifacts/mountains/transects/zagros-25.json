@@ -1,0 +1,72 @@
+{
+  "url": "http://localhost:3001/explore?lat=32.441093&lon=50.327838&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=250.13",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 32.441093,
+      "lon": 50.327838
+    },
+    "elevation": 2636.799306222024,
+    "heading": 250,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r664-0",
+        "name": "Zagros Mountains",
+        "archetype": "dry-folded",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 60,
+        "mountainElevationMeters": 2741.5136189129016,
+        "relativeElevationMeters": 104.7143126908777,
+        "angularHeightDegrees": 14.434248699017937,
+        "observerElevationMeters": 2636.799306222024,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.996424730069351,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p246",
+        "name": "Zard Kuh",
+        "archetype": "dry-folded",
+        "realDistanceKm": 24.999972827543722,
+        "footprintDistanceKm": 24.999972827543722,
+        "bearingDegrees": 250.13417354203898,
+        "mountainElevationMeters": 4221,
+        "relativeElevationMeters": 1584.200693777976,
+        "angularHeightDegrees": 3.5076326982725874,
+        "observerElevationMeters": 2636.799306222024,
+        "atmosphereAmount": 0.20056785722533932,
+        "visibilityScore": 0.7894643339669632,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Zagros Mountains",
+        "path": "M233.6 272.9L225.0 273.8L208.4 270.8L183.4 260.7L171.4 252.4L133.0 213.0L126.4 200.6L108.2 179.4L101.9 166.9L89.3 151.1L66.4 106.2L57.4 94.7L51.1 89.0L24.5 73.6L4.4 57.8L-4.8 39.5L-11.6 2.8L-12.1 -6.7L-7.2 -19.1L-2.0 -23.3L4.1 -24.4L10.5 -22.3L16.7 -17.3L33.8 3.4L56.3 26.3L70.0 46.0L94.5 70.8L111.8 91.7L122.0 107.6L174.0 172.1L180.4 184.5L184.8 189.1L217.8 204.2L260.5 216.0L275.3 224.6L279.2 230.8L277.8 241.9L270.2 250.6L247.9 267.2L233.6 272.9Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.6284555313335707,
+    34
+  ],
+  "rotation": [
+    0.0031655937763659836,
+    0,
+    0,
+    0.9999949894954687
+  ],
+  "fov": 47,
+  "calls": 24,
+  "triangles": 1043508,
+  "route": "temperate"
+}

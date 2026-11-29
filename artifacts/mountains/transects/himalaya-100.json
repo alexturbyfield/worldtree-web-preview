@@ -1,0 +1,76 @@
+{
+  "url": "http://localhost:3001/explore?lat=27.111599&lon=86.697733&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=12.89",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 27.111599,
+      "lon": 86.697733
+    },
+    "elevation": 704.5346814075405,
+    "heading": 13,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r669-0",
+        "name": "Siwalik Hills",
+        "archetype": "tropical-green-highland",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 57.69230769230769,
+        "mountainElevationMeters": 780.1405589118737,
+        "relativeElevationMeters": 75.6058775043332,
+        "angularHeightDegrees": 10.465189050741266,
+        "observerElevationMeters": 704.5346814075405,
+        "atmosphereAmount": 0.004498417948189948,
+        "visibilityScore": 0.9954995079759658,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-r716-0",
+        "name": "Himalayas",
+        "archetype": "extreme-high-asian",
+        "realDistanceKm": 10.469545406783013,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 327.6923076923077,
+        "mountainElevationMeters": 1317.524866366268,
+        "relativeElevationMeters": 612.9901849587276,
+        "angularHeightDegrees": 3.29395379789454,
+        "observerElevationMeters": 704.5346814075405,
+        "atmosphereAmount": 0.1113098113053651,
+        "visibilityScore": 0.8742168762395224,
+        "snow": 0,
+        "lod": "Mid-distance",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Siwalik Hills",
+        "path": "M-78.7 8.7L123.6 99.7L129.1 104.5L129.4 107.8L124.9 114.1L118.9 115.3L16.3 78.7L-3.6 75.3L-32.7 64.1L-47.2 48.1L-107.5 14.3L-115.2 4.8L-116.3 -2.9L-111.8 -7.9L-99.7 -7.8L-91.5 -4.3L-78.7 8.7Z"
+      },
+      {
+        "name": "Himalayas",
+        "path": "M49.0 23.1L119.9 24.9L138.7 18.7L264.7 22.1L290.6 27.8L297.7 26.2L305.4 19.6L319.2 14.5L333.2 5.6L342.8 -4.5L349.8 -3.6L354.5 2.3L353.8 4.2L335.3 15.1L331.1 21.4L334.0 29.3L346.3 39.3L348.2 48.7L321.7 76.7L307.1 84.7L245.1 96.3L184.2 96.8L161.1 88.9L131.5 97.6L60.5 84.7L41.2 75.5L17.9 70.8L1.9 62.2L-23.9 58.3L-34.9 47.1L-162.2 -50.3L-202.6 -96.1L-205.7 -102.7L-206.1 -113.2L-203.9 -117.2L-183.2 -138.2L-152.9 -141.1L-149.9 -139.6L38.0 18.4L49.0 23.1Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    2.011400559208458,
+    34
+  ],
+  "rotation": [
+    0.021013237953707718,
+    0,
+    0,
+    0.999779197538487
+  ],
+  "fov": 47,
+  "calls": 16,
+  "triangles": 1525564,
+  "route": "rainforest"
+}

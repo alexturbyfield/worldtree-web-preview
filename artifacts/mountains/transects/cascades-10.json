@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.931781&lon=-121.820067&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=152.96",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.931781,
+      "lon": -121.820067
+    },
+    "elevation": 1625.5194581618375,
+    "heading": 153,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r678-0",
+        "name": "Cascade Range",
+        "archetype": "volcanic-cone-chain",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 101.53846153846153,
+        "mountainElevationMeters": 1684.8300293944415,
+        "relativeElevationMeters": 59.310571232603934,
+        "angularHeightDegrees": 8.19184728687741,
+        "observerElevationMeters": 1625.5194581618375,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.996389152648278,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Cascade Range",
+        "path": "M156.1 -31.5L149.3 -18.0L149.9 -12.7L148.2 -8.3L145.1 -4.6L146.2 40.0L144.7 52.4L140.5 60.9L136.5 62.8L132.1 77.5L127.0 87.1L124.8 101.0L111.6 154.7L101.2 231.6L103.8 246.3L109.5 251.9L111.5 260.0L111.6 276.5L113.3 283.2L121.6 298.0L118.4 304.1L106.5 308.5L101.3 313.7L87.7 276.6L83.9 241.9L84.0 226.9L81.7 210.8L71.4 180.6L79.7 158.0L85.3 147.7L85.4 137.0L78.3 125.0L78.6 100.2L89.9 86.4L92.9 76.1L95.3 60.6L91.9 47.6L84.4 31.2L80.9 28.8L78.4 22.4L73.1 19.0L80.0 16.1L87.7 18.4L99.5 16.6L108.2 8.1L109.1 -4.3L105.4 -12.8L104.8 -17.1L108.6 -19.5L110.9 -26.7L110.2 -29.4L111.7 -33.7L121.5 -35.1L139.0 -31.2L145.7 -39.3L149.7 -41.6L157.8 -42.6L157.9 -38.3L156.1 -31.5Z"
+      }
+    ],
+    "triangles": 22572,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.6621491489175326,
+    34.00000000000001
+  ],
+  "rotation": [
+    0.010880609424801969,
+    0,
+    0,
+    0.9999408044172139
+  ],
+  "fov": 47,
+  "calls": 27,
+  "triangles": 1466224,
+  "route": "conifer"
+}

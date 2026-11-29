@@ -1,0 +1,72 @@
+{
+  "url": "http://localhost:3001/explore?lat=27.900427&lon=86.902109&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=12.99",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 27.900427,
+      "lon": 86.902109
+    },
+    "elevation": 4968.225654533045,
+    "heading": 13,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r716-0",
+        "name": "Himalayas",
+        "archetype": "extreme-high-asian",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 196.15384615384616,
+        "mountainElevationMeters": 5044.917397241014,
+        "relativeElevationMeters": 76.69174270796975,
+        "angularHeightDegrees": 10.608564175250645,
+        "observerElevationMeters": 4968.225654533045,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964230092336543,
+        "snow": 1,
+        "lod": "Immediate slopes",
+        "inside": true
+      },
+      {
+        "id": "ne-p237",
+        "name": "Mount Everest",
+        "archetype": "extreme-high-asian",
+        "realDistanceKm": 10.000000126004178,
+        "footprintDistanceKm": 10.000000126004178,
+        "bearingDegrees": 12.989208238111587,
+        "mountainElevationMeters": 8849,
+        "relativeElevationMeters": 3880.7743454669553,
+        "angularHeightDegrees": 21.135741552951494,
+        "observerElevationMeters": 4968.225654533045,
+        "atmosphereAmount": 0.08564972546152771,
+        "visibilityScore": 0.914350274535402,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Himalayas",
+        "path": "M43.2 48.8L114.0 50.7L132.9 44.5L258.9 48.1L284.7 53.8L291.8 52.2L299.6 45.6L313.3 40.5L327.3 31.6L337.0 21.5L344.0 22.4L348.7 28.4L347.9 30.2L329.5 41.1L325.2 47.4L328.1 55.3L340.4 65.3L342.3 74.7L315.8 102.7L301.2 110.7L239.2 122.3L178.3 122.7L155.2 114.7L125.6 123.4L54.6 110.4L35.3 101.1L12.0 96.4L-4.0 87.8L-29.8 83.8L-40.8 72.5L-167.8 -25.2L-208.0 -71.1L-211.2 -77.7L-211.5 -88.2L-209.3 -92.2L-188.6 -113.1L-158.3 -116.0L-155.3 -114.4L32.2 44.0L43.2 48.8Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    -0.0008213503481422357,
+    4.074233465272095,
+    35.97289543851227
+  ],
+  "rotation": [
+    -0.015705515497287846,
+    0.015144432218165685,
+    0.00023790775244710252,
+    0.9997619348403174
+  ],
+  "fov": 47,
+  "calls": 3,
+  "triangles": 20092,
+  "route": "generic"
+}

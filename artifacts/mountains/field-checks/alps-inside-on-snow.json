@@ -1,0 +1,74 @@
+{
+  "url": "http://localhost:3001/explore?lat=46.020700&lon=7.749100&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=234.85&weather=snow",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 46.0207,
+      "lon": 7.7491
+    },
+    "elevation": 1610.5758639774226,
+    "heading": 235,
+    "rangeKm": 40,
+    "features": [
+      {
+        "id": "ne-r712-0",
+        "name": "Alps",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 120,
+        "mountainElevationMeters": 1729.8535302988737,
+        "relativeElevationMeters": 119.27766632145108,
+        "angularHeightDegrees": 16.374527745065617,
+        "observerElevationMeters": 1610.5758639774226,
+        "atmosphereAmount": 0.04347126089697073,
+        "visibilityScore": 0.9565287378685345,
+        "snow": 0.33091796744826873,
+        "lod": "Immediate slopes",
+        "inside": true,
+        "highestVisibleElevationMeters": 4528.078146738176
+      },
+      {
+        "id": "ne-p332",
+        "name": "Matterhorn",
+        "archetype": "high-alpine-glaciated",
+        "realDistanceKm": 8.551847439776903,
+        "footprintDistanceKm": 8.551847439776903,
+        "bearingDegrees": 234.85219744992338,
+        "mountainElevationMeters": 4478,
+        "relativeElevationMeters": 2867.4241360225774,
+        "angularHeightDegrees": 18.479297396829818,
+        "observerElevationMeters": 1610.5758639774226,
+        "atmosphereAmount": 0.6133383551481641,
+        "visibilityScore": 0.3866616448159015,
+        "snow": 1,
+        "lod": "Mid-distance",
+        "inside": false,
+        "highestVisibleElevationMeters": 4478
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Alps",
+        "path": "M1098.7 -35.5L1046.4 -6.4L932.8 -17.7L847.7 2.8L614.6 108.6L565.0 168.9L309.9 109.2L235.9 107.5L175.7 131.7L87.2 206.4L62.0 249.3L54.2 304.9L70.9 419.3L67.0 463.4L37.5 496.4L-34.6 530.5L-135.1 539.4L-180.6 520.3L-225.9 478.6L-253.6 413.8L-253.4 339.0L-218.4 221.5L-162.0 131.3L-63.1 13.5L58.9 -98.6L134.1 -148.3L271.9 -210.3L532.6 -291.8L602.7 -303.9L1042.6 -350.1L1131.9 -371.4L1159.1 -361.5L1181.4 -339.2L1167.7 -260.2L1096.3 -183.5L1084.8 -155.2L1102.4 -77.4L1098.7 -35.5Z"
+      }
+    ],
+    "triangles": 13524,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7061956381297774,
+    34
+  ],
+  "rotation": [
+    0.010157594726757091,
+    0,
+    0,
+    0.9999484103039351
+  ],
+  "fov": 47,
+  "calls": 32,
+  "triangles": 1542070,
+  "route": "conifer"
+}

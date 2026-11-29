@@ -1,0 +1,93 @@
+{
+  "url": "http://localhost:3001/explore?lat=35.054188&lon=-81.588510&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=322.39",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 35.054188,
+      "lon": -81.58851
+    },
+    "elevation": 224.57225945597406,
+    "heading": 322,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r262-0",
+        "name": "Blue Ridge Mountains",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 99.99999808461699,
+        "footprintDistanceKm": 44.94016532865877,
+        "bearingDegrees": 322.3918860489629,
+        "mountainElevationMeters": 2035.1665768831974,
+        "relativeElevationMeters": 1810.5943174272234,
+        "angularHeightDegrees": 0.5864418227539135,
+        "observerElevationMeters": 224.57225945597406,
+        "atmosphereAmount": 0.591562124427307,
+        "visibilityScore": 0.2122078551118329,
+        "snow": 0,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-p445",
+        "name": "Mount Mitchell",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 99.99999808461699,
+        "footprintDistanceKm": 99.99999808461699,
+        "bearingDegrees": 322.3918860489629,
+        "mountainElevationMeters": 2037,
+        "relativeElevationMeters": 1812.427740544026,
+        "angularHeightDegrees": 0.5874915959418335,
+        "observerElevationMeters": 224.57225945597406,
+        "atmosphereAmount": 0.591562124427307,
+        "visibilityScore": 0.1453486602765131,
+        "snow": 0,
+        "lod": "Ultra distant",
+        "inside": false
+      },
+      {
+        "id": "ne-r675-0",
+        "name": "Appalachian Mountains",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 47.849583639624846,
+        "footprintDistanceKm": 16.55423751415066,
+        "bearingDegrees": 339.2307692307692,
+        "mountainElevationMeters": 478.49276855908175,
+        "relativeElevationMeters": 253.9205091031077,
+        "angularHeightDegrees": 0.08683102678601406,
+        "observerElevationMeters": 224.57225945597406,
+        "atmosphereAmount": 0.3484835123802099,
+        "visibilityScore": 0.0670123148489973,
+        "snow": 0,
+        "lod": "Distant",
+        "inside": false
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Appalachian Mountains",
+        "path": "M459.4 -366.7L455.4 -364.3L442.0 -367.8L439.5 -364.9L431.1 -363.6L426.2 -359.5L433.4 -362.0L446.1 -358.8L451.6 -350.9L447.8 -332.3L441.3 -318.8L433.4 -305.2L409.7 -290.8L394.5 -286.0L383.2 -263.3L381.1 -250.3L348.7 -188.3L344.1 -172.6L341.6 -155.2L321.8 -134.4L307.8 -124.1L290.0 -113.4L289.5 -116.4L287.2 -118.8L289.1 -112.4L280.6 -102.2L262.6 -91.5L256.2 -82.2L235.0 -77.1L221.2 -63.9L207.9 -47.6L194.7 -22.6L161.3 28.7L133.3 60.5L37.6 128.6L9.8 140.0L-17.7 155.5L-36.2 156.5L-45.5 165.7L-76.7 165.3L-80.5 156.5L-83.0 143.7L-86.2 137.7L-88.1 119.9L-84.2 115.6L-84.2 109.4L-79.2 97.5L-77.7 78.4L-73.1 73.4L-69.4 61.8L-68.3 44.8L-70.3 31.8L-73.4 23.1L-80.5 19.1L-78.4 14.7L-79.5 9.9L-69.7 6.5L-69.0 -1.1L-59.5 -6.4L-55.7 -4.5L-50.8 -7.9L-41.8 -2.9L-39.9 -6.5L-34.6 -8.7L-31.9 -5.4L-29.0 -5.4L-22.0 -13.3L-20.1 -10.0L-14.6 -6.8L-11.5 -8.9L-10.4 -14.3L1.9 -24.8L1.5 -30.2L4.9 -31.3L8.3 -29.4L17.8 -33.6L17.5 -42.1L29.6 -40.4L36.4 -31.4L42.1 -30.6L47.4 -26.5L51.5 -28.5L60.1 -25.7L66.6 -30.0L68.3 -24.4L71.8 -22.8L74.9 -18.5L78.6 -19.4L84.0 -24.6L85.4 -32.4L89.2 -38.4L93.4 -35.1L94.3 -40.5L98.1 -46.9L104.2 -51.1L108.6 -50.7L117.8 -58.2L124.6 -81.0L123.3 -90.8L132.3 -93.5L134.4 -88.6L139.9 -85.8L150.9 -96.9L151.7 -101.1L143.3 -114.2L144.7 -117.1L136.0 -129.7L133.8 -147.6L160.1 -162.0L164.1 -166.1L160.0 -172.1L160.2 -178.3L157.2 -184.4L169.3 -190.3L213.4 -192.0L220.5 -187.3L226.1 -179.6L246.6 -181.2L250.4 -177.9L257.5 -175.2L261.0 -176.2L266.1 -174.4L267.3 -172.4L276.3 -174.4L289.2 -169.7L293.9 -190.3L293.4 -197.7L294.6 -202.5L292.1 -210.8L294.0 -223.0L291.8 -228.4L292.5 -238.6L291.1 -244.9L284.5 -246.2L292.3 -252.5L294.8 -259.7L309.1 -265.8L326.2 -287.5L336.7 -297.6L369.3 -351.5L378.5 -363.5L406.7 -385.7L431.5 -400.3L447.5 -404.4L458.7 -404.5L465.1 -402.7L474.1 -396.8L474.7 -394.6L468.0 -394.5L474.7 -390.8L475.5 -386.2L474.4 -381.7L468.1 -378.1L459.4 -366.7Z"
+      },
+      {
+        "name": "Blue Ridge Mountains",
+        "path": "M52.6 101.8L28.9 105.8L22.8 103.9L15.4 97.9L16.3 84.1L26.5 72.8L43.6 60.8L67.9 52.3L82.4 40.5L104.4 27.1L117.4 22.0L127.8 20.5L144.4 13.4L160.8 -6.6L174.1 -29.5L177.8 -40.9L189.0 -44.2L197.1 -44.1L194.7 -37.5L184.1 -22.0L178.4 -10.6L168.5 1.4L147.5 20.6L134.1 36.8L120.4 44.4L109.8 60.0L88.8 83.7L75.5 87.0L52.6 101.8Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7669953570057975,
+    34
+  ],
+  "rotation": [
+    0.0021483415264915468,
+    0,
+    0,
+    0.9999976923116799
+  ],
+  "fov": 47,
+  "calls": 25,
+  "triangles": 1621332,
+  "route": "temperate"
+}

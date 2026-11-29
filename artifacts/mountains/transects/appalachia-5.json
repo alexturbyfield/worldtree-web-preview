@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:3001/explore?lat=35.729322&lon=-82.230759&habitat=forest&seed=29&structure=grove-1&appearance=garden&wind=0&density=24&mode=painterly&autoEnvironment=global-auto-v1&camera=human&mountains=on&cameraHeading=322.02",
+  "report": {
+    "status": "ready",
+    "observer": {
+      "lat": 35.729322,
+      "lon": -82.230759
+    },
+    "elevation": 1207.9362385114161,
+    "heading": 322,
+    "rangeKm": 235,
+    "features": [
+      {
+        "id": "ne-r262-0",
+        "name": "Blue Ridge Mountains",
+        "archetype": "ancient-rounded-forest",
+        "realDistanceKm": 0.4,
+        "footprintDistanceKm": 0,
+        "bearingDegrees": 152.30769230769232,
+        "mountainElevationMeters": 1345.9211145374793,
+        "relativeElevationMeters": 137.98487602606315,
+        "angularHeightDegrees": 18.809296420944758,
+        "observerElevationMeters": 1207.9362385114161,
+        "atmosphereAmount": 0.003575255391087717,
+        "visibilityScore": 0.9964247445476099,
+        "snow": 0,
+        "lod": "Immediate slopes",
+        "inside": true
+      }
+    ],
+    "outlines": [
+      {
+        "name": "Blue Ridge Mountains",
+        "path": "M69.8 124.1L46.1 128.2L40.0 126.3L32.6 120.4L33.4 106.6L43.5 95.3L60.6 83.1L84.9 74.5L99.3 62.6L121.1 49.1L134.1 43.9L144.5 42.3L161.0 35.1L177.3 14.9L190.4 -8.0L194.0 -19.4L205.3 -22.8L213.3 -22.8L210.9 -16.2L200.5 -0.6L194.9 10.9L185.1 22.9L164.2 42.2L151.0 58.5L137.2 66.3L126.7 82.0L105.9 105.8L92.7 109.2L69.8 124.1Z"
+      }
+    ],
+    "triangles": 18032,
+    "message": "Terrain sampled in all directions."
+  },
+  "eye": [
+    0,
+    1.7693220953405817,
+    34.00000000000001
+  ],
+  "rotation": [
+    0.00192384400800416,
+    0,
+    0,
+    0.9999981494104041
+  ],
+  "fov": 47,
+  "calls": 29,
+  "triangles": 1607500,
+  "route": "temperate"
+}
