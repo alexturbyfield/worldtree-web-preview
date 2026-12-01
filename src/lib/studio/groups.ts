@@ -9,7 +9,7 @@ export type OakGrowth='spreading'|'upright'|'ancient'|'young';
 // Growth rules in metres/radians, shared by all oak forms (not crown transforms).
 export interface OakGrowthProfile {height:number;leader:number;initiation:number;primaries:number;inclination:number;lateral:number;secondary:number;tertiary:number;apical:number;droop:number;age:number;trunk:number;limb:number;occupancy:number;foliage:number;taper:number}
 export const oakGrowthForms:Record<OakGrowth,OakGrowthProfile>={
-  spreading:{height:12.5,leader:.76,initiation:.21,primaries:10,inclination:.24,lateral:6.8,secondary:3,tertiary:2,apical:.45,droop:.65,age:.3,trunk:1.05,limb:.7,occupancy:.5,foliage:1.18,taper:1.3},
+  spreading:{height:12.5,leader:.79,initiation:.15,primaries:16,inclination:.24,lateral:6.8,secondary:3,tertiary:2,apical:.45,droop:.65,age:.3,trunk:.74,limb:.46,occupancy:.38,foliage:1.23,taper:1.3},
   upright:{height:13,leader:.94,initiation:.3,primaries:11,inclination:.88,lateral:3.4,secondary:3,tertiary:2,apical:.92,droop:.03,age:.1,trunk:.73,limb:.28,occupancy:.38,foliage:.91,taper:1.18},
   ancient:{height:9.5,leader:.56,initiation:.16,primaries:7,inclination:.2,lateral:6.2,secondary:3,tertiary:2,apical:.12,droop:.75,age:1,trunk:1.6,limb:1.02,occupancy:.68,foliage:1.05,taper:1.02},
   young:{height:8.5,leader:.95,initiation:.38,primaries:6,inclination:.78,lateral:2.25,secondary:2,tertiary:2,apical:.95,droop:0,age:0,trunk:.31,limb:.135,occupancy:.4,foliage:.72,taper:1.55}
@@ -93,6 +93,7 @@ function attachOakCoverage(paths:OakBranchPath[],q:StudioSettings):OakGuide[]{
 /** One seeded branching algorithm: leader -> scaffold -> secondary -> terminal twigs. */
 function referenceOak(base:PaintedTree,asymmetry:number,form:OakGrowth,q:StudioSettings):CoveredOak{
   const rand=randomSource(base.seed+'|oak-growth-v2'),g=oakGrowthForms[form],segments:Segment[]=[],paths:OakBranchPath[]=[],pathByCurve=new Map<CatmullRomCurve3,OakBranchPath>();
+  const spreading=form==='spreading';
   const height=g.height*(.94+rand()*.12),phase=rand()*Math.PI*2,lean=(rand()-.5)*height*(.025+g.age*.12);
   const leader=new CatmullRomCurve3([[0,0,0],[lean*.15+g.age*g.age*.28+(form==='spreading'?.32:0),height*.23,.03],[lean*.65-g.age*g.age*.3-(form==='spreading'?.18:0),height*g.leader*.65,g.age*.35],[lean,height*(g.leader+.1*g.apical),0]].map(p=>new Vector3(...p)));
   const grow=(curve:CatmullRomCurve3,r0:number,r1:number,depth:number,parentId=-1)=>{const steps=depth===0?24:depth===1?18:8,path:OakBranchPath={id:paths.length,parentId,curve,depth,first:segments.length,steps};paths.push(path);pathByCurve.set(curve,path);for(let i=0;i<steps;i++){const t=i/steps,u=(i+1)/steps;segments.push({a:curve.getPoint(t).toArray() as Point,b:curve.getPoint(u).toArray() as Point,r0:r1+(r0-r1)*Math.pow(1-t,1.2),r1:r1+(r0-r1)*Math.pow(1-u,1.2),depth});}return path;};
@@ -120,20 +121,24 @@ function referenceOak(base:PaintedTree,asymmetry:number,form:OakGrowth,q:StudioS
   for(let i=0;i<count;i++){
     const level=i/(count-1),start=leader.getPoint(g.initiation/g.leader+(1-g.initiation/g.leader)*level*.92);
     const angle=phase+i*2.399+(rand()-.5)*(.22+g.age*.5);
-    const extension=(1-level*(.42+.22*g.apical))*(.88+rand()*.24)*(i===dominant?1.22:1)*(1+(rand()-.5)*g.age*.45);
-    const length=g.lateral*extension*(form==='upright'?.85+.25*Math.sin(Math.PI*level):1),rise=Math.min(length*Math.tan(g.inclination)*(1-level*.25),g.apical>.8?Math.max(.1,(height*.88-start.y)*.7):Infinity),sag=g.droop*length*(.18+rand()*.16)*(1-level*.5);
-    const primary=branch(start,angle,length,rise,sag*(form==='spreading'?.45:1),(rand()-.5)*g.age*length*.7);
+    const extension=(1-level*(.42+.22*g.apical))*(.88+rand()*.24)*(i===dominant?(spreading?1.08:1.22):1)*(1+(rand()-.5)*g.age*.45);
+    // Open-grown oaks have a broad middle and receding shoulders above it.
+    const crownReach=spreading?.88+.27*Math.sin(Math.PI*level)-.10*level:form==='upright'?.85+.25*Math.sin(Math.PI*level):1;
+    const length=g.lateral*extension*crownReach,rise=Math.min(length*Math.tan(g.inclination)*(1-level*.25),g.apical>.8?Math.max(.1,(height*.88-start.y)*.7):Infinity),sag=g.droop*length*(.18+rand()*.16)*(1-level*.5);
+    const primary=branch(start,angle,length,rise,sag*(spreading?.48+.34*(1-level):1),(rand()-.5)*g.age*length*.7);
     const radius=g.limb*(1-level*.48)*(i===dominant?1.15:1);
     const primaryPath=grow(primary,radius,radius*.32,1,leaderPath.id);
-    // Leader-dominant oaks retain finer inner shoots, filling the crown along living wood.
-    if(g.apical>.8)for(let shoot=0;shoot<2;shoot++){
-      const origin=primary.getPoint(.24+shoot*.23),twig=branch(origin,angle+(shoot?-.45:.45),.55,.65+shoot*.25,0,0);
+    // Finer inner shoots join the outer lobes into a continuous crown.
+    if(spreading||g.apical>.8)for(let shoot=0;shoot<2;shoot++){
+      const origin=primary.getPoint(.24+shoot*.23);
+      const twig=branch(origin,angle+(shoot?-.45:.45),spreading?1.05:.55,.65+shoot*.25,0,0);
       grow(twig,radius*.16,.014,3,primaryPath.id);leafTip(twig,g.foliage*.95);
     }
     for(let j=0;j<g.secondary;j++){
       const t=(g.occupancy*.65)+j/(Math.max(1,g.secondary-1))*(.94-g.occupancy*.65),origin=primary.getPoint(t),side=j%2?-1:1;
       const secondaryAngle=angle+side*(.35+rand()*.55),secondaryLength=(1.45+rand()*.65)*(1-level*(.3+g.apical*.35))*(form==='young'?.65:1);
-      const secondary=branch(origin,secondaryAngle,secondaryLength,Math.min(secondaryLength*(form==='spreading'?.95-level*.16:.52+g.apical*.65),g.apical>.8?Math.max(.15,height*.94-origin.y):Infinity),g.droop*.16,(rand()-.5)*g.age*.8);
+      const secondaryRise=spreading?.64+level*.23-(j===2?.16:0):.52+g.apical*.65;
+      const secondary=branch(origin,secondaryAngle,secondaryLength,Math.min(secondaryLength*secondaryRise,g.apical>.8?Math.max(.15,height*.94-origin.y):Infinity),g.droop*.16,(rand()-.5)*g.age*.8);
       const secondaryPath=grow(secondary,radius*.4,radius*.07,2,primaryPath.id);
       // Senescent sectors retain bare twigs instead of shifting unrelated foliage.
       const reduced=g.age>.8&&(i+1)%4===0;
@@ -144,20 +149,24 @@ function referenceOak(base:PaintedTree,asymmetry:number,form:OakGrowth,q:StudioS
         grow(twig,radius*.09,radius*.018,3,secondaryPath.id);
         if(!reduced||k===0&&j===0)leafTip(twig,g.foliage*(.88+rand()*.2));
       }
-      if(!reduced&&j!==1)leafTip(secondary,g.foliage*.95);
+      if(!reduced&&(spreading||j!==1))leafTip(secondary,g.foliage*.95);
     }
   }
   // Leader-dominant forms carry terminal foliage to the apex through actual twigs.
-  for(let i=0;i<Math.round(1+g.apical*3);i++){
-    const start=leader.getPoint(.82+i*.045),twig=branch(start,phase+i*2.399,.35+.3*g.apical,.55+.65*g.apical,0,0);
+  for(let i=0;i<(spreading?4:Math.round(1+g.apical*3));i++){
+    const start=leader.getPoint(.82+i*.045),twig=branch(start,phase+i*2.399,spreading?1.65-i*.16:.35+.3*g.apical,.55+.65*g.apical,0,0);
     grow(twig,g.trunk*.09,.018,3,leaderPath.id);leafTip(twig,g.foliage*.9);
   }
   const bounds=new Vector3(0,0,0),minimum=new Vector3(0,0,0);for(const segment of segments)for(const point of [segment.a,segment.b]){bounds.max(new Vector3(...point));minimum.min(new Vector3(...point));}
   return {...base,segments,foliage:attachOakCoverage(paths,q),parameters:{...base.parameters,height:bounds.y+1.3,crownRadius:(bounds.x-minimum.x)/2+1.3,trunkRadius:g.trunk},dimensions:{height:bounds.y+1.3,crownWidth:bounds.x-minimum.x+2.6,crownDepth:bounds.z-minimum.z+2.6}};
 }
-/** Isolated nine-patch study; never called by the full-tree path. */
+/** Nine overlapping patches fill a branch-local volume. */
 function volumetricClusterStudy(group:FoliageGroup,q:StudioSettings):StudioFrond[]{
   const structure=randomSource(q.structure+'|nine-patch-study'+(q.mode==='trees'?'|'+group.id:'')),paint=randomSource(q.appearance+'|nine-patch-study'+(q.mode==='trees'?'|'+group.id:''));
+  const spreading=q.mode==='trees'&&(q.oakGrowth??'spreading')==='spreading'&&(q.presetId??'oak')==='oak';
+  const spread=spreading?(q.branchSpread??.65)-.65:0;
+  const roundness=spreading?(q.roundness??.3)-.3:0;
+  const edge=spreading?(q.edgeBreakup??.3)-.3:0;
   const forward=new Vector3(...group.axis).normalize();
   const side=new Vector3().crossVectors(forward,Math.abs(forward.y)>.95?new Vector3(0,0,1):new Vector3(0,1,0)).normalize();
   const lift=new Vector3().crossVectors(side,forward).normalize(),center=new Vector3(...group.anchor);
@@ -167,13 +176,16 @@ function volumetricClusterStudy(group:FoliageGroup,q:StudioSettings):StudioFrond
   const angles=[-.75,.4,1.55,2.7,3.9,5.05,1.05,3.25,5.65];
   return offsets.map(([along,across,depth],i)=>{
     const radius=Math.min(group.radii[0],group.radii[2]),jitter=()=> (structure()-.5)*.045;
-    const position=center.clone().addScaledVector(forward,(along+jitter())*radius*.72).addScaledVector(side,(across+jitter())*radius*.72).addScaledVector(lift,(depth+jitter())*radius*.72);
+    const position=center.clone()
+      .addScaledVector(forward,(along+jitter())*radius*(.72+.55*spread))
+      .addScaledVector(side,(across+jitter())*radius*(.72+.58*edge))
+      .addScaledVector(lift,(depth+jitter())*radius*(.72+.55*roundness));
     const angle=angles[i]+(structure()-.5)*.15;
     const facing=lift.clone().multiplyScalar(Math.cos(angle)).addScaledVector(side,Math.sin(angle)).addScaledVector(forward,[-.85,.35,1.4,-.45,1.1,.15,-1.2,.65,.1][i]).normalize();
     const inPlane=forward.clone().addScaledVector(facing,-forward.dot(facing)).normalize(),right=new Vector3().crossVectors(inPlane,facing).normalize();
     const rotation=new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(right,inPlane,facing));if(q.mode==='trees')rotation.multiply(new Quaternion().setFromAxisAngle(new Vector3(0,0,1),[0,1.1,-.7,2.1,-1.6,.5,-2.2,1.5,-.3][i]+(structure()-.5)*.25));
     const normal=lift.clone().multiplyScalar(depth*.8).addScaledVector(side,across*.8).addScaledVector(facing,.5).addScaledVector(forward,.12).normalize();
-    const tint=new Color('#c6c8bc').offsetHSL((paint()-.5)*.025,0,(paint()-.5)*.05);
+    const tint=new Color(spreading?'#afb9a6':'#c6c8bc').offsetHSL((paint()-.5)*.025,0,(paint()-.5)*.05);
     return {position:position.toArray() as Point,rotation:rotation.toArray(),width:radius*(1.43+structure()*.16),length:radius*((q.mode==='trees'&&(q.oakGrowth??'spreading')==='spreading'?1.25:1.5)+structure()*.16),curve:.16,droop:0,tile:q.mode==='trees'&&q.palette==='sage'?0:1+Math.floor(structure()*3),color:'#'+tint.getHexString(),normal:normal.toArray() as Point,interior:q.mode==='trees'?.68+Math.min(.28,Math.hypot(across,depth)*.65):.88,groupId:group.id};
   });
 }
@@ -235,7 +247,7 @@ export function createStudioStudy(kind:StudioKind,q:StudioSettings):StudioStudy{
   const groups=chosen.map(g=>({...g,radii:g.radii.map((r,i)=>r*(q.unified&&i===1?.7+(q.shape??.5)*.6:1)*(q.unified&&kind==='broadleaf'&&q.mode==='trees'&&q.palette==='sage'&&(q.oakGrowth??'spreading')==='spreading'?(model.segments[g.branchIndex].depth===2?1.34:.86):1)) as Point}));
   const fronds:StudioFrond[]=[];
   for(const group of groups){
-    if(q.unified&&kind==='broadleaf'&&(q.mode==='groups'||q.mode==='trees'&&q.palette==='sage')){fronds.push(...volumetricClusterStudy(group,q));continue;}
+    if(q.unified&&kind==='broadleaf'&&(q.mode==='groups'||q.mode==='trees'&&(q.palette==='sage'||(q.oakGrowth??'spreading')==='spreading'))){fronds.push(...volumetricClusterStudy(group,q));continue;}
     if(q.unified&&kind==='broadleaf'&&q.mode!=='leaf'){
       // Three curved twig ribbons replace the radial rings. Overlapping patches taper
       // along each ribbon, with a smaller subordinate fork at its outer end.

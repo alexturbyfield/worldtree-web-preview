@@ -11,14 +11,32 @@ import {floodedStudy} from './wave1-flooded';
 import type {SceneRecipe} from './recipe';
 import {rebuiltStudy} from './wave1-rebuild';
 import {borealStudy} from './wave2-boreal';
-import {temperateStudy} from './wave2-temperate';
+import {temperatePlan,temperateStudy} from './wave2-temperate';
 import {tundraStudy} from './wave2-tundra';
 import {prairieStudy} from './wave3-prairie';
 import {resolveEnvironmentSelection,type EnvironmentRoute} from './environment-registry';
+import {composeGeorgiaPineStand,mountGeorgiaGroveFloor,planGeorgiaPineStand} from './georgia-pine-stand';
 /** Opt-in presentation only; RESOLVE gate cannot be bypassed by a query string. */
 export function wave1Study(recipe:SceneRecipe,search:string,route:EnvironmentRoute=resolveEnvironmentSelection(recipe,search).route){
  if(route.kind!=='wave')return;
  const regional=route.regional??route.pilot;
+ const georgiaStand=planGeorgiaPineStand(recipe,route.regional,search);
+ if(georgiaStand&&regional){
+  return {...temperateStudy,
+   compose:(r:SceneRecipe)=>{
+    const source={...r,seed:regional.effectiveSeed};
+    return composeGeorgiaPineStand(source,temperatePlan(source,true),georgiaStand);
+   },
+   camera:(r:SceneRecipe)=>temperatePlan(r,true).camera,
+   mount:(scene:Parameters<typeof temperateStudy.mount>[0],r:SceneRecipe,sun:Parameters<typeof temperateStudy.mount>[2],fill:Parameters<typeof temperateStudy.mount>[3])=>{
+    const dispose=temperateStudy.mount(scene,r,sun,fill,true);
+    const floor=mountGeorgiaGroveFloor(scene,temperatePlan(r,true),r.trees);
+    scene.userData.regionalRecipe=regional;
+    scene.userData.georgiaStand={pineShare:georgiaStand.pineShare,ranking:georgiaStand.ranking};
+    return ()=>{floor();dispose();};
+   },
+  };
+ }
  const transfer=regional?.site.family==='mediterranean'&&regional.growthFormFallback==='broadleaf'?{...mediterraneanStudy,compose:(r:SceneRecipe)=>composeMediterranean({...r,trees:r.requestedTreeCount>0?[unnamedBiomeTree(r,'broadleaf'),...r.trees.filter(t=>t.species.visual.dedicatedStudy==='cork-oak')]:[]},true)}:regional?regionalPilotStudy(regional):undefined;
  const original=transfer??(regional?.site.family==='savanna'?prairieStudy:regional?.site.family==='montane'?andeanStudy:undefined)??[desertStudy,mangroveStudy,floodedStudy,borealStudy,temperateStudy,tundraStudy,prairieStudy,mediterraneanStudy,tropicalDryStudy,andeanStudy,tropicalPineStudy].find(s=>s.id===route.adapter);
  const presentation=route.regional?regional?.site.family==='flooded'?'flooded-finish':regional&&['mangrove','desert'].includes(regional.site.family)?'fidelity':undefined:undefined;

@@ -24,7 +24,7 @@ export interface SpecimenForm {
   bole?:{top:number;swelling:number;firstArm:number;rise:number};
   needleSurface?:'tufts'|'hanging';
   barkBand?:{lower:string;upper:string;fraction:number};
-  maturePine?:'umbrella'|'irregular';
+  maturePine?:'umbrella'|'irregular'|'woodland';
   denseFans?:boolean;
   basalShoots?:boolean;
   greenTwigs?:boolean;
@@ -95,7 +95,10 @@ export function catalogueDesigns(base:Record<string,SpeciesDesign>):Record<strin
   tiers('Araucaria heterophylla',23,6.1,.45,.15,8,5,.035,.04,.15,1.15,base.cedar);
   tiers('Tsuga heterophylla',23,5.3,.48,.14,9,5,.025,.03,.62,1.14,base.cedar,{needleSurface:'hanging',leaderBend:1.05});
   tiers('Taxodium distichum',20,5.8,.66,.16,8,5,.14,.19,.27,1.29,base.cedar);
-  tiers('Pinus taeda',22,5.7,.50,.45,6,4,.43,.23,.13,1.52,base.ponderosa,{needleSurface:'tufts'});
+  tiers('Pinus taeda',26,4.8,.42,.55,6,4,.54,.27,.11,1.04,base.ponderosa,{
+    compactNeedles:true,needleSurface:'tufts',longNeedles:true,maturePine:'woodland',
+    foliageTint:'#63784e',barkBand:{lower:'#625145',upper:'#816d55',fraction:.63},
+  });
   tiers('Pinus sylvestris',18,5.6,.48,.52,5,4,.52,.30,.14,1.34,base.ponderosa,{needleSurface:'tufts'});
   broad('Agathis australis',23,7.1,1.14,.61,[.82,1,.52],.53,'oval','#929182');
   broad('Ficus benghalensis',13,8.5,.95,.27,[1.06,1.06,.66],.15,'oval','#a09b85',
@@ -470,7 +473,10 @@ export function catalogueDesigns(base:Record<string,SpeciesDesign>):Record<strin
   tiers('Pinus canariensis',25,5.9,.60,.29,7,4,.26,.58,.32,1.63,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',longNeedles:true});
   tiers('Pinus maximinoi',28,6.4,.45,.47,6,4,.54,.28,.59,1.77,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',longNeedles:true,maturePine:'irregular'});
   tiers('Pinus occidentalis',23,5.7,.42,.45,6,4,.46,.26,.11,1.59,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',maturePine:'irregular'});
-  tiers('Pinus palustris',26,5.8,.49,.59,5,4,.58,.47,.26,1.82,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',longNeedles:true,maturePine:'irregular'});
+  tiers('Pinus palustris',29,5.2,.38,.61,6,3,.64,.20,.21,1.36,base.ponderosa,{
+    compactNeedles:true,needleSurface:'tufts',longNeedles:true,maturePine:'woodland',
+    foliageTint:'#567451',barkBand:{lower:'#584b43',upper:'#806955',fraction:.67},
+  });
   tiers('Pinus roxburghii',24,6.6,.55,.38,6,4,.43,.60,.38,1.76,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',longNeedles:true});
   tiers('Pinus sibirica',22,5.0,.57,.23,8,5,.30,.36,.13,1.61,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',foliageTint:'#83977c'});
   shrub('Piper rigidomucronatum',3.6,2.02,.055,7,.30,'heart','#8c846a',.80);

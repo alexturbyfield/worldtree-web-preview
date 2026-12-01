@@ -14,13 +14,18 @@ const genus=(tree:SceneTree)=>/Betula/i.test(tree.species.scientificName??'')?1:
 /** Low radial roots join the unchanged, source-linked trunks to the ground.
  * No tropical buttress fins, no additional tree placements, one batched mesh. */
 function rootMesh(recipe:SceneRecipe,plan:ExpansionPlan){
+ const piedmont=plan.heightMode==='piedmont-grove';
  const near=recipe.trees.filter(t=>Math.hypot(t.position[0],t.position[2]-34)<48),models=near.map(tree=>{
   const r=randomSource(tree.seed+'|woodland-root-contact'),segments:Segment[]=[],trunk=tree.model.parameters.trunkRadius,angle0=r()*6.283;
+  const cos=Math.cos(tree.rotation),sin=Math.sin(tree.rotation);
+  const soilAt=(point:T.Vector3)=>expansionHeight(plan,point.x*cos-point.z*sin+tree.position[0],point.x*sin+point.z*cos+tree.position[2])-tree.position[1];
   for(let k=0;k<5;k++){
-   const a=angle0+k*2.399+(r()-.5)*.3,reach=(1.3+r()*.9)*(genus(tree)===1?.70:1),dir=new T.Vector3(Math.cos(a),0,Math.sin(a)),start=dir.clone().multiplyScalar(trunk*.55);start.y=.23+trunk*.22;
-   const end=dir.clone().multiplyScalar(reach),cos=Math.cos(tree.rotation),sin=Math.sin(tree.rotation),wx=end.x*cos-end.z*sin+tree.position[0],wz=end.x*sin+end.z*cos+tree.position[2];end.y=expansionHeight(plan,wx,wz)-tree.position[1]-.04;
-   const mid=start.clone().lerp(end,.5);mid.y=.10;const curve=new T.CatmullRomCurve3([start,mid,end]);
-   for(let j=0;j<5;j++){const u=j/5,v=(j+1)/5;segments.push({a:curve.getPoint(u).toArray() as Point,b:curve.getPoint(v).toArray() as Point,r0:trunk*.42*Math.pow(1-u,1.4)+.008,r1:trunk*.42*Math.pow(1-v,1.4)+.008,depth:0,role:'root',color:'#64644a'});}
+   const a=angle0+k*2.399+(r()-.5)*.3,reach=(piedmont?.49+r()*.35:(1.3+r()*.9)*(genus(tree)===1?.70:1)),dir=new T.Vector3(Math.cos(a),0,Math.sin(a)),start=dir.clone().multiplyScalar(trunk*.55);
+   start.y=piedmont?soilAt(start)+.04:.23+trunk*.22;
+   const end=dir.clone().multiplyScalar(reach);end.y=soilAt(end)-(piedmont?.09:.04);
+   const mid=start.clone().lerp(end,.5);mid.y=piedmont?soilAt(mid)-.045:.10;
+   const curve=new T.CatmullRomCurve3([start,mid,end]),radius=trunk*(piedmont?.26:.42);
+   for(let j=0;j<5;j++){const u=j/5,v=(j+1)/5;segments.push({a:curve.getPoint(u).toArray() as Point,b:curve.getPoint(v).toArray() as Point,r0:radius*Math.pow(1-u,1.4)+.008,r1:radius*Math.pow(1-v,1.4)+.008,depth:0,role:'root',color:'#64644a'});}
   }
   return {model:{...tree.model,segments},position:tree.position,rotation:tree.rotation};
  });
@@ -31,6 +36,7 @@ function rootMesh(recipe:SceneRecipe,plan:ExpansionPlan){
 /** Opt-in source-genus bark shading; the shared renderer and protected species
  * materials remain untouched. These are stylized surfaces, not measured traits. */
 export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:ExpansionPlan){
+ const piedmont=plan.heightMode==='piedmont-grove';
  const roots=rootMesh(recipe,plan);scene.add(roots);const previous=scene.onBeforeRender,byIndex=new Map(recipe.trees.map(t=>[t.index,t]));let installed=false;
  const diagnostics={woodBatches:0,rootTriangles:roots.geometry.getAttribute('position').count/3,model:'Source-genus bark + low root contact; synthetic microstructure, not field measurement'};scene.userData.temperateSurfaces=diagnostics;
  scene.onBeforeRender=function(...args){previous.apply(this,args);if(installed)return;installed=true;const materials=new Set<T.Material>();
@@ -42,7 +48,8 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
    const mesh=object;mesh.receiveShadow=true;
    const geometry=mesh.geometry,count=geometry.getAttribute('position').count,profile=new Float32Array(count*4);let first=0;
    for(const face of mesh.userData.faces as {end:number;treeIndex:number}[]){const tree=byIndex.get(face.treeIndex);if(!tree)continue;const end=Math.min(count,face.end*3),phase=(hashSeed(tree.seed+'|bark')%1000)/31;
-    for(let i=first;i<end;i++)profile.set([genus(tree),tree.position[1],phase,mesh===roots?1:0],i*4);first=end;
+    const barkKind=piedmont&&tree.species.scientificName?.startsWith('Pinus ')?3:genus(tree);
+    for(let i=first;i<end;i++)profile.set([barkKind,tree.position[1],phase,mesh===roots?1:0],i*4);first=end;
    }
    geometry.setAttribute('twBarkProfile',new T.Float32BufferAttribute(profile,4));diagnostics.woodBatches++;
    const material=object.material;if(materials.has(material))return;materials.add(material);const before=material.onBeforeCompile,key=material.customProgramCacheKey;
@@ -80,6 +87,35 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
      float twMoss=twBase*smoothstep(.34,.72,twNoise(twWorld.xz*5.+twSeed))*.63;
      twBark=mix(twBark,vec3(.12,.18,.065),twMoss);
      twBark=mix(twBark,twOak*.72+vec3(.018,.026,.012),twProfile.w*.80);
+     float twBarkRelief=(twBroad*.85+twFine*.15)*(1.-twBirch*.75-twBeech*.70)*.035;
+     ${piedmont?`
+     if(twProfile.x>2.5){
+       // World-scaled plates and finer cracks keep their detail close to the camera.
+       float along=dot(twWorld.xz,vec2(.77,.64));
+       float across=dot(twWorld.xz,vec2(-.64,.77));
+       vec2 plates=vec2(twUv.x*108.,twY*5.9);
+       plates+=vec2(twNoise(plates*.82+twSeed),twNoise(plates*1.23-twSeed))*.64;
+       vec2 tile=floor(plates),local=fract(plates);
+       float nearest=8.,second=8.,plateTint=0.;
+       for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){
+         vec2 neighbor=vec2(float(x),float(y)),cell=tile+neighbor+twSeed;
+         vec2 offset=vec2(twHash(cell),twHash(cell+vec2(17.,91.)));
+         vec2 delta=neighbor+.12+offset*.76-local;
+         float distanceSquared=dot(delta,delta);
+         if(distanceSquared<nearest){
+           second=nearest;nearest=distanceSquared;plateTint=twHash(cell+vec2(73.,12.));
+         }else second=min(second,distanceSquared);
+       }
+       float seam=second-nearest;
+       float bevel=smoothstep(.021,.17+max(fwidth(plates.x),fwidth(plates.y))*.23,seam);
+       float flakes=twNoise(vec2(along*130.+across*64.,twY*50.)+twSeed);
+       float weathering=twNoise(vec2(along*26.+across*13.,twY*19.)+twSeed);
+       vec3 plateColor=mix(vec3(.14,.072,.043),vec3(.34,.206,.127),plateTint*.42+weathering*.40+flakes*.18);
+       twBark=mix(vec3(.073,.044,.029),plateColor,.28+bevel*.72);
+       twBark=mix(twBark,vec3(.103,.079,.043),twMoss*.58);
+       twBarkRelief=mix(.003,.012,bevel)+.002*flakes;
+     }
+     `:''}
      diffuseColor.rgb=twBark;
     `);
     // Restrained diffuse sky/forest bounce keeps shaded bark readable beneath
@@ -91,12 +127,12 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
      roughnessFactor=clamp(.96-twBeech*.10-twBase*.07,.76,.99);
     `);
     shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
-     float twHeight=(twBroad*.85+twFine*.15)*(1.-twBirch*.75-twBeech*.70)*.035;
+     float twHeight=twBarkRelief;
      vec3 twSx=dFdx(-vViewPosition),twSy=dFdy(-vViewPosition),twR1=cross(twSy,normal),twR2=cross(normal,twSx);
      float twDet=dot(twSx,twR1);
      normal=normalize(abs(twDet)*normal-sign(twDet)*(dFdx(twHeight)*twR1+dFdy(twHeight)*twR2));
     `);
-   };material.customProgramCacheKey=()=>key.call(material)+'|temperate-genus-bark-v3';material.needsUpdate=true;
+   };material.customProgramCacheKey=()=>key.call(material)+'|temperate-genus-bark-v3'+(piedmont?'|piedmont-plates':'');material.needsUpdate=true;
   });
  };
  return()=>{scene.onBeforeRender=previous;scene.remove(roots);roots.geometry.dispose();(roots.material as T.Material).dispose();};

@@ -447,11 +447,14 @@ export function speciesV1Study(id:string,q:StudioSettings,patches:(g:FoliageGrou
   }else for(let i=0;i<15;i++){const a=phase+i*2.399+(rand()-.5)*.15,age=(i%5)/4,length=r*(.7+age*.3+rand()*.15),dir=new Vector3(Math.cos(a),0,Math.sin(a)),tip=base.clone().addScaledVector(dir,length);tip.y+=1.6-age*5;const mid=base.clone().addScaledVector(dir,length*.48);mid.y+=1.6+(1-age)*1.6+rand()*.3;ribbon(base.clone(),mid,tip,2.3+rand()*.45,g);}
  }else if(p.habit?.whorls){
    const maturePine=p.habit.maturePine;
+    const woodlandPine=maturePine==='woodland';
    const surface=p.habit.needleSurface,tufts=surface==='tufts';
    const form=p.habit.whorls,bend=p.habit.leaderBend??0;
    const stemType=p.habit.coniferStem,irregular=stemType==='yew'||stemType==='coppice';
-   const leader=line([new Vector3(),new Vector3(irregular?r*.23:.1,h*.56,0),new Vector3(irregular?-r*.10:.12,h*.92,0),
-     new Vector3(.14+bend,h,-bend*.25)],p.trunk,0,.99);
+    const lean=woodlandPine?new Vector3(Math.cos(phase),0,Math.sin(phase)).multiplyScalar(h*(.015+.022*rand())):new Vector3();
+    const leader=line([new Vector3(),new Vector3(irregular?r*.23:.1,h*.56,0).addScaledVector(lean,.34),
+      new Vector3(irregular?-r*.10:.12,h*.92,0).addScaledVector(lean,.83),
+      new Vector3(.14+bend,h,-bend*.25).add(lean)],p.trunk,0,.99);
    if(stemType){
      const bark=stemType==='giant'?'#a87755':stemType==='coast'?'#976f59':stemType==='yew'?'#876c55':'#958777';
      const flare=stemType==='giant'?1.00:stemType==='coast'?.61:.16;
@@ -465,43 +468,69 @@ export function speciesV1Study(id:string,q:StudioSettings,patches:(g:FoliageGrou
      const base=leader.curve.getPointAt(stemType==='yew'?.13:.025);
      return {path:line([base,base.clone().lerp(top,.48),top],p.trunk*(n?.41:.54),0,.94),base,top};
    }):[];
+    if(woodlandPine){
+      // A few weathered branch remnants break up the otherwise clear bole.
+      for(let i=0;i<5;i++){
+        const start=leader.curve.getPointAt(p.base*(.43+.12*i+(rand()-.5)*.13));
+        const angle=phase+i*2.399,length=.27+rand()*.52;
+        const end=start.clone().add(new Vector3(Math.cos(angle)*length,.10+rand()*.21,Math.sin(angle)*length));
+        line([start,start.clone().lerp(end,.55),end],p.trunk*(.12+rand()*.07),2,.90);
+      }
+    }
    for(let tier=0;tier<form.levels;tier++){
      const level=tier/(form.levels-1),rotation=phase+tier*1.59;
      const fraction=p.base+((tufts?.94:.95)-p.base)*level;
      const regular=id==='araucaria-heterophylla';
      const spacing=(.95-p.base)/form.levels;
+     // Broader middle whorls and shorter high and low limbs form a rounded crown.
+     const crownSpread=.24+.76*Math.pow(Math.sin(Math.PI*(.13+.825*level)),.85);
      for(let j=0;j<form.arms;j++){
-       const attachment=fraction+(rand()-.5)*(tufts?.018:spacing*(regular?.26:.96));
+        const attachment=fraction+(rand()-.5)*(woodlandPine?spacing*1.46:tufts?.018:spacing*(regular?.26:.96));
        const axis=basalAxes[(tier+j)%3],at=Math.min(1,Math.max(0,attachment));
        const start=axis&&at*h<axis.top.y?axis.path.curve.getPointAt(Math.max(0,(at*h-axis.base.y)/(axis.top.y-axis.base.y))):leader.curve.getPointAt(at);
-       const angle=rotation+(j+(rand()-.5)*.22)*Math.PI*2/form.arms;
+        const angle=rotation+(j+(rand()-.5)*(woodlandPine?.82:.22))*Math.PI*2/form.arms;
        const dir=new Vector3(Math.cos(angle),0,Math.sin(angle));
-       const reachVariation=irregular?.49+.73*rand():maturePine?(.64+.56*rand()):(.83+.28*rand());
+        const reachVariation=woodlandPine?.80+.36*rand():irregular?.49+.73*rand():maturePine?.64+.56*rand():.83+.28*rand();
        const redwood=stemType==='coast'||stemType==='giant';
        const taper=stemType==='giant'?Math.pow(level,2.3):level;
-       const length=r*(1-taper*(1-form.upperWidth))*reachVariation*(redwood?.72+.47*rand():1);
+       const length=r*(woodlandPine?crownSpread:1-taper*(1-form.upperWidth))*reachVariation*(redwood?.72+.47*rand():1);
        const end=start.clone().addScaledVector(dir,length);
        end.y+=length*(form.rise+(tufts?0:(rand()-.5)*(regular?.08:.38)));
        if(redwood)end.y+=length*(rand()-.35)*.65;
        if(maturePine==='umbrella')end.y=h*(.90+.04*level+.045*rand());
-       if(maturePine==='irregular')end.y+=length*(rand()-.45)*.48;
+        if(maturePine==='irregular'||woodlandPine)end.y+=length*(rand()-.45)*(woodlandPine?.58:.48);
        const shoulder=start.clone().lerp(end,.53);shoulder.y-=length*.10;
+        if(woodlandPine)shoulder.addScaledVector(new Vector3(-dir.z,0,dir.x),(rand()-.5)*length*.36);
        const arm=line([start,shoulder,end],p.trunk*(.25-.14*level),1,.98);
-       for(let k=0;k<5;k++){
-         const sign=k%2?1:-1,u=maturePine?.49+.12*k:.27+.17*k,origin=arm.curve.getPointAt(u);
-         const a=angle+sign*(tufts?.53+rand()*.42:.64+rand()*.54),reach=length*(tufts?.29-.11*u:.44-.18*u);
-         const tip=origin.clone().add(new Vector3(Math.cos(a)*reach,-reach*form.hanging,Math.sin(a)*reach));
-         const twig=line([origin,origin.clone().lerp(tip,.5),tip],p.trunk*.042,2,.97);
+        const shoots=woodlandPine?6:5;
+        for(let k=0;k<shoots;k++){
+          // Inner shoots join the outer needle clusters across adjacent limbs.
+          const sign=k%2?1:-1,u=woodlandPine?.30+.70*k/(shoots-1):maturePine?.49+.12*k:.27+.17*k;
+          const origin=arm.curve.getPointAt(u),terminal=woodlandPine&&k===shoots-1;
+          const a=angle+sign*(terminal?.12+rand()*.24:tufts?.53+rand()*.42:.64+rand()*.54);
+          const reach=length*(woodlandPine?.20+.18*rand():tufts?.29-.11*u:.44-.18*u);
+          let rise=-form.hanging;
+          if(woodlandPine){
+            // Upright forks thread through adjacent whorls and soften the layered outline.
+            const upright=(k===1||k===3)&&tier<form.levels-1;
+            rise=terminal?.24:upright?.65+.32*rand():.62*rand()-.24;
+          }
+          const tip=origin.clone().add(new Vector3(Math.cos(a)*reach,reach*rise,Math.sin(a)*reach));
+          const middle=origin.clone().lerp(tip,.5);
+          if(woodlandPine)middle.y-=reach*.16;
+          const twig=line([origin,middle,tip],p.trunk*(woodlandPine?.072:.042),2,.97);
          if(p.habit.longNeedles){
-           const size=form.spray*(1.32-.54*level),g=guide(tip,size,twig.first+twig.steps-1,dir);
-           for(let spray=0;spray<5;spray++){
-             const foot=twig.curve.getPointAt(.54+spray*.11);
-             const az=a+(spray-2)*.70+(rand()-.5)*.36,len=size*(.71+.43*rand());
+            const size=form.spray*(woodlandPine?(1.45-.28*level)*(.86+.30*rand()):1.32-.54*level);
+            const g=guide(tip,size,twig.first+twig.steps-1,dir);
+            const sprays=woodlandPine?7:5;
+            for(let spray=0;spray<sprays;spray++){
+              const foot=twig.curve.getPointAt(woodlandPine?.40+spray*.10:.54+spray*.11);
+              const az=a+(spray-(sprays-1)*.5)*(woodlandPine?.74:.70)+(rand()-.5)*.36,len=size*(.71+.43*rand());
              const outward=new Vector3(Math.cos(az),0,Math.sin(az));
-             const mid=foot.clone().addScaledVector(outward,len*.43);mid.y+=len*.13;
+             const mid=foot.clone().addScaledVector(outward,len*.43);mid.y+=len*(woodlandPine?.24:.13);
              const end=foot.clone().addScaledVector(outward,len*(.6+.19*rand()));
-             end.y-=len*(.25+form.hanging*.96+.20*rand());
-             ribbon(foot,mid,end,len*.72,g,(spray%2?1:-1)*.55);
+             end.y-=len*((woodlandPine?.14:.25)+form.hanging*.96+.20*rand());
+              ribbon(foot,mid,end,len*(woodlandPine?.97:.72),g,(spray%2?1:-1)*.55);
            }
            continue;
          }
@@ -530,7 +559,7 @@ export function speciesV1Study(id:string,q:StudioSettings,patches:(g:FoliageGrou
        }
      }
    }
-   leafy(leader,3,form.spray*.50,.94,1);
+   leafy(leader,3,form.spray*(woodlandPine?.61:.50),.94,1);
  }else if(p.form==='baobab'){
    const axis=new Vector3(.55,h*(p.habit?.bole?.top??.67),-.28);
    const bole=line([new Vector3(),new Vector3(-.22,h*.3,.14),axis],p.trunk,0,.78);

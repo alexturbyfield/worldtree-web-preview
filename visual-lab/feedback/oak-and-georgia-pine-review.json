@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-12-01T03:22:34.187999+00:00",
+  "actor": "user",
+  "statement": "The oak is approved. The pines are too sparse. It should also have a rounded crown",
+  "oak": {
+    "status": "human-approved-artistic-baseline",
+    "preset": "oak",
+    "growthForm": "spreading",
+    "structureSeed": "29",
+    "appearanceSeed": "garden",
+    "hypothesis": "A low branching point and overlapping foliage along living boughs give the open-grown oak a broad, cohesive crown.",
+    "image": "artifacts/tree-reference-pass/approved-oak-29.png",
+    "sha256": "6c8a4e227169445f9fbb41d15de83ba10c500b2d0b539d605cd36978645e65b0",
+    "resolution": [
+      640,
+      360
+    ],
+    "view": {
+      "position": [
+        0.8999999999999999,
+        3.42,
+        11.58
+      ],
+      "rotation": [
+        -0.020634329346321135,
+        0.0387641535706532,
+        0.0008006449369404033,
+        0.9990349962929542
+      ],
+      "fov": 35,
+      "exposure": 1.15,
+      "calls": 2,
+      "triangles": 83784
+    }
+  },
+  "georgiaPines": {
+    "status": "revision-requested",
+    "presets": [
+      "pinus-palustris",
+      "pinus-taeda"
+    ],
+    "direction": "Fuller rounded crowns."
+  }
+}

@@ -8,7 +8,7 @@ import {forestImpostors} from './wave1-impostors';
 import {distantConiferGeometry} from '../studio/conifer-foliage';
 
 export interface ExpansionPlan {
- id:'boreal'|'temperate'|'tundra'|'prairie'|'mediterranean'|'andean'|'tropicalpine';biome:number;seed:string;phase:number;relief:number;heightMode?:'tundra-community'|'prairie-plain'|'woodland-slope';
+ id:'boreal'|'temperate'|'tundra'|'prairie'|'mediterranean'|'andean'|'tropicalpine';biome:number;seed:string;phase:number;relief:number;heightMode?:'tundra-community'|'prairie-plain'|'woodland-slope'|'piedmont-grove';
  camera:{position:[number,number,number];target:[number,number,number]};
  inspection:{position:[number,number,number];target:[number,number,number]};
 }
@@ -22,6 +22,14 @@ export function makeExpansionPlan(id:ExpansionPlan['id'],biome:number,seed:strin
  p.camera.position[1]=expansionHeight(p,0,34)+1.7;p.camera.target[1]=expansionHeight(p,0,-55)+(id==='tundra'?.8:3.5);return p;
 }
 export function expansionHeight(p:ExpansionPlan,x:number,z:number){
+ if(p.heightMode==='piedmont-grove'){
+  const wash=x-1.8*Math.sin(z*.095+p.phase);
+  const leftBank=1.15*Math.exp(-((x+8)**2/34+(z-21)**2/265));
+  const rightBank=.92*Math.exp(-((x-9)**2/40+(z-8)**2/390));
+  const hollow=-.60*Math.exp(-(wash**2/13+(z-8)**2/630));
+  const shoulders=.58*Math.sin(x*.11+z*.12+p.phase)+.25*Math.cos(x*.26-z*.19);
+  return leftBank+rightBank+hollow+shoulders+.08*Math.sin(x*.9+z*.44)*Math.cos(z*.72);
+ }
  if(p.heightMode==='woodland-slope'){
   const at=(a:number,b:number)=>.85*Math.exp(-((a+5)**2/55+(b-24)**2/230))+.48*Math.exp(-((a-7)**2/80+(b-19)**2/320))-.26*Math.exp(-((a-1)**2/30+(b-17)**2/250))-13*(1-Math.exp(-Math.max(0,34-b)/110))+1.1*Math.sin(a*.065+p.phase)*Math.cos(b*.043)+.18*Math.sin(a*.24+b*.13)+2.6*Math.exp(-((a+12)**2/200+(b-8)**2/1400))+6*Math.exp(-((a-65)**2/4500+(b+130)**2/10000));
   return at(x,z)-at(0,34);
