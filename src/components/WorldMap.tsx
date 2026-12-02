@@ -5,6 +5,7 @@ import type { Map as MapType } from 'maplibre-gl';
 import GroundLayers,{type GroundLayer} from './GroundLayers';
 import { biomeColors } from '@/lib/geography';
 import { catalog, places, type Place } from '@/lib/catalog';
+import { lookupMappedSandscape, mappedSandscapeFootprints, osmCopyright } from '@/lib/mapped-sandscapes';
 
 export default function WorldMap({ selected, onSelect, overlay, coverage, streets }: {selected:Place;onSelect:(p:Place)=>void;overlay:boolean;coverage:boolean;streets:boolean}) {
   const root=useRef<HTMLDivElement>(null), map=useRef<MapType|null>(null), marker=useRef<maplibregl.Marker|null>(null);
@@ -22,7 +23,14 @@ export default function WorldMap({ selected, onSelect, overlay, coverage, street
     map.current=m;
     m.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
     m.addControl(new maplibregl.AttributionControl({compact:true,customAttribution:'<a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · ESA WorldCover 2021 / modified Copernicus Sentinel data (2021), WorldCover consortium · ISRIC SoilGrids (CC BY 4.0) · <a href="https://doi.org/10.1093/biosci/bix014">RESOLVE 2017</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'}),'bottom-right');
-    m.on('load',()=>setReady(m));
+    m.on('load',()=>{
+      m.addSource('sandscapes',{type:'geojson',data:mappedSandscapeFootprints,attribution:`<a href="${osmCopyright}">© OpenStreetMap contributors</a>`});
+      m.addLayer({id:'sandscapes',type:'fill',source:'sandscapes',minzoom:7,paint:{
+        'fill-color':['match',['get','kind'],'shingle-beach','#a69382','sandy-beach','#f5d6a0','#e4b06c'],
+        'fill-opacity':.78,'fill-outline-color':'#9c703d',
+      }});
+      setReady(m);
+    });
     m.on('error',e=>{ if (e.error?.message?.includes('ecoregions.geojson')) setError('Ecoregion overlay could not load. Coordinate lookup is available independently.'); });
     m.on('click',e=>callback.current({name:'Selected location',lat:Math.max(-90,Math.min(90,e.lngLat.lat)),lon:((e.lngLat.lng+180)%360+360)%360-180}));
     const pin=document.createElement('div');pin.className='map-pin';pin.setAttribute('aria-hidden','true');pin.style.pointerEvents='none';pin.innerHTML='<span></span>';
@@ -30,7 +38,8 @@ export default function WorldMap({ selected, onSelect, overlay, coverage, street
     const observer=new ResizeObserver(()=>m.resize());observer.observe(root.current);
     return ()=>{observer.disconnect();m.remove();map.current=null;};
   },[]);
-  useEffect(()=>{if(!map.current)return;marker.current?.setLngLat([selected.lon,selected.lat]);map.current.flyTo({center:[selected.lon,Math.max(-85,Math.min(85,selected.lat))],zoom:Math.max(map.current.getZoom(),4.7),duration:850,essential:false});},[selected]);
+  useEffect(()=>{if(!map.current)return;marker.current?.setLngLat([selected.lon,selected.lat]);map.current.flyTo({center:[selected.lon,Math.max(-85,Math.min(85,selected.lat))],zoom:Math.max(map.current.getZoom(),lookupMappedSandscape(selected.lat,selected.lon)?12:4.7),duration:850,essential:false});},[selected]);
+  useEffect(()=>{ready?.setLayoutProperty('sandscapes','visibility',groundLayer==='trees'?'visible':'none');},[groundLayer,ready]);
   useEffect(()=>{if(!ready||!map.current)return;for(const id of ['ecoregions','boundaries'])map.current.setLayoutProperty(id,'visibility',groundLayer==='trees'&&(overlay||coverage)?'visible':'none');map.current.setPaintProperty('ecoregions','fill-color',coverage?['match',['get','coverageEvidence'],'verified_ecoregion','#184b3a','documented_regional_range','#4c8865','biome_realm_fallback','#d6b767','#a5acaf']:['match',['get','BIOME_NUM'],...Object.entries(biomeColors).flatMap(([k,v])=>[Number(k),v]),'#d8ded9'] as unknown as maplibregl.ExpressionSpecification);map.current.setLayoutProperty('coverage','visibility',coverage&&groundLayer==='trees'?'visible':'none');map.current.setLayoutProperty('streets','visibility',streets?'visible':'none');},[overlay,coverage,streets,ready,groundLayer]);
   return <><div className="map-wrap"><div className="map-canvas" ref={root} aria-label="Interactive world map. Tap to inspect a location."/><div className="map-caption"><span className="live-dot"/> {groundLayer!=='trees'?'GROUND · SEATTLE DEMO':coverage?'EVIDENCE · AUDIT POINTS':overlay?'ECOREGIONS · RESOLVE 2017':'GEOGRAPHIC EXPLORER'}</div><button className="world-button" onClick={()=>map.current?.flyTo({center:[5,20],zoom:0.8,duration:900})} aria-label="Show whole world">◎ <span>World view</span></button><div className="map-hint">Tap anywhere to explore · drag to pan · pinch to zoom</div>{error&&<div className="map-error" role="alert">{error}</div>}</div>{ready&&<GroundLayers map={ready} selected={selected} layer={groundLayer} onLayer={setGroundLayer}/>}</>;
 }

@@ -19,6 +19,7 @@ import {mountSeasonLitter} from './season-litter';
 import {mountTimeOfDay,readTimeOfDay} from './time-of-day';
 import {mountSceneWeather} from './scene-weather';
 import {readWeather} from './weather-settings';
+import {mappedSandscapeWater} from './mapped-sandscape-study';
 import {mountWaterfront,shapeWaterfront} from './waterfront';
 import {readWaterfront} from './waterfront-settings';
 import {mountSceneLighting,readLightingEffects} from './scene-lighting';
@@ -209,9 +210,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const disposeTimeOfDay=mountTimeOfDay(scene,renderer,sun,fill,opening,timeOfDay);
   const weatherPreset=lab?'original':readWeather(location.search,recipe);
   const weather=mountSceneWeather(scene,renderer,sun,fill,opening,weatherPreset,recipe.seed,mobile);
-  const water=shore?mountWaterfront(scene,shore,mobile,!matchMedia('(prefers-reduced-motion: reduce)').matches):undefined;
+  const waterPlan=shore??(wave?.id==='mapped-sandscape'?mappedSandscapeWater(recipe):undefined);
+  const water=waterPlan?mountWaterfront(scene,waterPlan,mobile,!matchMedia('(prefers-reduced-motion: reduce)').matches):undefined;
   const sceneParams=new URLSearchParams(location.search);
-  const geographicView=!lab && options.environment!==false && (foundations||sceneParams.get('encounter')==='1'||sceneParams.has('autoEnvironment')||sceneParams.get('mountains')==='on')
+  const geographicView=!recipe.sandscape&&!lab && options.environment!==false && (foundations||sceneParams.get('encounter')==='1'||sceneParams.has('autoEnvironment')||sceneParams.get('mountains')==='on')
     && mountainMode(sceneParams,!!environmentSelection.checkpoint?.exactSettings,foundations)==='on';
   if(geographicView&&!view&&!authoredShoreView){
     camera.position.fromArray(shoreView.position);controls.target.fromArray(shoreView.target);

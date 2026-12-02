@@ -287,7 +287,11 @@ export function shapeWaterfront(scene: T.Scene, view: CameraView, eyeY: number, 
   return {distance, height, level, mode, origin, forward, bank, uniforms, shoreShader, stageFootprint, treeInWaterView};
 }
 
-export function mountWaterfront(scene: T.Scene, shore: ReturnType<typeof shapeWaterfront>, mobile: boolean, animate: boolean) {
+type WaterSurface = Pick<ReturnType<typeof shapeWaterfront>, 'mode'|'origin'|'forward'|'level'|'uniforms'|'shoreShader'> & {
+  bank: Pick<typeof banks.ocean,'shallow'|'deep'|'agitation'>;
+  reflectionStrength?: number;
+};
+export function mountWaterfront(scene: T.Scene, shore: WaterSurface, mobile: boolean, animate: boolean) {
   const {mode, origin, forward, level, bank, uniforms, shoreShader} = shore;
   const ocean = mode === 'ocean';
   const lake = mode === 'lake';
@@ -310,6 +314,7 @@ export function mountWaterfront(scene: T.Scene, shore: ReturnType<typeof shapeWa
     shoreClock: clock, shoreShallows: {value: new T.Color(bank.shallow).multiplyScalar(shade)},
     shoreDeep: {value: new T.Color(bank.deep).multiplyScalar(shade)}, shoreAir: {value: haze},
     shoreTexture: {value: bank.agitation * (rain ? 1.48 : 1)}, shoreLight: {value: shade},
+    shoreReflection: {value: shore.reflectionStrength ?? 1},
   });
   material.vertexShader = 'varying vec3 waterWorld;\n' + material.vertexShader.replace(
     'vUv = textureMatrix', 'waterWorld=(modelMatrix*vec4(position,1.)).xyz;\n vUv = textureMatrix',
@@ -317,7 +322,7 @@ export function mountWaterfront(scene: T.Scene, shore: ReturnType<typeof shapeWa
   material.fragmentShader = `${shoreShader}
     uniform sampler2D tDiffuse;
     uniform vec3 shoreShallows, shoreDeep, shoreAir;
-    uniform float shoreClock, shoreTexture, shoreLight;
+    uniform float shoreClock, shoreTexture, shoreLight, shoreReflection;
     varying vec4 vUv;
     varying vec3 waterWorld;
     void main() {
@@ -354,7 +359,7 @@ export function mountWaterfront(scene: T.Scene, shore: ReturnType<typeof shapeWa
       vec3 reflected = texture2DProj(tDiffuse,reflectUv).rgb${ocean ? '*vec3(.43,.67,.86)' : lake ? '*vec3(.64,.82,.96)' : '*vec3(.76,.88,.94)'};
       vec3 water = mix(shoreShallows,shoreDeep,smoothstep(.02,${ocean ? '24.' : lake ? '15.' : '5.5'},d));
       float mirrored = ${ocean ? '.22+.36' : lake ? '.24+.48' : '.21+.47'}*pow(1.-max(0.,dot(normal,eye)),3.2);
-      water = mix(water,reflected,mirrored);
+      water = mix(water,reflected,mirrored*shoreReflection);
       water += max(0.,wave*.65+crossing*.35-.82)*shoreLight*.11;
       ${river ? `float streakVisibility = mix(1.,.34,smoothstep(52.,112.,separation));
       water = mix(water,vec3(.62,.83,.85)*shoreLight,currentStreak*streakVisibility*.47);` : ''}

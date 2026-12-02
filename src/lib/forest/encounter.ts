@@ -8,6 +8,7 @@ import type {CameraView} from './render-types';
 export type EncounterRecipe=SceneRecipe&{encounter?:{version:'puget-encounter-v1';camera:'human'|'inspection';reserved:{x:number;z:number;radiusX:number;radiusZ:number}}};
 /** Composition only. Never chooses species, generates tree geometry or alters ecological evidence. */
 export function composeEncounter(recipe:SceneRecipe,camera:'human'|'inspection'='human'):EncounterRecipe{
+ if(recipe.sandscape)return recipe;
  const visual=biomeVisualProfile(recipe);
  if(visual&&visual.id!=='puget'&&camera!=='inspection')return composeBiomeEncounter(recipe,visual);
  if(recipe.ecoregion?.ECO_ID!==364||camera==='inspection')return recipe;

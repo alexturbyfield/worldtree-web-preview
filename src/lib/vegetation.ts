@@ -1,3 +1,4 @@
+import {sandscapeLabels,sandscapePlants,osmCopyright,type MappedSandscape} from './mapped-sandscapes';
 import {openTreeHabitats} from './forest/open-tree-policy';
 import {regionalLandCover} from './regional-land-cover';
 import {mapVisual} from './forest/presets';
@@ -45,11 +46,25 @@ function growthProfile(geo:EcoProperties,habitat:VegetationHabitat) {
   const archetype=[3,5,6].includes(b)&&!birchWoodland?'conifer':b===14?'mangrove':'broadleaf_tree';
   return {status:'growth_form_fallback' as const,title:`${realm} · ${biomeNames[b]}`,description:'Biome-and-realm design fallback. Growth forms describe potential ecological context; no species-level local presence is asserted.',forms:[[form,archetype,false],['Understory, gaps and non-tree cover','understory',false]] as [string,string,boolean][]};
 }
-export function resolveVegetation({lat,lon,geography,botanicalArea=null,habitat='forest',seed='42',environment=defaultEnvironment,catalog=taxa,verifiedAssociations=associations,includeOpenHabitat=true}:{lat:number;lon:number;geography:EcoProperties|null;botanicalArea?:BotanicalArea|null;habitat?:VegetationHabitat;seed?:string;environment?:EnvironmentFilters;catalog?:Taxon[];verifiedAssociations?:EcoregionAssociation[];includeOpenHabitat?:boolean}):VegetationProfile {
+export function resolveVegetation({lat,lon,geography,botanicalArea=null,habitat='forest',seed='42',environment=defaultEnvironment,catalog=taxa,verifiedAssociations=associations,includeOpenHabitat=true,sandscape}:{lat:number;lon:number;geography:EcoProperties|null;botanicalArea?:BotanicalArea|null;habitat?:VegetationHabitat;seed?:string;environment?:EnvironmentFilters;catalog?:Taxon[];verifiedAssociations?:EcoregionAssociation[];includeOpenHabitat?:boolean;sandscape?:MappedSandscape}):VegetationProfile {
   validateCoordinates(lat,lon);if(!habitats.some(h=>h.id===habitat))throw new Error('Unsupported habitat');
   if(!['any','dry','mesic','wet'].includes(environment.moisture)||!['any','coastal','inland'].includes(environment.coastal)||!['any','evergreen','deciduous'].includes(environment.seasonality)||(environment.elevationM!==null&&(!Number.isFinite(environment.elevationM)||environment.elevationM< -500||environment.elevationM>9000)))throw new Error('Invalid environmental filters');
   const unvalidated=[...(environment.moisture!=='any'?['moisture']:[]),...(environment.elevationM!==null?['elevation']:[]),...(environment.coastal!=='any'?['coastal / inland']:[]),...(environment.seasonality!=='any'?['seasonal leaf habit']:[])];
   const result:VegetationProfile={schemaVersion:'0.8.0',location:{lat,lon},geography,botanicalArea,habitat,seed:String(seed),evidenceLevel:'insufficient_data',status:'insufficient_data',title:'Insufficient ecological data',description:'No supported terrestrial ecoregion covers this coordinate. Ocean, inland water and data gaps do not receive a native species palette.',growthForms:[],species:[],regionalSpeciesCount:0,provisionalCandidates:[],limitations:['Native botanical-country records do not verify presence at a point or membership of an ecoregion.','Current land cover, elevation, soil, water availability and local habitat are unmeasured.','No abundance, probability or ecological spawn weights are provided.'],sources,environment:{requested:{...environment},observed:{moisture:null,elevationM:null,coastal:null,seasonality:null},unvalidated,policy:'Active environmental filters with missing measurements withhold species; unknown is never treated as a validated match.'},procedural:{method:'Deterministic seeded palette order; no abundance model',paletteLimit:12,spawnWeights:null,abundance:null}};
+  if(sandscape){
+    const landCover=unvalidated.length?[]:sandscapePlants(sandscape);
+    const habitatSources=[...new Set(landCover.flatMap(plant=>plant.sources))];
+    return {...result,sandscape,status:'open_vegetation',landCover,
+      habitat:sandscape.shore?'coastal':'grassland',title:sandscapeLabels[sandscape.kind],
+      evidenceLevel:landCover.length?'documented_regional_range':'biome_realm_fallback',
+      description:unvalidated.length?'Mapped landform. Active filters withhold unverified plants.':
+        'Mapped landform with plants from regional habitat sources. Plant positions, sand relief and water levels are procedural.',
+      limitations:['The selected coordinate falls in a mapped feature. Current shoreline, vegetation cover and terrain height are unmeasured.'],
+      sources:[{name:'© OpenStreetMap contributors',url:osmCopyright,license:'ODbL 1.0'},
+        {name:sandscape.name,url:sandscape.mapUrl,license:'ODbL 1.0'},
+        ...habitatSources.map(url=>({name:'Regional plant habitat',url,license:'See source'}))],
+    };
+  }
   if(!geography||(!biomeNames[geography.BIOME_NUM]&&![0,98].includes(geography.BIOME_NUM))||!geography.REALM)return result;
   const growth=growthProfile(geography,habitat);result.status=growth.status;result.title=growth.title;result.description=growth.description;result.growthForms=growth.forms.map(([name,archetype,conditional])=>({name,archetype,conditional}));result.evidenceLevel='biome_realm_fallback';
   if(unvalidated.length&&geography.ECO_ID!==0&&![0,98,11].includes(geography.BIOME_NUM)){result.title='Environmental filter evidence is missing';result.description='Species withheld: '+unvalidated.join(', ')+' has not been measured or sourced. The growth forms below are conditional design context, not validated matches.';result.growthForms=result.growthForms.map(f=>({...f,conditional:true}));return result;}

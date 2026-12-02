@@ -25,6 +25,7 @@ export interface VegetationProfile {
   status: 'species_candidates' | 'growth_form_fallback' | 'naturally_treeless' | 'open_vegetation' | 'insufficient_data';
   title: string; description: string; growthForms: {name:string;archetype:string;conditional:boolean}[];
   landCover?: RegionalPlant[];
+  sandscape?: import('./mapped-sandscapes').MappedSandscape;
   species: Taxon[]; regionalSpeciesCount: number; provisionalCandidates: TreeCandidate[];
   limitations: string[]; sources: {name:string;url:string;license:string}[];
   procedural: {method:string;paletteLimit:number;spawnWeights:null;abundance:null};
