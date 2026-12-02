@@ -1,3 +1,4 @@
+import {isPineSavanna,openTreeCount,openTreeLimit} from './open-tree-policy';
 import {isDedicatedTreeStudy,sceneLibraryStudy} from './library';
 import type {StudioStudy} from '../studio/groups';
 import type {VegetationProfile,VegetationHabitat} from '../global-types';
@@ -26,12 +27,12 @@ export function terrainHeight(x:number,z:number,seed:string){
   const phase=(hashSeed(seed)%6283)/1000;
   return Math.sin(x*.055+phase)*1.1+Math.cos(z*.073-phase)*.8+Math.sin((x+z)*.12+phase)*.25;
 }
-export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,density=36,revisions={},conditional=false,structureSeed='grove-1',appearanceSeed='pigment-1',renderMode='painterly',stylization=defaultArt.stylization,foliageDensity=defaultArt.foliageDensity,asymmetry=defaultArt.asymmetry,foliageDetail=.65,wind=true,fluffiness=defaultCanopy.fluffiness,clumpOverlap=defaultCanopy.clumpOverlap,surfaceLeafDetail=defaultCanopy.surfaceLeafDetail,branchExposure=defaultCanopy.branchExposure,approvedSceneStudies}:{seed?:string;density?:number;revisions?:Record<number,number>;conditional?:boolean;structureSeed?:string;appearanceSeed?:string;renderMode?:RenderMode;stylization?:number;foliageDensity?:number;asymmetry?:number;foliageDetail?:number;wind?:boolean;fluffiness?:number;clumpOverlap?:number;surfaceLeafDetail?:number;branchExposure?:number;approvedSceneStudies?:Readonly<Record<string,string>>}={}):SceneRecipe {
+export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,density=36,revisions={},conditional=false,includeRegionalOpenTrees=false,structureSeed='grove-1',appearanceSeed='pigment-1',renderMode='painterly',stylization=defaultArt.stylization,foliageDensity=defaultArt.foliageDensity,asymmetry=defaultArt.asymmetry,foliageDetail=.65,wind=true,fluffiness=defaultCanopy.fluffiness,clumpOverlap=defaultCanopy.clumpOverlap,surfaceLeafDetail=defaultCanopy.surfaceLeafDetail,branchExposure=defaultCanopy.branchExposure,approvedSceneStudies}:{seed?:string;density?:number;revisions?:Record<number,number>;conditional?:boolean;includeRegionalOpenTrees?:boolean;structureSeed?:string;appearanceSeed?:string;renderMode?:RenderMode;stylization?:number;foliageDensity?:number;asymmetry?:number;foliageDetail?:number;wind?:boolean;fluffiness?:number;clumpOverlap?:number;surfaceLeafDetail?:number;branchExposure?:number;approvedSceneStudies?:Readonly<Record<string,string>>}={}):SceneRecipe {
   if(!Number.isInteger(density)||density<0||density>60)throw new Error('Scene density must be an integer from 0 to 60.');
   const art={stylization,foliageDensity,asymmetry,foliageDetail,fluffiness,clumpOverlap,surfaceLeafDetail,branchExposure};
   if(!['painterly','performance','diagram'].includes(renderMode)||Object.values(art).some(v=>!Number.isFinite(v)||v<0||v>1))throw new Error('Invalid renderer or art controls.');
   const palette:SceneSpecies[]=profile.species.map(t=>({id:t.id,scientificName:t.scientificName,commonName:t.commonNames[0]??t.scientificName,confidence:t.confidence,evidenceLevel:profile.evidenceLevel,origin:profile.evidenceLevel==='verified_ecoregion'?'Evidence-linked ecoregion candidate':'Documented native botanical country; local presence unverified',sources:t.sources,visual:mapVisual(t.scientificName,t.assetArchetype)}));
-  if(conditional)for(const plant of profile.landCover??[]){
+  if(conditional||includeRegionalOpenTrees)for(const plant of profile.landCover??[]){
     if(plant.growthForm!=='tree'||!plant.renderEligible)continue;
     palette.push({id:plant.id,scientificName:plant.scientificName,commonName:plant.commonName,confidence:'regional habitat candidate',evidenceLevel:'regional_ecological_site',origin:'NRCS regional bottomland candidate; selected-point habitat and occurrence unverified',sources:plant.sources,visual:mapVisual(plant.scientificName,plant.representation)});
   }
@@ -58,8 +59,14 @@ export function createSceneRecipe(profile:VegetationProfile,{seed=profile.seed,d
   // Local patches use only the resolver-approved palette. These are design groupings, not abundance.
   const patchRand=randomSource(seed+'|stand-patches');
   const patches=Array.from({length:Math.max(5,palette.length*2)},(_,i)=>({x:(patchRand()-.5)*88,z:(patchRand()-.5)*88,species:palette[i%palette.length]}));
-  const trees:SceneTree[]=palette.length?positions.slice(0,profile.landCover?.length?Math.min(density,6):density).map((p,index)=>{
-    const species=patches.reduce((best,patch)=>Math.hypot(patch.x-p[0],patch.z-p[2])<Math.hypot(best.x-p[0],best.z-p[2])?patch:best,patches[0]).species,revision=revisions[index]??0;
+  const biome=profile.geography?.BIOME_NUM??0,region=profile.geography?.ECO_ID??0;
+  const sourcedOpenCanopy=openTreeLimit(biome,region)!==undefined&&palette.some(t=>t.scientificName&&t.sources.length);
+  const count=sourcedOpenCanopy?openTreeCount(density,biome,region):density;
+  const longleaf=isPineSavanna(region)?palette.find(t=>t.scientificName==='Pinus palustris'):undefined;
+  const loblolly=longleaf?palette.find(t=>t.scientificName==='Pinus taeda'):undefined;
+  const trees:SceneTree[]=palette.length?positions.slice(0,profile.landCover?.length?Math.min(count,6):count).map((p,index)=>{
+    const pine=longleaf&&(index%4===3?loblolly??longleaf:longleaf);
+    const species=pine??(sourcedOpenCanopy?palette[index]:undefined)??patches.reduce((best,patch)=>Math.hypot(patch.x-p[0],patch.z-p[2])<Math.hypot(best.x-p[0],best.z-p[2])?patch:best,patches[0]).species,revision=revisions[index]??0;
     const individualSeed=String(hashSeed(`${structureSeed}|${species.visual.presetId}|individual|${index}|${revision}`));
     const pigmentSeed=String(hashSeed(`${appearanceSeed}|${species.id}|${index}`));
     p[1]=terrainHeight(p[0],p[2],seed);

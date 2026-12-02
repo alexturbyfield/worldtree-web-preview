@@ -8,13 +8,17 @@ import {rockGeometry} from './savanna-recipe';
 import {mountLandscapeMatte,type LandscapeMatteAsset} from './landscape-matte';
 const camera={position:[0,1.7,34] as Point,target:[3,-12,-150] as Point};
 const palette={ground:['#626553','#98956b','#c3b079'] as [string,string,string],soil:'#9c8872',air:'#9cabbc',sun:'#ffe5b9',foliage:['#414e3d','#75815b','#b8b984'] as [string,string,string]};
+export function punaHeight(phase:number){
+ const h0=(x:number,z:number)=>{const d=Math.max(0,34-z),valley=x-14-Math.sin(z*.008)*14;return -28*(1-Math.exp(-d/160))+2.0*Math.sin(x*.026+phase)*Math.cos(z*.023)+.35*Math.sin(x*.18+z*.1)+8*Math.exp(-((x+25)**2/1400+(z+5)**2/6000))+18*Math.exp(-((x-95)**2/10000+(z+180)**2/25000))+12*Math.exp(-((x-34)**2/1200+(z+65)**2/9500))+14*Math.exp(-((x+150)**2/25000+(z+350)**2/42000))+.00012*valley*valley*(1-Math.exp(-d/200));};
+ const anchor=h0(0,34);
+ return (x:number,z:number)=>h0(x,z)-anchor;
+}
 /** Central Andean puna: seasonal high plateau, not Northern Andean wet páramo. */
 export const andeanStudy={id:'andean',biome:10,camera:()=>camera,
  compose:(r:SceneRecipe):SceneRecipe=>({...r,trees:[],purpose:'visual_laboratory'}),
  mount:(scene:T.Scene,r:SceneRecipe,sun:T.DirectionalLight,fill:T.DirectionalLight)=>{
  const plan=makeExpansionPlan('andean',10,r.seed,1),rng=randomSource(r.seed+'|puna-communities-1');plan.camera=camera;
- const h0=(x:number,z:number)=>{const d=Math.max(0,34-z),valley=x-14-Math.sin(z*.008)*14;return -28*(1-Math.exp(-d/160))+2.0*Math.sin(x*.026+plan.phase)*Math.cos(z*.023)+.35*Math.sin(x*.18+z*.1)+8*Math.exp(-((x+25)**2/1400+(z+5)**2/6000))+18*Math.exp(-((x-95)**2/10000+(z+180)**2/25000))+12*Math.exp(-((x-34)**2/1200+(z+65)**2/9500))+14*Math.exp(-((x+150)**2/25000+(z+350)**2/42000))+.00012*valley*valley*(1-Math.exp(-d/200));};
- const anchor=h0(0,34),height=(x:number,z:number)=>h0(x,z)-anchor;
+ const height=punaHeight(plan.phase);
  const fields=(x:number,z:number)=>{const p=expansionCommunity(plan,x*.65,z*.65),q=expansionCommunity(plan,x*1.8+77,z*1.8-23),slope=Math.hypot(height(x+1,z)-height(x-1,z),height(x,z+1)-height(x,z-1))*.5,moisture=T.MathUtils.clamp(.52-slope*.65+.22*Math.sin(z*.018+x*.011),0,1),stone=T.MathUtils.smoothstep(q*.7+slope*.5,.45,.83),cushion=T.MathUtils.clamp((p-.3)*1.6*moisture,0,1);return {grass:T.MathUtils.clamp((.25+p*.8)*(1-stone*.85),0,1),cushion,stone,slope,moisture};};
  const base=mountExpansionBase(scene,r,plan,sun,fill,palette,{canopy:false,sunDirection:[-36,40,18],surfaceArtwork:{texture:'/assets/andean-puna/soil-albedo.webp',worldScale:3.5}});
  const group=new T.Group();group.name='andean-puna-communities';scene.add(group);const objects:T.Mesh[]=[],textures:T.Texture[]=[];

@@ -21,6 +21,7 @@ import {readTimeOfDay,timeOfDayOptions} from '@/lib/forest/time-of-day';
 import {readSeason,seasons} from '@/lib/forest/season';
 import {allowsSnow,readWeather,weatherOptions} from '@/lib/forest/weather-settings';
 import {readWaterfront,waterfrontOptions} from '@/lib/forest/waterfront-settings';
+import {openTreeCount,openTreeLimit} from '@/lib/forest/open-tree-policy';
 import {readLightingEffects,lightingEffectOptions} from '@/lib/forest/scene-lighting';
 import type {EcoProperties} from '@/lib/geography';
 import type {BotanicalArea} from '@/lib/global-types';
@@ -51,10 +52,12 @@ function SceneSession({initial,approvedSceneStudies}:{initial:SceneQuery;approve
     const input={lat:query.lat,lon:query.lon,geography:geo.region,botanicalArea:geo.botanicalArea,
       habitat:artHabitat(query.habitat,geo.region?.BIOME_NUM,encounterParams.toString()) as SceneQuery['habitat'],
       seed:query.structureSeed??'grove-1',environment:query.environment};
-    const profile=resolveVegetation(input);
-    if(profile.evidenceLevel!=='documented_regional_range'||query.renderMode==='diagram'||encounterParams.get('autoEnvironment')!=='global-auto-v1')return profile;
-    const {regional}=resolveEnvironmentSelection({location:profile.location,ecoregion:profile.geography,
-      botanicalArea:profile.botanicalArea,habitat:profile.habitat,environment:profile.environment},encounterParams.toString());
+    const search=encounterParams.toString();
+    const route=resolveEnvironmentSelection({location:query,ecoregion:geo.region,habitat:input.habitat,
+      botanicalArea:geo.botanicalArea,renderMode:query.renderMode},search);
+    const profile=resolveVegetation({...input,includeOpenHabitat:!route.checkpoint?.exactSettings});
+    if(profile.evidenceLevel!=='documented_regional_range'||route.regional?.version!=='global-auto-v1')return profile;
+    const {regional}=route;
     if(!isGeorgiaPiedmont(geo.botanicalArea?.code,geo.region?.ECO_ID,regional??undefined))return profile;
     // Check the designated pines with the same evidence rules before the seeded palette cap.
     const pines=resolveVegetation({...input,catalog:georgiaPineTaxa}).species;
@@ -66,13 +69,19 @@ function SceneSession({initial,approvedSceneStudies}:{initial:SceneQuery;approve
     const route=resolveEnvironmentSelection({location:profile.location,ecoregion:profile.geography,habitat:profile.habitat,renderMode:query.renderMode},encounterParams.toString());
     const worldwideEncounter=route.route.regional?.version==='global-auto-v1';
     const useStudies=!route.checkpoint?.exactSettings&&(route.vegetationCoverage==='canonical'||worldwideEncounter);
-    const baseline=createSceneRecipe(profile,{...query,approvedSceneStudies:useStudies?approvedSceneStudies:undefined});
+    const baseline=createSceneRecipe(profile,{...query,includeRegionalOpenTrees:worldwideEncounter,approvedSceneStudies:useStudies?approvedSceneStudies:undefined});
     return encounter?composeEncounter(baseline,inspection?'inspection':'human'):baseline;
   },[profile,query,encounter,inspection,encounterParams,approvedSceneStudies]);
   const [viewMatches,setViewMatches]=useState(false);
   const selection=useMemo(()=>recipe?resolveEnvironmentSelection(recipe,encounterParams.toString()):null,[recipe,encounterParams]);
   const georgiaStand=useMemo(()=>recipe?planGeorgiaPineStand(recipe,selection?.route.regional,encounterParams.toString()):undefined,[recipe,selection,encounterParams]);
-  const designedDensity=georgiaStand?georgiaCanopyCount(draftDensity):draftDensity;
+  const openBiome=recipe?.ecoregion?.BIOME_NUM??0,openRegion=recipe?.ecoregion?.ECO_ID??0;
+  const openLandscape=openTreeLimit(openBiome,openRegion)!==undefined;
+  const hasOpenCanopy=openLandscape&&recipe?.palette.some(t=>t.scientificName&&t.sources.length);
+  const worldwideOpenLandscape=openLandscape&&selection?.regional?.version==='global-auto-v1';
+  const openDensity=openTreeCount(draftDensity,openBiome,openRegion);
+  const designedDensity=georgiaStand?georgiaCanopyCount(draftDensity):hasOpenCanopy?
+    (recipe?.landCover?.length?Math.min(openDensity,6):openDensity):worldwideOpenLandscape?0:draftDensity;
   const [mountainReport,setMountainReport]=useState<MountainReport>();
   const mountainParams=new URLSearchParams(encounterParams.toString());
   const mountainSetting=mountainMode(mountainParams,!!selection?.checkpoint?.exactSettings,encounter||selection?.route.kind==='wave'||selection?.route.kind==='alpine');

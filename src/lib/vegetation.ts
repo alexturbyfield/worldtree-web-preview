@@ -1,3 +1,4 @@
+import {openTreeHabitats} from './forest/open-tree-policy';
 import {regionalLandCover} from './regional-land-cover';
 import {mapVisual} from './forest/presets';
 import source from '../../data/global/taxa.json';
@@ -44,7 +45,7 @@ function growthProfile(geo:EcoProperties,habitat:VegetationHabitat) {
   const archetype=[3,5,6].includes(b)&&!birchWoodland?'conifer':b===14?'mangrove':'broadleaf_tree';
   return {status:'growth_form_fallback' as const,title:`${realm} · ${biomeNames[b]}`,description:'Biome-and-realm design fallback. Growth forms describe potential ecological context; no species-level local presence is asserted.',forms:[[form,archetype,false],['Understory, gaps and non-tree cover','understory',false]] as [string,string,boolean][]};
 }
-export function resolveVegetation({lat,lon,geography,botanicalArea=null,habitat='forest',seed='42',environment=defaultEnvironment,catalog=taxa,verifiedAssociations=associations}:{lat:number;lon:number;geography:EcoProperties|null;botanicalArea?:BotanicalArea|null;habitat?:VegetationHabitat;seed?:string;environment?:EnvironmentFilters;catalog?:Taxon[];verifiedAssociations?:EcoregionAssociation[]}):VegetationProfile {
+export function resolveVegetation({lat,lon,geography,botanicalArea=null,habitat='forest',seed='42',environment=defaultEnvironment,catalog=taxa,verifiedAssociations=associations,includeOpenHabitat=true}:{lat:number;lon:number;geography:EcoProperties|null;botanicalArea?:BotanicalArea|null;habitat?:VegetationHabitat;seed?:string;environment?:EnvironmentFilters;catalog?:Taxon[];verifiedAssociations?:EcoregionAssociation[];includeOpenHabitat?:boolean}):VegetationProfile {
   validateCoordinates(lat,lon);if(!habitats.some(h=>h.id===habitat))throw new Error('Unsupported habitat');
   if(!['any','dry','mesic','wet'].includes(environment.moisture)||!['any','coastal','inland'].includes(environment.coastal)||!['any','evergreen','deciduous'].includes(environment.seasonality)||(environment.elevationM!==null&&(!Number.isFinite(environment.elevationM)||environment.elevationM< -500||environment.elevationM>9000)))throw new Error('Invalid environmental filters');
   const unvalidated=[...(environment.moisture!=='any'?['moisture']:[]),...(environment.elevationM!==null?['elevation']:[]),...(environment.coastal!=='any'?['coastal / inland']:[]),...(environment.seasonality!=='any'?['seasonal leaf habit']:[])];
@@ -63,6 +64,21 @@ export function resolveVegetation({lat,lon,geography,botanicalArea=null,habitat=
   const exactTaxa=catalog.filter(t=>exact.some(a=>a.taxonId===t.id));
   if(exactTaxa.length){result.evidenceLevel='verified_ecoregion';result.status='species_candidates';result.species=seededOrder(exactTaxa,result.seed).slice(0,12).map(t=>({...t,confidence:'verified',ecoregionVerified:true,habitatVerified:true,ecoregionIds:[...new Set([...t.ecoregionIds,String(geography.ECO_ID)])],habitats:[...new Set([...t.habitats,habitat])],sources:[...new Set([...t.sources,...exact.filter(a=>a.taxonId===t.id).flatMap(a=>a.evidenceUrls)])]}));result.regionalSpeciesCount=exactTaxa.length;result.title='Verified ecoregion associations';result.description='Species associations have explicit ecoregion and habitat evidence. This still does not establish current land cover or abundance.';result.sources=[...sources,...exact.flatMap(a=>a.evidenceUrls.map(url=>({name:'Species–ecoregion association evidence',url,license:'See source'})))];return result;}
   if(geography.ECO_ID===0||[0,98,11].includes(geography.BIOME_NUM))return result;
+
+  const openHabitat=openTreeHabitats[geography.ECO_ID];
+  if(includeOpenHabitat&&openHabitat&&botanicalArea&&['forest','grassland','wetland','alpine'].includes(habitat)){
+    const regional=openHabitat.species.flatMap(name=>catalog.filter(t=>t.scientificName===name&&t.accepted&&t.nativeAreaCodes.includes(botanicalArea.code)));
+    if(regional.length){
+      result.evidenceLevel='documented_regional_range';
+      result.status='species_candidates';
+      result.species=regional.map(t=>({...t,sources:[...new Set([...t.sources,openHabitat.source])]}));
+      result.regionalSpeciesCount=regional.length;
+      result.title='Regional open-habitat trees';
+      result.description='These trees are native to the botanical country and documented in comparable regional habitats. The scene uses a sparse canopy design. Local occurrence and cover are unmeasured.';
+      result.sources=[...result.sources,{name:'Regional tree habitat reference',url:openHabitat.source,license:'See source'}];
+      return result;
+    }
+  }
 
   // Native-country mangrove candidates supported by existing visual profiles; never point occurrence.
   if(geography.BIOME_NUM===14&&habitat==='coastal'&&botanicalArea){

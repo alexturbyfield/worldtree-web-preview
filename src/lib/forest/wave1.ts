@@ -1,3 +1,5 @@
+import {placeOpenTrees} from './open-tree-placement';
+import {openTreeLimit} from './open-tree-policy';
 import {regionalPilotStudy} from './regional-pilot-study';
 import {unnamedBiomeTree} from './unnamed-biome-tree';
 import {mediterraneanStudy} from './mediterranean-adapter';
@@ -42,6 +44,8 @@ export function wave1Study(recipe:SceneRecipe,search:string,route:EnvironmentRou
  const presentation=route.regional?regional?.site.family==='flooded'?'flooded-finish':regional&&['mangrove','desert'].includes(regional.site.family)?'fidelity':undefined:undefined;
  const study=original&&route.variant==='rebuild'?rebuiltStudy(original.id as 'desert'|'mangrove'|'flooded',original.biome,presentation):original;
  if(!study||!regional)return study;
+ const openCanopy=regional.version==='global-auto-v1'&&openTreeLimit(regional.site.biome,regional.site.eco)!==undefined;
+ const eligibleNames=new Set(regional.eligibleTreeCandidates.map(tree=>tree.scientificName));
  return {...study,compose:(r:SceneRecipe)=>{
   let trees=r.trees;
   if(route.regional&&['savanna','flooded','montane','desert'].includes(regional.site.family))trees=[];
@@ -51,8 +55,20 @@ export function wave1Study(recipe:SceneRecipe,search:string,route:EnvironmentRou
    const eligible=new Set(regional.eligibleTreeCandidates.map(t=>t.scientificName));
    trees=trees.filter(t=>t.species.scientificName&&eligible.has(t.species.scientificName));
   }
-  return study.compose({...r,trees,seed:regional.effectiveSeed});
+  const composed=study.compose({...r,trees,seed:regional.effectiveSeed});
+  if(!openCanopy)return composed;
+  const sources=r.trees.filter(tree=>tree.species.scientificName&&eligibleNames.has(tree.species.scientificName));
+  return placeOpenTrees(composed,sources,study.camera(composed));
  },mount:(...args:Parameters<typeof study.mount>)=>{
-  const dispose=study.mount(args[0],args[1],args[2],args[3]);if(route.pilot)args[0].userData.geographicPilot=route.pilot;else args[0].userData.regionalRecipe=regional;return dispose;
+  const [scene,recipe,sun,fill]=args;
+  // The flooded adapter normally bakes a distant stand. Keep open-canopy
+  // tree counts bounded to the placed individuals, including at the horizon.
+  const terrainRecipe=openCanopy&&regional.site.family==='flooded'?{...recipe,trees:[]}:recipe;
+  const dispose=study.mount(scene,terrainRecipe,sun,fill);
+  if(openCanopy){
+    scene.userData.openTrees=recipe.trees.map(tree=>({name:tree.species.scientificName,position:tree.position}));
+    if(scene.userData.wave1)scene.userData.wave1.trees=recipe.trees.length;
+  }
+  if(route.pilot)args[0].userData.geographicPilot=route.pilot;else args[0].userData.regionalRecipe=regional;return dispose;
  }};
 }

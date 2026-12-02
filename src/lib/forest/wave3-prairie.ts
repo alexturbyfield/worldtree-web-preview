@@ -1,5 +1,6 @@
 import {prairieMaterialUniforms,bindPrairieMaterials} from './prairie-material-bindings';
 import {installGroundLighting,type groundCompositionField} from './environment-foundations';
+import {isPineSavanna} from './open-tree-policy';
 import {finishPrairieTree} from './prairie-tree-finish';
 import * as T from 'three';
 import type {SceneRecipe} from './recipe';
@@ -32,9 +33,15 @@ export function prairieCommunity(seed:string,x:number,z:number){
 }
 
 export function prairiePlan(r:SceneRecipe){
- const p=makeExpansionPlan('prairie',8,r.seed,1.15);p.heightMode='prairie-plain';
- p.camera={position:[0,1.7,34],target:[0,27,-190]};p.inspection={position:[62,38,76],target:[0,0,-24]};return p;
+ const pineSavanna=isPineSavanna(r.ecoregion?.ECO_ID??0);
+ const p=makeExpansionPlan('prairie',8,r.seed,pineSavanna?.52:1.15);p.heightMode='prairie-plain';
+ p.camera={position:[0,1.7,34],target:[0,pineSavanna?20:27,-190]};p.inspection={position:[62,38,76],target:[0,0,-24]};return p;
 }
+export function prairieGround(plan:ReturnType<typeof prairiePlan>,x:number,z:number){
+ const field=prairieCommunity(plan.seed,x,z);
+ return prairieLandscape(plan,x,z).height+(.12+field.growth*.22)*(1-field.soil)*(1-field.staging*.88);
+}
+
 const palette:ExpansionPalette={ground:['#385d4b','#748a56','#e7cb85'],soil:'#806948',air:'#a6aebe',sun:'#ffe1a7',foliage:['#385d4b','#748a56','#e7cb85'],texture:'/assets/alpine-meadow/meadow-ground-v1.png'};
 
 /** Place only the optional regional tree study. Roles follow reference relationships,
@@ -43,7 +50,7 @@ const palette:ExpansionPalette={ground:['#385d4b','#748a56','#e7cb85'],soil:'#80
 export function composePrairieTrees(r:SceneRecipe):SceneRecipe['trees']{
  if(!r.conditionalStudy||r.ecoregion?.ECO_ID!==389)return [];
  const plan=prairiePlan(r),random=randomSource(r.seed+'|prairie-tree-framing-v1');
- const ground=(x:number,z:number)=>{const f=prairieCommunity(r.seed,x,z);return prairieLandscape(plan,x,z).height+(.12+f.growth*.22)*(1-f.soil)*(1-f.staging*.88);};
+ const ground=(x:number,z:number)=>prairieGround(plan,x,z);
  const source=r.trees.filter(t=>r.landCover?.some(p=>p.id===t.species.id&&p.growthForm==='tree'&&p.renderEligible));
  const roles=[{x:-.98,depth:14,spread:5},{x:.70,depth:32,spread:12},{x:-.32,depth:76,spread:30},{x:.28,depth:145,spread:45}];
  const result:SceneRecipe['trees']=[],placed:{x:number;z:number;screenX:number}[]=[];
@@ -99,7 +106,7 @@ export const prairieStudy={id:'prairie',biome:8,
   // so it cannot create the rejected independent strip/patch facets or gaps.
   scene.traverse(o=>{if(!(o instanceof T.Mesh)||o.name!=='expansion-terrain')return;
    const a=o.geometry.getAttribute('position');for(let i=0;i<a.count;i++){
-    const f=prairieCommunity(r.seed,a.getX(i),a.getZ(i));a.setY(i,prairieLandscape(plan,a.getX(i),a.getZ(i)).height+(.12+f.growth*.22)*(1-f.soil)*(1-f.staging*.88));
+    a.setY(i,prairieGround(plan,a.getX(i),a.getZ(i)));
    }a.needsUpdate=true;o.geometry.computeVertexNormals();o.geometry.computeBoundingSphere();o.castShadow=true;
   });
   const dressing=mountPrairieDressing(scene,plan,palette,field,base.groundTexture,base.load,(x,z)=>prairieCommunity(r.seed,x,z),Boolean(r.landCover?.some(p=>p.growthForm==='shrub')),r.landCover??[],sediment,materialUniforms);
