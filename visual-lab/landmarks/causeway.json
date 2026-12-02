@@ -195,13 +195,13 @@
       "#9badbf"
     ],
     "renderPalette": [
-      "#383529",
-      "#514d3c",
-      "#a9b9b9",
-      "#675d45",
-      "#758b91",
-      "#c0c8c2",
-      "#90a5ac"
+      "#343025",
+      "#4c4635",
+      "#605741",
+      "#a6b6b7",
+      "#89a0a9",
+      "#bec7c2",
+      "#758381"
     ],
     "skyline": true,
     "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
@@ -238,7 +238,7 @@
       84
     ],
     "weighted": 78.25,
-    "findings": "Polygon tops are readable close up. Simulated tides and a higher set of side columns give depth. The far coast, spray and rock wear are underdeveloped.",
+    "findings": "Polygon tops are readable close up. Simulated tides and a higher set of side columns give depth. The far coast, spray and rock wear are underdeveloped. The final alternate view exposed offshore terrain bands. A submerged shore profile removed those bands.",
     "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
     "decision": "retain for review preview",
     "humanApproval": "pending"
@@ -248,7 +248,7 @@
     "seed": "73",
     "width": 640,
     "height": 360,
-    "readbackMs": 300.5,
+    "readbackMs": 315,
     "position": [
       4,
       4.9000000000000075,

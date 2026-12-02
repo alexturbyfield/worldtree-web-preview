@@ -118,7 +118,8 @@ export function basaltCauseway(group:T.Group,site:LandmarkProfile,seed:string){
   const shoreline=(x:number)=>-49+.25*x+18*Math.sin(x*.035);
   const land=(x:number,z:number)=>{
     const d=z-shoreline(x),lift=smooth(z,-18,66)*smooth(Math.abs(x+14),13,67);
-    return -.52+smooth(d,-6,28)*2.2+38*lift+.85*Math.sin(x*.067-z*.029);
+    const shelf=.48+smooth(d,1,28)*2.05+38*lift+.55*Math.sin(x*.067-z*.029);
+    return mix(-5.3,shelf,smooth(d,-12,4));
   };
   group.add(terrain(1060,164,land,(out,x,z,y)=>out.set('#5d6755').lerp(up,.35+.18*Math.sin(x*.062-z*.071)).lerp(blue,.29*(1-smooth(y,0,7))),earthMaterial('stone')));
   blueWater(group,1550,.03,(out,x,z)=>out.set('#527c85').lerp(new T.Color('#a2b6b5'),.58*(1-smooth(shoreline(x)-z,1,24))));
