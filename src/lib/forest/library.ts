@@ -62,16 +62,27 @@ export function libraryPickClumps(study:StudioStudy){return study.groups.map((g,
 /** One GPU batch/material/atlas per design and LOD, never one draw call per tree or leaf. */
 export function libraryFoliageBatch(trees:SceneTree[],presetId:string,appearance:string,mobile:boolean,far:boolean,wireframe=false,shared?:THREE.ShaderMaterial){
   const parts:THREE.BufferGeometry[]=[],counts:number[]=[];
+  const seasonal=trees.some(tree=>tree.leafSeason);
   for(const tree of trees){
     const study=tree.studio!;
     // Stable group thinning keeps crossed patches together. Performance/far changes no seeds.
     const fronds=far?study.fronds.filter(f=>f.essential||f.groupId%(study.lod?.groupStride??2)===0):study.fronds;
-    const geometry=studioGeometry([{...study,fronds}],[0],mobile&&!!tree.species.visual.atelierStudy&&!!batchSpecies[presetId]?.habit?.compactNeedles);
+    // The Douglas fallback rebuilds boughs from group axes, including leafless axes.
+    const seasonalDouglas=tree.leafSeason&&/^douglas(-v1)?$/.test(presetId);
+    const liveGroups=seasonalDouglas?new Set(fronds.map(f=>f.groupId)):undefined;
+    const groups=liveGroups?study.groups.filter(g=>liveGroups.has(g.id)):study.groups;
+    const geometry=studioGeometry([{...study,fronds,groups}],[0],mobile&&!!tree.species.visual.atelierStudy&&!!batchSpecies[presetId]?.habit?.compactNeedles);
     // Colour metadata only: positions, normals, card layout and source seeds stay intact.
     const rand=randomSource(tree.seed+'|encounter-pigment'),hue=(rand()-.5)*.22,saturation=.92+rand()*.3,value=.86+rand()*.22;
     const accent=[0,5,12].includes(tree.index)?1:0,vertices=geometry.getAttribute('position').count;
     const pigments=new Float32Array(vertices*4),crown=new Float32Array(vertices*2);
     for(let i=0;i<vertices;i++){pigments.set([hue,saturation,value,accent],i*4);crown.set([tree.position[1],tree.position[1]+tree.model.dimensions.height],i*2);}
+    if(seasonal){
+      const state=tree.leafSeason,tint=new THREE.Color(state?.pigment??'#ffffff');
+      const leafSeason=new Float32Array(vertices*4),value=[tint.r,tint.g,tint.b,state?.tint??0];
+      for(let i=0;i<vertices;i++)leafSeason.set(value,i*4);
+      geometry.setAttribute('leafSeason',new THREE.BufferAttribute(leafSeason,4));
+    }
     geometry.setAttribute('treePigment',new THREE.BufferAttribute(pigments,4));geometry.setAttribute('treeCrown',new THREE.BufferAttribute(crown,2));
     const matrix=new THREE.Matrix4().makeRotationY(-tree.rotation);matrix.setPosition(...tree.position);geometry.applyMatrix4(matrix);parts.push(geometry);counts.push(fronds.length);
   }
@@ -86,7 +97,19 @@ export function libraryFoliageBatch(trees:SceneTree[],presetId:string,appearance
   geometry.setIndex(new THREE.BufferAttribute(indices,1));geometry.computeBoundingBox();geometry.computeBoundingSphere();
   // Shared atlas seed, while vertex pigments retain each tree's independent appearance seed.
   const material=shared??studioFoliageMaterial(librarySettings(presetId,'scene-atlas',appearance,trees.some(tree=>!!tree.species.visual.atelierStudy)),mobile);material.wireframe=wireframe;
-  material.uniforms.crownMin.value.copy(geometry.boundingBox!.min);material.uniforms.crownMax.value.copy(geometry.boundingBox!.max);
+  if(seasonal&&!shared){
+    material.vertexShader='attribute vec4 leafSeason; varying vec4 seasonPigment;\n'+material.vertexShader.replace('void main(){','void main(){\n seasonPigment=leafSeason;');
+    // Feed every lighting pass (including the regional highlight pass) the same seasonal palette.
+    material.fragmentShader='varying vec4 seasonPigment;\n'+material.fragmentShader.replace('void main(){',`
+      #define shadowPigment mix(shadowPigment,seasonPigment.rgb*.29,seasonPigment.a)
+      #define midPigment mix(midPigment,seasonPigment.rgb,seasonPigment.a)
+      #define highPigment mix(highPigment,seasonPigment.rgb*1.38,seasonPigment.a)
+      void main(){`);
+  }
+  if(!geometry.boundingBox!.isEmpty()){
+    material.uniforms.crownMin.value.copy(geometry.boundingBox!.min);
+    material.uniforms.crownMax.value.copy(geometry.boundingBox!.max);
+  }
   const mesh=new THREE.Mesh(geometry,material);
   if(trees.some(tree=>tree.species.visual.atelierStudy===presetId))mesh.name='atelier-study:'+presetId;
   return {mesh,texture:material.uniforms.foliageMap.value as THREE.Texture,cards:counts.reduce((a,b)=>a+b,0)};

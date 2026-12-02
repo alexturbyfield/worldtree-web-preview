@@ -14,6 +14,8 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import type {SceneRecipe} from './recipe';
 import {terrainHeight} from './recipe';
+import {readSeason,seasonTrees,keepsLeaf} from './season';
+import {mountSeasonLitter} from './season-litter';
 import {mountTimeOfDay,readTimeOfDay} from './time-of-day';
 import {mountSceneWeather} from './scene-weather';
 import {readWeather} from './weather-settings';
@@ -103,6 +105,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     }
     scene.userData.composition=resolveEncounterComposition(recipe,camera,profile);scene.userData.compositionMode=compositionMode;
   }
+  const season=readSeason(location.search,recipe.location?.lat??0);
+  const fixedReference=environmentSelection.requestedReference&&environmentSelection.checkpoint?.exactSettings&&season.setting==='auto'&&!new URLSearchParams(location.search).has('month');
+  if(!lab&&!fixedReference)recipe=seasonTrees(recipe,season.phase);
+  scene.userData.season={...(fixedReference?{setting:'reference'}:season),seasonalTrees:recipe.trees.filter(t=>t.leafSeason).length};
   const disposeEncounter=specimen?specimen.mount(scene,onError):wave?wave.mount(scene,recipe,sun,fill):alpine?mountAlpineEnvironment(scene,alpine,sun,fill):dressEncounter(scene,recipe as EncounterRecipe,mobile,foundations);
   if(wave){scene.userData.recipeEye=wave.camera(recipe);scene.userData.wave1??={id:wave.id,biome:wave.biome};}
   const authoredShoreView=(scene.userData.recipeEye as CameraView|undefined)??alpine?.alpinePlan.camera??encounterCamera(recipe as EncounterRecipe);
@@ -151,7 +157,9 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(points,3));scene.add(new THREE.LineSegments(geometry,new THREE.LineBasicMaterial({color:'#375c48'})));
   }else for(const far of [false,true]){
     const group=new THREE.Group();lods.push(group);scene.add(group);if(!recipe.trees.length){cardCounts.push(0);clumpCounts.push(0);continue;}
-    const woodInputs=recipe.trees.map((t,i)=>({model:{...t.model,segments:t.model.segments.filter(segment=>segment.depth===0||(t.studio&&segment.depth<=(alpine&&Math.hypot(t.position[0]-alpine.alpinePlan.camera.position[0],t.position[2]-alpine.alpinePlan.camera.position[2])>60?1:2))||(t.model.presetId==='acacia'&&segment.depth<=2)||(segment.depth===1&&canopies[i].controls.branchExposure>.28)||(segment.depth>1&&canopies[i].controls.branchExposure>.7))},position:t.position,rotation:t.rotation}));
+    const woodInputs=recipe.trees.map((t,i)=>({scientificName:t.species.scientificName,
+      exposedTwigs:!prairieFinish&&!!t.leafSeason&&t.leafSeason.retention<.75&&Math.hypot(t.position[0]-camera.position.x,t.position[2]-camera.position.z)<48,
+      model:{...t.model,segments:t.model.segments.filter(segment=>segment.depth===0||(t.studio&&segment.depth<=(alpine&&Math.hypot(t.position[0]-alpine.alpinePlan.camera.position[0],t.position[2]-alpine.alpinePlan.camera.position[2])>60?1:2))||(t.model.presetId==='acacia'&&segment.depth<=2)||(segment.depth===1&&canopies[i].controls.branchExposure>.28)||(segment.depth>1&&canopies[i].controls.branchExposure>.7))},position:t.position,rotation:t.rotation}));
     const {geometry,faces}=paintedWoodGeometry(woodInputs,far,mobile,polishedWood);
     if(prairieFinish)prairieWoodUV(geometry,woodInputs,far,mobile);
     faces.forEach(face=>{face.treeIndex=recipe.trees[face.treeIndex].index;});
@@ -172,14 +180,16 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     clumpCounts.push(0);
     const resource=canopyBillboardMaterial(recipe.appearanceSeed,performanceMode||mobile,options.debug==='wireframe',foliageResources[0],far);foliageResources.push(resource);
     grade(resource.material,'billboards');
-    const data=far?recipe.trees.flatMap((t,i)=>t.studio?[]:generateCanopyBillboards(canopies[i].coarseClumps,t.model.presetId,t.seed,t.appearanceSeed??recipe.appearanceSeed,true,performanceMode,canopies[i].controls.surfaceLeafDetail).map(card=>({t,card}))):allCards;
+    const sourceCards=far?recipe.trees.flatMap((t,i)=>t.studio?[]:generateCanopyBillboards(canopies[i].coarseClumps,t.model.presetId,t.seed,t.appearanceSeed??recipe.appearanceSeed,true,performanceMode,canopies[i].controls.surfaceLeafDetail).map(card=>({t,card}))):allCards;
+    const data=sourceCards.filter(({t,card})=>!t.leafSeason||keepsLeaf(t.leafSeason,t.seed,card.scaffoldId,card.id));
     const cards=data.map(d=>d.card);cardCounts.push(cards.length+libraryCards);if(!cards.length)continue;
     const world=new THREE.Matrix4();
     const worldCards=data.map(({t,card})=>{
       const scaffold=(far?canopies[recipe.trees.indexOf(t)].coarseClumps:canopies[recipe.trees.indexOf(t)].clumps)[card.scaffoldId],c=Math.cos(t.rotation),sn=Math.sin(t.rotation),offset=new THREE.Vector3(...card.position).sub(new THREE.Vector3(...scaffold.position)).applyAxisAngle(new THREE.Vector3(0,1,0),t.rotation);
       const position:typeof card.position=[scaffold.position[0]*c-scaffold.position[2]*sn+t.position[0]+offset.x,scaffold.position[1]+t.position[1]+offset.y,scaffold.position[0]*sn+scaffold.position[2]*c+t.position[2]+offset.z];
       const rotation=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),t.rotation).multiply(new THREE.Quaternion(...card.rotation));world.makeRotationY(t.rotation);
-      return {...card,position,rotation:rotation.toArray(),normal:transformCanopyNormal(card.normal,world)};
+      const color=t.leafSeason?'#'+new THREE.Color(card.color).lerp(new THREE.Color(t.leafSeason.pigment),t.leafSeason.tint).getHexString():card.color;
+      return {...card,color,position,rotation:rotation.toArray(),normal:transformCanopyNormal(card.normal,world)};
     });
     const cardGeometry=batchCanopyBillboards(worldCards),mesh=new THREE.Mesh(cardGeometry,resource.material);
     if(!far&&experiment.hero&&!experiment.hero.studio)diagnosticFoliage=new THREE.Mesh(batchCanopyBillboards(worldCards.filter((_,i)=>data[i].t.id===experiment.hero!.id)),resource.material);
@@ -191,6 +201,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   }
   if(experiment.hero&&diagnosticFoliage){const diag=new THREE.Group();diag.name='tree-study-diagnostics';diag.visible=false;const geometry=paintedWoodGeometry([{model:experiment.hero.model,position:experiment.hero.position,rotation:experiment.hero.rotation}],false,mobile,polishedWood).geometry,branch=new THREE.Mesh(geometry,woodMaterial);branch.name='tree-study-branches';diagnosticFoliage.name='tree-study-foliage';diag.add(branch,diagnosticFoliage);scene.add(diag);}
   if(alpine)scene.userData.alpineSetLOD=(far:boolean)=>lods.forEach((g,i)=>g.visible=far?i===1:i===0);
+  const disposeLitter=lab||fixedReference?undefined:mountSeasonLitter(scene,recipe,season.phase);
   const timeOfDay=lab?'original':readTimeOfDay(location.search);
   const hero=scene.userData.recipeEye as CameraView|undefined;
   const opening=hero?new THREE.Vector3(...hero.target).sub(new THREE.Vector3(...hero.position)):controls.target.clone().sub(camera.position);
@@ -251,7 +262,8 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);renderer.domElement.addEventListener('pointercancel',pointerCancel);renderer.domElement.addEventListener('webglcontextlost',lost);
   const pinnedView=environmentSelection.selectedScene?environmentById(environmentSelection.selectedScene.id)?.reference.camera:undefined;
   let reportedReferenceMatch:boolean|undefined;
-  const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=!geographicView&&lightingPreset==='original'&&waterfront==='original'&&timeOfDay==='original'&&weatherPreset==='original'&&!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
+  const referenceFoliage=!disposeLitter&&!recipe.trees.some(t=>t.leafSeason);
+  const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=referenceFoliage&&!geographicView&&lightingPreset==='original'&&waterfront==='original'&&timeOfDay==='original'&&weatherPreset==='original'&&!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
   let lastArtRevision=-1,reportedMountainStatus:string|undefined;
   function animate(){
     if(scene.userData.recipeShadowDirty){renderer.shadowMap.needsUpdate=true;scene.userData.recipeShadowDirty=false;}
@@ -292,7 +304,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     focus(index:number){const t=recipe.trees.find(t=>t.index===index);if(!t)return;controls.target.set(t.position[0],t.position[1]+t.model.dimensions.height*.45,t.position[2]);camera.position.set(t.position[0]+16,t.position[1]+t.model.dimensions.height*.7,t.position[2]+24);controls.update();dirty=true;},
     benchmark():Promise<BenchmarkResult|null>{if(stopped||measurement)return Promise.resolve(null);return new Promise(resolve=>{measurement={start:performance.now(),previous:0,intervals:[],cpu:[],resolve};controls.autoRotate=true;controls.autoRotateSpeed=2;dirty=true;});},
     dispose(){
-      mountains?.dispose();lightingEffects?.dispose();water?.dispose();weather.dispose();disposeTimeOfDay();disposeEncounter();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
+      mountains?.dispose();lightingEffects?.dispose();water?.dispose();disposeLitter?.();weather.dispose();disposeTimeOfDay();disposeEncounter();stopped=true;measurement?.resolve(null);cancelAnimationFrame(frame);observer.disconnect();controls.dispose();
       renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);renderer.domElement.removeEventListener('pointercancel',pointerCancel);renderer.domElement.removeEventListener('webglcontextlost',lost);
       const geometries=new Set<THREE.BufferGeometry>(),allMaterials=new Set<THREE.Material>([woodMaterial,...foliageResources.map(r=>r.material)]);
       scene.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.LineSegments){geometries.add(o.geometry);if(o instanceof THREE.Mesh&&o.customDepthMaterial)allMaterials.add(o.customDepthMaterial);(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>allMaterials.add(m));}if(o instanceof THREE.InstancedMesh)o.dispose();});

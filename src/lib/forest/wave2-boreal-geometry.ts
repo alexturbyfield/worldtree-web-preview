@@ -3,6 +3,7 @@ import type {SceneRecipe} from './recipe';
 import type {TreeModel,Point,Segment} from './tree';
 import type {Canopy} from './canopy';
 import {defaultCanopy} from './canopy';
+import {keepsLeaf} from './season';
 import {randomSource} from './random';
 import {expansionHeight,type ExpansionPlan} from './wave2-shared';
 
@@ -65,10 +66,15 @@ export function nearBorealNeedles(recipe:Pick<SceneRecipe,'seed'|'trees'>,atlas:
  const s=surface(),r=randomSource(recipe.seed+'|needle-paint');
  for(const tree of recipe.trees){if(tree.studio||!/Picea|Pinus|Larix|Abies/.test(form(tree)))continue;
   const pine=/Pinus/.test(form(tree)),near=Math.hypot(tree.position[0],tree.position[2]-34)<48,c=Math.cos(tree.rotation),sn=Math.sin(tree.rotation),transform=(p:Point)=>new T.Vector3(p[0]*c-p[2]*sn+tree.position[0],p[1]+tree.position[1],p[0]*sn+p[2]*c+tree.position[2]);
-  for(const segment of tree.model.segments){if(segment.depth!==1||segment.r1!==.008)continue;const a=transform(segment.a),b=transform(segment.b),len=a.distanceTo(b),axis=b.clone().sub(a).normalize(),t=segment.b[1]/tree.model.parameters.height;
+  for(const [i,segment] of tree.model.segments.entries()){if(segment.depth!==1||segment.r1!==.008)continue;const a=transform(segment.a),b=transform(segment.b),len=a.distanceTo(b),axis=b.clone().sub(a).normalize(),t=segment.b[1]/tree.model.parameters.height;
    a.addScaledVector(axis,-len*.48);
    const tint=new T.Color('#9fb6aa').lerp(new T.Color('#f4f3d4'),Math.max(0,t-.35)*.8+r()*.10);
-   for(const side of [-1,1])spray(s,a,b,len*(pine?.58:.68),tint,r()*6.283,near?4:2,side*(.63+r()*.17));
+   const season=tree.leafSeason;
+   if(season)tint.lerp(new T.Color(season.pigment),season.tint);
+   for(const side of [-1,1]){
+    const phase=r()*6.283,roll=side*(.63+r()*.17);
+    if(!season||keepsLeaf(season,tree.seed,i,side+i))spray(s,a,b,len*(pine?.58:.68),tint,phase,near?4:2,roll);
+   }
   }
  }
  const mesh=new T.Mesh(geometry(s),needleMaterial(atlas));mesh.name='boreal-attached-needle-sprays';mesh.castShadow=true;mesh.receiveShadow=false;return {mesh,random:r};
@@ -76,8 +82,42 @@ export function nearBorealNeedles(recipe:Pick<SceneRecipe,'seed'|'trees'>,atlas:
 export function mountBorealNeedles(scene:T.Scene,recipe:SceneRecipe,plan:ExpansionPlan,atlas:T.Texture){
  const {mesh,random:r}=nearBorealNeedles(recipe,atlas);scene.add(mesh);
  const farS=surface();for(let level=0;level<8;level++)for(let arm=0;arm<5;arm++){const t=level/8,a=arm*1.256+level*2.399,reach=(1-t)*.48,root=new T.Vector3(0,.18+t*.78,0),end=new T.Vector3(Math.cos(a)*reach,root.y-reach*.17,Math.sin(a)*reach);for(const side of [-1,1])spray(farS,root,end,reach*.55,new T.Color('#b8c9bc'),level+arm,2,side*.70);}
- const far=new T.InstancedMesh(geometry(farS),needleMaterial(atlas),recipe.trees.some(t=>/Picea|Pinus|Larix|Abies/.test(form(t)))?420:0),o=new T.Object3D();far.name='boreal-distant-attached-boughs';
- for(let i=0;i<far.count;i++){const angle=r()*6.283,d=72+r()*270,x=Math.cos(angle)*d,z=34+Math.sin(angle)*d;o.position.set(x,expansionHeight(plan,x,z),z);o.rotation.set(0,r()*6.283,0);o.scale.set(10+r()*6,20+r()*9,10+r()*6);o.updateMatrix();far.setMatrixAt(i,o.matrix);}far.computeBoundingSphere();far.receiveShadow=false;scene.add(far);
+ const sources=recipe.trees.filter(t=>/Picea|Pinus|Larix|Abies/.test(form(t)));
+ const far=new T.InstancedMesh(geometry(farS),needleMaterial(atlas),sources.length?420:0),o=new T.Object3D();
+ far.name='boreal-distant-attached-boughs';
+ const seasonal=sources.some(t=>t.leafSeason);
+ const values=new Float32Array(far.count);
+ for(let i=0;i<far.count;i++){
+  const angle=r()*6.283,d=72+r()*270,x=Math.cos(angle)*d,z=34+Math.sin(angle)*d;
+  o.position.set(x,expansionHeight(plan,x,z),z);o.rotation.set(0,r()*6.283,0);o.scale.set(10+r()*6,20+r()*9,10+r()*6);
+  o.updateMatrix();far.setMatrixAt(i,o.matrix);
+  if(seasonal){
+   const state=sources[i%sources.length].leafSeason;
+   values[i]=state?.retention??1;
+   far.setColorAt(i,new T.Color('#ffffff').lerp(new T.Color(state?.pigment??'#ffffff'),state?.tint??0));
+  }
+ }
+ if(seasonal){
+  far.geometry.setAttribute('larchState',new T.InstancedBufferAttribute(values,1));
+  // Each spray row has three vertices. Keep the branch axis visible as the needles thin.
+  const pos=far.geometry.getAttribute('position'),rib=new Float32Array(pos.count*3);
+  for(let i=0;i<pos.count;i++){
+   const center=i-i%3+1;rib.set([pos.getX(center),pos.getY(center),pos.getZ(center)],i*3);
+  }
+  far.geometry.setAttribute('boughAxis',new T.BufferAttribute(rib,3));
+  const material=far.material,previous=material.onBeforeCompile;
+  material.onBeforeCompile=function(shader,renderer){
+   previous.call(this,shader,renderer);
+   shader.vertexShader='attribute float larchState;attribute vec3 boughAxis;varying float farSeason;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
+    farSeason=larchState;
+    vec3 transformed=mix(boughAxis,position,max(.025,larchState));`);
+   shader.fragmentShader='varying float farSeason;\n'+shader.fragmentShader.replace('#include <alphatest_fragment>',`
+    if(farSeason<.03){diffuseColor=vec4(.15,.11,.08,1.);}
+    #include <alphatest_fragment>`);
+  };
+  material.customProgramCacheKey=()=>'seasonal-boreal-sprays-v1';
+ }
+ far.computeBoundingSphere();far.receiveShadow=false;scene.add(far);
  return()=>{scene.remove(mesh,far);mesh.geometry.dispose();(mesh.material as T.Material).dispose();far.geometry.dispose();(far.material as T.Material).dispose();};
 }
 

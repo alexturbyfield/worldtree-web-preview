@@ -15,7 +15,11 @@ export function brushTexture(kind:'bark'|'foliage') {
   const texture=new THREE.DataTexture(data,size,size,THREE.RGBAFormat);texture.colorSpace=THREE.SRGBColorSpace;texture.wrapS=texture.wrapT=THREE.RepeatWrapping;texture.magFilter=texture.minFilter=THREE.LinearFilter;texture.needsUpdate=true;return texture;
 }
 /** Growth-form material families, not claims of measured species bark. One shared atlas. */
-export function treeBarkStyle(presetId:string){
+export function treeBarkStyle(presetId:string,scientificName?:string|null){
+  const name=scientificName??batchSpecies[presetId]?.scientificName??'';
+  if(/^(Betula|Prunus) |^Populus tremuloides$/.test(name))return 3;
+  if(/^(Fagus|Carpinus|Angophora|Ficus|Adansonia) |^Acer palmatum$|^Eucalyptus (saligna|camaldulensis)$/.test(name))return 2;
+  if(/^(Pinus|Larix|Picea) /.test(name))return 1;
   presetId=batchSpecies[presetId]?.habit?.seedPreset??presetId;
   if(/^(adansonia-|angophora-costata|fagus-sylvatica|ficus-|rhizophora-mucronata)/.test(presetId))return 2;
   return /^(birch|silver-birch|aspen)$/.test(presetId)?3:/^(ponderosa|pine)$/.test(presetId)?1:/^(avicennia|red-mangrove|stilt-mangrove|cacao|rubber|cecropia|pandanus|acai|baobab)$/.test(presetId)?2:0;
@@ -86,21 +90,23 @@ export function crownGeometry(needle:boolean,variant:number,far:boolean,mobile:b
   geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));geometry.computeBoundingSphere();return geometry;
 }
 /** Smooth ring normals, longitudinal brush UVs and warm/cool bark vertex pigment. */
-export function paintedWoodGeometry(trees:{model:TreeModel;position:Point;rotation:number}[],far:boolean,mobile:boolean,polished=true){
+export function paintedWoodGeometry(trees:{model:TreeModel;position:Point;rotation:number;scientificName?:string|null;exposedTwigs?:boolean}[],far:boolean,mobile:boolean,polished=true){
   const positions:number[]=[],normals:number[]=[],uvs:number[]=[],colors:number[]=[],orders:number[]=[],faces:{end:number;treeIndex:number}[]=[];
   const baseSides=far?4:mobile?5:7,up=new THREE.Vector3(0,1,0);
-  trees.forEach(({model,position,rotation},treeIndex)=>{
+  trees.forEach(({model,position,rotation,scientificName,exposedTwigs},treeIndex)=>{
+    const barkStyle=treeBarkStyle(model.presetId,scientificName);
     const cosine=Math.cos(rotation),sine=Math.sin(rotation),paint=model as PaintedTree;
     const design=batchSpecies[model.presetId],emergent=design?.emergent,sides=emergent?(far?12:24):baseSides,unit=emergent?(model.segments[0]?.r0??design.trunk)/design.trunk:1,baseY=model.segments[0]?.a[1]??0;
     const rootRand=randomSource(model.seed+'|integrated-buttresses|'+model.presetId),phase=rootRand()*Math.PI*2;
     const buttresses=emergent?Array.from({length:emergent.buttressCount},(_,i)=>({angle:phase+i*Math.PI*2/emergent.buttressCount+(rootRand()-.5)*.22,width:.17+rootRand()*.08,strength:.78+rootRand()*.3})):[];
     const flare=(angle:number,y:number)=>{if(!emergent)return 0;const t=Math.max(0,Math.min(1,(y-baseY)/(emergent.buttressHeight*unit)));let sum=0;for(const root of buttresses){const d=Math.atan2(Math.sin(angle-root.angle),Math.cos(angle-root.angle));sum+=root.strength*Math.exp(-d*d/(root.width*root.width));}return emergent.buttressReach*unit*Math.pow(1-t,2)*sum;};
-    const pigment=new THREE.Color(paint.palette?.bark??'#96745f'),shade=new THREE.Color('#6e6a74'),warm=new THREE.Color('#c8a077');
+    const namedBark=scientificName&&batchSpecies[scientificName.toLowerCase().replaceAll(' ','-')]?.bark;
+    const pigment=new THREE.Color(namedBark||paint.palette?.bark||'#82796b'),shade=new THREE.Color('#6e6a74'),warm=new THREE.Color('#c8a077');
     const same=(a:Point,b:Point)=>a.every((v,i)=>Math.abs(v-b[i])<1e-6);
     const direction=(s:typeof model.segments[number])=>new THREE.Vector3(...s.b).sub(new THREE.Vector3(...s.a)).normalize();
     let pathLength=0;
     for(const [segmentIndex,segment] of model.segments.entries()){
-      if(far&&segment.depth>1)continue;
+      if(far&&segment.depth>(exposedTwigs?2:1))continue;
       const previous=model.segments[segmentIndex-1],next=model.segments[segmentIndex+1];
       const linked=(s:typeof segment|undefined,head:boolean)=>!!s&&s.depth===segment.depth&&s.pathId===segment.pathId&&same(head?s.b:segment.b,head?segment.a:s.a);
       if(!linked(previous,true))pathLength=0;
@@ -117,7 +123,7 @@ export function paintedWoodGeometry(trees:{model:TreeModel;position:Point;rotati
         const radial=new THREE.Vector3(Math.cos(angle),0,Math.sin(angle)),n=rooted?new THREE.Vector3(rootRadius*Math.cos(angle)+da*Math.sin(angle),-rootRadius*dy,rootRadius*Math.sin(angle)-da*Math.cos(angle)).normalize().applyQuaternion(frame):radial.clone().applyQuaternion(frame),v=radial.multiplyScalar(rootRadius).applyQuaternion(frame).add(center);
         positions.push(v.x*cosine-v.z*sine+position[0],v.y+position[1],v.x*sine+v.z*cosine+position[2]);
         normals.push(n.x*cosine-n.z*sine,n.y,n.x*sine+n.z*cosine);
-        if(polished)uvs.push((treeBarkStyle(model.presetId)+.008+side/ringSides*.984)/4,(pathLength+segmentLength*fraction)*.23);
+        if(polished)uvs.push((barkStyle+.008+side/ringSides*.984)/4,(pathLength+segmentLength*fraction)*.23);
         else uvs.push(side/ringSides,center.y*.23);
         orders.push(segment.role==='root'?-1:segment.color?4:segment.depth);
         const t=Math.max(0,Math.min(1,center.y/model.parameters.height));

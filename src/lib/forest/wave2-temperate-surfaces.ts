@@ -53,7 +53,8 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
     const phase=(hashSeed(plan.seed+'|fallen-pine-bark')%1000)/31;
     for(let i=0;i<count;i++)profile.set([3,0,phase,0],i*4);
    }else for(const face of mesh.userData.faces as {end:number;treeIndex:number}[]){const tree=byIndex.get(face.treeIndex);if(!tree)continue;const end=Math.min(count,face.end*3),phase=(hashSeed(tree.seed+'|bark')%1000)/31;
-    const barkKind=piedmont&&tree.species.scientificName?.startsWith('Pinus ')?3:genus(tree);
+    const species=tree.species.scientificName??'';
+    const barkKind=piedmont&&species.startsWith('Pinus ')?3:genus(tree)||(species&&!species.startsWith('Quercus ')?4:0);
     for(let i=first;i<end;i++)profile.set([barkKind,tree.position[1],phase,mesh===roots?1:0],i*4);first=end;
    }
    geometry.setAttribute('twBarkProfile',new T.Float32BufferAttribute(profile,4));diagnostics.woodBatches++;
@@ -81,11 +82,11 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
      float twGroove=1.-smoothstep(.28,.46,twBroad);
      float twBirch=1.-step(.35,abs(twProfile.x-1.));
      float twBeech=1.-step(.35,abs(twProfile.x-2.));
-     vec3 twOak=mix(vec3(.075,.052,.033),vec3(.43,.32,.21),smoothstep(.18,.78,twFine*.22+twBroad*.78))*(1.-twGroove*.56);
+     vec3 twOak=mix(vec3(.068,.058,.048),vec3(.31,.274,.231),smoothstep(.18,.78,twFine*.22+twBroad*.78))*(1.-twGroove*.56);
      // Smooth bark still has meso-scale weathering, shallow scars and pale
      // lichen; do not give beech oak's deep longitudinal fissures.
      float twMottle=twNoise(vec2(twUv.x*7.+twSeed,twY*2.7));
-     vec3 twBeechColor=mix(vec3(.17,.16,.13),vec3(.46,.47,.38),smoothstep(.23,.75,twBroad*.38+twMottle*.62));
+     vec3 twBeechColor=mix(vec3(.16,.157,.151),vec3(.43,.427,.398),smoothstep(.23,.75,twBroad*.38+twMottle*.62));
      float twLichen=smoothstep(.68,.84,twMottle)*smoothstep(.35,.65,twFine);
      twBeechColor=mix(twBeechColor,vec3(.48,.49,.36),twLichen*.65);
      vec2 twCell=floor(vec2(twUv.x*23.+twSeed,twY*8.));
@@ -99,8 +100,13 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
      twBark=mix(twBark,vec3(.12,.18,.065),twMoss);
      twBark=mix(twBark,twOak*.72+vec3(.018,.026,.012),twProfile.w*.80);
      float twBarkRelief=(twBroad*.85+twFine*.15)*(1.-twBirch*.75-twBeech*.70)*.035;
+     // Other species use their authored bark pigment and matching atlas tile.
+     if(twProfile.x>3.5){
+       twBark=vColor.rgb*diffuseColor.rgb*(.92+.12*twMottle);
+       twBarkRelief=.003*twFine;
+     }
      ${piedmont?`
-     if(twProfile.x>2.5){
+     if(abs(twProfile.x-3.)<.35){
        // World-scaled plates and finer cracks keep their detail close to the camera.
        float along=dot(twWorld.xz,vec2(.77,.64));
        float across=dot(twWorld.xz,vec2(-.64,.77));

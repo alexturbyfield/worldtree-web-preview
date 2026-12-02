@@ -11,7 +11,7 @@ export interface SceneSpecies {
   id:string;scientificName:string|null;commonName:string;confidence:string;
   evidenceLevel:string;origin:string;sources:string[];visual:VisualMapping & {atelierStudy?:string;dedicatedStudy?:string};
 }
-export interface SceneTree {id:string;index:number;species:SceneSpecies;seed:string;appearanceSeed?:string;revision:number;position:Point;rotation:number;model:TreeModel;foliageCards?:FoliageCard[];canopy?:Canopy;studio?:StudioStudy;sizeScale?:number}
+export interface SceneTree {leafSeason?:import('./season').CanopySeason;id:string;index:number;species:SceneSpecies;seed:string;appearanceSeed?:string;revision:number;position:Point;rotation:number;model:TreeModel;foliageCards?:FoliageCard[];canopy?:Canopy;studio?:StudioStudy;sizeScale?:number}
 export interface SceneRecipe {
   schemaVersion:'0.1.0';botanicalArea?:VegetationProfile['botanicalArea'];location:VegetationProfile['location']|null;ecoregion:VegetationProfile['geography'];
   habitat:VegetationHabitat;seed:string;environment:VegetationProfile['environment'];
