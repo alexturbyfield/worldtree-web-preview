@@ -16,6 +16,7 @@ import type {SceneRecipe} from './recipe';
 import {terrainHeight} from './recipe';
 import {readSeason,seasonTrees,keepsLeaf} from './season';
 import {mountSeasonLitter} from './season-litter';
+import {bindBarkGrowth,branchMoss,installSurfaceGrowth,mountTerrainGrowth,surfaceGrowthProfile} from './surface-growth';
 import {mountTimeOfDay,readTimeOfDay} from './time-of-day';
 import {mountSceneWeather} from './scene-weather';
 import {readWeather} from './weather-settings';
@@ -145,6 +146,8 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const polishedWood=new URLSearchParams(location.search).get('treeWood')!=='legacy';
   const bark=prairieFinish?prairieBarkTexture():polishedWood?treeBarkTexture():brushTexture('bark'),woodMaterial=new THREE.MeshStandardMaterial({map:bark,bumpMap:prairieFinish||!polishedWood?null:bark,bumpScale:.024,vertexColors:true,roughness:1,wireframe:options.debug==='wireframe'});
   grade(woodMaterial,'wood');
+  const surfaceGrowth=lab||pinnedReference?undefined:surfaceGrowthProfile(recipe);
+  if(surfaceGrowth)installSurfaceGrowth(woodMaterial,surfaceGrowth,'wood');
   const pickables:THREE.Object3D[]=[],lods:THREE.Group[]=[],cardCounts:number[]=[];
   const debugSkeleton=options.debug==='skeleton';
   const foliageResources:ReturnType<typeof canopyBillboardMaterial>[]=[];
@@ -163,9 +166,14 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
       exposedTwigs:!prairieFinish&&!!t.leafSeason&&t.leafSeason.retention<.75&&Math.hypot(t.position[0]-camera.position.x,t.position[2]-camera.position.z)<48,
       model:{...t.model,segments:t.model.segments.filter(segment=>segment.depth===0||(t.studio&&segment.depth<=(alpine&&Math.hypot(t.position[0]-alpine.alpinePlan.camera.position[0],t.position[2]-alpine.alpinePlan.camera.position[2])>60?1:2))||(t.model.presetId==='acacia'&&segment.depth<=2)||(segment.depth===1&&canopies[i].controls.branchExposure>.28)||(segment.depth>1&&canopies[i].controls.branchExposure>.7))},position:t.position,rotation:t.rotation}));
     const {geometry,faces}=paintedWoodGeometry(woodInputs,far,mobile,polishedWood);
+    if(surfaceGrowth)bindBarkGrowth(geometry,faces,recipe.trees);
     if(prairieFinish)prairieWoodUV(geometry,woodInputs,far,mobile);
     faces.forEach(face=>{face.treeIndex=recipe.trees[face.treeIndex].index;});
     const wood=new THREE.Mesh(geometry,woodMaterial);wood.castShadow=true;wood.receiveShadow=polishedWood;wood.userData.faces=faces;group.add(wood);pickables.push(wood);
+    if(!far&&!performanceMode&&surfaceGrowth&&surfaceGrowth.moss>=.9){
+      const shoots=branchMoss(woodInputs,camera.position,recipe.seed);
+      if(shoots)group.add(shoots);
+    }
     let libraryCards=0;
     for(const [id,trees] of libraryGroups){
       const resource=libraryFoliageBatch(trees,id,recipe.appearanceSeed,mobile,far||performanceMode,options.debug==='wireframe',libraryMaterials.get(id));
@@ -204,6 +212,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   if(experiment.hero&&diagnosticFoliage){const diag=new THREE.Group();diag.name='tree-study-diagnostics';diag.visible=false;const geometry=paintedWoodGeometry([{model:experiment.hero.model,position:experiment.hero.position,rotation:experiment.hero.rotation}],false,mobile,polishedWood).geometry,branch=new THREE.Mesh(geometry,woodMaterial);branch.name='tree-study-branches';diagnosticFoliage.name='tree-study-foliage';diag.add(branch,diagnosticFoliage);scene.add(diag);}
   if(alpine)scene.userData.alpineSetLOD=(far:boolean)=>lods.forEach((g,i)=>g.visible=far?i===1:i===0);
   const disposeLitter=lab||fixedReference?undefined:mountSeasonLitter(scene,recipe,season.phase);
+  if(surfaceGrowth)mountTerrainGrowth(scene,surfaceGrowth);
   const timeOfDay=lab?'original':readTimeOfDay(location.search);
   const hero=scene.userData.recipeEye as CameraView|undefined;
   const opening=hero?new THREE.Vector3(...hero.target).sub(new THREE.Vector3(...hero.position)):controls.target.clone().sub(camera.position);
