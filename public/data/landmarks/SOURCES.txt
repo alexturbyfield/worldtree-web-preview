@@ -1,0 +1,16 @@
+milford-height.bin is a 241 × 241 little-endian Int16 grid, sampled clockwise
+285° from north over 18 km around -44.667981, 167.925167. Values are meters.
+
+Mapzen/AWS Terrain Tiles · Terrarium, zoom 12
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+New Zealand coverage includes NZ elevation sources from Land Information New
+Zealand. See Terrain Tiles attribution for source licensing and terms.
+
+Marine cells and visible near-coast elevation artifacts corrected using
+OpenStreetMap coastline ways 481296843, 481296842, and 99446863.
+© OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://api.openstreetmap.org/api/0.6/map?bbox=167.823,-44.691,167.954,-44.601
+Retrieved 2026-12-02. The original data remains available from these providers.
+Regenerate with scripts/landmarks/import-milford.py --coastline-xml <extract>.

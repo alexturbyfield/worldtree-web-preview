@@ -1,6 +1,7 @@
 import {resolveAutomaticEnvironment,type AutomaticDecision,type BoundedContext} from './bounded-resolver';
 import {resolveGeographicPilot,type GeographicPilot,type RegionalRecipeSelection} from './geographic-pilot';
 import catalog from './environment-registry.json';
+import {activeLandmark,type LandmarkProfile} from './landmarks/registry';
 import {parseSceneQuery,sceneQuery} from './query';
 
 export interface EnvironmentEntry {
@@ -14,7 +15,7 @@ export const environmentRegistry:readonly EnvironmentEntry[]=catalog.entries as 
 export const environmentById=(id:string)=>environmentRegistry.find(e=>e.id===id);
 export const referenceSceneUrl=(id:string)=>{const entry=environmentById(id);if(!entry)throw Error('Unknown reference scene');const p=new URLSearchParams(entry.reference.params);p.set('referenceScene',id);return '/explore?'+p;};
 export interface EnvironmentContext extends BoundedContext {location:{lat:number;lon:number}|null;ecoregion:{ECO_ID:number;BIOME_NUM:number;REALM:string}|null;renderMode?:string;sandscape?:import('../mapped-sandscapes').MappedSandscape}
-export interface EnvironmentRoute {kind:'profile'|'alpine'|'wave'|'generic'|'diagram';adapter:string;sceneId:string|null;variant?:'original'|'rebuild';pilot?:GeographicPilot;regional?:RegionalRecipeSelection}
+export interface EnvironmentRoute {kind:'profile'|'alpine'|'wave'|'generic'|'diagram';adapter:string;sceneId:string|null;variant?:'original'|'rebuild';pilot?:GeographicPilot;regional?:RegionalRecipeSelection;landmark?:LandmarkProfile}
 export interface EnvironmentSelectionManifest {
  schemaVersion:1;requestedReference:string|null;selectedScene:{id:string;name:string;version:string}|null;
  route:EnvironmentRoute;mode:'reference'|'legacy-study'|'geographic'|'generic'|'pilot'|'automatic';pilot:GeographicPilot|null;regional:RegionalRecipeSelection|null;automatic:AutomaticDecision|null;
@@ -38,6 +39,11 @@ function legacyRoute(r:EnvironmentContext,q:URLSearchParams):EnvironmentRoute{
 function normalizedSettings(search:string){const q=new URLSearchParams(search),normalized=new URLSearchParams(sceneQuery(parseSceneQuery(q))),seen=new Set<string>();for(const [key,value]of q){if(seen.has(key))throw Error('Repeated scene parameters are not a pinned checkpoint');seen.add(key);if(key!=='referenceScene'&&key!=='autoEnvironment'&&key!=='timeOfDay'&&key!=='weather'&&key!=='waterfront'&&!['season','lightEffects','mountains','cameraHeading','observerElevation','month','mountainScaleExaggeration'].includes(key)&&!CORE_KEYS.includes(key))normalized.set(key,value);}normalized.sort();return normalized.toString();}
 export function resolveEnvironmentSelection(r:EnvironmentContext,search:string):EnvironmentSelectionManifest{
  const q=new URLSearchParams(search),requested=q.get('referenceScene'),reference=requested?environmentById(requested):undefined,notices:string[]=[];
+ const landmark=r.renderMode==='diagram'?undefined:activeLandmark(r.location,search);
+ if(landmark)return {schemaVersion:1,route:{kind:'wave',adapter:'landmark',sceneId:null,landmark},
+  mode:'geographic',requestedReference:null,selectedScene:{id:landmark.id,name:landmark.name,version:'v1'},
+  checkpoint:null,pilot:null,regional:null,automatic:null,vegetationCoverage:'adapter-generated',individualInspection:false,
+  referenceLocation:{lat:landmark.lat,lon:landmark.lon},evidence:landmark.confidence,limits:[landmark.confidence],notices:[]};
  let route=legacyRoute(r,q),automatic=resolveAutomaticEnvironment(r,search);
  const pilotResult=resolveGeographicPilot(r,search);
  if(q.has('geographicPilot')){route=pilotResult.pilot?{kind:'wave',adapter:pilotResult.pilot.site.family,sceneId:null,variant:['mangrove','desert','flooded'].includes(pilotResult.pilot.site.family)?'rebuild':'original',pilot:pilotResult.pilot}:geographicRoute(r);if(pilotResult.reason)notices.push(pilotResult.reason);}

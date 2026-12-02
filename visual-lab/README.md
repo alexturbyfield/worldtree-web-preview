@@ -347,3 +347,7 @@ Load permanent rules, reusable skills/grammar and task-specific evidence. Critiq
 ## Botanical fidelity
 
 The [species queue and current review checkpoint](tree-refinement/progress.md) connect catalogue evidence, Tree Atelier studies and human decisions.
+
+## Natural landmark studies
+
+[Landmark reconstruction workflow and progress](landmarks/README.md) records photographed subjects, shot selection, 3D parameters, evaluated captures and human approval separately. Open /landmarks for the gallery and reference comparisons.

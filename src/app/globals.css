@@ -19,3 +19,17 @@
  .map-wrap{flex:none;height:340px;min-height:340px}
  .ground-layers{max-height:none;overflow:visible;overscroll-behavior:auto}
 }
+
+.landmark-pin{display:grid;justify-items:center;gap:2px;width:90px;padding:0;background:none;border:0;cursor:pointer;color:#ecf5e9}
+.landmark-pin img,.landmark-discovery img{display:block;border:2px solid #ede1ba;border-radius:50%;object-fit:cover;box-shadow:0 2px 8px #172b22a0}
+.landmark-pin img{width:48px;height:48px;background:#263e36}
+.landmark-pin span{padding:2px 5px;background:#223b30e8;border-radius:8px;font-size:10px;font-weight:650;line-height:1.15}
+.landmark-map-card{display:grid;gap:4px;color:#20372a}
+.landmark-map-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px}
+.landmark-map-card a{color:#2b5c44;font-weight:700}
+.landmark-discovery{position:absolute;z-index:4;top:64px;right:12px;display:grid;gap:6px;max-width:190px}
+.landmark-discovery button,.landmark-discovery-link{background:#172d26ed;color:#f4f0e1;border:1px solid #9bac9266;border-radius:8px;padding:5px 8px;text-decoration:none;font-size:12px}
+.landmark-discovery-link{display:flex;align-items:center;gap:8px}
+.landmark-discovery-link span{display:grid;gap:3px}
+.landmark-discovery-link small{color:#cddacf}
+@media(max-width:600px){.landmark-pin{width:64px}.landmark-pin img{width:40px;height:40px}.landmark-discovery{top:53px;max-width:154px}}

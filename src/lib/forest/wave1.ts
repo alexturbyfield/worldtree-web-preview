@@ -1,3 +1,4 @@
+import {landmarkStudy} from './landmarks/study';
 import {mappedSandscapeStudy} from './mapped-sandscape-study';
 import {placeOpenTrees} from './open-tree-placement';
 import {openTreeLimit} from './open-tree-policy';
@@ -22,6 +23,7 @@ import {composeGeorgiaPineStand,mountGeorgiaGroveFloor,planGeorgiaPineStand} fro
 /** Opt-in presentation only; RESOLVE gate cannot be bypassed by a query string. */
 export function wave1Study(recipe:SceneRecipe,search:string,route:EnvironmentRoute=resolveEnvironmentSelection(recipe,search).route){
  if(route.kind!=='wave')return;
+ if(route.landmark)return landmarkStudy(route.landmark);
  if(route.adapter==='mapped-sandscape'&&recipe.sandscape)return mappedSandscapeStudy;
  const regional=route.regional??route.pilot;
  const georgiaStand=planGeorgiaPineStand(recipe,route.regional,search);

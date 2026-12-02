@@ -37,6 +37,7 @@ import type {BenchmarkResult,CameraView,RenderOptions,RenderStats} from './rende
 export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick:(index:number|null)=>void,onStats:(stats:RenderStats)=>void,onError:(message:string)=>void,view?:CameraView,options:RenderOptions&{environment?:false|EnvironmentOptions}={}) {
   const expansionPickSources=new URLSearchParams(location.search).has('expansion')?new Map(recipe.trees.map(t=>[t.id,t.index])):undefined;
   const environmentSelection=resolveEnvironmentSelection(recipe,location.search);
+  const landmark=environmentSelection.route.landmark;
   const alpineOptions=environmentSelection.route.kind==='alpine'?readAlpineOptions(location.search,recipe.seed):undefined,alpine=alpineOptions?alpineSceneRecipe(recipe,alpineOptions):undefined;if(alpine)recipe=alpine;
   const wave=alpine?undefined:wave1Study(recipe,location.search,environmentSelection.route);if(wave)recipe=wave.compose(recipe);
   if(expansionPickSources&&wave&&['boreal','temperate','tundra','mediterranean'].includes(wave.id)){
@@ -48,7 +49,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     const inspection=composeBiomeEncounter(recipe,biome);recipe={...inspection,encounter:{...inspection.encounter!,camera:'inspection'}} as BiomeRecipe;
   }
   const start=performance.now(),lab=!!options.lab,coarse=matchMedia('(pointer: coarse)').matches||host.clientWidth<600;
-  const waterfront=lab?'original':readWaterfront(location.search);
+  const waterfront=lab||landmark?'original':readWaterfront(location.search);
   const pinnedReference=!!environmentSelection.requestedReference&&!!environmentSelection.checkpoint?.exactSettings;
   const renderer=new THREE.WebGLRenderer({antialias:!lab&&!pinnedReference,powerPreference:'low-power'});
   const gl=renderer.getContext(),debugInfo=gl.getExtension('WEBGL_debug_renderer_info');
@@ -62,13 +63,17 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
   renderer.domElement.setAttribute('aria-label','Interactive painterly trees. Drag to orbit, pinch to zoom, tap a tree to inspect.');renderer.domElement.setAttribute('role','img');host.appendChild(renderer.domElement);
   const scene=new THREE.Scene();scene.userData.environmentSelection=environmentSelection;scene.background=new THREE.Color(lab?'#e3e9dd':'#dde7de');scene.fog=new THREE.Fog(lab?'#e3e9dd':'#dde7de',lab?110:95,lab?260:230);
-  const camera=new THREE.PerspectiveCamera(lab?38:47,1,.2,alpine?3500:wave?2500:waterfront==='ocean'?1150:waterfront==='lake'?650:350),controls=new OrbitControls(camera,renderer.domElement);
+  const camera=new THREE.PerspectiveCamera(lab?38:47,1,landmark&&landmark.scale>10000?1:.2,landmark?landmark.scale*2.8:alpine?3500:wave?2500:waterfront==='ocean'?1150:waterfront==='lake'?650:350),controls=new OrbitControls(camera,renderer.domElement);
   const specimen=lab?options.specimen:undefined;
   const model=specimen??recipe.trees[0]?.model,treeHeight=model?.dimensions.height??18;
   camera.position.set(...(lab?[treeHeight*1.05,treeHeight*.65,treeHeight*1.5]:[58,39,70]) as [number,number,number]);
   controls.target.set(0,lab?treeHeight*.43:9,0);controls.enableDamping=true;controls.dampingFactor=.1;controls.minDistance=lab?.8:12;controls.maxDistance=lab?90:175;controls.maxPolarAngle=Math.PI*.49;controls.minPolarAngle=.08;
   controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
-  if(wave){controls.maxDistance=900;controls.maxPolarAngle=Math.PI*.6;view??=new URLSearchParams(location.search).get('camera')==='inspection'?{position:[70,50,85],target:[0,1,-25]}:wave.camera(recipe);}
+  if(wave){controls.minDistance=landmark?1.2:controls.minDistance;controls.maxDistance=landmark?landmark.scale*.85:900;controls.maxPolarAngle=Math.PI*.6;const hero=wave.camera(recipe);
+    const offset=landmark?Math.min(150,Math.max(8,landmark.scale*.026)):0;
+    view??=new URLSearchParams(location.search).get('camera')==='inspection'?
+      landmark?{position:[hero.position[0]+offset,hero.position[1]+offset*.48,hero.position[2]+offset*.71],target:hero.target}:
+      {position:[70,50,85],target:[0,1,-25]}:hero;}
   if(alpine){controls.maxDistance=1600;controls.maxPolarAngle=Math.PI*.65;view??=new URLSearchParams(location.search).get('camera')==='inspection'?alpine.alpinePlan.inspection:alpine.alpinePlan.camera;}
   view??=(recipe as BiomeRecipe).biomeVisualId==='amazon'&&rainforestV4()&&(recipe as BiomeRecipe).encounter?.camera==='inspection'?{position:[50,46,60],target:[-2,7,-12]}:encounterCamera(recipe as EncounterRecipe);
   if(view){camera.position.set(...view.position);controls.target.set(...view.target);}
@@ -146,7 +151,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const polishedWood=new URLSearchParams(location.search).get('treeWood')!=='legacy';
   const bark=prairieFinish?prairieBarkTexture():polishedWood?treeBarkTexture():brushTexture('bark'),woodMaterial=new THREE.MeshStandardMaterial({map:bark,bumpMap:prairieFinish||!polishedWood?null:bark,bumpScale:.024,vertexColors:true,roughness:1,wireframe:options.debug==='wireframe'});
   grade(woodMaterial,'wood');
-  const surfaceGrowth=lab||pinnedReference?undefined:surfaceGrowthProfile(recipe);
+  const surfaceGrowth=lab||pinnedReference||landmark?undefined:surfaceGrowthProfile(recipe);
   if(surfaceGrowth)installSurfaceGrowth(woodMaterial,surfaceGrowth,'wood');
   const pickables:THREE.Object3D[]=[],lods:THREE.Group[]=[],cardCounts:number[]=[];
   const debugSkeleton=options.debug==='skeleton';
@@ -217,12 +222,13 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const hero=scene.userData.recipeEye as CameraView|undefined;
   const opening=hero?new THREE.Vector3(...hero.target).sub(new THREE.Vector3(...hero.position)):controls.target.clone().sub(camera.position);
   const disposeTimeOfDay=mountTimeOfDay(scene,renderer,sun,fill,opening,timeOfDay);
-  const weatherPreset=lab?'original':readWeather(location.search,recipe);
+  const requestedWeather=readWeather(location.search,recipe);
+  const weatherPreset=lab||(landmark&&!landmark.weather.includes(requestedWeather))?'original':requestedWeather;
   const weather=mountSceneWeather(scene,renderer,sun,fill,opening,weatherPreset,recipe.seed,mobile);
   const waterPlan=shore??(wave?.id==='mapped-sandscape'?mappedSandscapeWater(recipe):undefined);
   const water=waterPlan?mountWaterfront(scene,waterPlan,mobile,!matchMedia('(prefers-reduced-motion: reduce)').matches):undefined;
   const sceneParams=new URLSearchParams(location.search);
-  const geographicView=!recipe.sandscape&&!lab && options.environment!==false && (foundations||sceneParams.get('encounter')==='1'||sceneParams.has('autoEnvironment')||sceneParams.get('mountains')==='on')
+  const geographicView=!landmark&&!recipe.sandscape&&!lab && options.environment!==false && (foundations||sceneParams.get('encounter')==='1'||sceneParams.has('autoEnvironment')||sceneParams.get('mountains')==='on')
     && mountainMode(sceneParams,!!environmentSelection.checkpoint?.exactSettings,foundations)==='on';
   if(geographicView&&!view&&!authoredShoreView){
     camera.position.fromArray(shoreView.position);controls.target.fromArray(shoreView.target);
@@ -235,7 +241,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   const windEnabled=(recipe.wind??true)&&(allCards.length>0||libraryGroups.size>0)&&!debugSkeleton&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
   const buildMs=performance.now()-start;
   let measurement:{start:number;previous:number;intervals:number[];cpu:number[];resolve:(r:BenchmarkResult|null)=>void}|null=null;
-  renderer.debug.onShaderError=()=>{stopped=true;measurement?.resolve(null);measurement=null;onError('The painterly material could not compile on this graphics driver. Use the Diagram renderer to try the original simpler material.');};
+  renderer.debug.onShaderError=(context,_program,vertex,fragment)=>{if(process.env.NODE_ENV!=="production")console.error(context.getShaderInfoLog(vertex),context.getShaderInfoLog(fragment));stopped=true;measurement?.resolve(null);measurement=null;onError('The painterly material could not compile on this graphics driver. Use the Diagram renderer to try the original simpler material.');};
+  const direction=new THREE.Vector3();
+  const northOffset=landmark?landmark.heading-Math.atan2(landmark.camera.target[0]-landmark.camera.position[0],
+    landmark.camera.position[2]-landmark.camera.target[2])*180/Math.PI:Number(sceneParams.get('cameraHeading')??0);
   const change=()=>{dirty=true;};controls.addEventListener('change',change);
   let fitted=false;
   const resize=()=>{if(!host.clientWidth||!host.clientHeight)return;camera.aspect=host.clientWidth/host.clientHeight;camera.updateProjectionMatrix();renderer.setSize(host.clientWidth,host.clientHeight);
@@ -287,7 +296,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     if(far!==lastFar){renderer.shadowMap.needsUpdate=true;lastFar=far;}
     mountains?.updateHeading();
     const now=performance.now(),renderStart=now;if(lightingEffects)lightingEffects.render();else renderer.render(scene,camera);reportReferenceView();if(stopped)return;const cpu=performance.now()-renderStart;frameCount++;
-    if(now-lastReport>180||frameCount===1||reportedMountainStatus!==scene.userData.mountains?.status){reportedMountainStatus=scene.userData.mountains?.status;lastReport=now;onStats({mountains:scene.userData.mountains,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,quality,lod:far?'distant':'detailed',frames:frameCount,camera:camera.position.toArray().map(n=>n.toFixed(2)).join(','),buildMs,renderCpuMs:cpu,geometries:renderer.info.memory.geometries,textureCount:renderer.info.memory.textures,foliageCards:cardCounts[far?1:0]??0,foliageMasses:clumpCounts[far?1:0]??0,wind:windEnabled,atlasSize:foliageResources[0]?`${foliageResources[0].atlas.width} × ${foliageResources[0].atlas.height}`:undefined});}
+    if(now-lastReport>180||frameCount===1||reportedMountainStatus!==scene.userData.mountains?.status){reportedMountainStatus=scene.userData.mountains?.status;lastReport=now;camera.getWorldDirection(direction);const heading=(Math.atan2(direction.x,-direction.z)*180/Math.PI+northOffset+720)%360;onStats({heading,mountains:scene.userData.mountains,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,quality,lod:far?'distant':'detailed',frames:frameCount,camera:camera.position.toArray().map(n=>n.toFixed(2)).join(','),buildMs,renderCpuMs:cpu,geometries:renderer.info.memory.geometries,textureCount:renderer.info.memory.textures,foliageCards:cardCounts[far?1:0]??0,foliageMasses:clumpCounts[far?1:0]??0,wind:windEnabled,atlasSize:foliageResources[0]?`${foliageResources[0].atlas.width} × ${foliageResources[0].atlas.height}`:undefined});}
     if(measurement){
       if(measurement.previous)measurement.intervals.push(now-measurement.previous);measurement.previous=now;measurement.cpu.push(cpu);
       if(now-measurement.start>=5000){
