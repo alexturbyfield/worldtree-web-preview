@@ -193,7 +193,7 @@ export function milford(group:T.Group,site:LandmarkProfile,seed:string,changed:(
     // Bowen Falls is on the north shore east of the main sightline. The
     // source is fixed in geography, not aimed arbitrarily into the hero view.
     const east=(167.9262033-167.925167)*111200*Math.cos(site.lat*Math.PI/180),north=(-44.665108+44.667981)*111200;
-    const heading=site.heading*Math.PI/180,x=Math.cos(heading)*east-Math.sin(heading)*north,z=-Math.sin(heading)*east-Math.cos(heading)*north;
+    const heading=285*Math.PI/180,x=Math.cos(heading)*east-Math.sin(heading)*north,z=-Math.sin(heading)*east-Math.cos(heading)*north;
     const start=new T.Vector3(x,Math.max(162,height(x,z)+3),z),end=new T.Vector3(x-31,.38,z+31);
     const bend=start.clone().lerp(end,.57).add(new T.Vector3(8,-6,13));
     const stream=new T.CatmullRomCurve3([start,bend,end]);

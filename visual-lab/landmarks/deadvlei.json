@@ -264,5 +264,90 @@
     "findings": "The pale pan, dead trees and orange ridge reproduce the key three-band composition. Branching and dune crest are local approximations and the vegetation-free distance reads spare.",
     "humanApproval": "pending",
     "decision": "retain for preview"
+  },
+  "imageComparison": {
+    "referencePalette": [
+      "#4676ca",
+      "#a1796e",
+      "#6392d6",
+      "#c6b1a0",
+      "#d0bcab",
+      "#455c9b",
+      "#a2a1a9"
+    ],
+    "renderPalette": [
+      "#d3864a",
+      "#c4baa6",
+      "#245c8a",
+      "#c6beab",
+      "#be7d4f",
+      "#446a91",
+      "#cba57f"
+    ],
+    "skyline": true,
+    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+  },
+  "measurements": {
+    "id": "deadvlei",
+    "seed": "73",
+    "width": 640,
+    "height": 360,
+    "readbackMs": 102.80000000074506,
+    "position": [
+      0,
+      2.300000000000008,
+      25
+    ],
+    "quaternion": [
+      0.026084454600650623,
+      0,
+      0,
+      0.9996597427265873
+    ],
+    "fov": 47,
+    "drawCalls": 5,
+    "triangles": 139284,
+    "renderInfo": {
+      "geometries": 5,
+      "textures": 3
+    },
+    "landmark": {
+      "id": "deadvlei",
+      "heading": 280,
+      "hero": "Clear dry-season daylight"
+    }
+  },
+  "candidateHistory": [
+    {
+      "id": "retained",
+      "preview": "/assets/landmarks/deadvlei.webp",
+      "capture": "../../artifacts/landmarks/deadvlei-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending"
+    }
+  ],
+  "geography": {
+    "center": [
+      -24.758,
+      15.2903
+    ],
+    "boundaryRadiusKm": 2.2,
+    "visibilityKm": 14,
+    "cameraHeadingEstimatedDegrees": 280,
+    "camera": {
+      "position": [
+        0,
+        2.3,
+        25
+      ],
+      "target": [
+        0,
+        7,
+        -65
+      ]
+    },
+    "confidence": "Pan coordinates and habitat are sourced. The approximate camera direction and tree silhouettes use photographic interpretation."
   }
 }

@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import type { Map as MapType } from 'maplibre-gl';
+import type {LandmarkProfile} from '@/lib/forest/landmarks/registry';
 import {installLandmarkMarkers} from './landmark-markers';
 import GroundLayers,{growthColors,type GroundLayer} from './GroundLayers';
 import {mossRichEcoregions,patchyGrowthBiomes,lichenGrowthBiomes} from '@/lib/forest/surface-growth';
@@ -9,12 +10,12 @@ import { biomeColors } from '@/lib/geography';
 import { catalog, places, type Place } from '@/lib/catalog';
 import { lookupMappedSandscape, mappedSandscapeFootprints, osmCopyright } from '@/lib/mapped-sandscapes';
 
-export default function WorldMap({ selected, onSelect, overlay, coverage, streets, landmarks, selectedLandmark }: {landmarks:boolean;selectedLandmark?:string|null;selected:Place;onSelect:(p:Place)=>void;overlay:boolean;coverage:boolean;streets:boolean}) {
+export default function WorldMap({ selected, onSelect, overlay, coverage, streets, landmarks, selectedLandmark, onLandmark }: {landmarks:boolean;selectedLandmark:string|null;onLandmark:(site:LandmarkProfile)=>void;selected:Place;onSelect:(p:Place)=>void;overlay:boolean;coverage:boolean;streets:boolean}) {
   const root=useRef<HTMLDivElement>(null), map=useRef<MapType|null>(null), marker=useRef<maplibregl.Marker|null>(null);
-  const callback=useRef(onSelect);
+  const callback=useRef(onSelect),landmarkCallback=useRef(onLandmark);
   const [groundLayer,setGroundLayer]=useState<GroundLayer>('trees');
   const [ready,setReady]=useState<MapType|null>(null), [error,setError]=useState('');
-  useEffect(()=>{callback.current=onSelect;},[onSelect]);
+  useEffect(()=>{callback.current=onSelect;landmarkCallback.current=onLandmark;},[onSelect,onLandmark]);
   useEffect(()=>{
     if(!root.current)return;
     let m:MapType;
@@ -47,7 +48,7 @@ export default function WorldMap({ selected, onSelect, overlay, coverage, street
     return ()=>{observer.disconnect();m.remove();map.current=null;};
   },[]);
   useEffect(()=>{if(!map.current)return;marker.current?.setLngLat([selected.lon,selected.lat]);map.current.flyTo({center:[selected.lon,Math.max(-85,Math.min(85,selected.lat))],zoom:Math.max(map.current.getZoom(),lookupMappedSandscape(selected.lat,selected.lon)?12:4.7),duration:850,essential:false});},[selected]);
-  useEffect(()=>ready&&landmarks?installLandmarkMarkers(ready,selectedLandmark):undefined,[ready,landmarks,selectedLandmark]);
+  useEffect(()=>ready&&landmarks?installLandmarkMarkers(ready,selectedLandmark,site=>landmarkCallback.current(site)):undefined,[ready,landmarks,selectedLandmark]);
   useEffect(()=>{ready?.setLayoutProperty('sandscapes','visibility',groundLayer==='trees'?'visible':'none');},[groundLayer,ready]);
   useEffect(()=>{ready?.setLayoutProperty('surface-growth','visibility',groundLayer==='growth'?'visible':'none');},[groundLayer,ready]);
   useEffect(()=>{if(!ready||!map.current)return;for(const id of ['ecoregions','boundaries'])map.current.setLayoutProperty(id,'visibility',groundLayer==='trees'&&(overlay||coverage)?'visible':'none');map.current.setPaintProperty('ecoregions','fill-color',coverage?['match',['get','coverageEvidence'],'verified_ecoregion','#184b3a','documented_regional_range','#4c8865','biome_realm_fallback','#d6b767','#a5acaf']:['match',['get','BIOME_NUM'],...Object.entries(biomeColors).flatMap(([k,v])=>[Number(k),v]),'#d8ded9'] as unknown as maplibregl.ExpressionSpecification);map.current.setLayoutProperty('coverage','visibility',coverage&&groundLayer==='trees'?'visible':'none');map.current.setLayoutProperty('streets','visibility',streets?'visible':'none');},[overlay,coverage,streets,ready,groundLayer]);

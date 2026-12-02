@@ -60,7 +60,7 @@ export class BranchBatch {
     geometry.setAttribute('color',new T.Float32BufferAttribute(this.colors,3));
     const mesh=new T.Mesh(geometry,new T.MeshStandardMaterial({vertexColors:true,roughness:1,side:T.DoubleSide}));
     mesh.name='landmark-hero-wood';mesh.castShadow=mesh.receiveShadow=true;
-    group.add(mesh);
+    group.add(mesh);return mesh;
   }
 }
 
@@ -103,7 +103,8 @@ export function earthMaterial(type:'stone'|'pan'|'sand'|'rockface'|'forest'|'sal
       ${type==='rockface'?`
         float fissure=landNoise(vec2((p.x+p.y*.3)*.9,landPoint.y*.031));
         float strata=sin(landPoint.y*1.11+landNoise(p*.04)*3.8);
-        diffuseColor.rgb*=.80+.27*fissure+.07*strata;
+        float strataDetail=1.-smoothstep(.23,1.7,length(fwidth(landPoint)));
+        diffuseColor.rgb*=.88+.15*fissure+.065*strata*strataDetail;
       `:''}`);
   };
   return material;

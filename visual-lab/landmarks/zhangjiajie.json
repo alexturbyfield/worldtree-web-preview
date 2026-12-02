@@ -257,5 +257,90 @@
     "findings": "The midground sightline and low veil survive orbit. Smooth rounded pillar walls and isolated canopy dots remain simplified compared with the fissured reference.",
     "humanApproval": "pending",
     "decision": "retain for preview"
+  },
+  "imageComparison": {
+    "referencePalette": [
+      "#242c20",
+      "#57738e",
+      "#36443a",
+      "#ada19a",
+      "#84898f",
+      "#7e7770",
+      "#595241"
+    ],
+    "renderPalette": [
+      "#9aaba8",
+      "#a07f56",
+      "#645135",
+      "#9c9b8b",
+      "#b7c2bf",
+      "#3d311f",
+      "#7c6f54"
+    ],
+    "skyline": false,
+    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+  },
+  "measurements": {
+    "id": "zhangjiajie",
+    "seed": "73",
+    "width": 640,
+    "height": 360,
+    "readbackMs": 314.5,
+    "position": [
+      -5.329070518200751e-15,
+      101.99999999999999,
+      43
+    ],
+    "quaternion": [
+      -0.10185796324265085,
+      -0.029436661573950067,
+      -0.003015368808323146,
+      0.9943587611271846
+    ],
+    "fov": 47,
+    "drawCalls": 6,
+    "triangles": 208678,
+    "renderInfo": {
+      "geometries": 6,
+      "textures": 3
+    },
+    "landmark": {
+      "id": "zhangjiajie",
+      "heading": 170,
+      "hero": "Humid daylight after fog"
+    }
+  },
+  "candidateHistory": [
+    {
+      "id": "retained",
+      "preview": "/assets/landmarks/zhangjiajie.webp",
+      "capture": "../../artifacts/landmarks/zhangjiajie-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending"
+    }
+  ],
+  "geography": {
+    "center": [
+      29.3776,
+      110.4324
+    ],
+    "boundaryRadiusKm": 12,
+    "visibilityKm": 40,
+    "cameraHeadingEstimatedDegrees": 170,
+    "camera": {
+      "position": [
+        0,
+        102,
+        43
+      ],
+      "target": [
+        8,
+        74,
+        -92
+      ]
+    },
+    "confidence": "Wulingyuan geography and landform are sourced. Individual pillar identities, positions and height ratios are interpreted from photographs."
   }
 }

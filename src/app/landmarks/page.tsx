@@ -1,13 +1,37 @@
 import Link from 'next/link';
-import {landmarkArtwork,landmarkCatalog,landmarkMapUrl,landmarkProfiles,landmarkUrl} from '@/lib/forest/landmarks/registry';
+import {landmarkArtwork,landmarkMapUrl,landmarkProfiles,landmarkUrl} from '@/lib/forest/landmarks/registry';
+import './scenic.css';
 import socotra from '../../../visual-lab/landmarks/socotra.json';
 import zhangjiajie from '../../../visual-lab/landmarks/zhangjiajie.json';
 import deadvlei from '../../../visual-lab/landmarks/deadvlei.json';
 import milford from '../../../visual-lab/landmarks/milford.json';
 import uyuni from '../../../visual-lab/landmarks/uyuni.json';
-import './scenic.css';
+import lencois from '../../../visual-lab/landmarks/lencois.json';
+import zhangye from '../../../visual-lab/landmarks/zhangye.json';
+import tsingy from '../../../visual-lab/landmarks/tsingy.json';
+import monument from '../../../visual-lab/landmarks/monument.json';
+import chocolate from '../../../visual-lab/landmarks/chocolate.json';
+import landmannalaugar from '../../../visual-lab/landmarks/landmannalaugar.json';
+import baobabs from '../../../visual-lab/landmarks/baobabs.json';
+import yakushima from '../../../visual-lab/landmarks/yakushima.json';
+import paine from '../../../visual-lab/landmarks/paine.json';
+import plitvice from '../../../visual-lab/landmarks/plitvice.json';
+import causeway from '../../../visual-lab/landmarks/causeway.json';
+import pamukkale from '../../../visual-lab/landmarks/pamukkale.json';
+import hoh from '../../../visual-lab/landmarks/hoh.json';
+import roraima from '../../../visual-lab/landmarks/roraima.json';
+import napali from '../../../visual-lab/landmarks/napali.json';
 
-const reports=[socotra,zhangjiajie,deadvlei,milford,uyuni];
+type Review={
+  id:string;composition:string;cameraReconstruction:string;terrain:string;vegetation:string;lightAndWeather:string;
+  palette:string[];validationTargets:string[];
+  references:{file:string;thumbnail:string;title:string;artist:string;license:string;licenseUrl:string}[];
+  candidateReview?:{weighted:number;findings:string};
+  imageComparison?:{referencePalette:string[];renderPalette:string[];skyline:boolean;method:string};
+  measurements?:{drawCalls:number;triangles:number;readbackMs:number};
+};
+const reports:Review[]=[socotra,zhangjiajie,deadvlei,milford,uyuni,lencois,zhangye,tsingy,monument,chocolate,
+  landmannalaugar,baobabs,yakushima,paine,plitvice,causeway,pamukkale,hoh,roraima,napali];
 export default function LandmarkGallery(){
   return <main className="scenic-gallery">
     <nav><Link href="/">← World map</Link><Link href="/lab">Tree Atelier</Link></nav>
@@ -31,7 +55,11 @@ export default function LandmarkGallery(){
             <figure><Link href={landmarkUrl(site)}><img src={landmarkArtwork(site.id)} alt={'Current 3D reconstruction of '+site.name} loading="lazy"/></Link>
               <figcaption>Wildloom render · seed 73</figcaption></figure>
           </div>
-          <div className="scenic-swatches" aria-label="Hero reference palette">{report.palette.map(color=><span key={color} style={{backgroundColor:color}} title={color}/>)}</div>
+          <div className="scenic-palette">
+            <small>Reference colors</small><div className="scenic-swatches">{(report.imageComparison?.referencePalette??report.palette).map((color,i)=><span key={i} style={{backgroundColor:color}} title={color}/>)}</div>
+            {report.imageComparison&&<><small>Rendered colors</small><div className="scenic-swatches">{report.imageComparison.renderPalette.map((color,i)=><span key={i} style={{backgroundColor:color}} title={color}/>)}</div></>}
+          </div>
+          {report.imageComparison?.skyline&&<figure className="scenic-silhouette"><img src={'/assets/landmarks/'+site.id+'-silhouette.webp'} alt={'Estimated skyline silhouettes for '+site.name} loading="lazy"/><figcaption>Estimated skyline · photo on left, render on right. {report.imageComparison.method}</figcaption></figure>}
           <dl>
             <dt>Composition</dt><dd>{report.composition}</dd>
             <dt>Geographic reconstruction</dt><dd>{report.cameraReconstruction} {site.confidence}</dd>
@@ -39,12 +67,14 @@ export default function LandmarkGallery(){
             <dt>Vegetation</dt><dd>{report.vegetation}</dd>
             <dt>Lighting and atmosphere</dt><dd>{report.lightAndWeather}</dd>
           </dl>
-          <p><b>Candidate review {report.candidateReview.weighted.toFixed(1)} / 100.</b> {report.candidateReview.findings}</p>
+          {report.candidateReview&&<p><b>Candidate review {report.candidateReview.weighted.toFixed(1)} / 100.</b> {report.candidateReview.findings}</p>}
+          {report.measurements&&<p>{report.measurements.drawCalls} draw calls · {report.measurements.triangles.toLocaleString('en-US')} triangles · {Math.round(report.measurements.readbackMs)} ms software WebGL render and readback.</p>}
+          <p><Link href={landmarkUrl(site,{camera:'inspection'})}>Open alternate camera →</Link></p>
+          <details><summary>Editable profile values</summary><pre className="scenic-config">{JSON.stringify(site,null,2)}</pre></details>
           <h3>Visual targets</h3><ul>{report.validationTargets.map(target=><li key={target}>{target}</li>)}</ul>
-          <h3>Secondary and reviewed photographs</h3><ul>{report.references.slice(1).map(reference=><li key={reference.file}><a href={reference.file}>{reference.title.replace(/^File:/,'')}</a> · {reference.artist} · {reference.license}</li>)}</ul>
+          <h3>Secondary and reviewed photographs</h3><ul>{report.references.slice(1).map((reference,i)=><li key={i}><a href={reference.file}>{reference.title.replace(/^File:/,'')}</a> · {reference.artist} · {reference.license}</li>)}</ul>
         </details>;
       })}
     </section>
-    <details><summary>Upcoming landmarks</summary><ul>{landmarkCatalog.filter(site=>!landmarkProfiles.some(active=>active.id===site.id)).map(site=><li key={site.id}>{site.name} · {site.region}</li>)}</ul></details>
   </main>;
 }

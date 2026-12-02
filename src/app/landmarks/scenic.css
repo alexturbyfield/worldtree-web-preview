@@ -23,3 +23,7 @@
 @media(max-width:540px){.scenic-comparison{grid-template-columns:1fr}}
 .scenic-comparison figure a{position:relative;display:block}
 .scenic-grid-switch:has(input:checked)+.scenic-comparison figure a::after{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(to bottom,transparent 33.1%,#fff8 33.25%,transparent 33.55%,transparent 66.4%,#fff8 66.6%,transparent 66.9%),linear-gradient(to right,transparent 33.1%,#fff8 33.25%,transparent 33.55%,transparent 66.4%,#fff8 66.6%,transparent 66.9%)}
+.scenic-palette{display:grid;gap:4px}.scenic-palette small{margin-top:3px}
+.scenic-silhouette{margin:12px 0}.scenic-silhouette img{width:min(100%,600px);height:auto}
+.scenic-silhouette figcaption{font-size:12px;max-width:70ch}
+.scenic-config{overflow:auto;max-height:190px;background:#e6eee4;border-radius:6px;padding:10px}

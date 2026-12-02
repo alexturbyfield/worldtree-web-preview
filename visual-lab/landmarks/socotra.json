@@ -264,5 +264,90 @@
     "findings": "The radial branches and canopy proportions carry the location. Rosettes still read as clumps at close range and the escarpments are approximate.",
     "humanApproval": "pending",
     "decision": "retain for preview"
+  },
+  "imageComparison": {
+    "referencePalette": [
+      "#8cb9fe",
+      "#6d4e2b",
+      "#bc9e7f",
+      "#c7dff9",
+      "#aecff6",
+      "#a9c1e4",
+      "#87aade"
+    ],
+    "renderPalette": [
+      "#ba9462",
+      "#4785bc",
+      "#474f4c",
+      "#a3b6c6",
+      "#a58b67",
+      "#869cad",
+      "#bfa178"
+    ],
+    "skyline": true,
+    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+  },
+  "measurements": {
+    "id": "socotra",
+    "seed": "73",
+    "width": 640,
+    "height": 360,
+    "readbackMs": 355.19999999925494,
+    "position": [
+      0,
+      1.8500000000000023,
+      16.00000000000002
+    ],
+    "quaternion": [
+      0.02950685471570083,
+      0,
+      0,
+      0.9995645779662197
+    ],
+    "fov": 47,
+    "drawCalls": 9,
+    "triangles": 422376,
+    "renderInfo": {
+      "geometries": 9,
+      "textures": 3
+    },
+    "landmark": {
+      "id": "socotra",
+      "heading": 265,
+      "hero": "Dry-season daylight"
+    }
+  },
+  "candidateHistory": [
+    {
+      "id": "retained",
+      "preview": "/assets/landmarks/socotra.webp",
+      "capture": "../../artifacts/landmarks/socotra-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending"
+    }
+  ],
+  "geography": {
+    "center": [
+      12.4719,
+      54.0256
+    ],
+    "boundaryRadiusKm": 8,
+    "visibilityKm": 25,
+    "cameraHeadingEstimatedDegrees": 265,
+    "camera": {
+      "position": [
+        0,
+        1.85,
+        16
+      ],
+      "target": [
+        0,
+        3.8,
+        -17
+      ]
+    },
+    "confidence": "Regional plateau and vegetation are sourced. The photographer location and individual trees are reconstructed."
   }
 }

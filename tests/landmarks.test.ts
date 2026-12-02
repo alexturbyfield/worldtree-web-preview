@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {existsSync,readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {activeLandmark,geographicRelation,landmarkCatalog,landmarkProfiles,landmarkUrl} from '../src/lib/forest/landmarks/registry';
 import {resolveEnvironmentSelection} from '../src/lib/forest/environment-registry';
@@ -6,6 +7,7 @@ import {resolveEnvironmentSelection} from '../src/lib/forest/environment-registr
 test('Landmark registry preserves unique identities, addresses and activation boundaries',()=>{
   assert.equal(landmarkCatalog.length,20);
   assert.equal(new Set(landmarkCatalog.map(site=>site.id)).size,20);
+  assert.equal(landmarkProfiles.length,20);
   for(const profile of landmarkProfiles){
     const query=landmarkUrl(profile).split('?')[1];
     assert.equal(activeLandmark(profile,query)?.id,profile.id);
@@ -23,4 +25,15 @@ test('Discovery bearing uses the shortest spherical arc across the date line',()
   const result=geographicRelation({lat:0,lon:179.9},{lat:0,lon:-179.9});
   assert.ok(Math.abs(result.km-22.24)<.1);
   assert.equal(result.bearing,90);
+});
+
+test('Every landmark publishes two rendered thumbnail crops and licensed reference metadata',()=>{
+  for(const {id} of landmarkProfiles){
+    assert.ok(existsSync(`public/assets/landmarks/${id}.webp`),id);
+    assert.ok(existsSync(`public/assets/landmarks/${id}-medallion.webp`),id);
+    const report=JSON.parse(readFileSync(`visual-lab/landmarks/${id}.json`,'utf8'));
+    assert.equal(report.humanApproval,'pending');
+    assert.ok(report.references.length>=8&&report.references.length<=12,id);
+    assert.ok(report.references.every((photo:{file:string;artist:string;license:string})=>photo.file&&photo.artist&&photo.license),id);
+  }
 });

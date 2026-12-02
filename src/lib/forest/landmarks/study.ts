@@ -2,6 +2,10 @@ import * as T from 'three';
 import type {LandmarkProfile} from './registry';
 import type {SceneRecipe} from '../recipe';
 import {deadvlei,socotra} from './dry-scenes';
+import {duneLagoons,foldedRidges,limestoneForest,monumentButtes,chocolateHills} from './landform-scenes';
+import {baobabAvenue,temperateRainforest} from './forest-scenes';
+import {volcanicHighlands,patagonia,tepui} from './mountain-scenes';
+import {layeredPools,basaltCauseway,napaliCliffs} from './water-scenes';
 import {zhangjiajie,milford} from './relief-scenes';
 import {mountLandmarkSky,saltMirror} from './sky';
 import {terrain,earthMaterial} from './geometry';
@@ -42,6 +46,19 @@ export function landmarkStudy(site:LandmarkProfile){
       if(site.family==='plateau')socotra(group,site,recipe.seed);
       if(site.family==='pillars')zhangjiajie(group,site,recipe.seed);
       if(site.family==='pan')deadvlei(group,site,recipe.seed);
+      if(site.family==='dunelakes')duneLagoons(group,site,recipe.seed,search.get('season')==='spring');
+      if(site.family==='folds')foldedRidges(group,site);
+      if(site.family==='razor')limestoneForest(group,site,recipe.seed);
+      if(site.family==='buttes')monumentButtes(group,site,recipe.seed);
+      if(site.family==='hills')chocolateHills(group,site,recipe.seed,!['summer','fall'].includes(search.get('season')??''));
+      if(site.family==='volcanic')volcanicHighlands(group,site,recipe.seed);
+      if(site.family==='avenue')baobabAvenue(group,site,recipe.seed);
+      if(site.family==='rainwoods')temperateRainforest(group,site,recipe.seed);
+      if(site.family==='patagonia')patagonia(group,site,recipe.seed);
+      if(site.family==='pools')layeredPools(group,site,recipe.seed);
+      if(site.family==='basalt')basaltCauseway(group,site,recipe.seed);
+      if(site.family==='tepui')tepui(group,site,recipe.seed);
+      if(site.family==='flutes')napaliCliffs(group,site,recipe.seed);
       if(site.family==='fjord')return milford(group,site,recipe.seed,()=>{
         scene.userData.artRevision=(scene.userData.artRevision??0)+1;
         scene.userData.landmark.relief=group.userData.reliefState;
@@ -52,6 +69,7 @@ export function landmarkStudy(site:LandmarkProfile){
           group.add(terrain(14000,16,()=>0,out=>out.copy(salt),earthMaterial('salt')));
         }else saltMirror(group,site);
       }
+      if(group.userData.waterClock)scene.userData.landmarkWaterClock=group.userData.waterClock;
       return ()=>{};
     },
   };

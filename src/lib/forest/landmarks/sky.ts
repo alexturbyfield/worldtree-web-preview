@@ -38,7 +38,7 @@ function uniforms(site:LandmarkProfile){
   const colors=site.family==='salar'&&time==='moonlight'?['#071b3a','#31517a','#9fb6d8']:
     site.family==='salar'&&time==='sunset'?['#765b96','#e39c6e','#ffd2a4']:site.sky;
   return {zenith:{value:new T.Color(colors[0])},horizon:{value:new T.Color(colors[1])},cloudTint:{value:new T.Color(colors[2])},
-    cloudCover:{value:({plateau:.49,pillars:.79,pan:.13,fjord:.82,salar:.72})[site.family]},dawn:{value:site.family==='salar'&&time!=='moonlight'?1:0}};
+    cloudCover:{value:({plateau:.49,pillars:.79,pan:.13,fjord:.82,salar:.72,dunelakes:.64,folds:.36,razor:.58,buttes:.36,hills:.63,volcanic:.53,avenue:.29,rainwoods:.72,patagonia:.62,pools:.42,basalt:.73,tepui:.59,flutes:.54})[site.family]},dawn:{value:site.family==='salar'&&time!=='moonlight'?1:0}};
 }
 
 export function mountLandmarkSky(group:T.Group,site:LandmarkProfile){

@@ -285,11 +285,13 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   let reportedReferenceMatch:boolean|undefined;
   const referenceFoliage=!disposeLitter&&!recipe.trees.some(t=>t.leafSeason);
   const reportReferenceView=()=>{if(!options.onReferenceViewChange)return;const matches=referenceFoliage&&!geographicView&&lightingPreset==='original'&&waterfront==='original'&&timeOfDay==='original'&&weatherPreset==='original'&&!!pinnedView&&camera.position.distanceTo(new THREE.Vector3(...pinnedView.position))<.001&&Math.abs(camera.quaternion.dot(new THREE.Quaternion(...pinnedView.quaternion)))>1-1e-8&&Math.abs(camera.fov-pinnedView.fov)<.001;if(matches!==reportedReferenceMatch){reportedReferenceMatch=matches;options.onReferenceViewChange(matches);}};
+  const landmarkWaterClock=scene.userData.landmarkWaterClock as {value:number}|undefined;
+  const animateLandmarkWater=landmarkWaterClock&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
   let lastArtRevision=-1,reportedMountainStatus:string|undefined;
   function animate(){
     if(scene.userData.recipeShadowDirty){renderer.shadowMap.needsUpdate=true;scene.userData.recipeShadowDirty=false;}
     if(lastArtRevision!==(scene.userData.artRevision??0)){lastArtRevision=scene.userData.artRevision??0;dirty=true;}
-    if(stopped)return;frame=requestAnimationFrame(animate);controls.update();const elapsed=performance.now();const animationDue=(windEnabled||weather.animated||water?.animated)&&elapsed-lastWindFrame>(mobile?50:33);if(!dirty&&!measurement&&!animationDue)return;dirty=false;lastWindFrame=elapsed;weather.update((elapsed-start)/1000);water?.update((elapsed-start)/1000);
+    if(stopped)return;frame=requestAnimationFrame(animate);controls.update();const elapsed=performance.now();const animationDue=(windEnabled||weather.animated||water?.animated||animateLandmarkWater)&&elapsed-lastWindFrame>(mobile?50:33);if(!dirty&&!measurement&&!animationDue)return;dirty=false;lastWindFrame=elapsed;weather.update((elapsed-start)/1000);water?.update((elapsed-start)/1000);if(animateLandmarkWater)landmarkWaterClock.value=(elapsed-start)/1000;
     foliageResources.forEach(r=>{r.time.value=(elapsed-start)/1000;r.amplitude.value=windEnabled?.045:0;});
     libraryMaterials.forEach(m=>{m.uniforms.windTime.value=(elapsed-start)/1000;m.uniforms.windAmplitude.value=windEnabled?.045:0;});
     const far=alpine?camera.position.y-alpineHeight(alpine.alpinePlan,camera.position.x,camera.position.z)>25:!lab&&camera.position.distanceTo(controls.target)>(mobile?76:125);lods.forEach((g,i)=>g.visible=far?i===1:i===0);

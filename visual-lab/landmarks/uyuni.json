@@ -243,5 +243,90 @@
     "findings": "The film reflects the same 3D sky at both inspected angles. The dawn band is wider and the atmospheric cloud shapes simpler than the selected photograph.",
     "humanApproval": "pending",
     "decision": "retain for preview"
+  },
+  "imageComparison": {
+    "referencePalette": [
+      "#011024",
+      "#002b51",
+      "#094b76",
+      "#d9ad71",
+      "#3b5c73",
+      "#6e7a81",
+      "#032f53"
+    ],
+    "renderPalette": [
+      "#7289a2",
+      "#a19e9d",
+      "#d5c1a0",
+      "#cab59c",
+      "#b3a599",
+      "#bcaf9a",
+      "#e9d2a6"
+    ],
+    "skyline": false,
+    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+  },
+  "measurements": {
+    "id": "uyuni",
+    "seed": "73",
+    "width": 640,
+    "height": 360,
+    "readbackMs": 28.400000002235174,
+    "position": [
+      0,
+      1.8000000000000063,
+      6
+    ],
+    "quaternion": [
+      -3.0068540250264654e-17,
+      0,
+      0,
+      1
+    ],
+    "fov": 47,
+    "drawCalls": 3,
+    "triangles": 5932,
+    "renderInfo": {
+      "geometries": 3,
+      "textures": 2
+    },
+    "landmark": {
+      "id": "uyuni",
+      "heading": 100,
+      "hero": "Wet-season dawn; dry-season salt crust"
+    }
+  },
+  "candidateHistory": [
+    {
+      "id": "retained",
+      "preview": "/assets/landmarks/uyuni.webp",
+      "capture": "../../artifacts/landmarks/uyuni-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending"
+    }
+  ],
+  "geography": {
+    "center": [
+      -20.243,
+      -67.622
+    ],
+    "boundaryRadiusKm": 40,
+    "visibilityKm": 85,
+    "cameraHeadingEstimatedDegrees": 100,
+    "camera": {
+      "position": [
+        0,
+        1.8,
+        6
+      ],
+      "target": [
+        0,
+        1.8,
+        -90
+      ]
+    },
+    "confidence": "The salt flat is correctly located. The unobstructed horizon, water depth and distant relief are interpreted from regional references."
   }
 }
