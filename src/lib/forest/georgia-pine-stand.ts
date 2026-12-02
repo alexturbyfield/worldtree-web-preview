@@ -3,7 +3,7 @@ import {batchSpecies} from '../studio/species-v1';
 import {defaultCanopy} from './canopy';
 import type {RegionalRecipeSelection} from './geographic-pilot';
 import {sceneLibraryStudy,thinEncounterStudy} from './library';
-import {paintedWoodGeometry,treeBarkTexture} from './paint-assets';
+import {paintedWoodGeometry} from './paint-assets';
 import {hashSeed,randomSource} from './random';
 import type {SceneRecipe,SceneSpecies,SceneTree} from './recipe';
 import type {Point,Segment,TreeModel} from './tree';
@@ -170,8 +170,9 @@ export function planGeorgiaFallenLimbs(plan: ExpansionPlan, trees: SceneTree[]) 
   const random=randomSource(plan.seed+'|piedmont-fallen-limbs');
   const contact=(x:number,z:number,lift:number)=>new T.Vector3(x,expansionHeight(plan,x,z)+lift,z);
   const offsets=[[0,0],[0,-1.4],[0,1.4],[0,-2.8],[0,2.8],[.85,-1.6],[-.85,-1.6],[.85,1.6],[-.85,1.6]];
-  // Keep each limb at its original site where possible. Other candidates run along the bank.
-  return [[-2.8,22.6,4.0,2.50,.29],[2.75,24.2,4.2,-.93,.30],[-7.2,13.5,4.9,2.05,.25],[7.5,4,3.9,.64,.19]].flatMap(
+  // Pull the left limb forward and turn the right limb across the camera's view.
+  // Alternate sites keep both limbs clear of the living trunks.
+  return [[-2.65,25.6,4.0,2.50,.29],[2.75,24.2,3.65,.24,.30],[-7.2,13.5,4.9,2.05,.25],[7.5,4,3.9,.64,.19]].flatMap(
     ([x,z,length,heading,radius],limbIndex)=>{
       const angle=heading+(random()-.5)*.36;
       const direction=new T.Vector3(Math.cos(angle),0,Math.sin(angle));
@@ -184,7 +185,7 @@ export function planGeorgiaFallenLimbs(plan: ExpansionPlan, trees: SceneTree[]) 
         const bx=x+dx,bz=z+dz;
         const segments:Segment[]=[];
         let pathId=limbIndex*10;
-        const addPath=(curve:T.CatmullRomCurve3,baseRadius:number,tip:number,depth:number,color:string)=>{
+        const addPath=(curve:T.CatmullRomCurve3,baseRadius:number,tip:number,depth:number,color?:string)=>{
           const id=pathId++;
           for(let step=0;step<8;step++){
             const from=step/8,to=(step+1)/8;
@@ -198,12 +199,12 @@ export function planGeorgiaFallenLimbs(plan: ExpansionPlan, trees: SceneTree[]) 
         const b=contact(bx+direction.x*length*.49,bz+direction.z*length*.49,radius*1.2);
         const c=contact(bx+direction.x*length,bz+direction.z*length,radius*.38);
         const limb=new T.CatmullRomCurve3([a,b,c]);
-        addPath(limb,radius,radius*.20,0,'#695044');
+        addPath(limb,radius,radius*.20,0);
         for(const [index,fork] of forks.entries()){
           const start=limb.getPoint(fork.fraction);
           const end=contact(start.x+Math.cos(fork.heading)*fork.reach,start.z+Math.sin(fork.heading)*fork.reach,fork.lift);
           const elbow=start.clone().lerp(end,.54);elbow.y+=.11;
-          addPath(new T.CatmullRomCurve3([start,elbow,end]),radius*(.39-index*.05),.035,1,'#755846');
+          addPath(new T.CatmullRomCurve3([start,elbow,end]),radius*(.39-index*.05),.035,1);
           const split=end.clone().lerp(elbow,.16).add(new T.Vector3(.07,.12,.02));
           addPath(new T.CatmullRomCurve3([end,end.clone().lerp(split,.6),split]),.034,.007,2,'#b4956b');
         }
@@ -227,13 +228,12 @@ function mountFallenLimbs(scene: T.Scene, plan: ExpansionPlan, trees: SceneTree[
     parameters:{height:20,crownRadius:0,crownBase:0,trunkRadius:.2,taper:0,recursion:0,whorls:0,spread:0,droop:0},
     dimensions:{height:1,crownWidth:0,crownDepth:0}};
   const {geometry}=paintedWoodGeometry([{model,position:[0,0,0],rotation:0}],false,false);
-  const bark=treeBarkTexture();
-  const material=new T.MeshStandardMaterial({vertexColors:true,map:bark,bumpMap:bark,bumpScale:.035,roughness:.96});
+  const material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96});
   const wood=new T.Mesh(geometry,material);
   wood.name='piedmont-fallen-limbs';
   wood.castShadow=wood.receiveShadow=true;
   scene.add(wood);
-  return ()=>{scene.remove(wood);geometry.dispose();material.dispose();bark.dispose();};
+  return ()=>{scene.remove(wood);geometry.dispose();material.dispose();};
 }
 
 /** A seamless 2.5 m patch of fallen needles, with worn and fresh litter mixed. */

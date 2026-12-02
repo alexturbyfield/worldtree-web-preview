@@ -1,0 +1,747 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-02",
+  "actor": "agent",
+  "status": "human-rejected",
+  "userDecision": {
+    "date": "2026-12-02",
+    "statement": "All are rejected. Revert.",
+    "scope": "All 15 candidates in this record",
+    "outcome": "Reverted to the previous regional scenes. Candidate URLs below are historical capture settings."
+  },
+  "scope": "15 canonical regional encounters in registry order, reviewed in batches of five",
+  "sourceUse": "Reference photographs viewed locally. Only source links, notes, and synthetic render checks are retained in the project.",
+  "guidance": [
+    "Shade the near foreground and lateral edges.",
+    "Keep the front center available for placement.",
+    "Keep terrain, ground-cover, and bark consistent with regional references."
+  ],
+  "limitations": [
+    "Fixed hero view at one seed for each encounter. No all-seed, mobile, or orbit approval is implied.",
+    "Species already supported by the regional recipes are reused. The Mojave Joshua tree is a visual study only.",
+    "Mangrove and flooded grassland retain the existing shoreline elevation.",
+    "Common names in the photo notes describe design targets, not selected-point observations."
+  ],
+  "batches": [
+    {
+      "number": 1,
+      "scenes": [
+        {
+          "scene": "puget",
+          "reference": {
+            "url": "https://www.wta.org/site_images/trip-reports/2025/tripreport-image-2025-07-05.144934474512/%40%40download/image/IMG_2732.JPG",
+            "credit": "Washington Trails Association, Federation Forest",
+            "artTarget": "Douglas-fir and other locally eligible conifers, weathered bark, and a shaded woodland edge."
+          },
+          "route": "/explore?lat=47.6062&lon=-122.3321&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&encounter=1&camera=human&conditional=0&composition=C&groundLighting=B&illumination=on&referenceScene=puget&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0.01045391827706954,
+                7.707058230656985,
+                34.282255793480886
+              ],
+              "rotation": [
+                -0.015704626550489445,
+                0.01850671755262297,
+                0.00029072675123710626,
+                0.9997053473840646
+              ]
+            },
+            "staging": {
+              "id": "puget",
+              "stage": [
+                -0.342250120739972,
+                -1.6390004198746198,
+                24.759246740020757
+              ],
+              "width": 4.1,
+              "depth": 4.5,
+              "relief": 0.52,
+              "lowered": 76,
+              "flankTrees": 2
+            },
+            "baselineSha256": "4a590b0da18b5f83fa0e5d09b4c803ce89d3aba0720f3031b51643be7f0876a4",
+            "candidateSha256": "31b2a56ad35e41b4aea1dc5fdcb798d7f6bb9af62c24038856cf49566bb2c6b2",
+            "drawCalls": 23,
+            "triangles": 715519
+          }
+        },
+        {
+          "scene": "savanna",
+          "reference": {
+            "url": "https://commons.wikimedia.org/wiki/File:Acacia_Tree_Savanna_Serengeti_Nov26_A7CR_16374.jpg",
+            "credit": "Timothy A. Gonsalves, North Serengeti",
+            "artTarget": "Scattered acacia forms, open horizon, and muted olive-straw ground."
+          },
+          "route": "/explore?lat=-2.3&lon=35.2&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&encounter=1&camera=human&conditional=1&composition=C&groundLighting=B&illumination=on&treeStudy=C3&labCandidate=r-fidelity-tuft-hybrid-tall&pretty=on&referenceScene=savanna&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                -2.220446049250313e-16,
+                0.21041739075620347,
+                34
+              ],
+              "rotation": [
+                0.024969864063644345,
+                0.018503227957852413,
+                -0.0004622464236711979,
+                0.9995168446664752
+              ]
+            },
+            "staging": {
+              "id": "savanna",
+              "stage": [
+                -0.30826143773824977,
+                -1.6224714783606657,
+                25.676941181067257
+              ],
+              "width": 2.8,
+              "depth": 4.5,
+              "relief": 0.26,
+              "lowered": 27,
+              "flankTrees": 0
+            },
+            "baselineSha256": "783e716571c60be1be351a9e793443b1c96f1cd2d0261f6ea8744c5165867e6e",
+            "candidateSha256": "91a4f9925a948a675e55ddf98db1d399a7e0fd5fc11ea21c3b7637b7541993bf",
+            "drawCalls": 11,
+            "triangles": 174552
+          }
+        },
+        {
+          "scene": "rainforest",
+          "reference": {
+            "url": "https://leo-trips.com/photos/brasil/manaus/dense-primary-rainforest-vegetation.jpg",
+            "credit": "Leo Trips, forest near Manaus",
+            "artTarget": "Palms and dense leaf layers around a narrow ochre-brown opening."
+          },
+          "route": "/explore?lat=-3.12&lon=-60.02&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&encounter=1&camera=human&rainforest=v5&composition=C&groundLighting=B&illumination=on&referenceScene=rainforest&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                6.661338147750939e-16,
+                0.1252664940564987,
+                29
+              ],
+              "rotation": [
+                0.12378536973294182,
+                0.014171483327660637,
+                -0.0017680016816925947,
+                0.992206241398645
+              ]
+            },
+            "staging": {
+              "id": "rainforest",
+              "stage": [
+                -0.5997552518764168,
+                -1.638967304498351,
+                8.008566184325414
+              ],
+              "width": 2.5,
+              "depth": 4.5,
+              "relief": 0.38,
+              "lowered": 0,
+              "flankTrees": 0
+            },
+            "baselineSha256": "2a403c65136ce8f0a5e6d54e2e1a720a9fbca9e9f88416839ebf822652353799",
+            "candidateSha256": "7d4d1a471aa8d92187875c31c19f7db7dd4caa74883f602ede0d1cbe15064d1f",
+            "drawCalls": 26,
+            "triangles": 1450298
+          }
+        },
+        {
+          "scene": "alpine",
+          "reference": {
+            "url": "https://www.banfflakelouise.com/blog/best-hikes-lake-louise-banff-national-park",
+            "credit": "Banff & Lake Louise Tourism, ROAM Creative",
+            "artTarget": "Conifer edges, cool rock, subtle trail relief, and cool shadow beneath a bright mountain opening."
+          },
+          "route": "/explore?lat=51.17&lon=-116.18&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&alpine=treeline&palette=A&backdrop=subtle&alpineArt=meadow&meadowField=brush&referenceScene=alpine&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                -3.004880202934146,
+                7.286881360972196,
+                44.81982896663237
+              ],
+              "rotation": [
+                0.018598816038418682,
+                -0.02288485164649041,
+                0.0004258163765890843,
+                0.9995649985306112
+              ]
+            },
+            "staging": {
+              "id": "alpine",
+              "stage": [
+                -2.7199568669121845,
+                5.837543055451917,
+                38.60064707337169
+              ],
+              "width": 3.3,
+              "depth": 4.5,
+              "relief": 0.38,
+              "lowered": 186,
+              "flankTrees": 0
+            },
+            "baselineSha256": "137662df6e9df43b37149f9b45dca74ad1c17223fbe474f907b18c7aea8e7877",
+            "candidateSha256": "eadb4ab392fca751c586fddbf42a92aa87b327c35a1fd588940d42fcd36f0860",
+            "drawCalls": 12,
+            "triangles": 501884
+          }
+        },
+        {
+          "scene": "desert",
+          "reference": {
+            "url": "https://images.squarespace-cdn.com/content/v1/5ef02ab42a3bbc193321dbee/d94095d9-de99-498c-bc3f-42689996dd04/Hidden%2BValley%2B13%2B-%2BJoshua%2BTree%2BNational%2BPark%2B-%2BCalifornia%2B-%2BExploratography.jpg?format=1500w",
+            "credit": "Exploratography, Hidden Valley, Joshua Tree National Park",
+            "artTarget": "Warm granite with cool face shadows, sparse gray-green scrub, and forked Joshua trees."
+          },
+          "route": "/explore?lat=34&lon=-116.15&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&wave1=desert&fieldStudy=rebuild&artPass=fidelity&referenceScene=desert&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                -27.000000000000004,
+                3.0363338745299218,
+                -36
+              ],
+              "rotation": [
+                0.002459955294189758,
+                0.9238604443126958,
+                0.00593885743406441,
+                -0.3826755257743521
+              ]
+            },
+            "staging": {
+              "id": "desert",
+              "stage": [
+                -22.47015502012586,
+                1.2243102459996464,
+                -31.47015502012586
+              ],
+              "width": 3.7,
+              "depth": 4.5,
+              "relief": 0.29,
+              "lowered": 10,
+              "flankTrees": 0
+            },
+            "baselineSha256": "6f1f9621074e9eea8297cd90de6fc50bedfc541e5ba879c9e62d637af598c407",
+            "candidateSha256": "06fa83e53aaa64b66e448fc4ec567dd4a63b6181f01213079ce9d43a5078dad1",
+            "drawCalls": 21,
+            "triangles": 898212
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "scenes": [
+        {
+          "scene": "mangrove",
+          "reference": {
+            "url": "https://www.nps.gov/ever/learn/nature/mangroves.htm",
+            "credit": "National Park Service, Everglades mangrove estuary",
+            "artTarget": "Gray-brown prop roots, olive foliage, and the shadowed tidal margin."
+          },
+          "route": "/explore?lat=25.2&lon=-80.9&habitat=coastal&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&wave1=mangrove&fieldStudy=rebuild&artPass=fidelity&referenceScene=mangrove&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                72,
+                2.077603828842173,
+                -18
+              ],
+              "rotation": [
+                -0.004545404694389396,
+                -0.7070921717118386,
+                -0.004545404694389396,
+                0.7070921717118386
+              ]
+            },
+            "staging": {
+              "id": "mangrove",
+              "stage": [
+                78.48252189170836,
+                0.24398309605142288,
+                -18
+              ],
+              "width": 2,
+              "depth": 4.5,
+              "relief": 0,
+              "lowered": 351,
+              "flankTrees": 0
+            },
+            "baselineSha256": "d09e4c94816c13c6d0a6397a0bd80d1e2be033c4dd951a164631d9319dc1372b",
+            "candidateSha256": "7eec62a861f32a6869d61fee44bbbac6f4829df0f5d476f882a5429be902440b",
+            "drawCalls": 20,
+            "triangles": 2492234
+          }
+        },
+        {
+          "scene": "flooded-grassland",
+          "reference": {
+            "url": "https://www.nps.gov/articles/000/bicy_nrca_2025.htm",
+            "credit": "National Park Service, Big Cypress cypress dome",
+            "artTarget": "An open sedge and grass matrix with sparse stems and clustered wetland trees."
+          },
+          "route": "/explore?lat=26.209957419&lon=-80.9383825925&habitat=wetland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&wave1=flooded&fieldStudy=rebuild&artPass=flooded-finish&conditional=1&referenceScene=flooded-grassland&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                -63,
+                1.7116061343029272,
+                -26.999999999999993
+              ],
+              "rotation": [
+                -0.005938857434064408,
+                0.3826755257743522,
+                0.002459955294189758,
+                0.9238604443126958
+              ]
+            },
+            "staging": {
+              "id": "flooded-grassland",
+              "stage": [
+                -66.67905359668254,
+                0.2399151432343416,
+                -30.679053596682536
+              ],
+              "width": 2.5,
+              "depth": 4.5,
+              "relief": 0,
+              "lowered": 583,
+              "flankTrees": 0
+            },
+            "baselineSha256": "5833829306ce759e6c9e1745a287bcadfc44b7d20e2f6af677d96b9ceb0e4022",
+            "candidateSha256": "ee0c9aeaf0add0d92beedd18cdccf34b80ae1fbba52a856ff0b19d8d7791d8b2",
+            "drawCalls": 16,
+            "triangles": 2680246
+          }
+        },
+        {
+          "scene": "boreal",
+          "reference": {
+            "url": "https://www.etiainen.fi/media/gpsalbum/3decff33-bdfb-4ec9-8dd2-26750feb16d5.jpg?width=1024",
+            "credit": "Etiäinen, Ounasvaara nature trail",
+            "artTarget": "Cool-sided conifer shade, neutral trunks, and low green moss along an open approach."
+          },
+          "route": "/explore?lat=66.5&lon=26&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=boreal&referenceScene=boreal&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                1.6436058218259513,
+                34
+              ],
+              "rotation": [
+                0.013036468752836768,
+                0,
+                0,
+                0.9999150216305664
+              ]
+            },
+            "staging": {
+              "id": "boreal",
+              "stage": [
+                0,
+                0.013298098232240818,
+                27.31647379071662
+              ],
+              "width": 3,
+              "depth": 4.5,
+              "relief": 0.25,
+              "lowered": 0,
+              "flankTrees": 0
+            },
+            "baselineSha256": "731d1580a90aa83e64121f30ec99bfe4d2bb28b49bb9daf0053710287586aa71",
+            "candidateSha256": "0a916a19edfe68f5d194693aeb100163cc598d95df6892543d94dd9ade263d5d",
+            "drawCalls": 15,
+            "triangles": 691432
+          }
+        },
+        {
+          "scene": "temperate-woodland",
+          "reference": {
+            "url": "https://www.nationalpark-hainich.de/de/service/pressematerial.html",
+            "credit": "Hainich National Park, Urwald mitten in Deutschland",
+            "artTarget": "Leaf litter, green moss and cool smooth beech alongside irregular branches and trunks."
+          },
+          "route": "/explore?lat=50.5&lon=10.5&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=temperate&referenceScene=temperate-woodland&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                1.7147654075940308,
+                34
+              ],
+              "rotation": [
+                0.0022905666981540983,
+                0,
+                0,
+                0.9999973766486595
+              ]
+            },
+            "staging": {
+              "id": "temperate-woodland",
+              "stage": [
+                0,
+                -0.03076691514664276,
+                27.42348090759156
+              ],
+              "width": 2.8,
+              "depth": 4.5,
+              "relief": 0.19,
+              "lowered": 258,
+              "flankTrees": 0
+            },
+            "baselineSha256": "01723c51a6c863f6e00830123ce427d976d2670ec181d80eb1907dc1b673d030",
+            "candidateSha256": "fb0f602ffa24876acb9353dccb14721e9ac70e361c37a9697c0739c4f8239982",
+            "drawCalls": 15,
+            "triangles": 942962
+          }
+        },
+        {
+          "scene": "tundra",
+          "reference": {
+            "url": "https://www.uaf.edu/toolik/news/stories/ecotypes-eriophorum-chess.php",
+            "credit": "Toolik Field Station, Eagle Creek tussocks",
+            "artTarget": "Low sedge tufts, broken lichen and exposed soil. Retain the treeless horizon."
+          },
+          "route": "/explore?lat=69&lon=-150&habitat=forest&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=tundra&referenceScene=tundra&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                2.771808887889121,
+                34.00000000000001
+              ],
+              "rotation": [
+                -0.03127154955753118,
+                0,
+                0,
+                0.9995109254972008
+              ]
+            },
+            "staging": {
+              "id": "tundra",
+              "stage": [
+                0,
+                0.9158896477568845,
+                28.4184980131402
+              ],
+              "width": 3.4,
+              "depth": 4.5,
+              "relief": 0.21,
+              "lowered": 278,
+              "flankTrees": 0
+            },
+            "baselineSha256": "907a77ad19f003f3ef3200d22834ccf634e05058942affefe97075dd602fd2f3",
+            "candidateSha256": "47b5d44806abf8c7e20564d179ea3d940a4689f560402e208e0c196b3598ca49",
+            "drawCalls": 16,
+            "triangles": 1040908
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "scenes": [
+        {
+          "scene": "prairie",
+          "reference": {
+            "url": "https://images.squarespace-cdn.com/content/v1/53828843e4b0870ae9a5d585/1513224693558-F2TO19LFXTIWWBKC477C/_MG_5007.jpg",
+            "credit": "Gloss Mountains landscape photograph, western Oklahoma",
+            "artTarget": "Tawny grass, patchy deep shadows, and open distance with sparse woody growth."
+          },
+          "route": "/explore?lat=36.5736504415&lon=-98.3419281896&habitat=grassland&seed=29&density=36&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=prairie&conditional=1&referenceScene=prairie&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                1.6999999999999922,
+                34
+              ],
+              "rotation": [
+                0.056205260295527436,
+                0,
+                0,
+                0.9984192349484818
+              ]
+            },
+            "staging": {
+              "id": "prairie",
+              "stage": [
+                0,
+                0.3671703110350535,
+                27.335851555175207
+              ],
+              "width": 3.9,
+              "depth": 4.5,
+              "relief": 0.25,
+              "lowered": 559,
+              "flankTrees": 0
+            },
+            "baselineSha256": "2cca48984e5d78e8c2a39850f2ce44e1c9edf6795f5ec685c356a12f44515305",
+            "candidateSha256": "af581b8565ec5611c6502a2425decf6e77fb29b12d5534fa5417f0a83074ede4",
+            "drawCalls": 24,
+            "triangles": 1066766
+          }
+        },
+        {
+          "scene": "mediterranean",
+          "reference": {
+            "url": "https://www.grandpicsaintloup-tourisme.fr/_objects/tao_suite_itineraires/iti/photos/83.jpg",
+            "credit": "Grand Pic Saint-Loup Tourism",
+            "artTarget": "Rounded evergreen oak, gray-green scrub and weathered limestone against open ground."
+          },
+          "route": "/explore?lat=43.72&lon=3.58&habitat=forest&seed=29&density=36&structure=mediterranean-1&appearance=garden&wind=0&mode=painterly&expansion=mediterranean&referenceScene=mediterranean&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                1.7000000000000064,
+                16
+              ],
+              "rotation": [
+                -0.06562197776538495,
+                0,
+                0,
+                0.997844555045604
+              ]
+            },
+            "staging": {
+              "id": "mediterranean",
+              "stage": [
+                0,
+                -1.433126429820888,
+                8.18595845756072
+              ],
+              "width": 2.8,
+              "depth": 4.5,
+              "relief": 0.27,
+              "lowered": 0,
+              "flankTrees": 0
+            },
+            "baselineSha256": "37fd28c79c744fc48d5485fef58d63a8fae36d3f822186017b8bcabe6dea6cc3",
+            "candidateSha256": "856cb44aeefe771de2967aa2b87d9e63aea6eb0ab9d729441670c02f3675f447",
+            "drawCalls": 18,
+            "triangles": 1822040
+          }
+        },
+        {
+          "scene": "tropical-dry-forest",
+          "reference": {
+            "url": "https://greentourscr.com/cdn/shop/files/IMG_0641.jpg?v=1751301729&width=1946",
+            "credit": "Green Tours, Santa Rosa National Park",
+            "artTarget": "A covered dry-forest approach with contrasting side foliage. The authored scene depicts a drier season than the photo."
+          },
+          "route": "/explore?lat=10.85&lon=-85.61&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=dryforest&drySeason=flowering&referenceScene=tropical-dry-forest&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                1.6999999999999909,
+                34
+              ],
+              "rotation": [
+                0.003370729069205547,
+                0,
+                0,
+                0.9999943190766345
+              ]
+            },
+            "staging": {
+              "id": "tropical-dry-forest",
+              "stage": [
+                0,
+                0.3075311793109563,
+                28.710642214029765
+              ],
+              "width": 3,
+              "depth": 4.5,
+              "relief": 0.28,
+              "lowered": 402,
+              "flankTrees": 0
+            },
+            "baselineSha256": "2278eeae4b373ec4373d389b645cd64b14153a4a2bc891ff4057fab255c38e79",
+            "candidateSha256": "e4cebe33d21fb29ce7159529e39f8af6b3a409fd62c50931a3004abcb3c38c26",
+            "drawCalls": 134,
+            "triangles": 2924474
+          }
+        },
+        {
+          "scene": "andean-puna",
+          "reference": {
+            "url": "https://www.tangol.com/Fotos/Tours/nevado-pastoruri-y-puya-raimondi_6778_202104131514141.JPG",
+            "credit": "Tangol, Pastoruri and Puya Raimondii",
+            "artTarget": "Bunchgrasses in straw and olive, exposed earth, and low irregular highland terrain."
+          },
+          "route": "/explore?lat=-9.88&lon=-77.19&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=andean&referenceScene=andean-puna&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                -4.440892098500626e-16,
+                1.6999999999999957,
+                34
+              ],
+              "rotation": [
+                -0.037144991743278004,
+                -0.008145735650401822,
+                -0.0003027923110738256,
+                0.999276640823712
+              ]
+            },
+            "staging": {
+              "id": "andean-puna",
+              "stage": [
+                0.09091084690707159,
+                -0.21969753917002777,
+                28.424134723032942
+              ],
+              "width": 3.2,
+              "depth": 4.5,
+              "relief": 0.29,
+              "lowered": 70,
+              "flankTrees": 0
+            },
+            "baselineSha256": "d0888f480f814c01517ac33d7a4be535cc09e9e9f419ee67ded74d9d2f3675ec",
+            "candidateSha256": "531516c8d5819789e228048ace23fe883bb1959258f7625b04006b4cce8128c0",
+            "drawCalls": 21,
+            "triangles": 2268504
+          }
+        },
+        {
+          "scene": "tropical-pine-oak",
+          "reference": {
+            "url": "https://x.com/inabguatemala/status/975786823464218626",
+            "credit": "INAB Guatemala, Quezaltepeque pine forest",
+            "artTarget": "Tall regional pine stems, warm gray-brown plate bark, and patchy understory beneath a spaced crown layer."
+          },
+          "route": "/explore?lat=14.507672&lon=-89.435797&habitat=forest&seed=29&density=24&structure=grove-1&appearance=garden&wind=0&mode=painterly&expansion=tropicalpine&referenceScene=tropical-pine-oak&regionalArt=on",
+          "render": {
+            "settings": {
+              "width": 640,
+              "height": 360,
+              "seed": "29"
+            },
+            "matchedCamera": true,
+            "camera": {
+              "position": [
+                0,
+                1.700000000000009,
+                34
+              ],
+              "rotation": [
+                -0.01752861959326853,
+                -0.003730692087245149,
+                -6.540438638227025e-05,
+                0.9998393996807542
+              ]
+            },
+            "staging": {
+              "id": "tropical-pine-oak",
+              "stage": [
+                0.05285153470448671,
+                -0.46047133739766366,
+                26.917894349598782
+              ],
+              "width": 3.1,
+              "depth": 4.5,
+              "relief": 0.25,
+              "lowered": 3,
+              "flankTrees": 0
+            },
+            "baselineSha256": "3f8566eeaf110c0c815293f3e6555eeeb8de60a63fbc966a3312e55c67306aa9",
+            "candidateSha256": "0e138a7ffeba37f70f0884be72bfcb1a9ea0bbe690e74acb8f7697251af1cae4",
+            "drawCalls": 123,
+            "triangles": 2310906
+          }
+        }
+      ]
+    }
+  ]
+}

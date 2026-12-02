@@ -97,7 +97,7 @@ export function catalogueDesigns(base:Record<string,SpeciesDesign>):Record<strin
   tiers('Taxodium distichum',20,5.8,.66,.16,8,5,.14,.19,.27,1.29,base.cedar);
   tiers('Pinus taeda',26,4.8,.42,.55,6,4,.54,.27,.11,1.04,base.ponderosa,{
     compactNeedles:true,needleSurface:'tufts',longNeedles:true,maturePine:'woodland',
-    foliageTint:'#63784e',barkBand:{lower:'#625145',upper:'#816d55',fraction:.63},
+    foliageTint:'#63784e',barkBand:{lower:'#746e72',upper:'#898184',fraction:.63},
   });
   tiers('Pinus sylvestris',18,5.6,.48,.52,5,4,.52,.30,.14,1.34,base.ponderosa,{needleSurface:'tufts'});
   broad('Agathis australis',23,7.1,1.14,.61,[.82,1,.52],.53,'oval','#929182');
@@ -475,7 +475,7 @@ export function catalogueDesigns(base:Record<string,SpeciesDesign>):Record<strin
   tiers('Pinus occidentalis',23,5.7,.42,.45,6,4,.46,.26,.11,1.59,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',maturePine:'irregular'});
   tiers('Pinus palustris',29,5.2,.38,.61,6,3,.64,.20,.21,1.36,base.ponderosa,{
     compactNeedles:true,needleSurface:'tufts',longNeedles:true,maturePine:'woodland',
-    foliageTint:'#567451',barkBand:{lower:'#584b43',upper:'#806955',fraction:.67},
+    foliageTint:'#567451',barkBand:{lower:'#696566',upper:'#827873',fraction:.67},
   });
   tiers('Pinus roxburghii',24,6.6,.55,.38,6,4,.43,.60,.38,1.76,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',longNeedles:true});
   tiers('Pinus sibirica',22,5.0,.57,.23,8,5,.30,.36,.13,1.61,base.ponderosa,{compactNeedles:true,needleSurface:'tufts',foliageTint:'#83977c'});

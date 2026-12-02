@@ -40,6 +40,46 @@
       "pinus-palustris",
       "pinus-taeda"
     ],
-    "direction": "Fuller rounded crowns."
+    "direction": "Fuller rounded crowns.",
+    "fallenLimbReview": {
+      "statement": "Turn the right fallen branch away from an end-on view, bring the left branch closer, and match the pine texture.",
+      "agentReview": {
+        "severity": "major",
+        "hypothesis": "A more transverse right limb and nearer left limb will frame the opening. Using the standing pines' bark shader will carry the gray plates and dark fissures onto the fallen wood.",
+        "decision": "Retain the matched candidate for user review. The right limb stops short of the standing trunk and exposed splinters keep their wood color.",
+        "sceneSeed": "73",
+        "structureSeed": "grove-1",
+        "appearanceSeed": "garden",
+        "density": 36,
+        "resolution": [640, 360],
+        "baselineImageSha256": "087a9820abb2d9de5f3e10dab0cb0d7ef98a11d3cb7a5c49b81d9d90684a4e25",
+        "candidateImageSha256": "a97065a4ef0afc0c258a7668f8c354ac35266e3a4c90c7a52e7af2e4b3fad42f"
+      }
+    },
+    "barkReview": {
+      "actor": "user",
+      "statement": "Georgia pine bark is more gray",
+      "approval": {
+        "date": "2026-12-02",
+        "status": "human-approved-artistic-baseline",
+        "statement": "Pine bark is accepted",
+        "scope": "Cool gray bark for Georgia loblolly and longleaf pines"
+      },
+      "reference": "https://share.google/images/EIDsFkk7FfJoC0Izs",
+      "referenceObservation": "The labeled loblolly has cool gray bark plates, dark seams, and a few warmer exposed flakes.",
+      "agentReview": {
+        "severity": "major",
+        "finding": "The Georgia shader overrode specimen pigments with a warm brown albedo that was especially visible on the near trunks.",
+        "hypothesis": "Cool gray plate faces, dark fissures, and scattered warmer flakes will match the reference while retaining plate relief.",
+        "decision": "Retain the matched candidate for user review.",
+        "sceneSeed": "73",
+        "structureSeed": "grove-1",
+        "appearanceSeed": "garden",
+        "density": 36,
+        "resolution": [640, 360],
+        "baselineImageSha256": "1c061a7b2efd27bd8460109a674031e397502aab1299494f93e0b9ae1415951e",
+        "candidateImageSha256": "087a9820abb2d9de5f3e10dab0cb0d7ef98a11d3cb7a5c49b81d9d90684a4e25"
+      }
+    }
   }
 }

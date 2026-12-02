@@ -42,12 +42,17 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
  scene.onBeforeRender=function(...args){previous.apply(this,args);if(installed)return;installed=true;const materials=new Set<T.Material>();
   scene.traverse(object=>{
    if(object instanceof T.Mesh&&object.name==='temperate-depth-source-stems')object.receiveShadow=true;
-   if(!(object instanceof T.Mesh)||!Array.isArray(object.userData.faces)||!(object.material instanceof T.MeshStandardMaterial))return;
+   if(!(object instanceof T.Mesh)||!(object.material instanceof T.MeshStandardMaterial))return;
+   const fallen=piedmont&&object.name==='piedmont-fallen-limbs';
+   if(!fallen&&!Array.isArray(object.userData.faces))return;
    // The shared wood batches cast shadows but do not receive them by default.
    // Opt this study into the existing alpha-tested crown shadow map.
    const mesh=object;mesh.receiveShadow=true;
    const geometry=mesh.geometry,count=geometry.getAttribute('position').count,profile=new Float32Array(count*4);let first=0;
-   for(const face of mesh.userData.faces as {end:number;treeIndex:number}[]){const tree=byIndex.get(face.treeIndex);if(!tree)continue;const end=Math.min(count,face.end*3),phase=(hashSeed(tree.seed+'|bark')%1000)/31;
+   if(fallen){
+    const phase=(hashSeed(plan.seed+'|fallen-pine-bark')%1000)/31;
+    for(let i=0;i<count;i++)profile.set([3,0,phase,0],i*4);
+   }else for(const face of mesh.userData.faces as {end:number;treeIndex:number}[]){const tree=byIndex.get(face.treeIndex);if(!tree)continue;const end=Math.min(count,face.end*3),phase=(hashSeed(tree.seed+'|bark')%1000)/31;
     const barkKind=piedmont&&tree.species.scientificName?.startsWith('Pinus ')?3:genus(tree);
     for(let i=first;i<end;i++)profile.set([barkKind,tree.position[1],phase,mesh===roots?1:0],i*4);first=end;
    }
@@ -60,6 +65,12 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
     shader.vertexShader='attribute vec4 twBarkProfile;varying vec4 twProfile;varying vec3 twWorld;varying vec2 twUv;\n'+shader.vertexShader;
     shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\ntwProfile=twBarkProfile;twUv=uv;twWorld=(modelMatrix*vec4(transformed,1.)).xyz;');
     shader.fragmentShader='varying vec4 twProfile;varying vec3 twWorld;varying vec2 twUv;\n'+grain+shader.fragmentShader;
+    if(fallen){
+     // The wood mesh marks segments with an explicit splinter pigment as order 4.
+     shader.vertexShader='attribute float branchOrder;varying float twExposedWood;\n'+shader.vertexShader;
+     shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\ntwExposedWood=branchOrder;');
+     shader.fragmentShader='varying float twExposedWood;\n'+shader.fragmentShader;
+    }
     // This local material supplies a complete albedo. Applying the already
     // darkened batch vertex pigment afterwards crushed bark into black poles.
     shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>','');
@@ -93,7 +104,8 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
        // World-scaled plates and finer cracks keep their detail close to the camera.
        float along=dot(twWorld.xz,vec2(.77,.64));
        float across=dot(twWorld.xz,vec2(-.64,.77));
-       vec2 plates=vec2(twUv.x*108.,twY*5.9);
+       float barkLength=${fallen?'twUv.y/.23':'twY'};
+       vec2 plates=vec2(twUv.x*108.,barkLength*5.9);
        plates+=vec2(twNoise(plates*.82+twSeed),twNoise(plates*1.23-twSeed))*.64;
        vec2 tile=floor(plates),local=fract(plates);
        float nearest=8.,second=8.,plateTint=0.;
@@ -108,14 +120,17 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
        }
        float seam=second-nearest;
        float bevel=smoothstep(.021,.17+max(fwidth(plates.x),fwidth(plates.y))*.23,seam);
-       float flakes=twNoise(vec2(along*130.+across*64.,twY*50.)+twSeed);
-       float weathering=twNoise(vec2(along*26.+across*13.,twY*19.)+twSeed);
-       vec3 plateColor=mix(vec3(.14,.072,.043),vec3(.34,.206,.127),plateTint*.42+weathering*.40+flakes*.18);
-       twBark=mix(vec3(.073,.044,.029),plateColor,.28+bevel*.72);
-       twBark=mix(twBark,vec3(.103,.079,.043),twMoss*.58);
+       float flakes=twNoise(vec2(along*130.+across*64.,barkLength*50.)+twSeed);
+       float weathering=twNoise(vec2(along*26.+across*13.,barkLength*19.)+twSeed);
+       vec3 plateColor=mix(vec3(.15,.132,.145),vec3(.37,.33,.36),plateTint*.42+weathering*.40+flakes*.18);
+       // Weathered faces read cool gray, with some warmer flaking plates.
+       plateColor=mix(plateColor,vec3(.31,.198,.143),smoothstep(.64,.95,plateTint)*.36);
+       twBark=mix(vec3(.056,.051,.060),plateColor,.28+bevel*.72);
+       twBark=mix(twBark,vec3(.101,.089,.070),twMoss*.58);
        twBarkRelief=mix(.003,.012,bevel)+.002*flakes;
      }
      `:''}
+     ${fallen?'if(twExposedWood>3.5){twBark=vColor.rgb;twBarkRelief=.001;}':''}
      diffuseColor.rgb=twBark;
     `);
     // Restrained diffuse sky/forest bounce keeps shaded bark readable beneath
@@ -132,7 +147,7 @@ export function mountTemperateSurfaces(scene:T.Scene,recipe:SceneRecipe,plan:Exp
      float twDet=dot(twSx,twR1);
      normal=normalize(abs(twDet)*normal-sign(twDet)*(dFdx(twHeight)*twR1+dFdy(twHeight)*twR2));
     `);
-   };material.customProgramCacheKey=()=>key.call(material)+'|temperate-genus-bark-v3'+(piedmont?'|piedmont-plates':'');material.needsUpdate=true;
+   };material.customProgramCacheKey=()=>key.call(material)+'|temperate-genus-bark-v3'+(piedmont?'|piedmont-plates':'')+(fallen?'|fallen':'');material.needsUpdate=true;
   });
  };
  return()=>{scene.onBeforeRender=previous;scene.remove(roots);roots.geometry.dispose();(roots.material as T.Material).dispose();};
