@@ -9,9 +9,10 @@ export const lightingEffectOptions = [
 
 type LightingEffects = typeof lightingEffectOptions[number]['value'];
 
-export function readLightingEffects(search: string): LightingEffects {
+export function readLightingEffects(search: string, reference = false): LightingEffects {
   const value = new URLSearchParams(search).get('lightEffects');
-  return value === 'bloom' || value === 'volumetric' || value === 'both' ? value : 'original';
+  if (value === 'original' || value === 'bloom' || value === 'volumetric' || value === 'both') return value;
+  return reference ? 'original' : 'both';
 }
 
 const vertexShader = /* glsl */`
@@ -142,8 +143,13 @@ export function mountSceneLighting(
   if (preset === 'original' || !renderer.extensions.has('EXT_color_buffer_float')) return;
   const bloom = preset !== 'volumetric';
   const volume = preset !== 'bloom';
+  const gl = renderer.getContext() as WebGL2RenderingContext;
+  const colorSamples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES) as Int32Array;
+  const depthSamples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, gl.SAMPLES) as Int32Array;
+  // Match both attachments so depth can still resolve for the volume pass.
+  const samples = [2, 4].find(count => colorSamples.includes(count) && depthSamples.includes(count)) ?? 0;
   const colorTarget = {type: THREE.HalfFloatType, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter};
-  const beauty = new THREE.WebGLRenderTarget(1, 1, {...colorTarget, depthTexture: new THREE.DepthTexture(1, 1, THREE.UnsignedIntType)});
+  const beauty = new THREE.WebGLRenderTarget(1, 1, {...colorTarget, samples, depthTexture: new THREE.DepthTexture(1, 1, THREE.UnsignedIntType)});
   const effects = new THREE.WebGLRenderTarget(1, 1, {...colorTarget, depthBuffer: false});
   const lowScale = mobile ? .44 : .55;
   const size = new THREE.Vector2();
@@ -177,12 +183,13 @@ export function mountSceneLighting(
 
   function render() {
     renderer.getDrawingBufferSize(size);
+    if (!size.x || !size.y) return;
     if (size.x !== beauty.width || size.y !== beauty.height) {
       beauty.setSize(size.x,size.y);
       effects.setSize(Math.max(1,Math.ceil(size.x * lowScale)),Math.max(1,Math.ceil(size.y * lowScale)));
-      gather.uniforms.scenePixel.value.set(1 / beauty.width,1 / beauty.height);
       composite.uniforms.gatherPixel.value.set(1 / effects.width,1 / effects.height);
     }
+    buffers.scenePixel.value.set(1 / beauty.width,1 / beauty.height);
     const previousTarget = renderer.getRenderTarget();
     const autoReset = renderer.info.autoReset;
     if (autoReset) renderer.info.reset();
@@ -209,7 +216,7 @@ export function mountSceneLighting(
       renderer.info.autoReset = autoReset;
     }
   }
-  scene.userData.lightingEffects = {preset, render, target: effects, steps: volume ? mobile ? 9 : 15 : 0};
+  scene.userData.lightingEffects = {preset, render, target: effects, samples, steps: volume ? mobile ? 9 : 15 : 0};
   return {
     render,
     dispose() {

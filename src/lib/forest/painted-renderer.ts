@@ -47,7 +47,8 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   }
   const start=performance.now(),lab=!!options.lab,coarse=matchMedia('(pointer: coarse)').matches||host.clientWidth<600;
   const waterfront=lab?'original':readWaterfront(location.search);
-  const renderer=new THREE.WebGLRenderer({antialias:false,powerPreference:'low-power'});
+  const pinnedReference=!!environmentSelection.requestedReference&&!!environmentSelection.checkpoint?.exactSettings;
+  const renderer=new THREE.WebGLRenderer({antialias:!lab&&!pinnedReference,powerPreference:'low-power'});
   const gl=renderer.getContext(),debugInfo=gl.getExtension('WEBGL_debug_renderer_info');
   const rendererName=String(debugInfo?gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER));
   const software=/swiftshader|llvmpipe|software|softpipe/i.test(rendererName),mobile=coarse||(!lab&&software);
@@ -216,7 +217,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     camera.position.fromArray(shoreView.position);controls.target.fromArray(shoreView.target);
   }
   const mountains=geographicView?mountMountains(scene,camera,recipe,shoreView,mobile,weatherPreset,timeOfDay,sceneParams,sun):undefined;
-  const lightingPreset=lab?'original':readLightingEffects(location.search);
+  const lightingPreset=lab?'original':readLightingEffects(location.search,pinnedReference);
   const lightingEffects=mountSceneLighting(renderer,scene,camera,sun,lightingPreset,mobile);
   const ring=new THREE.Mesh(new THREE.RingGeometry(.95,1.22,32),new THREE.MeshBasicMaterial({color:'#ffdb8b',side:THREE.DoubleSide,depthTest:false}));ring.rotation.x=-Math.PI/2;ring.visible=false;ring.renderOrder=10;scene.add(ring);
   let dirty=true,frame=0,stopped=false,lastReport=0,lastFar=false,frameCount=0,lastWindFrame=0;

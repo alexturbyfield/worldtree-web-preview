@@ -37,7 +37,7 @@ function SceneSession({initial,approvedSceneStudies}:{initial:SceneQuery;approve
   const timeOfDay=readTimeOfDay(encounterParams.toString());
   const applyPresentation=(setting:'season'|'timeOfDay'|'weather'|'waterfront'|'lightEffects'|'mountains'|'cameraHeading'|'pineShare',value:string)=>{
     const url=new URL(window.location.href);
-    if(value==='original'||(setting==='season'&&value==='auto'))url.searchParams.delete(setting);
+    if((value==='original'&&setting!=='lightEffects')||(setting==='season'&&value==='auto'))url.searchParams.delete(setting);
     else url.searchParams.set(setting,value);
     window.location.assign(url);
   };
@@ -77,11 +77,12 @@ function SceneSession({initial,approvedSceneStudies}:{initial:SceneQuery;approve
   const mountainParams=new URLSearchParams(encounterParams.toString());
   const mountainSetting=mountainMode(mountainParams,!!selection?.checkpoint?.exactSettings,encounter||selection?.route.kind==='wave'||selection?.route.kind==='alpine');
   const season=readSeason(encounterParams.toString(),query.lat);
-  const referenceSeason=!!selection?.requestedReference&&!!selection.checkpoint?.exactSettings&&!encounterParams.has('month');
+  const pinnedReference=!!selection?.requestedReference&&!!selection.checkpoint?.exactSettings;
+  const referenceSeason=pinnedReference&&!encounterParams.has('month');
   const weatherContext={location:query,ecoregion:geo?.region??null};
   const weather=query.renderMode==='diagram'?'original':readWeather(encounterParams.toString(),weatherContext);
   const waterfront=query.renderMode==='diagram'?'original':readWaterfront(encounterParams.toString());
-  const lightEffects=query.renderMode==='diagram'?'original':readLightingEffects(encounterParams.toString());
+  const lightEffects=query.renderMode==='diagram'?'original':readLightingEffects(encounterParams.toString(),pinnedReference);
   const availableWeather=weatherOptions.filter(option=>option.value!=='snow'||allowsSnow(weatherContext));
   const inspectionAvailable=selection?.individualInspection??true;
   const tree=inspectionAvailable?recipe?.trees.find(t=>t.index===selected):undefined;
