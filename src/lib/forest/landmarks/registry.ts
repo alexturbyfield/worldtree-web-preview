@@ -1,10 +1,11 @@
+import type {HDRLayers} from '../hdr-profile';
 import source from './catalog.json';
 import type {CameraView} from '../render-types';
 import type {SceneWeather} from '../weather-settings';
 
 type Coordinates={lat:number;lon:number};
 type Triplet<T>=[T,T,T];
-export type LandmarkProfile=Coordinates&{
+export type LandmarkProfile=Coordinates&HDRLayers&{
   id:string;name:string;region:string;radiusKm:number;visibilityKm:number;medallionX?:number;
   family:'canyon'|'plateau'|'pillars'|'pan'|'fjord'|'salar'|'dunelakes'|'folds'|'razor'|'buttes'|'hills'|'volcanic'|'avenue'|'rainwoods'|'patagonia'|'pools'|'basalt'|'tepui'|'flutes';
   heading:number;camera:CameraView;inspectionCamera?:CameraView;scale:number;fov?:number;
@@ -18,7 +19,7 @@ export const landmarkProfiles:readonly LandmarkProfile[]=source.filter(item=>ite
 export const landmarkById=(id:string|null)=>landmarkProfiles.find(site=>site.id===id);
 export const landmarkArtwork=(id:string,square=false)=>'/assets/landmarks/'+id+(square?'-medallion':'')+'.webp';
 export function landmarkUrl(site:LandmarkProfile,extra:Record<string,string>={}){
-  const q=new URLSearchParams({lat:String(site.lat),lon:String(site.lon),habitat:'forest',seed:'73',wind:'0',lightEffects:'original',landmark:site.id,...extra});
+  const q=new URLSearchParams({lat:String(site.lat),lon:String(site.lon),habitat:'forest',seed:'73',wind:'0',lightEffects:'both',landmark:site.id,...extra});
   return '/explore?'+q;
 }
 export const landmarkMapUrl=(site:CatalogSite)=>'/?'+new URLSearchParams({lat:String(site.lat),lon:String(site.lon),selectedLandmark:site.id});

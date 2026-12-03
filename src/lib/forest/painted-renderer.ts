@@ -1,3 +1,4 @@
+import {hdrProfile} from './hdr-profile';
 import {finishPrairieTreeMaterial,prairieBarkTexture,prairieWoodUV} from './prairie-tree-finish';
 import {wave1Study} from './wave1';
 import {resolveEnvironmentSelection,environmentById} from './environment-registry';
@@ -240,7 +241,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   }
   const mountains=geographicView?mountMountains(scene,camera,recipe,shoreView,mobile,weatherPreset,timeOfDay,sceneParams,sun):undefined;
   const lightingPreset=lab?'original':readLightingEffects(location.search,pinnedReference);
-  const lightingEffects=mountSceneLighting(renderer,scene,camera,sun,lightingPreset,mobile);
+  const hdrQuality=sceneParams.get('hdr_quality');
+  const economyLighting=hdrQuality==='mobile'||(hdrQuality!=='desktop'&&(mobile||performanceMode));
+  const lightingEffects=(lab||pinnedReference)&&lightingPreset==='original'&&!sceneParams.has('hdr_view')?undefined:mountSceneLighting(renderer,scene,camera,sun,lightingPreset,economyLighting,
+    hdrProfile(location.search,landmark??environmentById(environmentSelection.route.sceneId??'')),sceneParams.get('hdr_view')??'final');
   const ring=new THREE.Mesh(new THREE.RingGeometry(.95,1.22,32),new THREE.MeshBasicMaterial({color:'#ffdb8b',side:THREE.DoubleSide,depthTest:false}));ring.rotation.x=-Math.PI/2;ring.visible=false;ring.renderOrder=10;scene.add(ring);
   let dirty=true,frame=0,stopped=false,lastReport=0,lastFar=false,frameCount=0,lastWindFrame=0;
   const windEnabled=(recipe.wind??true)&&(allCards.length>0||libraryGroups.size>0)&&!debugSkeleton&&!matchMedia('(prefers-reduced-motion: reduce)').matches;

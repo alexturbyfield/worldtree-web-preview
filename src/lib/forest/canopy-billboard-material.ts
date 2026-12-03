@@ -26,7 +26,18 @@ export function batchCanopyBillboards(cards:CanopyBillboard[]){
   const box=new THREE.Box3();for(const c of cards){const r=Math.hypot(...c.size);box.expandByPoint(new THREE.Vector3(...c.position).addScalar(r));box.expandByPoint(new THREE.Vector3(...c.position).addScalar(-r));}g.boundingBox=box;g.boundingSphere=box.getBoundingSphere(new THREE.Sphere());return g;
 }
 export function installCanopyShader(material:THREE.Material,time:{value:number},wind:{value:number},bias=.38,vertexLighting=false){
+  const direction={value:new THREE.Vector3()},energy={value:new THREE.Color(0)};
+  material.onBeforeRender=(_renderer,scene)=>{
+    const sun=scene.userData.hdrSun as THREE.DirectionalLight|undefined;
+    if(sun){direction.value.copy(sun.position).sub(sun.target.position).normalize();
+      energy.value.copy(sun.color).multiplyScalar(.32*sun.intensity*scene.userData.foliageTransmission);}
+  };
   material.onBeforeCompile=shader=>{
+    shader.uniforms.leafKey=direction;shader.uniforms.leafEnergy=energy;
+    shader.vertexShader='uniform vec3 leafKey; varying float leafBacklight;\n'+shader.vertexShader;
+    shader.fragmentShader='uniform vec3 leafEnergy; varying float leafBacklight;\n'+shader.fragmentShader;
+    shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',
+      'outgoingLight+=diffuseColor.rgb*leafEnergy*leafBacklight;\n#include <opaque_fragment>');
     shader.uniforms.leafTime=time;shader.uniforms.leafWind=wind;
     shader.vertexShader=(vertexLighting?'varying vec3 canopyLight;\n':'')+`attribute vec3 cardCenter; attribute vec3 cardRight; attribute vec3 cardUp; attribute vec2 cardSize; attribute vec4 atlasRect; attribute vec3 canopyNormal; attribute float leafPhase; attribute float leafRoll; uniform float leafTime; uniform float leafWind;\n`+shader.vertexShader;
     shader.vertexShader=shader.vertexShader.replace('#include <uv_vertex>','#include <uv_vertex>\n#ifdef USE_MAP\nvMapUv=atlasRect.xy+uv*atlasRect.zw;\n#endif');
@@ -55,6 +66,8 @@ export function installCanopyShader(material:THREE.Material,time:{value:number},
       ${vertexLighting?`vec3 worldN=inverseTransformDirection(normalize(normalMatrix*canopyNormal),viewMatrix);
       vec3 hemi=mix(vec3(.35,.43,.32),vec3(.80,.89,.96),worldN.y*.5+.5);
       canopyLight=hemi*.9+vec3(1.0,.86,.65)*max(0.0,dot(worldN,normalize(vec3(-28.0,46.0,24.0))))*.95+vec3(.53,.68,.80)*max(0.0,dot(worldN,normalize(vec3(30.0,18.0,-35.0))))*.3;`:''}
+      vec3 keyView=mat3(viewMatrix)*leafKey;
+      leafBacklight=max(0.,-dot(normalize(normalMatrix*canopyNormal),keyView))*pow(max(0.,dot(normalize(leafCenter),keyView)),3.);
       gl_Position=projectionMatrix*mvPosition;
       if(dot(normalize(normalMatrix*canopyNormal),normalize(-leafCenter)) < -.65)gl_Position=vec4(2.0,2.0,2.0,1.0);
     `);

@@ -81,6 +81,7 @@ void main() {
   }
   float cloudValue = smoothstep(.44,.95,dot(paint,vec3(.31,.49,.20)));
   vec3 cloudColor = mix(cloudShade,cloudLight,cloudValue);
+  cloudColor += disk*cloudValue*pow(max(0.,facing),18.)*mix(1.5,.24,moonlight);
   color = mix(color,cloudColor,cloud * .91);
 
   float radius = mix(.023,.031,moonlight);
@@ -91,7 +92,7 @@ void main() {
   mares += .19*exp(-12.0*dot(q-vec2(.39,-.06),q-vec2(.39,-.06)));
   mares += .12*exp(-17.0*dot(q-vec2(-.12,-.54),q-vec2(-.12,-.54)));
   vec3 bodyColor = mix(disk,disk*(.87-mares)+vec3(.06,.12,.19),moonlight);
-  color = mix(color,bodyColor,bodyMask*(1.0-cloud*.30));
+  color = mix(color,bodyColor*mix(6.,2.2,moonlight),bodyMask*(1.0-cloud*.30));
   gl_FragColor = vec4(color,1.0);
   #include <colorspace_fragment>
 }`;

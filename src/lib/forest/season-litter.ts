@@ -89,12 +89,12 @@ export function mountSeasonLitter(scene:T.Scene,recipe:SceneRecipe,phase:number)
         vec2 drift=litterWorld*.17;
         float pockets=.70+.16*sin(drift.x+sin(drift.y))+.14*cos(drift.y*1.7-drift.x);
         vec2 leafUv=litterWorld/2.7+.11*vec2(sin(drift.y),cos(drift.x));
-        vec4 blade=texture2D(seasonBlades,leafUv),needle=texture2D(seasonNeedles,leafUv);
-        vec3 dryLeaf=vec3(bank.r,bank.g,.032)*(.50+blade.r*.72);
+        vec4 litterBlade=texture2D(seasonBlades,leafUv),needle=texture2D(seasonNeedles,leafUv);
+        vec3 dryLeaf=vec3(bank.r,bank.g,.032)*(.50+litterBlade.r*.72);
         // Compressed, older leaves form a broken bed underneath newly fallen blades.
         float bed=bank.a*(1.-bank.b)*smoothstep(.50,.93,pockets)*bounds;
-        diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.17,.097,.045)*(.64+blade.r*.62),bed*.72);
-        diffuseColor.rgb=mix(diffuseColor.rgb,dryLeaf,blade.a*bank.a*(1.-bank.b)*pockets*bounds);
+        diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.17,.097,.045)*(.64+litterBlade.r*.62),bed*.72);
+        diffuseColor.rgb=mix(diffuseColor.rgb,dryLeaf,litterBlade.a*bank.a*(1.-bank.b)*pockets*bounds);
         diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.25,.135,.05)*needle.r,needle.a*bank.a*bank.b*pockets*bounds);
         #include <lights_physical_fragment>`);
     };

@@ -311,7 +311,7 @@ export function mountWaterfront(scene: T.Scene, shore: WaterSurface, mobile: boo
   const rain = scene.userData.weather?.preset === 'rain';
   const shade = night ? .30 : 1;
   Object.assign(material.uniforms, uniforms, {
-    shoreClock: clock, shoreShallows: {value: new T.Color(bank.shallow).multiplyScalar(shade)},
+    shoreKey:{value:new T.Vector3()},shoreRadiance:{value:new T.Color(0)},shoreClock: clock, shoreShallows: {value: new T.Color(bank.shallow).multiplyScalar(shade)},
     shoreDeep: {value: new T.Color(bank.deep).multiplyScalar(shade)}, shoreAir: {value: haze},
     shoreTexture: {value: bank.agitation * (rain ? 1.48 : 1)}, shoreLight: {value: shade},
     shoreReflection: {value: shore.reflectionStrength ?? 1},
@@ -322,6 +322,7 @@ export function mountWaterfront(scene: T.Scene, shore: WaterSurface, mobile: boo
   material.fragmentShader = `${shoreShader}
     uniform sampler2D tDiffuse;
     uniform vec3 shoreShallows, shoreDeep, shoreAir;
+    uniform vec3 shoreKey,shoreRadiance;
     uniform float shoreClock, shoreTexture, shoreLight, shoreReflection;
     varying vec4 vUv;
     varying vec3 waterWorld;
@@ -360,6 +361,7 @@ export function mountWaterfront(scene: T.Scene, shore: WaterSurface, mobile: boo
       vec3 water = mix(shoreShallows,shoreDeep,smoothstep(.02,${ocean ? '24.' : lake ? '15.' : '5.5'},d));
       float mirrored = ${ocean ? '.22+.36' : lake ? '.24+.48' : '.21+.47'}*pow(1.-max(0.,dot(normal,eye)),3.2);
       water = mix(water,reflected,mirrored*shoreReflection);
+      water += shoreRadiance*pow(max(0.,dot(reflect(-shoreKey,normal),eye)),96.);
       water += max(0.,wave*.65+crossing*.35-.82)*shoreLight*.11;
       ${river ? `float streakVisibility = mix(1.,.34,smoothstep(52.,112.,separation));
       water = mix(water,vec3(.62,.83,.85)*shoreLight,currentStreak*streakVisibility*.47);` : ''}
@@ -378,6 +380,8 @@ export function mountWaterfront(scene: T.Scene, shore: WaterSurface, mobile: boo
   const pose = new T.Matrix4(), projection = new T.Matrix4();
   let revision = -1, reflections = 0;
   water.onBeforeRender = function (renderer, world, camera, geometry, surface, group) {
+    const sun=world.userData.hdrSun as T.DirectionalLight|undefined;
+    if(sun){material.uniforms.shoreKey.value.copy(sun.position).sub(sun.target.position).normalize();material.uniforms.shoreRadiance.value.copy(sun.color).multiplyScalar(sun.intensity*.9);}
     if (revision === (world.userData.artRevision ?? 0) && pose.equals(camera.matrixWorld) && projection.equals(camera.projectionMatrix)) return;
     renderReflection.call(this, renderer, world, camera, geometry, surface, group);
     pose.copy(camera.matrixWorld);

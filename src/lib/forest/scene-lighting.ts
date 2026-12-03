@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {candidates,type HDRProfile} from './hdr-profile';
 
 export const lightingEffectOptions = [
   {value: 'original', label: 'Off'},
@@ -25,7 +26,7 @@ void main() {
 const finiteColor = /* glsl */`
 vec3 validRadiance(vec3 color) {
   // An invalid highlight must not spread across adjacent pixels in the blur.
-  return mix(vec3(0.), clamp(color, 0., 16.), lessThanEqual(abs(color), vec3(65504.)));
+  return mix(vec3(0.), max(color, 0.), lessThanEqual(abs(color), vec3(65504.)));
 }`;
 
 const gatherFragment = /* glsl */`
@@ -33,12 +34,16 @@ ${finiteColor}
 varying vec2 frameUv;
 uniform sampler2D beautyColor, beautyDepth;
 uniform vec2 scenePixel;
+uniform float threshold, knee;
 
 #ifdef USE_BLOOM
 vec3 bright(vec2 uv) {
   vec3 pigment = validRadiance(texture2D(beautyColor, uv).rgb);
   float luma = dot(pigment, vec3(.21, .72, .07));
-  return pigment * smoothstep(.59, 1.29, luma) / max(1., luma);
+  float width=max(.0001,threshold*knee);
+  float shoulder=clamp(luma-threshold+width,0.,2.*width);
+  float excess=max(luma-threshold,shoulder*shoulder/(4.*width));
+  return pigment*(excess/max(luma,.0001));
 }
 #endif
 
@@ -83,16 +88,8 @@ void main() {
   vec3 glow = vec3(0.);
   float volume = 0.;
   #ifdef USE_BLOOM
-    float radius = max(2., .0117 / scenePixel.y);
-    // Inner taps give the highlight a soft shoulder, outer taps diffuse it.
-    vec2 ring = scenePixel * radius;
-    glow = bright(frameUv) * .18;
-    glow += (bright(frameUv+ring*vec2(1.,0.)) + bright(frameUv+ring*vec2(-1.,0.))
-          + bright(frameUv+ring*vec2(0.,1.)) + bright(frameUv+ring*vec2(0.,-1.))) * .105;
-    glow += (bright(frameUv+ring*vec2(1.6,1.6)) + bright(frameUv+ring*vec2(-1.6,1.6))
-          + bright(frameUv+ring*vec2(1.6,-1.6)) + bright(frameUv-ring*vec2(1.6,1.6))) * .075;
-    glow += (bright(frameUv+ring*vec2(3.1,0.)) + bright(frameUv+ring*vec2(-3.1,0.))
-          + bright(frameUv+ring*vec2(0.,3.1)) + bright(frameUv+ring*vec2(0.,-3.1))) * .025;
+    vec2 d=scenePixel*.5;
+    glow=.25*(bright(frameUv+d)+bright(frameUv-d)+bright(frameUv+vec2(d.x,-d.y))+bright(frameUv+vec2(-d.x,d.y)));
   #endif
   #ifdef USE_VOLUME
     volume = scatter();
@@ -106,6 +103,9 @@ varying vec2 frameUv;
 uniform sampler2D beautyColor, beautyDepth, lightingGather;
 uniform vec2 gatherPixel, scenePixel;
 uniform vec3 airColor;
+uniform sampler2D smallBloom,mediumBloom,wideBloom;
+uniform float strength,scatterScale;
+uniform int diagnostic;
 
 float volumeAt(vec2 offset, float depth, float center) {
   vec2 uv = frameUv + offset * gatherPixel;
@@ -127,22 +127,41 @@ void main() {
     mist += (volumeAt(vec2(1.,0.),depth,effects.a) + volumeAt(vec2(-1.,0.),depth,effects.a)
            + volumeAt(vec2(0.,1.),depth,effects.a) + volumeAt(vec2(0.,-1.),depth,effects.a)) * .16;
   #endif
-  vec3 color = validRadiance(base) * (1. - mist * .22) + airColor * mist + validRadiance(effects.rgb) * .48;
+  vec3 glow=(texture2D(smallBloom,frameUv).rgb*.46+texture2D(mediumBloom,frameUv).rgb*.34+texture2D(wideBloom,frameUv).rgb*.20)*strength;
+  mist=clamp(mist*scatterScale,0.,1.);
+  vec3 radiance=validRadiance(base)*(1.-mist*.22)+airColor*mist;
+  float luma=dot(radiance,vec3(.2126,.7152,.0722));
+  vec3 color=radiance+glow;
+  if(diagnostic==3)color=glow;
   #ifdef TONE_MAPPING
-    // Painted sky artwork doesn't write depth and uses its own display palette.
-    if (depth < .999999) color = toneMapping(color);
+    color=toneMapping(color);
   #endif
-  gl_FragColor = vec4(color,1.);
+  if(diagnostic==1)color=vec3(clamp((log2(max(.0001,luma))+6.)/10.,0.,1.));
+  if(diagnostic==2)color=vec3(step(1.000001,luma));
+  gl_FragColor=vec4(color,1.);
   #include <colorspace_fragment>
 }`;
 
 export function mountSceneLighting(
   renderer: THREE.WebGLRenderer, scene: THREE.Scene, camera: THREE.PerspectiveCamera,
-  sun: THREE.DirectionalLight, preset: LightingEffects, mobile: boolean,
+  sun: THREE.DirectionalLight, preset: LightingEffects, mobile: boolean, settings: HDRProfile, diagnostic: string,
 ) {
-  if (preset === 'original' || !renderer.extensions.has('EXT_color_buffer_float')) return;
-  const bloom = preset !== 'volumetric';
-  const volume = preset !== 'bloom';
+  const exposure=renderer.toneMappingExposure,keyPower=sun.intensity;
+  const hemi=scene.children.find((o):o is THREE.HemisphereLight=>o instanceof THREE.HemisphereLight);
+  const hemispherePower=hemi?.intensity??0;
+  const setLights=(profile:HDRProfile)=>{
+    renderer.toneMapping=profile.operator==='agx'?THREE.AgXToneMapping:THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure=exposure*profile.exposure;
+    sun.intensity=keyPower*profile.sun;
+    scene.environmentIntensity=profile.environment;
+    if(hemi)hemi.intensity=hemispherePower*(.72+.5*profile.environment);
+    scene.userData.hdrSun=sun;
+    scene.userData.foliageTransmission=profile.transmission;
+  };
+  setLights(settings);
+  if (!renderer.extensions.has('EXT_color_buffer_float')) return;
+  const bloom=preset!=='volumetric'&&preset!=='original'&&settings.bloom;
+  const volume=preset==='volumetric'||preset==='both';
   const gl = renderer.getContext() as WebGL2RenderingContext;
   const colorSamples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES) as Int32Array;
   const depthSamples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, gl.SAMPLES) as Int32Array;
@@ -151,6 +170,46 @@ export function mountSceneLighting(
   const colorTarget = {type: THREE.HalfFloatType, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter};
   const beauty = new THREE.WebGLRenderTarget(1, 1, {...colorTarget, samples, depthTexture: new THREE.DepthTexture(1, 1, THREE.UnsignedIntType)});
   const effects = new THREE.WebGLRenderTarget(1, 1, {...colorTarget, depthBuffer: false});
+  const previous=renderer.getRenderTarget();
+  renderer.setRenderTarget(beauty);
+  const supported=gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE;
+  renderer.setRenderTarget(previous);
+  if(!supported){beauty.dispose();effects.dispose();return;}
+  const pyramid=bloom?Array.from({length:mobile?2:3},()=>new THREE.WebGLRenderTarget(1,1,{...colorTarget,depthBuffer:false})):[];
+  const blur=new THREE.ShaderMaterial({vertexShader,toneMapped:false,depthTest:false,depthWrite:false,
+    uniforms:{source:{value:effects.texture},offset:{value:new THREE.Vector2()}},
+    fragmentShader:`varying vec2 frameUv;uniform sampler2D source;uniform vec2 offset;
+    void main(){
+      vec2 x=vec2(offset.x,0.),y=vec2(0.,offset.y);
+      vec3 center=texture2D(source,frameUv).rgb*.20;
+      vec3 axial=texture2D(source,frameUv+x).rgb+texture2D(source,frameUv-x).rgb+
+        texture2D(source,frameUv+y).rgb+texture2D(source,frameUv-y).rgb;
+      vec3 diagonal=texture2D(source,frameUv+x+y).rgb+texture2D(source,frameUv-x-y).rgb+
+        texture2D(source,frameUv+x-y).rgb+texture2D(source,frameUv-x+y).rgb;
+      vec3 outer=texture2D(source,frameUv+2.*x).rgb+texture2D(source,frameUv-2.*x).rgb+
+        texture2D(source,frameUv+2.*y).rgb+texture2D(source,frameUv-2.*y).rgb;
+      gl_FragColor=vec4(center+axial*.115+diagonal*.06+outer*.025,1.);
+    }`});
+  // A small linear radiance map supplies rough sky reflections on PBR rock,
+  // water and leaves. Three filters it once into its shared PMREM cache.
+  let skyMap:THREE.DataTexture|undefined;
+  if(!mobile&&!scene.environment){
+    const top=hemi?.color??new THREE.Color('#b3c9dc'),bottom=hemi?.groundColor??new THREE.Color('#796958');
+    const direction=sun.position.clone().sub(sun.target.position).normalize();
+    const pixels=new Uint16Array(64*32*4),color=new THREE.Color(),ray=new THREE.Vector3();
+    for(let y=0;y<32;y++)for(let x=0;x<64;x++){
+      const lat=((y+.5)/32-.5)*Math.PI,lon=((x+.5)/64-.5)*2*Math.PI;
+      ray.set(Math.cos(lat)*Math.cos(lon),Math.sin(lat),Math.cos(lat)*Math.sin(lon));
+      color.copy(bottom).lerp(top,ray.y*.5+.5).multiplyScalar(.32*(hemi?.intensity??1));
+      const disk=Math.pow(Math.max(0,ray.dot(direction)),110)*keyPower;
+      const index=(64*y+x)*4;
+      [color.r+disk*sun.color.r,color.g+disk*sun.color.g,color.b+disk*sun.color.b,1].forEach((v,i)=>pixels[index+i]=THREE.DataUtils.toHalfFloat(v));
+    }
+    skyMap=new THREE.DataTexture(pixels,64,32,THREE.RGBAFormat,THREE.HalfFloatType);
+    skyMap.mapping=THREE.EquirectangularReflectionMapping;skyMap.colorSpace=THREE.LinearSRGBColorSpace;skyMap.needsUpdate=true;
+    scene.environment=skyMap;
+  }
+  let profile=settings;
   const lowScale = mobile ? .44 : .55;
   const size = new THREE.Vector2();
   const buffers = {beautyColor: {value: beauty.texture}, beautyDepth: {value: beauty.depthTexture}, scenePixel: {value: new THREE.Vector2()}};
@@ -163,7 +222,7 @@ export function mountSceneLighting(
     vertexShader, fragmentShader: gatherFragment, depthTest: false, depthWrite: false, toneMapped: false,
     defines: {...(bloom ? {USE_BLOOM: 1} : {}), ...(volume ? {USE_VOLUME: 1, VOLUME_STEPS: mobile ? 9 : 15} : {})},
     uniforms: {
-      ...buffers, keyDepth: {value: null as THREE.DepthTexture | null},
+      ...buffers, threshold:{value:settings.threshold},knee:{value:settings.knee},keyDepth: {value: null as THREE.DepthTexture | null},
       worldFromClip: {value: new THREE.Matrix4()}, keyProjection: {value: sun.shadow.matrix},
       eye: {value: new THREE.Vector3()}, keyDirection: {value: keyDirection},
       referenceHeight: {value: camera.position.y - 1.7},
@@ -173,7 +232,10 @@ export function mountSceneLighting(
   const composite = new THREE.ShaderMaterial({
     vertexShader, fragmentShader: compositeFragment, depthTest: false, depthWrite: false,
     defines: volume ? {USE_VOLUME: 1} : {},
-    uniforms: {...buffers, lightingGather: {value: effects.texture}, gatherPixel: {value: new THREE.Vector2()}, airColor: {value: airColor}},
+    uniforms: {...buffers, strength:{value:bloom?settings.strength:0},scatterScale:{value:settings.scattering},
+      diagnostic:{value:Math.max(0,['final','luminance','over','bloom'].indexOf(diagnostic))},
+      smallBloom:{value:pyramid[0]?.texture??effects.texture},mediumBloom:{value:pyramid[1]?.texture??effects.texture},
+      wideBloom:{value:pyramid.at(-1)?.texture??effects.texture}, lightingGather: {value: effects.texture}, gatherPixel: {value: new THREE.Vector2()}, airColor: {value: airColor}},
   });
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2),gather);
   quad.frustumCulled = false;
@@ -187,6 +249,7 @@ export function mountSceneLighting(
     if (size.x !== beauty.width || size.y !== beauty.height) {
       beauty.setSize(size.x,size.y);
       effects.setSize(Math.max(1,Math.ceil(size.x * lowScale)),Math.max(1,Math.ceil(size.y * lowScale)));
+      pyramid.forEach((target,i)=>target.setSize(Math.max(1,Math.ceil(effects.width/2**(i+1))),Math.max(1,Math.ceil(effects.height/2**(i+1)))));
       composite.uniforms.gatherPixel.value.set(1 / effects.width,1 / effects.height);
     }
     buffers.scenePixel.value.set(1 / beauty.width,1 / beauty.height);
@@ -208,6 +271,13 @@ export function mountSceneLighting(
       renderer.setRenderTarget(effects);
       quad.material = gather;
       renderer.render(screen,screenCamera);
+      let source=effects;
+      for(const level of pyramid){
+        blur.uniforms.source.value=source.texture;
+        const step=.55+profile.radius;
+        blur.uniforms.offset.value.set(step/source.width,step/source.height);
+        renderer.setRenderTarget(level);quad.material=blur;renderer.render(screen,screenCamera);source=level;
+      }
       renderer.setRenderTarget(previousTarget);
       quad.material = composite;
       renderer.render(screen,screenCamera);
@@ -216,10 +286,20 @@ export function mountSceneLighting(
       renderer.info.autoReset = autoReset;
     }
   }
-  scene.userData.lightingEffects = {preset, render, target: effects, samples, steps: volume ? mobile ? 9 : 15 : 0};
+  function configure(variant:string){
+    profile=variant==='golden'||variant==='painterly'?candidates[variant]:settings;
+    setLights({...profile,operator:variant==='agx'?'agx':profile.operator});
+    composite.uniforms.diagnostic.value=Math.max(0,['final','luminance','over','bloom'].indexOf(variant));
+    composite.uniforms.strength.value=bloom?profile.strength:0;
+    composite.uniforms.scatterScale.value=profile.scattering;
+    gather.uniforms.threshold.value=profile.threshold;gather.uniforms.knee.value=profile.knee;
+  }
+  scene.userData.lightingEffects = {preset,configure, render, target: effects, samples, steps: volume ? mobile ? 9 : 15 : 0};
   return {
     render,
     dispose() {
+      if(skyMap){if(scene.environment===skyMap)scene.environment=null;skyMap.dispose();}
+      pyramid.forEach(level=>level.dispose());blur.dispose();
       beauty.dispose();
       effects.dispose();
       gather.dispose();

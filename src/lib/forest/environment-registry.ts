@@ -1,10 +1,11 @@
+import type {HDRLayers} from './hdr-profile';
 import {resolveAutomaticEnvironment,type AutomaticDecision,type BoundedContext} from './bounded-resolver';
 import {resolveGeographicPilot,type GeographicPilot,type RegionalRecipeSelection} from './geographic-pilot';
 import catalog from './environment-registry.json';
 import {activeLandmark,type LandmarkProfile} from './landmarks/registry';
 import {parseSceneQuery,sceneQuery} from './query';
 
-export interface EnvironmentEntry {
+export interface EnvironmentEntry extends HDRLayers {
  id:string;name:string;version:string;kind:'profile'|'alpine'|'wave';adapter:string;
  scope:{biomeId:number;ecoregions?:number[];realm?:string;anchor?:number[];radiusDegrees?:number};
  reference:{params:Record<string,string>;checkpointId:string;approval:string;camera?:{position:number[];quaternion:number[];fov:number}};
