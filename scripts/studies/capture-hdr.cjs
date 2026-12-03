@@ -12,16 +12,23 @@ const cases={woodland:'lat=47.6062&lon=-122.3321&encounter=1&habitat=forest',rai
  try{for(const [name,id] of Object.entries(cases)){
   if(process.env.HDR_CASES&&!process.env.HDR_CASES.split(',').includes(name))continue;
   const page=await browser.newPage({viewport:{width:840,height:720},reducedMotion:'reduce'});
+  const pending=new Set();
+  page.on('request',r=>{if(/\/(assets|data)\//.test(r.url())&&new URL(r.url()).hostname==='localhost')pending.add(r);});
+  page.on('requestfinished',r=>pending.delete(r));page.on('requestfailed',r=>pending.delete(r));
   await page.addInitScript(installVisualProbe);
   page.on('console',m=>{if(m.type()==='error')console.error(name,m.text().slice(0,600));});
   page.on('pageerror',e=>console.error(name,e.message));
   const site=sites.find(s=>s.id===id),location=site?'lat='+site.lat+'&lon='+site.lon+'&habitat=forest&landmark='+id:id;
-  await page.goto((process.env.WORLDTREE_TEST_URL||'http://localhost:3001')+'/explore?'+location+'&hdr_quality='+(process.env.HDR_QUALITY||'auto')+'&seed=29&wind=0&camera=human&lightEffects=both&timeOfDay='+({night:'moonlight',sunset:'sunset'}[name]||'original'));
+  await page.goto((process.env.WORLDTREE_TEST_URL||'http://localhost:3001')+'/explore?'+location+'&mountains=off&hdr_quality='+(process.env.HDR_QUALITY||'auto')+'&seed=29&wind=0&camera=human&lightEffects=both&timeOfDay='+({night:'moonlight',sunset:'sunset'}[name]||'original'));
   await page.waitForFunction(()=>window.__visual?.s.userData.lightingEffects,null,{timeout:120000});
   if(name==='alpine')await page.waitForFunction(()=>window.__visual.s.userData.landmark?.relief==='ready');
   await page.locator('[data-testid="forest-stage"][data-state="ready"]').waitFor({state:'attached',timeout:120000});
   if(name==='night'||name==='sunset')await page.waitForFunction(()=>window.__visual.s.userData.timeOfDaySkyReady);
-  await page.waitForLoadState('networkidle',{timeout:120000});
+  for(let i=0;i<100;i++){
+    await page.waitForTimeout(180);
+    if(!pending.size){await page.waitForTimeout(250);if(!pending.size)break;}
+  }
+  if(pending.size)throw Error('Pending scene assets: '+[...pending].map(r=>r.url()).join(', '));
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   const variants=phase==='before'?['before']:['aces','agx',...(name==='sunset'?['painterly','golden','luminance','over','bloom']:[])];
   for(const variant of variants){

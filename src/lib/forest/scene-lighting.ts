@@ -34,12 +34,14 @@ ${finiteColor}
 varying vec2 frameUv;
 uniform sampler2D beautyColor, beautyDepth;
 uniform vec2 scenePixel;
-uniform float threshold, knee;
+uniform float threshold, knee, scatterScale;
+uniform vec3 airColor;
 
 #ifdef USE_BLOOM
-vec3 bright(vec2 uv) {
+vec3 bright(vec2 uv,float mist) {
   vec3 pigment = validRadiance(texture2D(beautyColor, uv).rgb);
-  float luma = dot(pigment, vec3(.21, .72, .07));
+  pigment=pigment*(1.-mist*.22)+airColor*mist;
+  float luma = dot(pigment, vec3(.2126, .7152, .0722));
   float width=max(.0001,threshold*knee);
   float shoulder=clamp(luma-threshold+width,0.,2.*width);
   float excess=max(luma-threshold,shoulder*shoulder/(4.*width));
@@ -87,12 +89,13 @@ float scatter() {
 void main() {
   vec3 glow = vec3(0.);
   float volume = 0.;
-  #ifdef USE_BLOOM
-    vec2 d=scenePixel*.5;
-    glow=.25*(bright(frameUv+d)+bright(frameUv-d)+bright(frameUv+vec2(d.x,-d.y))+bright(frameUv+vec2(-d.x,d.y)));
-  #endif
   #ifdef USE_VOLUME
     volume = scatter();
+  #endif
+  #ifdef USE_BLOOM
+    float mist=clamp(volume*scatterScale,0.,1.);
+    vec2 d=scenePixel*.5;
+    glow=.25*(bright(frameUv+d,mist)+bright(frameUv-d,mist)+bright(frameUv+vec2(d.x,-d.y),mist)+bright(frameUv+vec2(-d.x,d.y),mist));
   #endif
   gl_FragColor = vec4(glow, volume);
 }`;
@@ -154,7 +157,7 @@ export function mountSceneLighting(
     renderer.toneMappingExposure=exposure*profile.exposure;
     sun.intensity=keyPower*profile.sun;
     scene.environmentIntensity=profile.environment;
-    if(hemi)hemi.intensity=hemispherePower*(.72+.5*profile.environment);
+    if(hemi)hemi.intensity=hemispherePower*profile.environment/candidates.natural.environment;
     scene.userData.hdrSun=sun;
     scene.userData.foliageTransmission=profile.transmission;
   };
@@ -222,7 +225,7 @@ export function mountSceneLighting(
     vertexShader, fragmentShader: gatherFragment, depthTest: false, depthWrite: false, toneMapped: false,
     defines: {...(bloom ? {USE_BLOOM: 1} : {}), ...(volume ? {USE_VOLUME: 1, VOLUME_STEPS: mobile ? 9 : 15} : {})},
     uniforms: {
-      ...buffers, threshold:{value:settings.threshold},knee:{value:settings.knee},keyDepth: {value: null as THREE.DepthTexture | null},
+      ...buffers,airColor:{value:airColor},scatterScale:{value:settings.scattering}, threshold:{value:settings.threshold},knee:{value:settings.knee},keyDepth: {value: null as THREE.DepthTexture | null},
       worldFromClip: {value: new THREE.Matrix4()}, keyProjection: {value: sun.shadow.matrix},
       eye: {value: new THREE.Vector3()}, keyDirection: {value: keyDirection},
       referenceHeight: {value: camera.position.y - 1.7},
@@ -291,7 +294,7 @@ export function mountSceneLighting(
     setLights({...profile,operator:variant==='agx'?'agx':profile.operator});
     composite.uniforms.diagnostic.value=Math.max(0,['final','luminance','over','bloom'].indexOf(variant));
     composite.uniforms.strength.value=bloom?profile.strength:0;
-    composite.uniforms.scatterScale.value=profile.scattering;
+    gather.uniforms.scatterScale.value=composite.uniforms.scatterScale.value=profile.scattering;
     gather.uniforms.threshold.value=profile.threshold;gather.uniforms.knee.value=profile.knee;
   }
   scene.userData.lightingEffects = {preset,configure, render, target: effects, samples, steps: volume ? mobile ? 9 : 15 : 0};

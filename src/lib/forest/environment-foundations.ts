@@ -405,7 +405,7 @@ export function installTreeAttention(material:T.Material,kind:'library'|'billboa
   const composition=settings.composition;
   const direct=!!settings.sun;
   const sunUniforms={actualSunDirection:{value:new T.Vector3(-.6,.85,.55).normalize()},actualSunColor:{value:new T.Color()},actualSunPower:{value:1}};
-  if(settings.sun){const sun=settings.sun;material.onBeforeRender=()=>{sunUniforms.actualSunDirection.value.copy(sun.position).sub(sun.target.position).normalize();sunUniforms.actualSunColor.value.copy(sun.color);sunUniforms.actualSunPower.value=sun.intensity/4.1;if(material instanceof T.ShaderMaterial)material.uniformsNeedUpdate=true;};}
+  if(settings.sun){const sun=settings.sun;const prepare=material.onBeforeRender;material.onBeforeRender=function(...args){prepare.apply(this,args);sunUniforms.actualSunDirection.value.copy(sun.position).sub(sun.target.position).normalize();sunUniforms.actualSunColor.value.copy(sun.color);sunUniforms.actualSunPower.value=sun.intensity/4.1;if(material instanceof T.ShaderMaterial)material.uniformsNeedUpdate=true;};}
   const previous=material.onBeforeCompile,cache=material.customProgramCacheKey.bind(material);
   material.onBeforeCompile=(shader,renderer)=>{
     previous.call(material,shader,renderer);Object.assign(shader.uniforms,uniforms,sunUniforms);

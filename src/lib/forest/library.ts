@@ -97,6 +97,21 @@ export function libraryFoliageBatch(trees:SceneTree[],presetId:string,appearance
   geometry.setIndex(new THREE.BufferAttribute(indices,1));geometry.computeBoundingBox();geometry.computeBoundingSphere();
   // Shared atlas seed, while vertex pigments retain each tree's independent appearance seed.
   const material=shared??studioFoliageMaterial(librarySettings(presetId,'scene-atlas',appearance,trees.some(tree=>!!tree.species.visual.atelierStudy)),mobile);material.wireframe=wireframe;
+  if(!shared){
+    const key={value:new THREE.Vector3()},radiance={value:new THREE.Color(0)};
+    Object.assign(material.uniforms,{transmittedKey:key,transmittedRadiance:radiance});
+    material.onBeforeRender=(_renderer,scene)=>{
+      const sun=scene.userData.hdrSun as THREE.DirectionalLight|undefined;
+      if(sun){
+        key.value.copy(sun.position).sub(sun.target.position).normalize();
+        radiance.value.copy(sun.color).multiplyScalar(.42*sun.intensity*scene.userData.foliageTransmission);
+      }
+    };
+    material.vertexShader='uniform vec3 transmittedKey;varying float throughLeaf;\n'+material.vertexShader.replace('pigment=color;',
+      'throughLeaf=interior*max(0.,-dot(N,transmittedKey))*pow(max(0.,dot(-V,transmittedKey)),3.);\n pigment=color;');
+    material.fragmentShader='uniform vec3 transmittedRadiance;varying float throughLeaf;\n'+material.fragmentShader.replace(
+      '#include <tonemapping_fragment>','gl_FragColor.rgb+=leaf.rgb*transmittedRadiance*throughLeaf;\n #include <tonemapping_fragment>');
+  }
   if(seasonal&&!shared){
     material.vertexShader='attribute vec4 leafSeason; varying vec4 seasonPigment;\n'+material.vertexShader.replace('void main(){','void main(){\n seasonPigment=leafSeason;');
     // Feed every lighting pass (including the regional highlight pass) the same seasonal palette.
