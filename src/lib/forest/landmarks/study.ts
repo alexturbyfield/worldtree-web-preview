@@ -9,6 +9,7 @@ import {layeredPools,basaltCauseway,napaliCliffs} from './water-scenes';
 import {zhangjiajie,milford} from './relief-scenes';
 import {mountLandmarkSky,saltMirror} from './sky';
 import {terrain,earthMaterial} from './geometry';
+import {mountGrandCanyon} from './grand-canyon';
 import {mountHighland} from './highland-relief';
 import {mountNapali} from './napali';
 import {mountYakushima} from './yakushima';
@@ -38,7 +39,7 @@ export function landmarkStudy(site:LandmarkProfile){
       sun.color.set(site.light.color);sun.intensity=site.light.intensity;
       const ravine=site.family==='razor',calcite=site.id==='pamukkale',sugi=site.id==='yakushima';
       sun.shadow.normalBias=.052;sun.shadow.intensity=ravine?.91:calcite?.53:sugi?.91:.74;
-      const extent=site.family==='tepui'?450:site.family==='hills'?135:site.family==='volcanic'?190:site.family==='flutes'?350:site.family==='buttes'?3600:site.family==='pillars'?180:site.family==='avenue'?94:sugi?29:75;
+      const extent=site.family==='canyon'?1150:site.family==='tepui'?450:site.family==='hills'?135:site.family==='volcanic'?190:site.family==='flutes'?350:site.family==='buttes'?3600:site.family==='pillars'?180:site.family==='avenue'?94:sugi?29:75;
       if(site.family==='buttes')sun.target.position.set(0,40,-2450);
       if(site.family==='avenue'){sun.position.z+=49;sun.target.position.z+=49;}
       Object.assign(sun.shadow.camera,{left:-extent,right:extent,top:extent,bottom:-extent,
@@ -51,7 +52,22 @@ export function landmarkStudy(site:LandmarkProfile){
           light.color.set(hoh?'#d3e0d3':sugi?'#c4d6be':'#b6cbd5');light.groundColor.set(ravine?'#66728c':hoh?'#a19574':calcite?'#bac8e1':sugi?'#797e61':'#aa8d6d');light.intensity=ravine?1.04:hoh?.97:calcite?1.10:sugi?1.23:.83;
         }
       });
+      if(site.family==='canyon'){
+        // The same sky fill and red-rock bounce reach actors and rim vegetation.
+        fill.color.set('#a5c6e7');
+        scene.children.forEach(light=>{
+          if(light instanceof T.HemisphereLight){
+            light.color.set('#b7cee6');
+            light.groundColor.set('#b18771');
+          }
+        });
+      }
       scene.userData.landmark={id:site.id,heading:site.heading,hero:site.season};
+      if(site.family==='canyon')return mountGrandCanyon(group,recipe.seed,readTimeOfDay(location.search)==='original'&&weather==='original',loaded=>{
+        scene.userData.landmark.relief=loaded?'ready':'fallback';
+        scene.userData.artRevision=(scene.userData.artRevision??0)+1;scene.userData.recipeShadowDirty=true;
+        if(!loaded)foldedRidges(group,site);
+      });
       if(site.family==='plateau')socotra(group,site,recipe.seed);
       if(site.family==='pillars')zhangjiajie(group,site,recipe.seed);
       if(site.family==='pan')deadvlei(group,site,recipe.seed);

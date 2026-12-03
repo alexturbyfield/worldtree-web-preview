@@ -20,6 +20,7 @@ import causeway from '../../../visual-lab/landmarks/causeway.json';
 import pamukkale from '../../../visual-lab/landmarks/pamukkale.json';
 import hoh from '../../../visual-lab/landmarks/hoh.json';
 import roraima from '../../../visual-lab/landmarks/roraima.json';
+import grandCanyon from '../../../visual-lab/landmarks/grand-canyon.json';
 import napali from '../../../visual-lab/landmarks/napali.json';
 
 type Review={
@@ -32,7 +33,7 @@ type Review={
   measurements?:{drawCalls:number;triangles:number;readbackMs:number};
 };
 const reports:Review[]=[socotra,zhangjiajie,deadvlei,milford,uyuni,lencois,zhangye,tsingy,monument,chocolate,
-  landmannalaugar,baobabs,yakushima,paine,plitvice,causeway,pamukkale,hoh,roraima,napali];
+  landmannalaugar,baobabs,yakushima,paine,plitvice,causeway,pamukkale,hoh,roraima,napali,grandCanyon];
 export default function LandmarkGallery(){
   return <main className="scenic-gallery">
     <nav><Link href="/">← World map</Link><Link href="/lab">Tree Atelier</Link></nav>

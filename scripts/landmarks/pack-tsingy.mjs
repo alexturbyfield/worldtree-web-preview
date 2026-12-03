@@ -6,7 +6,21 @@ const path=process.argv[2],raw=readFileSync(path),jsonEnd=20+raw.readUInt32LE(12
 const doc=JSON.parse(raw.toString('utf8',20,jsonEnd)),start=raw.byteOffset+jsonEnd+8;
 const positions=new Float32Array(raw.buffer,start,doc.accessors[0].count*3);
 const indices=new Uint32Array(raw.buffer,start+positions.byteLength,doc.accessors[1].count);
-const [faces]=MeshoptSimplifier.simplify(indices,positions,3,960000,.0012);
+// A regional survey spans tens of kilometres. Keep a tighter absolute error
+// around the camera and lock the shared boundary before combining the indices.
+function simplifySurvey(){
+  const near=[],far=[];
+  for(let t=0;t<indices.length;t+=3){
+    const i=indices[t]*3;
+    const target=Math.abs(positions[i])<55&&Math.abs(positions[i+2])<75?near:far;
+    target.push(indices[t],indices[t+1],indices[t+2]);
+  }
+  const simplify=(selection,budget,error)=>MeshoptSimplifier.simplify(new Uint32Array(selection),
+    positions,3,budget,error,['LockBorder','Sparse','ErrorAbsolute'])[0];
+  const rim=simplify(near,390000,.021),region=simplify(far,1050000,1.55);
+  const result=new Uint32Array(rim.length+region.length);result.set(rim);result.set(region,rim.length);return result;
+}
+const faces=process.argv[3]==='--survey'?simplifySurvey():MeshoptSimplifier.simplify(indices,positions,3,960000,.0012)[0];
 const [remap,count]=MeshoptEncoder.reorderMesh(faces,true,true);
 const sorted=new Float32Array(count*3);
 for(let i=0;i<remap.length;i++){

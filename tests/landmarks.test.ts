@@ -5,9 +5,9 @@ import {activeLandmark,geographicRelation,landmarkCatalog,landmarkProfiles,landm
 import {resolveEnvironmentSelection} from '../src/lib/forest/environment-registry';
 
 test('Landmark registry preserves unique identities, addresses and activation boundaries',()=>{
-  assert.equal(landmarkCatalog.length,20);
-  assert.equal(new Set(landmarkCatalog.map(site=>site.id)).size,20);
-  assert.equal(landmarkProfiles.length,20);
+  assert.equal(landmarkCatalog.length,21);
+  assert.equal(new Set(landmarkCatalog.map(site=>site.id)).size,21);
+  assert.equal(landmarkProfiles.length,21);
   for(const profile of landmarkProfiles){
     const query=landmarkUrl(profile).split('?')[1];
     assert.equal(activeLandmark(profile,query)?.id,profile.id);
