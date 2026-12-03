@@ -6,11 +6,34 @@ import {randomSource} from '../random';
 type PlantBatch=Parameters<typeof batch>[3];
 const tau=2*Math.PI;
 
+function dracaenaRosette(){
+  const positions:number[]=[],colors:number[]=[],indices:number[]=[];
+  const shades=[new T.Color('#a3a860'),new T.Color('#d7cb82'),new T.Color('#f0dfa2')];
+  for(let i=0;i<12;i++){
+    const a=i*2.39996,dx=Math.cos(a),dz=Math.sin(a),length=.67+.31*Math.sin(i*1.71)**2;
+    const w=.068+.042*Math.sin(i*.72)**2,start=positions.length/3;
+    positions.push(0,0,0,
+      dx*length*.49-dz*w,.34,dz*length*.49+dx*w,
+      dx*length*.50,.36,dz*length*.50,
+      dx*length*.49+dz*w,.34,dz*length*.49-dx*w,
+      dx*length,.23+.24*Math.sin(i*1.34)**2,dz*length);
+    for(const j of [0,1,2,1,2])shades[j].toArray(colors,colors.length);
+    indices.push(start,start+1,start+2,start,start+2,start+3,start+1,start+4,start+2,start+2,start+4,start+3);
+  }
+  const geometry=new T.BufferGeometry();
+  geometry.setAttribute('position',new T.Float32BufferAttribute(positions,3));
+  geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+  geometry.setIndex(indices);geometry.computeVertexNormals();
+  return geometry;
+}
+
 function dracaena(wood:BranchBatch,caps:PlantBatch,random:Random,x:number,y:number,z:number,height:number,lean:number){
-  const origin=new T.Vector3(x,y,z),join=origin.clone().add(new T.Vector3(lean,height*.39,-.12*height));
+  const origin=new T.Vector3(x,y,z),join=origin.clone().add(new T.Vector3(lean,height*.429,-.12*height));
   const knee=origin.clone().lerp(join,.49).add(new T.Vector3(-lean*.36,0,.14));
-  const bark=new T.Color('#8d7260'),branch=new T.Color('#906447');
-  wood.add(origin,knee,height*.085,height*.057,bark);
+  const bark=new T.Color('#93806c'),branch=new T.Color('#a58462');
+  const crownRandom=randomSource('dracaena|'+[x,y,z,height].join('|'));
+  const greens=['#5d6333','#787a3c','#858344','#9b9552'];
+  wood.add(origin,knee,height*.075,height*.057,bark);
   wood.add(knee,join,height*.057,height*.047,bark);
   const baseTurn=random()*tau;
   for(let j=0;j<12;j++){
@@ -25,19 +48,38 @@ function dracaena(wood:BranchBatch,caps:PlantBatch,random:Random,x:number,y:numb
       wood.add(wrist,elbow,height*.015,height*.009,branch);
       for(const fork of [-.09,.07]){
         const far=join.clone().addScaledVector(new T.Vector3(Math.cos(phi+fork),0,Math.sin(phi+fork)),height*(.52+.075*random()));
-        far.y+=height*(.43+.05*random());
-        wood.add(elbow,far,height*.009,height*.002,branch);
+        far.y+=height*(.39+.022*random());
+        wood.add(elbow,far,height*.008,height*.0029,branch);
+        for(const ending of [-1,1]){
+          const angle=phi+fork+ending*(.045+.035*crownRandom());
+          const reach=height*(.59+.05*crownRandom());
+          const tip=join.clone().add(new T.Vector3(Math.cos(angle)*reach,height*(.448+.015*crownRandom()),Math.sin(angle)*reach));
+          if(z>-70)wood.add(far,tip,height*.0029,height*.0008,branch);
+          const s=height*(.050+.022*crownRandom());
+          caps.push({at:tip.toArray(),size:[s,s*1.12,s],color:greens[Math.floor(crownRandom()*4)],turn:angle});
+        }
       }
     }
   }
   const clusters=z>-70?144:54;
   for(let i=0;i<clusters;i++){
     const angle=i*2.39996+baseTurn,r=Math.sqrt((i+.5)/clusters);
-    const dx=Math.cos(angle)*height*r*.62,dz=Math.sin(angle)*height*r*.61;
-    const top=join.y+height*(.43+.20*Math.sqrt(Math.max(0,1-r*r)));
-    const radius=height*(.068+random()*.030);
-    caps.push({at:[join.x+dx,top,join.z+dz],size:[radius,radius*(.56+.21*random()),radius*.94],
-      color:['#344128','#536230','#6b7739','#89924d'][Math.floor(random()*4)],turn:angle});
+    const dx=Math.cos(angle)*height*r*.59,dz=Math.sin(angle)*height*r*.58;
+    const top=join.y+height*(.449+.133*(1-r*r)+.007*Math.sin(angle*4+r*6));
+    const radius=height*(.070+random()*.024),rise=1.4+.43*random(),color=greens[Math.floor(random()*4)];
+    caps.push({at:[join.x+dx,top,join.z+dz],size:[radius,radius*rise,radius],color,turn:angle});
+    if(z>-70){
+      const tip=new T.Vector3(join.x+dx,top,join.z+dz);
+      const stem=join.clone().add(new T.Vector3(dx*.72,height*(.292+.06*r),dz*.72));
+      const fork=join.clone().add(new T.Vector3(dx*.40,height*(.17+.06*r),dz*.40));
+      wood.add(fork,stem,height*.0034,height*.0024,branch);
+      wood.add(stem,tip,height*.0024,height*.0009,branch);
+      for(const side of [-1,1]){
+        const size=radius*(.71+.22*crownRandom());
+        caps.push({at:[tip.x+Math.cos(angle+side*1.57)*radius*.48,top+radius*(.20+crownRandom()*.27),
+          tip.z+Math.sin(angle+side*1.57)*radius*.48],size:[size,size*rise,size],color,turn:angle+side*.71});
+      }
+    }
   }
 }
 
@@ -82,7 +124,16 @@ export function socotra(group:T.Group,site:LandmarkProfile,seed:string){
     }
   }
   woods.mount(group);
-  batch(group,'dragon-blood-rosette-canopies',new T.IcosahedronGeometry(1,1),caps).castShadow=true;
+  const canopy=batch(group,'dragon-blood-rosette-canopies',dracaenaRosette(),caps);
+  canopy.material.vertexColors=true;canopy.material.side=T.DoubleSide;canopy.castShadow=true;
+  // The narrow rosette leaves transmit warm daylight through the canopy rim.
+  canopy.material.customProgramCacheKey=()=> 'landmark-dracaena-transmission';
+  canopy.material.onBeforeCompile=shader=>{
+    shader.fragmentShader=shader.fragmentShader.replace('#include <emissivemap_fragment>',`
+      #include <emissivemap_fragment>
+      totalEmissiveRadiance += diffuseColor.rgb * vec3(.66,.70,.33);
+    `);
+  };
   batch(group,'limestone-shale-stones',new T.IcosahedronGeometry(1,0),stones);
   batch(group,'plateau-sparse-scrub',new T.IcosahedronGeometry(1,1),scrub);
   batch(group,'desert-rose-leaves',new T.IcosahedronGeometry(1,1),blossom[0]);
@@ -95,7 +146,7 @@ export function socotra(group:T.Group,site:LandmarkProfile,seed:string){
 }
 
 function snags(wood:BranchBatch,seed:string,x:number,z:number,h:number,lean:number){
-  const random=randomSource(seed),bark=new T.Color('#4d372a');
+  const random=randomSource(seed),bark=new T.Color('#58483a').offsetHSL(0,-.05,(random()-.5)*.11);
   const trunk=[new T.Vector3(x,-.06,z),new T.Vector3(x-lean*.29,h*.24,z+.12),
     new T.Vector3(x+lean*.28,h*.48,z-.15),new T.Vector3(x+lean*.63,h*.67,z-.22)];
   for(let i=1;i<trunk.length;i++)wood.add(trunk[i-1],trunk[i],h*(.056-i*.009),h*(.047-i*.009),bark);
@@ -133,7 +184,7 @@ export function deadvlei(group:T.Group,site:LandmarkProfile,seed:string){
     return h*Math.exp(-(d*d)/(w*w))*Math.exp(-f*f)*(.94+.065*Math.cos(d*.031));
   };
   const height=(x:number,z:number)=>Math.max(-.6,
-    (ridge(x,z,-102,-186,220,76)+ridge(x,z,227,-222,143,93)+ridge(x,z,-352,-309,220,113))*
+    (ridge(x,z,-143,-213,209,65)+ridge(x,z,224,-258,165,82)+ridge(x,z,-358,-334,232,89))*
     (1-smooth(z,-93,-42))-.6);
   const dunes=terrain(1700,230,height,(out,x,z,y)=>{
     const crest=-186+(x+102)*.12+24*Math.sin((x+102)*.008);
@@ -141,9 +192,16 @@ export function deadvlei(group:T.Group,site:LandmarkProfile,seed:string){
       .multiplyScalar(.92+.09*smooth(y,0,85));
   },earthMaterial('sand'));
   group.add(dunes);
-  const wood=new BranchBatch(),layout:Point[]=[[-7,4,5.7],[7,0,7.6],[-15,-13,5.4],[23,-25,5.3],[-1,-32,4.9],
+  const wood=new BranchBatch(),layout:Point[]=[[-7.3,8,5.9],[5.5,6,7.8],[2.5,3,4.2],[-14,-9,5.2],[17,-23,3.7],[-1,-32,4.9],
     [-34,-40,4.4],[43,-54,5.2],[-11,-69,4.5],[17,-70,3.7],[-48,-75,3.8],[57,-76,3.1],[-62,-93,3.3]];
   layout.forEach(([x,z,h],i)=>snags(wood,seed+'|snag|'+i,x,z,h,(random()-.52)*h*.36));
+  const fallen=new T.Color('#665245');
+  for(const [x,z,s] of [[6.6,6,1.65],[-7.7,7.7,1.45],[2.1,2,1.1],[-15,-10,1.3]]){
+    const a=new T.Vector3(x,.10,z),b=new T.Vector3(x+s,.16,z-.38*s);
+    wood.add(a,a.clone().lerp(b,.52).add(new T.Vector3(0,.09,.31)),.062,.043,fallen);
+    wood.add(a.clone().lerp(b,.52).add(new T.Vector3(0,.09,.31)),b,.043,.012,fallen);
+    wood.add(b,b.clone().add(new T.Vector3(.43,.14,-.37)),.017,.006,fallen);
+  }
   wood.mount(group);
   const debris:PlantBatch=[];
   for(let i=0;i<235;i++){

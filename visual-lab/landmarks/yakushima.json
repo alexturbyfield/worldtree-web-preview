@@ -28,7 +28,7 @@
       "date": "2005-02-15 02:32:02",
       "coordinates": [],
       "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jhomonsugi_in_Yaku_Island_Japan_001.JPG/330px-Jhomonsugi_in_Yaku_Island_Japan_001.JPG",
-      "role": "hero"
+      "role": "previous hero and secondary cedar reference"
     },
     {
       "title": "File:Forest in Yakushima 55.jpg",
@@ -166,46 +166,25 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Close old cedar and tangled roots frame a dim forest path, with subdued light filtering among layered trunks.",
-  "cameraReconstruction": "Low human-height forest view facing along the trail, estimated 55–65° horizontal field.",
-  "terrain": "Irregular forest slopes, moss-covered granite boulders and exposed root banks between walkable sections.",
-  "vegetation": "Cryptomeria japonica with a tall taper, mossy lower wood and ferns near wet hollows.",
-  "lightAndWeather": "Filtered damp green daylight. Pale light pools through a narrow opening; avoid uniform bright green.",
+  "composition": "The trail enters from the lower right and bends under an ancient cedar. Long, asymmetric roots enclose the brightest view through the trees. Two darker trunks give the arch scale.",
+  "cameraReconstruction": "A slightly raised trail-level view looks up into the fork. The grove is a stylized reconstruction from the supplied photograph.",
+  "terrain": "Uneven humus, moss-covered granite, low fern clusters and recessed timber treads.",
+  "vegetation": "Fused cedar roots, visible ribs of heartwood, small fern fronds and overlapping evergreen sprays.",
+  "lightAndWeather": "Amber light rakes across the left root; shaded bark and deep-green leaves frame the illuminated forest beyond. Shafts belong to the original golden-light preset.",
   "palette": [
-    "#526847",
-    "#715e4c",
-    "#87947b",
-    "#aeb9a4",
-    "#354d41"
+    "#304b31",
+    "#659543",
+    "#a8a746",
+    "#68432d",
+    "#e4c481"
   ],
   "validationTargets": [
-    "Thick cedar root flares",
-    "Moss and ferns at ground level",
-    "Coherent dim passage between gray-green trunks"
+    "Read the open arch at thumbnail size",
+    "Follow the timber path through the roots",
+    "Separate golden moss from dark exposed heartwood",
+    "Keep the overhead scale of old cedars legible"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#464d41",
-      "#536d52",
-      "#868e82",
-      "#8fa592",
-      "#6f7268",
-      "#688966",
-      "#b2c8ba"
-    ],
-    "renderPalette": [
-      "#13180b",
-      "#6c5f37",
-      "#a0b2aa",
-      "#394225",
-      "#594f30",
-      "#5e5b35",
-      "#6d775a"
-    ],
-    "skyline": false,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -228,60 +207,230 @@
       0.05
     ],
     "scores": [
-      71,
-      75,
-      76,
-      70,
-      74,
-      76,
-      75,
-      85
+      85,
+      90,
+      81,
+      88,
+      85,
+      81,
+      77,
+      80
     ],
-    "weighted": 74.15,
-    "findings": "The open trail and red cedar root flares keep the human-scale composition. Distinctive mossy granite and cedar taper are present but boulder and crown shapes remain coarse.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 84.7,
+    "findings": "The low camera and root arch establish scale. Amber moss catches the light above deep wood shadows, and the trail stays legible through the opening. Timber spacing still looks regular. The wider inspection view exposes a thinner understory at the edge of the grove.",
+    "method": "Art-direction estimates from visual inspection of the hero and offset camera against the user-supplied photograph and prior render.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "yakushima",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 533.3000000007451,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 11816.39999999851,
     "position": [
-      0,
-      3.159999999999995,
-      21
+      -2.7755575615628914e-16,
+      2.4399999999999986,
+      13.400000000000015
     ],
     "quaternion": [
-      0.011077776819393837,
-      0.006755879516087601,
-      -7.484642650933563e-05,
-      0.9999158141317278
+      0.03381920194521937,
+      -0.013411515252351498,
+      0.0004538672599258887,
+      0.9993378742161905
     ],
-    "fov": 47,
-    "drawCalls": 9,
-    "triangles": 460714,
+    "fov": 48,
+    "drawCalls": 13,
+    "triangles": 947028,
     "renderInfo": {
-      "geometries": 10,
-      "textures": 3
+      "geometries": 13,
+      "textures": 7
     },
     "landmark": {
       "id": "yakushima",
       "heading": 133,
-      "hero": "Cool, damp cedar forest daylight"
+      "hero": "Golden canopy light in an ancient cedar grove",
+      "leafCards": 116380,
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/yakushima.webp",
       "capture": "../../artifacts/landmarks/yakushima-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#464d41",
+          "#536d52",
+          "#868e82",
+          "#8fa592",
+          "#6f7268",
+          "#688966",
+          "#b2c8ba"
+        ],
+        "renderPalette": [
+          "#13180b",
+          "#6c5f37",
+          "#a0b2aa",
+          "#394225",
+          "#594f30",
+          "#5e5b35",
+          "#6d775a"
+        ],
+        "skyline": false,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          71,
+          75,
+          76,
+          70,
+          74,
+          76,
+          75,
+          85
+        ],
+        "weighted": 74.15,
+        "findings": "The open trail and red cedar root flares keep the human-scale composition. Distinctive mossy granite and cedar taper are present but boulder and crown shapes remain coarse.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/yakushima-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          80,
+          82,
+          85,
+          80,
+          80,
+          78,
+          82,
+          81
+        ],
+        "weighted": 81.1,
+        "findings": "A ribbed, old cedar and moss-covered roots frame a narrower forest opening with thicker understory. The cedar was shaped from photographs, and the trees and boulders are representative.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "User asked to match the tree designs, textures and ground to the reference."
+    },
+    {
+      "id": "jomon-sugi-reference-bole",
+      "capture": "../../artifacts/landmarks/yakushima-cedars-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "iterations": [
+        "Sculpted a single leaning trunk with a swollen right burl and split snag, and sketched the low twig line on brown humus. Secondary limbs banded and close sprigs repeated too visibly.",
+        "Separated trunk fibers from side wood, used a licensed local duff crop, grounded the root flare and supplied an upper Cryptomeria crown. Oak-shaped cluster cards were too large and obscured the background.",
+        "Retained entire-leaved sprays and clustered twig foliage with a lighter, layered view into the mist. Added tileable bark fibers on the unobserved sides and small attachments to near shrub stems."
+      ],
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          84,
+          87,
+          90,
+          87,
+          83,
+          85,
+          87,
+          80
+        ],
+        "weighted": 85.8,
+        "findings": "The new bole reproduces the hero reference’s lean, major burls, pale weathered wood and right fork. The floor is richer in leaf and twig detail and the grove reads in successive layers. The wood texture is limited by the original 640 × 480 source. The upper crown and unseen surfaces are estimated.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "golden-root-arch",
+      "seed": 73,
+      "capture": "../../artifacts/landmarks/yakushima-golden-hero-73-1280.webp",
+      "preview": "/assets/landmarks/yakushima.webp",
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved",
+      "iterations": [
+        "First pass established the negative space beneath the tree. Timber and stones read as blocky; the front of the bole was too dark.",
+        "Moved the key light across the front of the root and rounded the moss surfaces. The arch became clearer; the wood and banks still felt smooth.",
+        "Layered thin root ribs, fern fronds and stippled moss. Weathered the tread colors and flattened the boulders. Retained after hero, offset and second seed review."
+      ]
     }
   ],
   "geography": {
@@ -295,15 +444,16 @@
     "camera": {
       "position": [
         0,
-        3.16,
-        21
+        2.44,
+        13.4
       ],
       "target": [
-        -1,
-        4.8,
-        -53
+        0.4,
+        3.45,
+        -1.5
       ]
     },
-    "confidence": "Ancient Cryptomeria silhouettes, exposed roots, moss and granite interpret the Shiratani forest."
-  }
+    "confidence": "The open-root cedar and winding timber walk interpret the supplied Yakushima forest photograph. The exact tree and viewpoint are unverified."
+  },
+  "privateCompositionReference": "User-supplied photograph of a moss-covered cedar arch and timber footpath. Photographer and exact viewpoint are unknown."
 }

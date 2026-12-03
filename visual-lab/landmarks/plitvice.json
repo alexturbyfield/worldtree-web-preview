@@ -201,10 +201,10 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Multiple borders of white water fall at different depths among green woodland, with still turquoise receiving basins.",
+  "composition": "A low viewpoint across the turquoise Lower Lakes basin fills the frame with foliage, falling water, and wet rock.",
   "cameraReconstruction": "A low look across a Lower Lakes basin, around 58° horizontal; recorded location references are regional.",
-  "terrain": "Tufa dams and eroded rock bound stepped pools. Water slips across rims in short divided falls.",
-  "vegetation": "Dense mixed woodland, with draping green growth at damp edges and less growth on the falls.",
+  "terrain": "Deep pockets behind the Lower Lakes falls, with shorter overlapping mineral lobes and porous tufa in relief from the waterline up to the lip.",
+  "vegetation": "Broadleaf crowns and low hanging foliage overlap the heads of the streams.",
   "lightAndWeather": "Soft daylight picks out white water, light green moss and blue-green water without muddying shadow areas.",
   "palette": [
     "#73ae9f",
@@ -214,33 +214,11 @@
     "#dce0d4"
   ],
   "validationTargets": [
-    "Parallel narrow falls",
-    "Turquoise and jade stepped lakes",
-    "Woodland framing each bank"
+    "Mineral relief is continuous with the rock face from the waterline to the lip",
+    "Varied ledges and pitting read as wet tufa",
+    "Deep shadow under the foliage and amber light on the exposed lower faces"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#272a1d",
-      "#725f34",
-      "#9d8848",
-      "#decba6",
-      "#265739",
-      "#398357",
-      "#76b683"
-    ],
-    "renderPalette": [
-      "#046a5d",
-      "#94afb3",
-      "#406f51",
-      "#b1c3c1",
-      "#6a969b",
-      "#1b5740",
-      "#849484"
-    ],
-    "skyline": false,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -263,60 +241,264 @@
       0.05
     ],
     "scores": [
-      67,
-      70,
-      77,
-      62,
-      76,
-      66,
-      65,
-      82
+      87,
+      87,
+      88,
+      87,
+      89,
+      85,
+      88,
+      84
     ],
-    "weighted": 70.05,
-    "findings": "Falls and turquoise pools read across the scene. Animated water ribbons and shoreline growth help break the repeated terraces, but reflections and transfer of flow between pools are approximate.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 87.0,
+    "findings": "The previous deposits looked like long points coming from the trees. This version removes the separate pendants and shapes shorter scallops directly into the full cliff face, with mineral pitting and runoff stains at smaller scales. The exact tufa formations remain an interpretation of the reference.",
+    "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "plitvice",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 484.0999999977648,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 5847.80000000447,
     "position": [
       0,
-      7.500000000000002,
-      38
+      3.3400000000000025,
+      20
     ],
     "quaternion": [
-      -0.00861333050284481,
-      -0.017233057835619393,
-      -0.00014846157898105067,
-      0.9998143878812917
+      0.030899063675096056,
+      0,
+      0,
+      0.9995225099336194
     ],
     "fov": 47,
-    "drawCalls": 26,
-    "triangles": 339518,
+    "drawCalls": 14,
+    "triangles": 614784,
     "renderInfo": {
-      "geometries": 26,
-      "textures": 3
+      "geometries": 9,
+      "textures": 6
     },
     "landmark": {
       "id": "plitvice",
       "heading": 320,
-      "hero": "Woodland spring with full falls"
+      "hero": "Woodland spring with full falls",
+      "leafCards": 70990
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/plitvice.webp",
       "capture": "../../artifacts/landmarks/plitvice-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#272a1d",
+          "#725f34",
+          "#9d8848",
+          "#decba6",
+          "#265739",
+          "#398357",
+          "#76b683"
+        ],
+        "renderPalette": [
+          "#046a5d",
+          "#94afb3",
+          "#406f51",
+          "#b1c3c1",
+          "#6a969b",
+          "#1b5740",
+          "#849484"
+        ],
+        "skyline": false,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          67,
+          70,
+          77,
+          62,
+          76,
+          66,
+          65,
+          82
+        ],
+        "weighted": 70.05,
+        "findings": "Falls and turquoise pools read across the scene. Animated water ribbons and shoreline growth help break the repeated terraces, but reflections and transfer of flow between pools are approximate.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/plitvice-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          75,
+          77,
+          78,
+          73,
+          81,
+          73,
+          75,
+          83
+        ],
+        "weighted": 76.5,
+        "findings": "Separate streams fall over a wooded tufa wall into a turquoise basin. The falls and pool level are illustrative.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "wet-tufa-and-refractive-pool",
+      "capture": "../../artifacts/landmarks/plitvice-falls-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          85,
+          85,
+          87,
+          82,
+          87,
+          84,
+          86,
+          83
+        ],
+        "weighted": 85.0,
+        "findings": "The previous scene used smooth rock and flat opaque sheets over a largely uniform pool. The retained version brings the camera closer to the escarpment, uses layered waterfall filaments and impact spray, and renders the reflected cliffs and submerged bed into separate textures. The tufa profile and stream placement remain approximate.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "layered-tufa-pockets-and-amber-light",
+      "capture": "../../artifacts/landmarks/plitvice-caverns-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          87,
+          86,
+          88,
+          85,
+          89,
+          85,
+          87,
+          83
+        ],
+        "weighted": 86.5,
+        "findings": "The previous wall texture was detailed but read as nearly flat. The retained cliff geometry recedes into dark pockets, with hanging tufa in staggered rows beneath a continuous overhang. Warm reflected light is concentrated on selected lower faces. The individual mineral forms are interpreted from the reference photograph.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "The user said the long deposits read as if they came from the trees and the wall texture looked generic."
+    },
+    {
+      "id": "integrated-tufa-face-relief",
+      "preview": "/assets/landmarks/plitvice.webp",
+      "capture": "../../artifacts/landmarks/plitvice-mineral-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {
@@ -330,13 +512,13 @@
     "camera": {
       "position": [
         0,
-        7.5,
-        38
+        3.34,
+        20
       ],
       "target": [
-        3,
-        6,
-        -49
+        0,
+        6.62,
+        -33
       ]
     },
     "confidence": "Karst lakes and falls are interpreted from the Lower Lakes. Water levels and flow are illustrative."

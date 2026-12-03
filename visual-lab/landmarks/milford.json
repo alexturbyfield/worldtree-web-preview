@@ -211,8 +211,8 @@
   ],
   "composition": "Screen-left Mitre Peak is a wedge anchored at the water. Rocky low-tide foreground slopes through a low horizontal water band toward the opening in the hills.",
   "cameraReconstruction": "Foreshore position near the north end of the walkway. Estimated eye 2–3 m above the water, field of view around 54°, west-northwest bearing. Secondary #23 reports a geotag near the estimated eye.",
-  "terrain": "Use actual sampled relief for the steep shoreline, central peak silhouette and silhouetted opposite ridges. Keep approximate tide-dependent flats distinct from steep glacial slopes.",
-  "vegetation": "Wet southern beech forest and fern/scrub greens on low steep ground, gray exposed stone and snow patches above the forest line.",
+  "terrain": "Measured fjord relief with wooded lower slopes, exposed schist, and patchy snow settling on higher ridges and in alpine gullies. The low-tide foreshore retains damp silt and rounded gravel.",
+  "vegetation": "Instanced southern-beech-style crowns on nearby mountain faces rise from the actual elevation grid. Distant canopy texture resolves overlapping tree crowns and fades with distance. Steep rock and ground above the treeline retain exposed surfaces.",
   "lightAndWeather": "Soft side light, cool-gray distant ridges and pale cloud highlights. In calm water use a broken, dark-green reflection. The Bowen Falls direction is separate from the main shot.",
   "palette": [
     "#486551",
@@ -225,74 +225,17 @@
   "validationTargets": [
     "Mitre Peak slope rises uninterrupted from the fjord",
     "Rock-and-tide foreground opens into dark reflective water",
-    "Softer distant ridge beyond the near fjord walls"
+    "Softer distant ridge beyond the near fjord walls",
+    "Individual tree crowns read on the nearer slopes",
+    "Patchy snow marks the high ridges while forest remains visible below"
   ],
-  "humanApproval": "pending",
-  "candidateReview": {
-    "criteria": [
-      "aesthetic",
-      "composition",
-      "recognizability",
-      "silhouette",
-      "lightingColor",
-      "atmosphere",
-      "vegetationMaterials",
-      "technical"
-    ],
-    "weights": [
-      0.25,
-      0.2,
-      0.15,
-      0.1,
-      0.1,
-      0.1,
-      0.05,
-      0.05
-    ],
-    "scores": [
-      75,
-      74,
-      85,
-      79,
-      75,
-      80,
-      62,
-      86
-    ],
-    "weighted": 77.1,
-    "method": "Agent visual review of actual hero and alternate camera captures. The score is an art-direction estimate.",
-    "findings": "The coastline mask removed spurious mountains from the fjord. The broad relief and water work from the alternate view. Close rainforest texture, tide geometry and detailed waterfall spray are approximations.",
-    "humanApproval": "pending",
-    "decision": "retain for preview"
-  },
-  "imageComparison": {
-    "referencePalette": [
-      "#353428",
-      "#79a5d5",
-      "#60553b",
-      "#43515a",
-      "#99bddf",
-      "#d0dae6",
-      "#6683a2"
-    ],
-    "renderPalette": [
-      "#435444",
-      "#56665c",
-      "#757056",
-      "#7e949f",
-      "#5b809c",
-      "#7e7e69",
-      "#adbcc2"
-    ],
-    "skyline": false,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "measurements": {
     "id": "milford",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 607.4000000022352,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 1533.800000000745,
     "position": [
       -392.9999999999998,
       3.800000000000125,
@@ -305,10 +248,10 @@
       0.9880627641885451
     ],
     "fov": 47,
-    "drawCalls": 8,
-    "triangles": 270430,
+    "drawCalls": 14,
+    "triangles": 2080694,
     "renderInfo": {
-      "geometries": 5,
+      "geometries": 8,
       "textures": 4
     },
     "landmark": {
@@ -327,6 +270,24 @@
       "weather": "original",
       "lighting": "original",
       "humanApproval": "pending"
+    },
+    {
+      "id": "tidal-gravel-and-schist",
+      "preview": "/assets/landmarks/milford.webp",
+      "capture": "../../artifacts/landmarks/milford-materials-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending"
+    },
+    {
+      "id": "beech-crowns-and-alpine-snow",
+      "preview": "/assets/landmarks/milford.webp",
+      "capture": "../../artifacts/landmarks/milford-forest-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {

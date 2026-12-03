@@ -152,122 +152,101 @@
       "role": "reviewed"
     }
   ],
-  "composition": "At ridge height, a jagged gray surface breaks into sharp overlapping blades. Small patches of woodland interrupt the limestone.",
-  "cameraReconstruction": "Estimated high viewpoint above a fissure, wide enough to preserve near blade scale and the field behind.",
-  "terrain": "Angular karst blades with narrow long crevices and weathered gray ribs. Dark gaps separate sheets of stone.",
-  "vegetation": "Seasonal western Malagasy deciduous woodland is confined mainly to fissures and lower pockets.",
-  "lightAndWeather": "Warm dry-season directional light grazes gray rock, leaving cooler gaps and green in sheltered pockets.",
+  "composition": "An oblique view along a deep Great Tsingy cleft. A sunlit limestone shoulder fills the left foreground. A slender bridge gives scale and leads toward the shaded bank and dry woodland.",
+  "cameraReconstruction": "Estimated oblique eyewitness view based on the supplied bridge photograph and secondary photographs of the Great and Petit Tsingy. Individual rock positions, dimensions and bridge location are inferred.",
+  "terrain": "A connected 3D limestone volume is split by two oblique families of blind joints and a branching ravine. Variable solution flutes converge down the walls. The limestone swells and undercuts at a dipping bed. Local displacement and mineral grain are derived from an actual rock face.",
+  "vegetation": "Seasonal deciduous trees take root in sheltered pockets between the exposed shoulders. Small olive, yellow-green and amber leaves let sunlight pass through the crowns.",
+  "lightAndWeather": "Low amber sunlight grazes the upper limestone. Cool skylight separates the inner walls above the dark chasm. A peach horizon sets off the scattered tree crowns.",
   "palette": [
-    "#8c918c",
-    "#c5c4b8",
-    "#555d58",
-    "#85918a",
-    "#576844"
+    "#656771",
+    "#cfc7ba",
+    "#47536b",
+    "#ffdcab",
+    "#97a63d",
+    "#edbc9e"
   ],
   "validationTargets": [
-    "Razor-shaped gray blades",
-    "Narrow dark fissures",
-    "Low vegetation in the gaps"
+    "Channels and bedding cuts continue across a shared limestone mass",
+    "Unequal rock shoulders carry clusters of fine solution flutes",
+    "An overhanging ledge and a shaded cross-joint read from both cameras",
+    "Warm limestone, cool shade and selective yellow-green foliage",
+    "Bridge scale remains legible against a deep ravine"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#8f9382",
-      "#646a61",
-      "#c8f3fe",
-      "#1d212c",
-      "#0e0f16",
-      "#bcc5be",
-      "#3d4346"
-    ],
-    "renderPalette": [
-      "#8b816b",
-      "#a9bbb7",
-      "#504c3e",
-      "#bfc9c0",
-      "#999d8f",
-      "#706956",
-      "#2f3126"
-    ],
-    "skyline": false,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
-  "candidateReview": {
-    "criteria": [
-      "aesthetic",
-      "composition",
-      "recognizability",
-      "silhouette",
-      "lightingColor",
-      "atmosphere",
-      "vegetationMaterials",
-      "technical"
-    ],
-    "weights": [
-      0.25,
-      0.2,
-      0.15,
-      0.1,
-      0.1,
-      0.1,
-      0.05,
-      0.05
-    ],
-    "scores": [
-      67,
-      73,
-      84,
-      72,
-      73,
-      75,
-      60,
-      84
-    ],
-    "weighted": 73.15,
-    "findings": "Revised blade ridges are darker and anisotropic. Spacing and crest variation still feel too regular and the gaps need denser native foliage.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
-  },
+  "humanApproval": "approved",
   "measurements": {
     "id": "tsingy",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 277.0999999977648,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 7310.699999999255,
     "position": [
-      -8.881784197001252e-15,
-      59.000000000000014,
-      54.00000000000024
+      9.100000000000001,
+      43.7,
+      19
     ],
     "quaternion": [
-      -0.05774932387204004,
-      -0.02609232801053316,
-      -0.0015098506996911196,
-      0.997988941001942
+      -0.14484939911671427,
+      0.18796747223117247,
+      0.02803925202984386,
+      0.9710307313901847
     ],
     "fov": 47,
-    "drawCalls": 4,
-    "triangles": 185960,
+    "drawCalls": 6,
+    "triangles": 1145953,
     "renderInfo": {
-      "geometries": 4,
-      "textures": 3
+      "geometries": 6,
+      "textures": 5
     },
     "landmark": {
       "id": "tsingy",
       "heading": 42,
-      "hero": "Late dry-season limestone overlook"
+      "hero": "Dry-season afternoon above the limestone ravine",
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/tsingy.webp",
-      "capture": "../../artifacts/landmarks/tsingy-hero-73-1280.webp",
+      "capture": "../../artifacts/landmarks/tsingy-rejected-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "rejected"
+    },
+    {
+      "id": "carved-limestone",
+      "humanApproval": "approved",
+      "seed": 73,
+      "preview": "/assets/landmarks/tsingy.webp",
+      "capture": "../../artifacts/landmarks/tsingy-karst-hero-73-1280.webp",
+      "alternate": "../../artifacts/landmarks/tsingy-karst-inspection-73-640.webp",
+      "holdout": "../../artifacts/landmarks/tsingy-karst-hero-241-640.webp",
+      "comparison": "../../artifacts/landmarks/tsingy-carved-limestone-comparison.jpg",
+      "referenceStudies": [
+        {
+          "title": "Tsingy - 105",
+          "feature": "Common fluted faces, rain-worn shoulders, bedding break and mineral grain."
+        },
+        {
+          "title": "Madagascar tsingy Igor Sid",
+          "feature": "Branching, shadowed joints with trees in sheltered pockets."
+        },
+        {
+          "title": "Tsingy de Bemaraha, Madagascar",
+          "feature": "A shelf overhangs a bridge approach on a nearly horizontal bedding plane."
+        },
+        {
+          "title": "Petit Tsingy 07",
+          "feature": "Interlocking rock ridges and smaller runnels converging on individual faces."
+        }
+      ],
+      "iterations": [
+        "The archived version used overlapping tapered pieces that obscured the shared bedrock. Replaced that assembly with a subtractively sculpted volume.",
+        "The first cut exposed an uninterrupted slot toward the horizon. Closed its far end, enlarged an attached shoulder and opened a cross-joint.",
+        "Material isolation showed that small rectangular marks were shading artifacts. Switched to filtered surface-space slopes and carved a second scale of erosion directly into the walls. Selected the oblique camera to show their depth.",
+        "A close inspection showed that the faces still lost their finer channels under side light. Added converging narrow solution grooves with surface-space normals and directional occlusion."
+      ],
+      "limitations": "The ravine layout is inferred. Smaller runnels are more regular than the irregular, branching cuts in the photographs."
     }
   ],
   "geography": {
@@ -280,16 +259,17 @@
     "cameraHeadingEstimatedDegrees": 42,
     "camera": {
       "position": [
-        0,
-        59,
-        54
+        9.1,
+        43.7,
+        19
       ],
       "target": [
-        9,
-        39,
-        -118
+        -9,
+        28.9,
+        -26
       ]
     },
-    "confidence": "Great Tsingy reference geometry uses narrow gray pinnacles and native seasonal woodland forms. No surveyed individual pinnacle positions."
-  }
+    "confidence": "Photo-directed reconstruction of a typical Great Tsingy chasm. The camera, bridge and ridges are illustrative and have no verified site coordinates."
+  },
+  "reviewNote": "The user approved the carved limestone candidate. The earlier rejected candidate remains archived."
 }

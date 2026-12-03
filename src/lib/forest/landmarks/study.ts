@@ -2,13 +2,18 @@ import * as T from 'three';
 import type {LandmarkProfile} from './registry';
 import type {SceneRecipe} from '../recipe';
 import {deadvlei,socotra} from './dry-scenes';
-import {duneLagoons,foldedRidges,limestoneForest,monumentButtes,chocolateHills} from './landform-scenes';
+import {duneLagoons,foldedRidges,chocolateHills} from './landform-scenes';
 import {baobabAvenue,temperateRainforest} from './forest-scenes';
 import {volcanicHighlands,patagonia,tepui} from './mountain-scenes';
 import {layeredPools,basaltCauseway,napaliCliffs} from './water-scenes';
 import {zhangjiajie,milford} from './relief-scenes';
 import {mountLandmarkSky,saltMirror} from './sky';
 import {terrain,earthMaterial} from './geometry';
+import {mountHighland} from './highland-relief';
+import {mountNapali} from './napali';
+import {mountYakushima} from './yakushima';
+import {tsingyRavine} from './tsingy';
+import {mountMonumentValley} from './monument';
 import {readTimeOfDay} from '../time-of-day';
 
 export function landmarkStudy(site:LandmarkProfile){
@@ -31,15 +36,19 @@ export function landmarkStudy(site:LandmarkProfile){
       sun.position.fromArray(site.light.position);
       sun.target.position.fromArray(site.camera.target);
       sun.color.set(site.light.color);sun.intensity=site.light.intensity;
-      sun.shadow.normalBias=.052;sun.shadow.intensity=.74;
-      const extent=site.family==='pillars'?180:75;
+      const ravine=site.family==='razor',calcite=site.id==='pamukkale',sugi=site.id==='yakushima';
+      sun.shadow.normalBias=.052;sun.shadow.intensity=ravine?.91:calcite?.53:sugi?.91:.74;
+      const extent=site.family==='tepui'?450:site.family==='hills'?135:site.family==='volcanic'?190:site.family==='flutes'?350:site.family==='buttes'?3600:site.family==='pillars'?180:site.family==='avenue'?94:sugi?29:75;
+      if(site.family==='buttes')sun.target.position.set(0,40,-2450);
+      if(site.family==='avenue'){sun.position.z+=49;sun.target.position.z+=49;}
       Object.assign(sun.shadow.camera,{left:-extent,right:extent,top:extent,bottom:-extent,
         far:sun.position.distanceTo(sun.target.position)+extent*2});
       sun.shadow.camera.updateProjectionMatrix();
-      fill.intensity=.22;fill.color.set('#acc5d4');
+      const hoh=site.id==='hoh';
+      fill.intensity=ravine?.36:hoh?.30:calcite?.42:sugi?.39:.22;fill.color.set(hoh?'#cddce0':sugi?'#9abaa8':'#acc5d4');
       scene.children.forEach(light=>{
         if(light instanceof T.HemisphereLight){
-          light.color.set('#b6cbd5');light.groundColor.set('#aa8d6d');light.intensity=.83;
+          light.color.set(hoh?'#d3e0d3':sugi?'#c4d6be':'#b6cbd5');light.groundColor.set(ravine?'#66728c':hoh?'#a19574':calcite?'#bac8e1':sugi?'#797e61':'#aa8d6d');light.intensity=ravine?1.04:hoh?.97:calcite?1.10:sugi?1.23:.83;
         }
       });
       scene.userData.landmark={id:site.id,heading:site.heading,hero:site.season};
@@ -48,17 +57,42 @@ export function landmarkStudy(site:LandmarkProfile){
       if(site.family==='pan')deadvlei(group,site,recipe.seed);
       if(site.family==='dunelakes')duneLagoons(group,site,recipe.seed,search.get('season')==='spring');
       if(site.family==='folds')foldedRidges(group,site);
-      if(site.family==='razor')limestoneForest(group,site,recipe.seed);
-      if(site.family==='buttes')monumentButtes(group,site,recipe.seed);
-      if(site.family==='hills')chocolateHills(group,site,recipe.seed,!['summer','fall'].includes(search.get('season')??''));
-      if(site.family==='volcanic')volcanicHighlands(group,site,recipe.seed);
-      if(site.family==='avenue')baobabAvenue(group,site,recipe.seed);
-      if(site.family==='rainwoods')temperateRainforest(group,site,recipe.seed);
-      if(site.family==='patagonia')patagonia(group,site,recipe.seed);
-      if(site.family==='pools')layeredPools(group,site,recipe.seed);
+      if(site.family==='razor')return tsingyRavine(group,site,recipe.seed,loaded=>{
+        scene.userData.landmark.relief=loaded?'ready':'fallback';
+        scene.userData.artRevision=(scene.userData.artRevision??0)+1;scene.userData.recipeShadowDirty=true;
+      });
+      if(site.family==='buttes')return mountMonumentValley(group,site,recipe.seed,state=>{
+        scene.userData.landmark.relief=state;
+        scene.userData.artRevision=(scene.userData.artRevision??0)+1;
+        scene.userData.recipeShadowDirty=true;
+      });
+      const performance=recipe.renderMode==='performance';
+      if(site.family==='hills'||site.family==='volcanic'||site.family==='tepui'){
+        const dry=!['summer','fall'].includes(search.get('season')??'');
+        return mountHighland(group,site,recipe.seed,performance,dry,loaded=>{
+          scene.userData.landmark.relief=loaded?'ready':'fallback';
+          scene.userData.artRevision=(scene.userData.artRevision??0)+1;scene.userData.recipeShadowDirty=true;
+        },()=>{
+          if(site.family==='hills')chocolateHills(group,site,recipe.seed,dry);
+          if(site.family==='volcanic')volcanicHighlands(group,site,recipe.seed);
+          if(site.family==='tepui')tepui(group,site,recipe.seed);
+        });
+      }
+      const canopy=site.family==='avenue'?baobabAvenue(group,recipe.seed,performance):
+        site.family==='pools'?layeredPools(group,site,recipe.seed,performance):
+        site.id==='yakushima'?mountYakushima(group,recipe.seed,performance):
+        site.family==='rainwoods'?temperateRainforest(group,site,recipe.seed,performance):undefined;
+      if(canopy)scene.userData.landmark.leafCards=canopy.leafCards;
+      const disposeLake=site.family==='patagonia'?patagonia(group,site,recipe.seed,performance,state=>{
+        scene.userData.landmark.relief=state;
+        scene.userData.artRevision=(scene.userData.artRevision??0)+1;
+      }):undefined;
       if(site.family==='basalt')basaltCauseway(group,site,recipe.seed);
-      if(site.family==='tepui')tepui(group,site,recipe.seed);
-      if(site.family==='flutes')napaliCliffs(group,site,recipe.seed);
+      if(site.family==='flutes')return mountNapali(group,performance,loaded=>{
+        scene.userData.landmark.relief=loaded?'ready':'fallback';
+        scene.userData.landmarkWaterClock=group.userData.waterClock;
+        scene.userData.artRevision=(scene.userData.artRevision??0)+1;scene.userData.recipeShadowDirty=true;
+      },()=>napaliCliffs(group,site,recipe.seed));
       if(site.family==='fjord')return milford(group,site,recipe.seed,()=>{
         scene.userData.artRevision=(scene.userData.artRevision??0)+1;
         scene.userData.landmark.relief=group.userData.reliefState;
@@ -70,7 +104,7 @@ export function landmarkStudy(site:LandmarkProfile){
         }else saltMirror(group,site);
       }
       if(group.userData.waterClock)scene.userData.landmarkWaterClock=group.userData.waterClock;
-      return ()=>{};
+      return ()=>{canopy?.dispose();disposeLake?.();};
     },
   };
 }

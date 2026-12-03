@@ -159,11 +159,11 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Pale curved lips overlap down the hillside, enclosing patches of pale turquoise. The white rock controls the light hierarchy.",
-  "cameraReconstruction": "Elevated profile from the open terraces; exact viewpoint and pool water stage vary with management.",
-  "terrain": "Rounded white travertine rims, small stepped pools and folded flow lips.",
+  "composition": "Foreground ribbons of calcite lead around two broad adjoining turquoise pools into a diagonal series of higher spill lips. Grouped cypresses and broad crowns mark the plateau above a distant hazy valley.",
+  "cameraReconstruction": "Elevated oblique view estimated from Pamukkale 30, with a low sun off the left shoulder of the frame. No surveyed camera pose or bathymetry is available.",
+  "terrain": "Sixteen traced water outlines with estimated level floors and raised travertine lips on a continuous field. Local deposit texture is derived from the credited photograph. Outer shelves are procedural.",
   "vegetation": "Little vegetation on active deposits. Concentrate green in the outer regional backdrop.",
-  "lightAndWeather": "Bright white sun and cool clear skies with blue reflected light in the deepest pools.",
+  "lightAndWeather": "Snow-white mineral, sky-blue shade and warm glint on shallow turquoise water; the reflection uses a shared representative plane for the stepped levels.",
   "palette": [
     "#e1e3d9",
     "#fcfaec",
@@ -172,33 +172,12 @@
     "#9ca9a3"
   ],
   "validationTargets": [
-    "Layered white terraces",
-    "Distinct rounded rims",
-    "Shallow blue-green water in basins"
+    "Adjoining sinuous pool outlines lead from foreground left toward rear right",
+    "Warm sun glints against turquoise water",
+    "Softly shadowed white mineral shelves show fine deposits",
+    "Dark tree silhouettes on the plateau frame an open valley horizon"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#a9a09a",
-      "#6e6f79",
-      "#dbd6cb",
-      "#8f9da8",
-      "#f2eae0",
-      "#97b2be",
-      "#c1bbb6"
-    ],
-    "renderPalette": [
-      "#c9c8bc",
-      "#bec0b8",
-      "#afb5b1",
-      "#76a19e",
-      "#dbd7ca",
-      "#91acb2",
-      "#6a928a"
-    ],
-    "skyline": false,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -221,60 +200,180 @@
       0.05
     ],
     "scores": [
-      72,
-      75,
-      86,
-      75,
-      79,
-      65,
-      62,
-      86
+      84,
+      89,
+      90,
+      83,
+      84,
+      78,
+      80,
+      81
     ],
-    "weighted": 75.2,
-    "findings": "Turquoise basins and white rims carry the site identity. Their spacing is too regular and high layers need a continuous travertine escarpment connection.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 84.9,
+    "findings": "Reference and hero share the main pool outlines, legible successive levels and strong left-side reflection. The upper grove, dry riblets and actual historic water level are approximate. Alternate view exposes the continuation of the mineral apron.",
+    "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "pamukkale",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 435.1000000014901,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 1463.5,
     "position": [
-      3.552713678800501e-15,
-      27.999999999999993,
-      58.9999999999999
+      0,
+      11.000000000000004,
+      30
     ],
     "quaternion": [
-      -0.07816170401986693,
-      -0.017482102628490488,
-      -0.001370836169476448,
-      0.9967864590375385
+      -0.12772583258635406,
+      0,
+      0,
+      0.9918095138130723
     ],
     "fov": 47,
-    "drawCalls": 15,
-    "triangles": 261080,
+    "drawCalls": 6,
+    "triangles": 937605,
     "renderInfo": {
-      "geometries": 15,
-      "textures": 3
+      "geometries": 6,
+      "textures": 6
     },
     "landmark": {
       "id": "pamukkale",
       "heading": 241,
-      "hero": "White terraces under clear daylight"
+      "hero": "Low sun over snow-white travertine",
+      "leafCards": 4096,
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/pamukkale.webp",
       "capture": "../../artifacts/landmarks/pamukkale-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#a9a09a",
+          "#6e6f79",
+          "#dbd6cb",
+          "#8f9da8",
+          "#f2eae0",
+          "#97b2be",
+          "#c1bbb6"
+        ],
+        "renderPalette": [
+          "#c9c8bc",
+          "#bec0b8",
+          "#afb5b1",
+          "#76a19e",
+          "#dbd7ca",
+          "#91acb2",
+          "#6a928a"
+        ],
+        "skyline": false,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          72,
+          75,
+          86,
+          75,
+          79,
+          65,
+          62,
+          86
+        ],
+        "weighted": 75.2,
+        "findings": "Turquoise basins and white rims carry the site identity. Their spacing is too regular and high layers need a continuous travertine escarpment connection.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/pamukkale-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          77,
+          79,
+          85,
+          76,
+          82,
+          72,
+          73,
+          83
+        ],
+        "weighted": 78.6,
+        "findings": "Shallow pale-blue basins overlap across mineral terraces below a scrub-covered slope. The pool outlines and water levels are approximate.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "User requested a closer concept match, snowy natural terraces, reflective and vibrant color and dynamic framing across the landscape."
+    },
+    {
+      "id": "traced-rimstone-basins",
+      "preview": "/assets/landmarks/pamukkale.webp",
+      "capture": "../../artifacts/landmarks/pamukkale-travertine-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved",
+      "iterations": [
+        "Digitized 16 principal water outlines and converted estimated levels into a connected 3D terrace field. The first render had oversharpened calcite, muted glint and too much distant mountain.",
+        "Reduced fine-scale displacement and used the key light for pool glint. Warmer haze and a lower valley skyline improved depth; orbit showed a hard edge on the outer deposit.",
+        "Added dry 3D slopes beyond the traced area, smoothed cell boundaries, kept wet surfaces level and corrected the exposed apron edge. Outside the photo the dry slopes and vegetation remain approximate."
+      ]
     }
   ],
   "geography": {
@@ -288,15 +387,15 @@
     "camera": {
       "position": [
         0,
-        28,
-        59
+        11,
+        30
       ],
       "target": [
-        4,
-        10,
-        -55
+        0,
+        0,
+        -12
       ]
     },
-    "confidence": "The layout interprets travertine basin forms and water color. Current water levels are unmeasured."
+    "confidence": "Estimated photo registration, basin heights and camera. Surroundings beyond the photographed slope are interpreted."
   }
 }

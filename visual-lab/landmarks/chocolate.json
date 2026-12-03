@@ -166,11 +166,11 @@
       "role": "reviewed"
     }
   ],
-  "composition": "A near round rise anchors the view and dozens of hills repeat at shrinking scales. Open troughs keep the hill forms separate.",
-  "cameraReconstruction": "Elevated Carmen overlook, approximately 55–65° horizontal, with uncertain camera height and heading.",
-  "terrain": "Rounded limestone hills with relatively steep smooth slopes; avoid angular peaks or constant sizes.",
-  "vegetation": "Dry chocolate-colored grass over hill slopes, greener tree patches in the saddles and lowlands. Use a greener wet-season option.",
-  "lightAndWeather": "Soft daylight and haze separate warm grass hills and cooler blue-green layers.",
+  "composition": "From the Carmen lookout, overlapping grassy domes frame a wooded saddle. Successive rows of smaller hills recede into blue-green haze.",
+  "cameraReconstruction": "Estimated ground viewpoint 9.79824, 124.16846, bearing 167°, vertical field of view 14.3°. The photograph lacks a verified camera transform.",
+  "terrain": "The Copernicus surface model determines spacing, height and shoulder slopes. Turf shading follows ridges and the mapped woody cover concentrates in hollows.",
+  "vegetation": "Dry-season ochre and olive grass on crowns, greener wet-season turf, broadleaf groves and pinnate coconut palms in sheltered lowlands. Tree positions are inferred from cover and slope.",
+  "lightAndWeather": "Warm daylight with blue-green aerial perspective. Dry-season grasses warm the summits.",
   "palette": [
     "#ac8b58",
     "#7f743f",
@@ -179,33 +179,11 @@
     "#728f8e"
   ],
   "validationTargets": [
-    "Rounded repeating hills",
-    "Green valleys under dry brown slopes",
-    "Gradually shrinking silhouettes"
+    "Unbroken grass silhouettes above wooded valleys",
+    "Foreshortened rows of domes in haze",
+    "Seasonally distinct turf and tropical valley vegetation"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#233d31",
-      "#bee9fc",
-      "#777d56",
-      "#78a2b1",
-      "#4b6e65",
-      "#a8d4ef",
-      "#97a58c"
-    ],
-    "renderPalette": [
-      "#3d3d1b",
-      "#505725",
-      "#a1b3b5",
-      "#897338",
-      "#bec5be",
-      "#71602d",
-      "#a18a5c"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -228,60 +206,216 @@
       0.05
     ],
     "scores": [
-      76,
+      77,
+      78,
+      84,
       80,
-      88,
-      78,
-      78,
-      74,
+      76,
+      76,
       69,
-      86
+      76
     ],
-    "weighted": 78.95,
-    "findings": "Groups of brown domes above greener troughs read unmistakably at the hero camera. Near hill spacing and the far silhouettes are slightly uniform.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 77.9,
+    "findings": "From the Carmen lookout, overlapping grassy domes frame a wooded saddle. Successive rows of smaller hills recede into blue-green haze. Valley crowns are more discrete and faceted than the continuous canopy in the photograph. The 30 m source softens small karst shoulders.",
+    "method": "Agent visual review of hero, off-axis and alternate-seed renders against the Commons hero photograph. Scores are estimates.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "chocolate",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 127.39999999850988,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 4911.799999998882,
     "position": [
-      -1.7763568394002505e-15,
-      59,
-      57.00000000000006
+      202.50000000000003,
+      19.119999999999997,
+      186.25000000000006
     ],
     "quaternion": [
-      -0.09098707346350476,
-      -0.011470660424385284,
-      -0.0010480990805477666,
-      0.9957854577670295
+      0.004444896638714591,
+      0.9928078042855891,
+      0.039019840194868344,
+      -0.1130944680993079
     ],
-    "fov": 47,
-    "drawCalls": 4,
-    "triangles": 198068,
+    "fov": 14.3,
+    "drawCalls": 6,
+    "triangles": 2622726,
     "renderInfo": {
-      "geometries": 4,
-      "textures": 3
+      "geometries": 6,
+      "textures": 5
     },
     "landmark": {
       "id": "chocolate",
-      "heading": 157,
-      "hero": "Dry-season brown hills"
+      "heading": 167,
+      "hero": "Dry-season brown hills",
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/chocolate.webp",
       "capture": "../../artifacts/landmarks/chocolate-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#233d31",
+          "#bee9fc",
+          "#777d56",
+          "#78a2b1",
+          "#4b6e65",
+          "#a8d4ef",
+          "#97a58c"
+        ],
+        "renderPalette": [
+          "#3d3d1b",
+          "#505725",
+          "#a1b3b5",
+          "#897338",
+          "#bec5be",
+          "#71602d",
+          "#a18a5c"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          76,
+          80,
+          88,
+          78,
+          78,
+          74,
+          69,
+          86
+        ],
+        "weighted": 78.95,
+        "findings": "Groups of brown domes above greener troughs read unmistakably at the hero camera. Near hill spacing and the far silhouettes are slightly uniform.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/chocolate-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          78,
+          78,
+          83,
+          80,
+          80,
+          74,
+          73,
+          82
+        ],
+        "weighted": 78.7,
+        "findings": "Lower, broader grassy domes recede in layers, with darker clustered vegetation across the valleys. The arrangement approximates the spacing and silhouettes in the photograph.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "survey-relief",
+      "preview": "/assets/landmarks/chocolate.webp",
+      "capture": "../../artifacts/landmarks/chocolate-survey-hero-73-1280.webp",
+      "alternate": "../../artifacts/landmarks/chocolate-survey-inspection-73-640.webp",
+      "holdout": "../../artifacts/landmarks/chocolate-survey-hero-189-640.webp",
+      "comparison": "../../artifacts/landmarks/highland-reference-comparisons.jpg",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          77,
+          78,
+          84,
+          80,
+          76,
+          76,
+          69,
+          76
+        ],
+        "weighted": 77.9,
+        "findings": "From the Carmen lookout, overlapping grassy domes frame a wooded saddle. Successive rows of smaller hills recede into blue-green haze. Valley crowns are more discrete and faceted than the continuous canopy in the photograph. The 30 m source softens small karst shoulders.",
+        "method": "Agent visual review of hero, off-axis and alternate-seed renders against the Commons hero photograph. Scores are estimates.",
+        "decision": "retain for human review",
+        "humanApproval": "approved"
+      },
+      "previousTriangles": 415854,
+      "currentTriangles": 2622726,
+      "notes": "Readback times in the capture JSON include software rasterization and pixel transfer. They do not measure interactive device FPS."
     }
   ],
   "geography": {
@@ -291,19 +425,26 @@
     ],
     "boundaryRadiusKm": 14,
     "visibilityKm": 45,
-    "cameraHeadingEstimatedDegrees": 157,
+    "cameraHeadingEstimatedDegrees": 167,
     "camera": {
       "position": [
-        0,
-        59,
-        57
+        202.5,
+        19.12,
+        186.25
       ],
       "target": [
-        5,
-        19,
-        -160
+        229.04,
+        9.83,
+        301.23
       ]
     },
-    "confidence": "Representative view above Carmen. Individual hill positions and elevations are based on the visual rhythm of regional photos."
+    "confidence": "The terrain follows the Carmen hill field in the Copernicus surface model. The lookout and lens are estimated; individual trees are representative.",
+    "surveySource": "Copernicus DEM GLO-30, N09_00_E124",
+    "surveyCenter": [
+      9.815,
+      124.15
+    ],
+    "surveyWidthKm": 12.8,
+    "worldMetresPerUnit": 10
   }
 }

@@ -180,46 +180,25 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Diagonal ridge fingers and vertical gullies recede into mist, with cobalt-turquoise open ocean balancing the heavy green slopes.",
-  "cameraReconstruction": "Elevated coastal perspective facing along Kalalau cliffs. Exact aerial photograph station is approximate.",
-  "terrain": "Deep narrow gullies in volcanic cliffs; ribs narrow toward the sea, blue water hugs the lower face.",
-  "vegetation": "Dense tropical green cover on lower ribs and exposed brown rock on steep walls.",
-  "lightAndWeather": "Trade-wind cloud and clear water. Warm side light articulates fine valleys at the near coast.",
+  "composition": "From the Kalalau rim, the Pacific opens to the left of a stair-stepped ridge. Sunlit fins descend toward the shore and separate shadowed gullies. A second camera looks along the headlands from offshore.",
+  "cameraReconstruction": "The estimated rim view was fitted to the slope of the photographed skyline. The landscape frame opens further left to reveal the Pacific. The offshore view is composed separately.",
+  "terrain": "Surveyed volcanic valley and coast. A 15 m elevation mesh carries directional rock detail sampled from lidar at 4 m. Gentle low shoreline cells admit narrow sandy pockets.",
+  "vegetation": "Olive and gold vegetation follows the exposed divides; deeper greens collect on gentler slopes and in incised drainages. Cover is painted procedurally.",
+  "lightAndWeather": "Low ocean-side light crosses the buttresses, picking out the narrow crests in gold and throwing the recesses into shade.",
   "palette": [
-    "#4b6941",
-    "#678554",
-    "#8b7257",
-    "#427f96",
-    "#90b7bc"
+    "#304b55",
+    "#46757c",
+    "#485938",
+    "#8b945a",
+    "#966c4a",
+    "#d7bb81"
   ],
   "validationTargets": [
-    "Green fluted walls above tropical water",
-    "Diagonal near-to-far coastal rhythm",
-    "Thin distinct waterfalls in shaded folds"
+    "Read the asymmetric Kalalau skyline against the open Pacific",
+    "Separate the narrow ridges and recessed gullies",
+    "Follow individual headlands down to the breakers in the offshore view"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#1c1917",
-      "#b1883c",
-      "#80693e",
-      "#c5ced6",
-      "#4f5b62",
-      "#a3a091",
-      "#82847c"
-    ],
-    "renderPalette": [
-      "#073e44",
-      "#89a8b9",
-      "#395334",
-      "#b6c3c3",
-      "#073332",
-      "#51765f",
-      "#678774"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -242,60 +221,179 @@
       0.05
     ],
     "scores": [
-      75,
-      77,
-      85,
+      84,
+      86,
+      90,
+      89,
+      83,
+      80,
       78,
-      79,
-      72,
-      69,
-      86
+      85
     ],
-    "weighted": 77.55,
-    "findings": "The revised flutes recede along the ocean; waterfalls are visible on the near faces. Coastal shapes and shoreline foam lack the fine geographic detail of the aerial reference.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 85.05,
+    "findings": "The current hero resolves the succession of narrow divides and deep shade toward the Pacific. From offshore, a continuous turquoise fringe traces the separate headlands. Vegetation and breaks in the surf remain simplified; the nearest smooth slope carries less texture than the photograph.",
+    "method": "Visual comparison of both 1280 × 720 renders with the original photograph and the previous hero. Scores are agent estimates.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "napali",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 186.69999999925494,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 642.5999999996275,
     "position": [
-      141,
-      67,
-      109.99999999999989
+      90.80000000000004,
+      115.85,
+      120.49999999999999
     ],
     "quaternion": [
-      -0.007715540550867578,
-      0.21768400107328073,
-      0.0017208725560699347,
-      0.9759872871653513
+      -0.08083091269967439,
+      -0.25790843509987416,
+      -0.021658325824376812,
+      0.9625385808262217
     ],
-    "fov": 47,
-    "drawCalls": 6,
-    "triangles": 210028,
+    "fov": 31,
+    "drawCalls": 3,
+    "triangles": 830396,
     "renderInfo": {
-      "geometries": 6,
-      "textures": 3
+      "geometries": 3,
+      "textures": 5
     },
     "landmark": {
       "id": "napali",
-      "heading": 309,
-      "hero": "Trade-wind daylight above the ocean"
+      "heading": 30,
+      "hero": "Late sun across the Kalalau flutes",
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/napali.webp",
       "capture": "../../artifacts/landmarks/napali-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#1c1917",
+          "#b1883c",
+          "#80693e",
+          "#c5ced6",
+          "#4f5b62",
+          "#a3a091",
+          "#82847c"
+        ],
+        "renderPalette": [
+          "#073e44",
+          "#89a8b9",
+          "#395334",
+          "#b6c3c3",
+          "#073332",
+          "#51765f",
+          "#678774"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          75,
+          77,
+          85,
+          78,
+          79,
+          72,
+          69,
+          86
+        ],
+        "weighted": 77.55,
+        "findings": "The revised flutes recede along the ocean; waterfalls are visible on the near faces. Coastal shapes and shoreline foam lack the fine geographic detail of the aerial reference.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/napali-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          77,
+          79,
+          82,
+          77,
+          82,
+          76,
+          72,
+          82
+        ],
+        "weighted": 78.5,
+        "findings": "A natural lookout frames fluted coastal cliffs, deep ravines, and teal water along the shore. The cliff shapes and waterfall positions are approximate.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "kalalau-surveyed-flutes",
+      "capture": "../../artifacts/landmarks/napali-kalalau-hero-73-1280.webp",
+      "alternate": "../../artifacts/landmarks/napali-kalalau-inspection-73-1280.webp",
+      "preview": "/assets/landmarks/napali.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved",
+      "iterations": [
+        "A regional elevation mesh established the lookout silhouette, but horizontal bands masked several major ribs.",
+        "The 2019 lidar survey resolved secondary clefts and rock faces; broad offshore cells in the regional fill still made a false ramp at the waterline.",
+        "The USGS seamless DEM fills gaps in the lidar and defines the shore. The final two views retain both the sharp crest rhythm at the lookout and visible surf tracing the toe from offshore."
+      ]
     }
   ],
   "geography": {
@@ -305,19 +403,39 @@
     ],
     "boundaryRadiusKm": 18,
     "visibilityKm": 68,
-    "cameraHeadingEstimatedDegrees": 309,
+    "cameraHeadingEstimatedDegrees": 30,
     "camera": {
       "position": [
-        141,
-        67,
-        110
+        90.8,
+        115.85,
+        120.5
       ],
       "target": [
-        -74,
-        59,
-        -348
+        225.8,
+        70.18,
+        -113.33
       ]
     },
-    "confidence": "Cliffs facing Kalalau reproduce the fluted coastal rhythm from reference geometry."
+    "confidence": "Kalalau Valley and its coastal ridges follow sampled elevation. The viewpoint and lens are estimated from the lookout photograph.",
+    "inspectionCamera": {
+      "position": [
+        -86,
+        13,
+        -203
+      ],
+      "target": [
+        122,
+        35,
+        -228
+      ]
+    },
+    "elevationSources": [
+      "USGS 3DEP 1/3 arc-second seamless DEM n23w160 (2026-03-24)",
+      "USGS 1 Meter DEM, HI_FEMAR9Kauai_2019_D19"
+    ],
+    "estimatedViewpoint": [
+      22.15212,
+      -159.64619
+    ]
   }
 }

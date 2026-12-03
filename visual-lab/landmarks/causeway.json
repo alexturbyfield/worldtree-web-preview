@@ -166,7 +166,7 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Interlocking polygon tops dominate near ground and lead toward the sea. Taller broken banks close one side.",
+  "composition": "Beveled basalt columns descend toward a tidal inlet with shoreline boulders and breaking surf.",
   "cameraReconstruction": "Low upward-stepped viewpoint, near eye height with broad coastal framing. Height and orientation interpreted.",
   "terrain": "Hexagonal basalt columns with variable leg lengths and erosion. Low headland facing cold northern water.",
   "vegetation": "Sparse coastal grasses on stable margins rather than vegetation between every column.",
@@ -183,29 +183,7 @@
     "Uneven steps leading to the sea",
     "Dark basalt against slate blue water"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#201e1d",
-      "#afc9e5",
-      "#383b3f",
-      "#706a5a",
-      "#52493b",
-      "#cddcec",
-      "#9badbf"
-    ],
-    "renderPalette": [
-      "#343025",
-      "#4c4635",
-      "#605741",
-      "#a6b6b7",
-      "#89a0a9",
-      "#bec7c2",
-      "#758381"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -228,27 +206,27 @@
       0.05
     ],
     "scores": [
+      80,
+      81,
+      87,
+      81,
+      81,
       76,
-      79,
-      89,
-      82,
-      72,
-      70,
-      70,
+      80,
       84
     ],
-    "weighted": 78.25,
-    "findings": "Polygon tops are readable close up. Simulated tides and a higher set of side columns give depth. The far coast, spray and rock wear are underdeveloped. The final alternate view exposed offshore terrain bands. A submerged shore profile removed those bands.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 81.2,
+    "findings": "Beveled basalt columns descend toward a tidal inlet with shoreline boulders and breaking surf. Individual columns and foam patterns vary procedurally.",
+    "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "causeway",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 315,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 963,
     "position": [
       4,
       4.9000000000000075,
@@ -261,10 +239,10 @@
       0.9954704122418764
     ],
     "fov": 47,
-    "drawCalls": 4,
-    "triangles": 187516,
+    "drawCalls": 5,
+    "triangles": 304846,
     "renderInfo": {
-      "geometries": 4,
+      "geometries": 5,
       "textures": 3
     },
     "landmark": {
@@ -276,12 +254,79 @@
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/causeway.webp",
       "capture": "../../artifacts/landmarks/causeway-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#201e1d",
+          "#afc9e5",
+          "#383b3f",
+          "#706a5a",
+          "#52493b",
+          "#cddcec",
+          "#9badbf"
+        ],
+        "renderPalette": [
+          "#343025",
+          "#4c4635",
+          "#605741",
+          "#a6b6b7",
+          "#89a0a9",
+          "#bec7c2",
+          "#758381"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          76,
+          79,
+          89,
+          82,
+          72,
+          70,
+          70,
+          84
+        ],
+        "weighted": 78.25,
+        "findings": "Polygon tops are readable close up. Simulated tides and a higher set of side columns give depth. The far coast, spray and rock wear are underdeveloped. The final alternate view exposed offshore terrain bands. A submerged shore profile removed those bands.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "preview": "/assets/landmarks/causeway.webp",
+      "capture": "../../artifacts/landmarks/causeway-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {

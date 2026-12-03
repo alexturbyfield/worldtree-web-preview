@@ -63,7 +63,7 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
   renderer.domElement.setAttribute('aria-label','Interactive painterly trees. Drag to orbit, pinch to zoom, tap a tree to inspect.');renderer.domElement.setAttribute('role','img');host.appendChild(renderer.domElement);
   const scene=new THREE.Scene();scene.userData.environmentSelection=environmentSelection;scene.background=new THREE.Color(lab?'#e3e9dd':'#dde7de');scene.fog=new THREE.Fog(lab?'#e3e9dd':'#dde7de',lab?110:95,lab?260:230);
-  const camera=new THREE.PerspectiveCamera(lab?38:47,1,landmark&&landmark.scale>10000?1:.2,landmark?landmark.scale*2.8:alpine?3500:wave?2500:waterfront==='ocean'?1150:waterfront==='lake'?650:350),controls=new OrbitControls(camera,renderer.domElement);
+  const camera=new THREE.PerspectiveCamera(lab?38:landmark?.fov??47,1,landmark&&landmark.scale>10000?1:.2,landmark?landmark.scale*2.8:alpine?3500:wave?2500:waterfront==='ocean'?1150:waterfront==='lake'?650:350),controls=new OrbitControls(camera,renderer.domElement);
   const specimen=lab?options.specimen:undefined;
   const model=specimen??recipe.trees[0]?.model,treeHeight=model?.dimensions.height??18;
   camera.position.set(...(lab?[treeHeight*1.05,treeHeight*.65,treeHeight*1.5]:[58,39,70]) as [number,number,number]);
@@ -72,11 +72,16 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
   if(wave){controls.minDistance=landmark?1.2:controls.minDistance;controls.maxDistance=landmark?landmark.scale*.85:900;controls.maxPolarAngle=Math.PI*.6;const hero=wave.camera(recipe);
     const offset=landmark?Math.min(150,Math.max(8,landmark.scale*.026)):0;
     view??=new URLSearchParams(location.search).get('camera')==='inspection'?
-      landmark?{position:[hero.position[0]+offset,hero.position[1]+offset*.48,hero.position[2]+offset*.71],target:hero.target}:
+      landmark?landmark.inspectionCamera??{position:[hero.position[0]+offset,hero.position[1]+offset*.48,hero.position[2]+offset*.71],target:hero.target}:
       {position:[70,50,85],target:[0,1,-25]}:hero;}
   if(alpine){controls.maxDistance=1600;controls.maxPolarAngle=Math.PI*.65;view??=new URLSearchParams(location.search).get('camera')==='inspection'?alpine.alpinePlan.inspection:alpine.alpinePlan.camera;}
   view??=(recipe as BiomeRecipe).biomeVisualId==='amazon'&&rainforestV4()&&(recipe as BiomeRecipe).encounter?.camera==='inspection'?{position:[50,46,60],target:[-2,7,-12]}:encounterCamera(recipe as EncounterRecipe);
   if(view){camera.position.set(...view.position);controls.target.set(...view.target);}
+  // Preserve the surveyed upward-facing camera at the foot of the escarpment.
+  if(landmark?.family==='tepui'){
+    const orbit=camera.position.clone().sub(controls.target);
+    controls.maxPolarAngle=Math.max(controls.maxPolarAngle,orbit.angleTo(camera.up)+.01);
+  }
   // Amazon-only: V3's maxPolarAngle forced its upward-looking human camera to ~10 m.
   if((recipe as BiomeRecipe).biomeVisualId==='amazon'&&rainforestV4()&&(recipe as BiomeRecipe).encounter?.camera==='human'){
     controls.maxPolarAngle=Math.PI*.65;camera.position.set(0,terrainHeight(0,29,recipe.seed)+1.7,29);controls.target.set(-1,9,-6);

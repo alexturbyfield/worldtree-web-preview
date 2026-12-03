@@ -14,3 +14,141 @@ https://www.openstreetmap.org/copyright
 https://api.openstreetmap.org/api/0.6/map?bbox=167.823,-44.691,167.954,-44.601
 Retrieved 2026-12-02. The original data remains available from these providers.
 Regenerate with scripts/landmarks/import-milford.py --coastline-xml <extract>.
+
+monument-height.bin is a 601 × 696 little-endian Int16 grid of elevations
+relative to 1710 m. The axes have 10 m spacing through the valley and coarser
+spacing outside it. The local axes are rotated clockwise 78.6° from north
+around 36.982825, -110.111787. Exact camera placement is estimated.
+
+Mapzen/AWS Terrain Tiles · Terrarium, zoom 14
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Regenerate with scripts/landmarks/import-monument.py.
+
+monument-roads.json contains the visible part of OpenStreetMap ways 44732167
+and 497237118 (17-Mile Drive), projected into the same local coordinates.
+© OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://api.openstreetmap.org/api/0.6/map?bbox=-110.11260,36.9748,-110.095,36.9922
+Retrieved 2026-12-02.
+
+paine-height.bin is a 461 × 361 little-endian Int16 grid of elevations in
+meters. It samples every 40 m from x = -9200 to 9200 and z = -16400 to
+-2000 around the estimated photo viewpoint -51.076187, -73.074009. The
+local forward axis is 348° clockwise from north. A shoreline-constrained
+horizon fit to the untagged reference photo selected the viewing angle.
+Forty implausible elevation samples were replaced with neighboring medians.
+
+Mapzen/AWS Terrain Tiles · Terrarium, zoom 12
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Reference photograph by Indies1, CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Chile_-_Torres_del_Paine_National_Park_12.jpg
+Regenerate with scripts/landmarks/import-paine.py.
+
+paine-stone.png is a derived geological material study. Its channels encode
+rock tonal relief, warm mineral exposure, snow and coverage on the visible
+Cuernos faces. Source: Chile - Torres del Paine National Park 12, Indies1.
+https://commons.wikimedia.org/wiki/File:Chile_-_Torres_del_Paine_National_Park_12.jpg
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Modified by cropping, masking, separating channels and extending rock edges.
+Regenerate with scripts/landmarks/import-paine-stone.py <original photo>.
+
+paine-steppe.webp is a material derived from the same Indies1 photograph
+(CC BY 4.0, photo and license links above). Isolated shore grasses and hillside
+turf were separated into blade relief, low turf relief, and dry-straw channels,
+then made tileable. Rebuild with scripts/landmarks/import-paine-grass.py <photo>.
+
+pamukkale-basins.png and pamukkale-calcite.webp are adapted from “Pamukkale
+30” by Antoine Taveneaux (2011). CC BY-SA 3.0 applies to these two maps.
+https://commons.wikimedia.org/wiki/File:Pamukkale_30.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Rims were traced in the hero study, water levels and terrain depth estimated,
+and local high-frequency mineral detail extracted. The first map encodes
+terrain and pool level; the second is scalar surface detail, not a vista.
+Regenerate with scripts/landmarks/import-pamukkale.py <original photo>.
+
+yakushima-cedar.webp, yakushima-bark-height.webp and yakushima-fibers.webp adapt the visible trunk
+from “Jhomonsugi in Yaku Island Japan 001” by Yosemite, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Jhomonsugi_in_Yaku_Island_Japan_001.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+Only the wood was sampled. Cropping, cylindrical unwrapping, partial removal
+of broad illumination and extraction of relief are Wildloom modifications.
+The unseen bark is inferred. The derived bark maps carry the same CC BY-SA license.
+yakushima-duff.webp is a cropped, tiled sample of the forest floor from
+“Forest in Yakushima 06” by Σ64, used under CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Forest_in_Yakushima_06.jpg
+https://creativecommons.org/licenses/by/3.0/
+Rebuild with scripts/landmarks/import-yakushima.py <cedar photo> <forest floor photo>.
+
+napali-terrain.png records Kalalau Valley and the Nā Pali shoreline on a
+15 m grid, centred on 22.163 N, 159.655 W. Red and green encode elevation in
+decimetres; blue encodes distance offshore in 3 m intervals. The source is
+the USGS 3DEP seamless 1/3 arc-second DEM, n23w160, 2026-03-24 edition.
+napali-facets.png encodes east/south surface normals and local curvature
+from the USGS 1 Meter DEM, HI_FEMAR9Kauai_2019_D19, tiles 4 x43y245 and
+4 x43y246, sampled every 4 m. The seamless DEM fills missing lidar returns.
+USGS public-domain elevation data, adapted by Wildloom.
+https://www.usgs.gov/3d-elevation-program
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/HI_FEMAR9Kauai_2019_D19/TIFF/
+Regenerate with python scripts/landmarks/import-napali.py <source-cache-directory>.
+
+Roraima, Chocolate Hills and Landmannalaugar survey, pigment and grain maps
+Rebuild with python scripts/landmarks/import-highland-relief.py <survey-cache> <photo-directory>.
+Each survey PNG contains local DEM elevation in decimetres (red high byte,
+green low byte) and registered ESA WorldCover 2021 v200 land-cover class (blue).
+WorldCover © ESA WorldCover project 2021 / Contains modified Copernicus
+Sentinel data (2021), processed by ESA WorldCover consortium, CC BY 4.0.
+https://doi.org/10.5281/zenodo.7254221
+https://creativecommons.org/licenses/by/4.0/
+
+roraima-survey.png covers 28.8 km around 5.179 N, 60.755 W. Elevation from the
+Mapzen / AWS Terrain Tiles Skadi composite, tile N05W061. Summit heights are
+locally interpolated from neighboring returns over 2,500 m within the connected
+Sentinel-2 summit footprint. Cliff faces and joints are approximate.
+https://registry.opendata.aws/terrain-tiles/
+https://s3.amazonaws.com/elevation-tiles-prod/skadi/N05/N05W061.hgt.gz
+
+chocolate-survey.png covers 12.8 km around 9.815 N, 124.150 E.
+Copernicus DEM GLO-30 surface model, N09_00_E124.
+© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018
+provided under COPERNICUS by the European Union and ESA; all rights reserved.
+https://doi.org/10.5270/ESA-c5d3d65
+https://registry.opendata.aws/copernicus-dem/
+The tropical pigment maps adapt the ESA WorldCover Sentinel-2 annual
+cloud-filtered RGBNIR composites (2021). Colors have been normalized.
+https://esa-worldcover.org/en/data-access
+
+landmannalaugar-survey.png covers 14.4 km around 63.977 N, 19.086 W.
+Porter et al., ArcticDEM v4.1 10 m mosaic, tile 15_53. Polar Geospatial
+Center, University of Minnesota. Heights are relative to the WGS84 ellipsoid.
+CC BY 4.0. Sampled onto a geographic grid and encoded locally.
+https://doi.org/10.7910/DVN/3VDC4W
+https://www.pgc.umn.edu/data/arcticdem/
+landmannalaugar-pigment.webp contains modified Copernicus Sentinel-2
+data from 18 July 2023 (27VWL) and 20 August 2025 (27WWM). TCI summer
+composite with adjusted saturation and luminance. Snow extent is seasonal.
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+
+The three grain maps crop rock or turf detail from these photographs,
+remove broad light gradients, mirror the edges and convert to grayscale.
+Each adaptation is licensed CC BY-SA 3.0.
+roraima-grain.webp — “Atardecer en Roraima”, Roberto Layouss.
+https://commons.wikimedia.org/wiki/File:Atardecer_en_Roraima.JPG
+chocolate-grain.webp — “Chocolate Hills overview”, P199.
+https://commons.wikimedia.org/wiki/File:Chocolate_Hills_overview.JPG
+landmannalaugar-grain.webp — “Landmannalaugar Iceland 2005 2”, Chris 73.
+https://commons.wikimedia.org/wiki/File:Landmannalaugar_Iceland_2005_2.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+tsingy-limestone.glb is a photo-directed volumetric sculpture. The
+fracture fields, drainage grooves, bedding height and crossing are inferred.
+Its coordinates are local to the scene. Rebuild from the repository root using
+python scripts/landmarks/sculpt-tsingy.py (NumPy, SciPy, VTK, Pillow and the
+project's meshoptimizer encoder). Supply --photo <original> to rebuild the grain.
+tsingy-karst-grain.webp adapts exposed limestone in “Tsingy - 105” by Olivier
+Lejade. The crop was converted to scalar weathering bands, filtered to remove
+broad illumination, and tiled. The filtered grain also displaces the sculpted faces. Both the rock mesh and
+derived texture are licensed CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Tsingy_-_105.jpg
+https://creativecommons.org/licenses/by-sa/2.0/

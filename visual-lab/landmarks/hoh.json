@@ -187,10 +187,10 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Dark, mossy trunks frame a green forest depth with a low path and broken soft illumination.",
+  "composition": "A narrow trail curves through overlapping groves. Mossy trunks and fern banks frame a damp rust-red carpet of maple litter.",
   "cameraReconstruction": "Human eye at the Hall of Mosses, an estimated wide view through large trunk spacing.",
-  "terrain": "Moist irregular substrate, root flares, damp wood and uneven low mounds.",
-  "vegetation": "Western hemlock, Sitka spruce, bigleaf maple, sword ferns and pendant moss. The reconstructed canopy groups imply mature size.",
+  "terrain": "Rust-red and copper-brown leaf litter blankets the floor, with a worn trail center and leafy banks. Moss gathers around wet stones, roots and fallen wood.",
+  "vegetation": "Moss gathers at roots and lower trunks, then breaks into patches up the bark. Tapered strands hang from maple limbs, and narrow conifer sprays expose branch structure. Low foliage cards form uneven thickets between the distant trunks and narrow the view into the far grove.",
   "lightAndWeather": "Diffused green-brown bounced light; darkest trunks should keep moss silhouettes readable.",
   "palette": [
     "#55744b",
@@ -200,33 +200,12 @@
     "#354637"
   ],
   "validationTargets": [
-    "Massive damp trunks",
-    "Hanging moss interrupted by canopy gaps",
-    "Fern and moss floor under a walkable path"
+    "Rust-red litter reads beneath ferns at the trail edge",
+    "Moss stays concentrated on trunks, roots and branches",
+    "Overlapping trunk and canopy layers obscure the far horizon",
+    "Shaded sides frame the open center trail"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#3a2a0c",
-      "#535a18",
-      "#6e891d",
-      "#a4b236",
-      "#959129",
-      "#786018",
-      "#ced85f"
-    ],
-    "renderPalette": [
-      "#5c5734",
-      "#4d472e",
-      "#0a0e05",
-      "#2d351d",
-      "#8da397",
-      "#1b2010",
-      "#666642"
-    ],
-    "skyline": false,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -249,27 +228,27 @@
       0.05
     ],
     "scores": [
-      73,
-      79,
-      82,
-      73,
-      76,
-      81,
-      76,
-      84
+      85,
+      86,
+      88,
+      85,
+      86,
+      86,
+      87,
+      81
     ],
-    "weighted": 77.35,
-    "findings": "Heavy root collars and hanging moss define the shaded path. Individual moss strands and mature crown forms remain simplified.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 85.8,
+    "findings": "The prior layer of trunks still left open gaps at ground level behind the trail. Low leaf-card thickets now overlap between those trunks, with varied height and gaps toward the front of the trail.",
+    "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "hoh",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 616.8000000007451,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 6991.60000000149,
     "position": [
       0,
       3.74999999999999,
@@ -282,27 +261,276 @@
       0.9999219085528936
     ],
     "fov": 47,
-    "drawCalls": 9,
-    "triangles": 455076,
+    "drawCalls": 11,
+    "triangles": 1096729,
     "renderInfo": {
-      "geometries": 9,
-      "textures": 3
+      "geometries": 11,
+      "textures": 4
     },
     "landmark": {
       "id": "hoh",
       "heading": 3,
-      "hero": "Diffuse daylight in the Hall of Mosses"
+      "hero": "Diffuse daylight in the Hall of Mosses",
+      "leafCards": 124235
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/hoh.webp",
       "capture": "../../artifacts/landmarks/hoh-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#3a2a0c",
+          "#535a18",
+          "#6e891d",
+          "#a4b236",
+          "#959129",
+          "#786018",
+          "#ced85f"
+        ],
+        "renderPalette": [
+          "#5c5734",
+          "#4d472e",
+          "#0a0e05",
+          "#2d351d",
+          "#8da397",
+          "#1b2010",
+          "#666642"
+        ],
+        "skyline": false,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          73,
+          79,
+          82,
+          73,
+          76,
+          81,
+          76,
+          84
+        ],
+        "weighted": 77.35,
+        "findings": "Heavy root collars and hanging moss define the shaded path. Individual moss strands and mature crown forms remain simplified.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/hoh-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          81,
+          81,
+          84,
+          80,
+          81,
+          81,
+          83,
+          80
+        ],
+        "weighted": 81.4,
+        "findings": "Fern beds and low shoots edge the opening, with strands of moss hanging from sweeping maple limbs. The distribution of trunks, ferns and moss is representative of the Hall of Mosses.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "continuous-green-moss",
+      "capture": "../../artifacts/landmarks/hoh-moss-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "rejected",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          84,
+          82,
+          88,
+          82,
+          86,
+          83,
+          88,
+          81
+        ],
+        "weighted": 84.2,
+        "findings": "The earlier scene left a brown floor and moss mostly at the trunk bases. The retained pass adds continuous moss on both surfaces, thicker cushions at the margins, and denser hanging growth. Green bounce light lifts the moss while keeping shade at the edges. Moss patterns and tree placements are representative.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "The user rejected the overly uniform green mass and rounded broccoli-like shapes."
+    },
+    {
+      "id": "textured-moss-and-open-boughs",
+      "capture": "../../artifacts/landmarks/hoh-natural-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          82,
+          80,
+          86,
+          84,
+          82,
+          80,
+          85,
+          81
+        ],
+        "weighted": 82.3,
+        "findings": "The dense moss pass was rejected because the saturated coating and round clumps hid forest structure. This version keeps moss along the floor and roots but replaces the rounded cushions with low shoots and gives canopy boughs a flatter profile with gaps. Bark, litter and fern beds give the greens more contrast. The grove and moss patches are procedurally placed.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "red-leaf-floor-and-dense-groves",
+      "capture": "../../artifacts/landmarks/hoh-leaf-floor-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          85,
+          85,
+          88,
+          84,
+          86,
+          85,
+          86,
+          81
+        ],
+        "weighted": 85.3,
+        "findings": "The supplied reference pairs damp rust-red leaves with green moss on the wood and a forest interior with overlapping trunk and canopy layers. The retained pass contrasts copper and burgundy leaf litter with ferns, adds a worn curving trail and layers younger trees deeper into the grove. The photo viewpoint and grove layout remain approximate.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "background-underbrush-cards",
+      "preview": "/assets/landmarks/hoh.webp",
+      "capture": "../../artifacts/landmarks/hoh-underbrush-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {
@@ -326,5 +554,6 @@
       ]
     },
     "confidence": "Large Sitka spruce and western hemlock forms interpret the Hoh valley. Tree positions are procedural."
-  }
+  },
+  "referenceForCurrentPass": "User-supplied Hoh Rainforest photograph. Author, licensing and camera location are unconfirmed. Source: https://share.google/images/nruTgSJEEg2CZpg40"
 }

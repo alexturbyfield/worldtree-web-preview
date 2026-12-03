@@ -180,11 +180,11 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Oblique sand ridge at left and jade basin below. Repeated low dune edges run to the horizon beneath an open humid sky.",
-  "cameraReconstruction": "An elevated windward ridge with an estimated 55–70° horizontal field. The photo view is regional, with no exact camera registration.",
-  "terrain": "Broad pale fine-grained windward faces, steep protected slip faces, freshwater in elongated deflation hollows.",
+  "composition": "The reference opens on a broad white sand beach beside a curving lagoon. A low sand spit enters the turquoise water from the right, with white dunes and a thin horizon behind it.",
+  "cameraReconstruction": "A lower, sand-side camera looking gently downward across the beach and lagoon. The pose is composed from the credited photograph.",
+  "terrain": "A continuous dune surface carries the beach through the wet shoreline, into the lagoon basin, and back to the distant dunes. Pale sand in the shallows grades into deeper turquoise water with gentle ripples.",
   "vegetation": "Sparse native restinga plants at stabilized margins. The active white dunes and over-seasoned lagoon floors stay open.",
-  "lightAndWeather": "Even blue daylight keeps sand bright without losing cool shadowed sand. Lagoon water grades from turquoise to pale shallow margins.",
+  "lightAndWeather": "Bright daylight, a mostly clear blue sky, cool white sand, and subdued water glints.",
   "palette": [
     "#f2e9d1",
     "#c1c1ae",
@@ -193,92 +193,34 @@
     "#77adc6"
   ],
   "validationTargets": [
-    "Long smooth white crests",
-    "Turquoise water between dunes",
-    "Alternation of dune ridge and lagoon across depth"
+    "Broad continuous foreground of white dune sand",
+    "A diagonal wet edge with visible turquoise shallows",
+    "A low spit that projects into the lagoon",
+    "Low white dune crests behind the water"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#b7babc",
-      "#c7c7c5",
-      "#91c7e8",
-      "#d6e4e9",
-      "#9fb6c2",
-      "#899c9d",
-      "#bacad2"
-    ],
-    "renderPalette": [
-      "#2c675b",
-      "#98b5c0",
-      "#bfb8a2",
-      "#5e8a78",
-      "#d0cdbb",
-      "#999b88",
-      "#bfc2b4"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
-  "candidateReview": {
-    "criteria": [
-      "aesthetic",
-      "composition",
-      "recognizability",
-      "silhouette",
-      "lightingColor",
-      "atmosphere",
-      "vegetationMaterials",
-      "technical"
-    ],
-    "weights": [
-      0.25,
-      0.2,
-      0.15,
-      0.1,
-      0.1,
-      0.1,
-      0.05,
-      0.05
-    ],
-    "scores": [
-      79,
-      78,
-      87,
-      77,
-      81,
-      72,
-      71,
-      85
-    ],
-    "weighted": 79.2,
-    "findings": "Lower smooth dunes and a prominent turquoise basin survive the revised grade. Several lagoon shorelines are too short and rounded compared with the reference.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
-  },
+  "humanApproval": "approved",
   "measurements": {
     "id": "lencois",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 117.60000000149012,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 471.4000000022352,
     "position": [
-      3.552713678800501e-15,
-      37.000000000000014,
-      38
+      -1.7763568394002505e-15,
+      7.199999999999992,
+      45.00000000000001
     ],
     "quaternion": [
-      -0.12832221744023628,
-      -0.04723662514538146,
-      -0.006119101214700146,
-      0.9905880406891755
+      -0.07025518340007034,
+      -0.03721278712270826,
+      -0.002622701873143264,
+      0.9968312490661934
     ],
     "fov": 47,
-    "drawCalls": 35,
-    "triangles": 141697,
+    "drawCalls": 36,
+    "triangles": 250336,
     "renderInfo": {
-      "geometries": 35,
+      "geometries": 36,
       "textures": 3
     },
     "landmark": {
@@ -296,6 +238,15 @@
       "weather": "original",
       "lighting": "original",
       "humanApproval": "pending"
+    },
+    {
+      "id": "beach-and-lagoon-reference-pass",
+      "preview": "/assets/landmarks/lencois.webp",
+      "capture": "../../artifacts/landmarks/lencois-beach-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {
@@ -309,13 +260,13 @@
     "camera": {
       "position": [
         0,
-        37,
-        38
+        7.2,
+        45
       ],
       "target": [
-        13,
-        1,
-        -98
+        8,
+        -8,
+        -62
       ]
     },
     "confidence": "Lagoon positions and dune crests are derived from the area’s landscape photographs, with an approximate viewpoint."

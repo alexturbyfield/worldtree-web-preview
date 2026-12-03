@@ -187,11 +187,11 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Wide reddish plain and open horizon stage the two Mittens, with lower distant formations and broad negative sky.",
-  "cameraReconstruction": "Estimated west-facing visit viewpoint frame looking toward Mittens, camera calibrated from the shapes rather than surveyed.",
-  "terrain": "Step-sided mesas rearing above sloped talus, narrow thumb towers and layered red sandstone over a broad desert floor.",
-  "vegetation": "Sparse shrubland represented by sage and salt-tolerant functional forms near the ground edges.",
-  "lightAndWeather": "Sidelight separates warm scarlet fronts from darker plum faces; dust and distant light lower background contrast.",
+  "composition": "The supplied photograph shows a low view across red earth and scrub. West Mitten and its detached thumb are at left, the smaller East Mitten is near the middle, and Merrick Butte is at right.",
+  "cameraReconstruction": "A lower position on the measured terrain, about 1.5 m above ground. The camera is aimed east-northeast and framed using the three rock tops in the supplied photograph.",
+  "terrain": "Measured elevation data fixes the region and the talus outlines. Photo-guided detail restores West Mitten’s deep recess and thin thumb, East Mitten’s raised face and spur, and Merrick’s rounded upper tier.",
+  "vegetation": "Instanced low saltbush-like scrub, blackbrush-like shrubs, and sparse bunchgrass follow the actual terrain and cluster in patches.",
+  "lightAndWeather": "Warm orange sandstone under a clear blue sky. Irregular shade along the foreground frames the sunlit valley.",
   "palette": [
     "#ad553d",
     "#ddb092",
@@ -200,98 +200,42 @@
     "#82a1ae"
   ],
   "validationTargets": [
-    "Two recognizable asymmetric Mitten silhouettes",
-    "Open desert foreground leading to the rock bases",
-    "Thin horizontal sediment layers"
+    "West Mitten and its separated thumb anchor the left",
+    "East Mitten recedes in the middle",
+    "Merrick Butte keeps its low, broad cap",
+    "Deep fissures interrupt horizontal sandstone beds",
+    "A mapped dirt road crosses the near terrain"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#4077bd",
-      "#90603c",
-      "#633e2d",
-      "#6aa1d4",
-      "#97c1d8",
-      "#436496",
-      "#6884a9"
-    ],
-    "renderPalette": [
-      "#7e5134",
-      "#6c95ab",
-      "#754329",
-      "#9c5938",
-      "#7e9ba9",
-      "#a5aba8",
-      "#a5806c"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
-  "candidateReview": {
-    "criteria": [
-      "aesthetic",
-      "composition",
-      "recognizability",
-      "silhouette",
-      "lightingColor",
-      "atmosphere",
-      "vegetationMaterials",
-      "technical"
-    ],
-    "weights": [
-      0.25,
-      0.2,
-      0.15,
-      0.1,
-      0.1,
-      0.1,
-      0.05,
-      0.05
-    ],
-    "scores": [
-      75,
-      78,
-      85,
-      70,
-      79,
-      72,
-      66,
-      90
-    ],
-    "weighted": 77.0,
-    "findings": "Moving the slender thumb pillars out from the towers clarified the silhouettes. The measured rock profiles and red wall textures need a future photogrammetry or detailed survey pass.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
-  },
+  "humanApproval": "approved",
   "measurements": {
     "id": "monument",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 144.60000000149012,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 2328.5,
     "position": [
-      0,
-      15.999999999999943,
-      84
+      -14.999999999999993,
+      -66.50000000000003,
+      -435
     ],
     "quaternion": [
-      0.043415357335201084,
-      -0.00507483956203167,
-      0.00022053676308442049,
-      0.999044195275871
+      0.06002997054960869,
+      0.01636680152190762,
+      -0.0009844064890250517,
+      0.998061902583011
     ],
-    "fov": 47,
-    "drawCalls": 5,
-    "triangles": 117612,
+    "fov": 47.47,
+    "drawCalls": 6,
+    "triangles": 1268252,
     "renderInfo": {
-      "geometries": 5,
+      "geometries": 6,
       "textures": 3
     },
     "landmark": {
       "id": "monument",
-      "heading": 94,
-      "hero": "Clear late light on the Mittens"
+      "heading": 76.72,
+      "hero": "Low afternoon light across the Monument Valley scrub",
+      "relief": "ready"
     }
   },
   "candidateHistory": [
@@ -303,6 +247,24 @@
       "weather": "original",
       "lighting": "original",
       "humanApproval": "pending"
+    },
+    {
+      "id": "elevation-reference-pass",
+      "preview": "/assets/landmarks/monument.webp",
+      "capture": "../../artifacts/landmarks/monument-elevation-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending"
+    },
+    {
+      "id": "ground-level-reference-pass",
+      "preview": "/assets/landmarks/monument.webp",
+      "capture": "../../artifacts/landmarks/monument-ground-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {
@@ -312,19 +274,25 @@
     ],
     "boundaryRadiusKm": 17,
     "visibilityKm": 57,
-    "cameraHeadingEstimatedDegrees": 94,
+    "cameraHeadingEstimatedDegrees": 76.72,
     "camera": {
       "position": [
-        0,
-        16,
-        84
+        -15,
+        -66.5,
+        -435
       ],
       "target": [
-        7,
-        76,
-        -605
+        -42.87,
+        36.12,
+        -1284.54
       ]
     },
-    "confidence": "The characteristic West and East Mitten profiles are arranged from the main viewpoint. Fine strata and the distant mesa shapes are interpreted."
-  }
+    "confidence": "The characteristic West and East Mitten profiles are arranged from the main viewpoint. Fine strata and the distant mesa shapes are interpreted.",
+    "source": "Mapzen/AWS Terrarium zoom 14, sampled at 10 m in the valley and coarser beyond it",
+    "estimatedViewpoint": [
+      36.98373,
+      -110.10702
+    ]
+  },
+  "referenceForCurrentPass": "User-supplied 4:3 photograph accompanying the request for a lower camera and foliage."
 }

@@ -25,6 +25,7 @@ import napali from '../../../visual-lab/landmarks/napali.json';
 type Review={
   id:string;composition:string;cameraReconstruction:string;terrain:string;vegetation:string;lightAndWeather:string;
   palette:string[];validationTargets:string[];
+  humanApproval?:string;privateCompositionReference?:string;
   references:{file:string;thumbnail:string;title:string;artist:string;license:string;licenseUrl:string}[];
   candidateReview?:{weighted:number;findings:string};
   imageComparison?:{referencePalette:string[];renderPalette:string[];skyline:boolean;method:string};
@@ -47,11 +48,11 @@ export default function LandmarkGallery(){
         const site=landmarkProfiles.find(item=>item.id===report.id)!;
         const hero=report.references[0];
         return <details id={'review-'+site.id} key={site.id} className="scenic-review">
-          <summary>{site.name} <small>Human approval pending</small></summary>
+          <summary>{site.name} <small>{report.humanApproval==='rejected'?'Rejected in review':report.humanApproval==='approved'?'Approved in review':'Human approval pending'}</small></summary>
           <label className="scenic-grid-switch"><input type="checkbox"/> Composition grid</label>
           <div className="scenic-comparison">
-            <figure><a href={hero.file}><img src={hero.thumbnail} alt={'Hero reference for '+site.name} loading="lazy"/></a>
-              <figcaption>Hero photo · {hero.artist} · <a href={hero.licenseUrl||hero.file}>{hero.license}</a></figcaption></figure>
+            {!report.privateCompositionReference&&<figure><a href={hero.file}><img src={hero.thumbnail} alt={'Hero reference for '+site.name} loading="lazy"/></a>
+              <figcaption>Hero photo · {hero.artist} · <a href={hero.licenseUrl||hero.file}>{hero.license}</a></figcaption></figure>}
             <figure><Link href={landmarkUrl(site)}><img src={landmarkArtwork(site.id)} alt={'Current 3D reconstruction of '+site.name} loading="lazy"/></Link>
               <figcaption>Wildloom render · seed 73</figcaption></figure>
           </div>
@@ -72,7 +73,7 @@ export default function LandmarkGallery(){
           <p><Link href={landmarkUrl(site,{camera:'inspection'})}>Open alternate camera →</Link></p>
           <details><summary>Editable profile values</summary><pre className="scenic-config">{JSON.stringify(site,null,2)}</pre></details>
           <h3>Visual targets</h3><ul>{report.validationTargets.map(target=><li key={target}>{target}</li>)}</ul>
-          <h3>Secondary and reviewed photographs</h3><ul>{report.references.slice(1).map((reference,i)=><li key={i}><a href={reference.file}>{reference.title.replace(/^File:/,'')}</a> · {reference.artist} · {reference.license}</li>)}</ul>
+          <h3>Secondary and reviewed photographs</h3><ul>{report.references.slice(report.privateCompositionReference?0:1).map((reference,i)=><li key={i}><a href={reference.file}>{reference.title.replace(/^File:/,'')}</a> · {reference.artist} · {reference.license}</li>)}</ul>
         </details>;
       })}
     </section>

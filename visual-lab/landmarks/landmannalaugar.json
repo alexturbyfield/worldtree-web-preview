@@ -187,11 +187,11 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Low green valley and winding water lead into a cross-wall of pale colored ridges. Soft low steam is at valley scale.",
-  "cameraReconstruction": "A low summer valley view with a moderately wide lens. The photographed hills provide a regional guide.",
-  "terrain": "Rhyolite and obsidian ridges, eroded colored slopes, volcanic gravel and mossy flats.",
-  "vegetation": "Thin moss and grasses along stable moist patches, exposed colored slopes higher up.",
-  "lightAndWeather": "Cool Icelandic daylight with warm rhyolite patches and softly muted slopes at distance.",
+  "composition": "Looking west-northwest from Bláhnúkur, dark foreground scree drops toward the Laugahraun flow. Pale rhyolite ribs rise above the tongue of lava, with successive ridges filling the skyline.",
+  "cameraReconstruction": "Estimated ground viewpoint 63.97687, -19.06930, bearing 287°, vertical field of view 34°. The photograph lacks a verified camera transform.",
+  "terrain": "ArcticDEM supplies the lava terrain, gullies and ridge profiles. Registered summer Sentinel-2 imagery places dark lava, ferric rhyolite, moss coloration and residual snow. Fine rills and scree break up the lit faces.",
+  "vegetation": "The open highland scene uses bare rock and localized ground coloration for sparse cover. Loose angular blocks collect in pockets on the scree.",
+  "lightAndWeather": "Cool diffuse highland daylight preserves dark obsidian and pale snow pockets under a restrained sky.",
   "palette": [
     "#b99069",
     "#9a765d",
@@ -200,33 +200,11 @@
     "#b8c5bd"
   ],
   "validationTargets": [
-    "Rhyolite rises over dark gravel",
-    "Moss concentrated in low ground",
-    "Localized pale steam"
+    "Dark lava against lighter rhyolite",
+    "Layered ridges with shaded gullies",
+    "Charcoal foreground scree and pale traces of residual snow"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#4d453f",
-      "#656561",
-      "#7c6b57",
-      "#7d7b73",
-      "#988268",
-      "#e9e8eb",
-      "#b3a48e"
-    ],
-    "renderPalette": [
-      "#454b29",
-      "#7399aa",
-      "#3a3d23",
-      "#ab8564",
-      "#67653c",
-      "#887d51",
-      "#95afb8"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -249,60 +227,216 @@
       0.05
     ],
     "scores": [
-      68,
-      69,
-      77,
-      66,
-      75,
-      70,
-      65,
-      84
+      76,
+      76,
+      80,
+      82,
+      76,
+      74,
+      72,
+      80
     ],
-    "weighted": 70.9,
-    "findings": "Localized steam and moss identify the scene. The low valley view hides some colorful slopes and the rhyolite bands are too soft.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 77.0,
+    "findings": "Looking west-northwest from Bláhnúkur, dark foreground scree drops toward the Laugahraun flow. Pale rhyolite ribs rise above the tongue of lava, with successive ridges filling the skyline. The winding lava edge and thin snow streaks are softer than in the photograph. The summer satellite mosaic dates differ from the 2005 reference photograph.",
+    "method": "Agent visual review of hero, off-axis and alternate-seed renders against the Commons hero photograph. Scores are estimates.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "landmannalaugar",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 262.20000000298023,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 3068.699999999255,
     "position": [
-      -3.552713678800501e-15,
-      6.899999999999974,
-      59
+      81.56,
+      45.96000000000001,
+      1.4099999999999966
     ],
     "quaternion": [
-      0.04717929179754958,
-      0.049524014335582955,
-      -0.0023419993219902313,
-      0.9976552518123415
+      -0.07216160194915792,
+      0.5924321404886794,
+      0.05339830308019148,
+      0.800603199686517
     ],
-    "fov": 47,
-    "drawCalls": 4,
-    "triangles": 149595,
+    "fov": 34,
+    "drawCalls": 3,
+    "triangles": 1018148,
     "renderInfo": {
-      "geometries": 4,
-      "textures": 3
+      "geometries": 3,
+      "textures": 5
     },
     "landmark": {
       "id": "landmannalaugar",
-      "heading": 251,
-      "hero": "Highland summer with geothermal steam"
+      "heading": 287,
+      "hero": "Highland summer above Laugahraun",
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/landmannalaugar.webp",
       "capture": "../../artifacts/landmarks/landmannalaugar-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#4d453f",
+          "#656561",
+          "#7c6b57",
+          "#7d7b73",
+          "#988268",
+          "#e9e8eb",
+          "#b3a48e"
+        ],
+        "renderPalette": [
+          "#454b29",
+          "#7399aa",
+          "#3a3d23",
+          "#ab8564",
+          "#67653c",
+          "#887d51",
+          "#95afb8"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          68,
+          69,
+          77,
+          66,
+          75,
+          70,
+          65,
+          84
+        ],
+        "weighted": 70.9,
+        "findings": "Localized steam and moss identify the scene. The low valley view hides some colorful slopes and the rhyolite bands are too soft.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/landmannalaugar-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          72,
+          72,
+          75,
+          70,
+          78,
+          74,
+          69,
+          82
+        ],
+        "weighted": 73.4,
+        "findings": "A hillside looks down into a braided valley between eroded rhyolite ridges, with dark lava, moss and geothermal steam. The slopes and snow traces use reference colors and shapes. Stream channels and steam vents are approximate.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "survey-relief",
+      "preview": "/assets/landmarks/landmannalaugar.webp",
+      "capture": "../../artifacts/landmarks/landmannalaugar-survey-hero-73-1280.webp",
+      "alternate": "../../artifacts/landmarks/landmannalaugar-survey-inspection-73-640.webp",
+      "holdout": "../../artifacts/landmarks/landmannalaugar-survey-hero-189-640.webp",
+      "comparison": "../../artifacts/landmarks/highland-reference-comparisons.jpg",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          76,
+          76,
+          80,
+          82,
+          76,
+          74,
+          72,
+          80
+        ],
+        "weighted": 77.0,
+        "findings": "Looking west-northwest from Bláhnúkur, dark foreground scree drops toward the Laugahraun flow. Pale rhyolite ribs rise above the tongue of lava, with successive ridges filling the skyline. The winding lava edge and thin snow streaks are softer than in the photograph. The summer satellite mosaic dates differ from the 2005 reference photograph.",
+        "method": "Agent visual review of hero, off-axis and alternate-seed renders against the Commons hero photograph. Scores are estimates.",
+        "decision": "retain for human review",
+        "humanApproval": "approved"
+      },
+      "previousTriangles": 221590,
+      "currentTriangles": 1018148,
+      "notes": "Readback times in the capture JSON include software rasterization and pixel transfer. They do not measure interactive device FPS."
     }
   ],
   "geography": {
@@ -312,19 +446,26 @@
     ],
     "boundaryRadiusKm": 13,
     "visibilityKm": 48,
-    "cameraHeadingEstimatedDegrees": 251,
+    "cameraHeadingEstimatedDegrees": 287,
     "camera": {
       "position": [
-        0,
-        6.9,
-        59
+        81.56,
+        45.96,
+        1.41
       ],
       "target": [
-        -21,
-        27,
-        -152
+        -77.19,
+        15.79,
+        -47.12
       ]
     },
-    "confidence": "Rhyolite slopes, moss and steam interpret photographs from the geothermal valley."
+    "confidence": "ArcticDEM relief and summer Sentinel-2 mineral and snow patterns are geographically registered. The viewpoint on Bláhnúkur is estimated.",
+    "surveySource": "ArcticDEM v4.1 10 m mosaic, tile 15_53, WGS84 ellipsoidal heights",
+    "surveyCenter": [
+      63.977,
+      -19.086
+    ],
+    "surveyWidthKm": 14.4,
+    "worldMetresPerUnit": 10
   }
 }

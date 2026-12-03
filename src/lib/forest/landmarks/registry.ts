@@ -7,7 +7,7 @@ type Triplet<T>=[T,T,T];
 export type LandmarkProfile=Coordinates&{
   id:string;name:string;region:string;radiusKm:number;visibilityKm:number;medallionX?:number;
   family:'plateau'|'pillars'|'pan'|'fjord'|'salar'|'dunelakes'|'folds'|'razor'|'buttes'|'hills'|'volcanic'|'avenue'|'rainwoods'|'patagonia'|'pools'|'basalt'|'tepui'|'flutes';
-  heading:number;camera:CameraView;scale:number;
+  heading:number;camera:CameraView;inspectionCamera?:CameraView;scale:number;fov?:number;
   sky:Triplet<string>;air:string;fog:[number,number];
   light:{position:Triplet<number>;color:string;intensity:number};
   palette:Triplet<string>;weather:SceneWeather[];season:string;confidence:string;

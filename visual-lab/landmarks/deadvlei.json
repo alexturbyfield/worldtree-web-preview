@@ -209,7 +209,7 @@
       "role": "reviewed"
     }
   ],
-  "composition": "A group of separated leafless silhouettes reaches above a cool white foreground into a single warm dune band. A narrow ellipse of blue sky keeps upward tension.",
+  "composition": "Grouped weathered snags and fallen wood on pale clay, with lower dune shoulders behind the pan.",
   "cameraReconstruction": "Eye around 1.6–2.2 m. Level pan and a moderate wide composition. Parallel cast shadows are useful orientation clues but the photographer coordinates are unconfirmed.",
   "terrain": "Flat desiccated clay with small polygon cracks. A smooth ochre ridge closes the background; retain a higher folded crest on the right and an off-center lower saddle.",
   "vegetation": "Dead Vachellia erioloba only on the bare foreground, with variable lean, branch breaks and exposed root collars. Dunes are largely bare.",
@@ -227,7 +227,7 @@
     "Fine clay fissures versus the dune’s soft broad folds",
     "Long slant shadows with sky as a sparse blue band"
   ],
-  "humanApproval": "pending",
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -250,52 +250,30 @@
       0.05
     ],
     "scores": [
-      80,
       82,
-      94,
-      81,
       82,
-      72,
-      70,
-      92
+      90,
+      82,
+      84,
+      76,
+      78,
+      84
     ],
-    "weighted": 82.1,
-    "method": "Agent visual review of actual hero and alternate camera captures. The score is an art-direction estimate.",
-    "findings": "The pale pan, dead trees and orange ridge reproduce the key three-band composition. Branching and dune crest are local approximations and the vegetation-free distance reads spare.",
-    "humanApproval": "pending",
-    "decision": "retain for preview"
-  },
-  "imageComparison": {
-    "referencePalette": [
-      "#4676ca",
-      "#a1796e",
-      "#6392d6",
-      "#c6b1a0",
-      "#d0bcab",
-      "#455c9b",
-      "#a2a1a9"
-    ],
-    "renderPalette": [
-      "#d3864a",
-      "#c4baa6",
-      "#245c8a",
-      "#c6beab",
-      "#be7d4f",
-      "#446a91",
-      "#cba57f"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+    "weighted": 82.7,
+    "findings": "Grouped weathered snags and fallen wood on pale clay, with lower dune shoulders behind the pan. The clay, dune shapes and positions of individual dead trees are approximate.",
+    "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "deadvlei",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 102.80000000074506,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 1058,
     "position": [
       0,
-      2.300000000000008,
+      2.300000000000006,
       25
     ],
     "quaternion": [
@@ -306,7 +284,7 @@
     ],
     "fov": 47,
     "drawCalls": 5,
-    "triangles": 139284,
+    "triangles": 139690,
     "renderInfo": {
       "geometries": 5,
       "textures": 3
@@ -320,12 +298,79 @@
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/deadvlei.webp",
       "capture": "../../artifacts/landmarks/deadvlei-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#4676ca",
+          "#a1796e",
+          "#6392d6",
+          "#c6b1a0",
+          "#d0bcab",
+          "#455c9b",
+          "#a2a1a9"
+        ],
+        "renderPalette": [
+          "#d3864a",
+          "#c4baa6",
+          "#245c8a",
+          "#c6beab",
+          "#be7d4f",
+          "#446a91",
+          "#cba57f"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          80,
+          82,
+          94,
+          81,
+          82,
+          72,
+          70,
+          92
+        ],
+        "weighted": 82.1,
+        "method": "Agent visual review of actual hero and alternate camera captures. The score is an art-direction estimate.",
+        "findings": "The pale pan, dead trees and orange ridge reproduce the key three-band composition. Branching and dune crest are local approximations and the vegetation-free distance reads spare.",
+        "humanApproval": "pending",
+        "decision": "retain for preview"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "preview": "/assets/landmarks/deadvlei.webp",
+      "capture": "../../artifacts/landmarks/deadvlei-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {

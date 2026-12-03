@@ -194,47 +194,208 @@
       "role": "reviewed"
     }
   ],
-  "composition": "Overlapping folded ridges fill the lower two thirds. Angled bands carry the eye across differently lit valleys.",
-  "cameraReconstruction": "Elevated observation view across the Danxia folds, estimated 55–65° horizontal, heading approximate.",
-  "terrain": "Inclined sedimentary seams exposed by erosion, with continuous rusty red, ochre and blue-gray bands traversing multiple faces.",
+  "composition": "View from the natural ochre crest, with an open central gully between lower shaded shoulders and taller orange and slate striped ridges against clear sky.",
+  "cameraReconstruction": "The ground under the hero camera is near scene elevation 61. The camera looks across the valley at 47° vertical field of view from natural eye height on that crest.",
+  "terrain": "Continuous world-space tilted mineral beds with wider rust-red and ochre faces, gray-green and pale buff bands, finer laminae, rocky gullies, and gravelly ochre soil on the viewing ridge.",
   "vegetation": "Sparse arid vegetation. Keep geology exposed and cluster any low cover in sheltered gullies.",
-  "lightAndWeather": "Warm oblique daylight separates horizontal rock pigments from cool shadow gullies and a modest cool horizon.",
+  "lightAndWeather": "Low warm light from the left picks out the eroded faces. Shadows and distant ridges shift cooler against a pale blue sky.",
   "palette": [
-    "#a55c48",
-    "#cd986b",
-    "#7b908e",
-    "#d6b594",
-    "#8c6e62"
+    "#b54e34",
+    "#dc713f",
+    "#e0aa67",
+    "#ddd2a8",
+    "#52636b",
+    "#728481",
+    "#7c8ba1"
   ],
   "validationTargets": [
-    "Continuous tilted seams",
-    "Several overlapping erosion folds",
-    "Mineral red and ochre against blue-gray strata"
+    "Natural foreground crest at eye level",
+    "Tilted colored beds with thin seams",
+    "Rust-red slopes contrasted with cool gullies",
+    "Winding central gully and distinct ridge heights, with a skyline formed by the striped Danxia ridges"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#614237",
-      "#855c4a",
-      "#71574b",
-      "#a18d88",
-      "#836e68",
-      "#98735e",
-      "#cdcace"
+  "humanApproval": "approved",
+  "measurements": {
+    "id": "zhangye",
+    "seed": "73",
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 1227,
+    "position": [
+      0,
+      62.349999999999994,
+      76
     ],
-    "renderPalette": [
-      "#8b462e",
-      "#b4b7ba",
-      "#a5633c",
-      "#ba7e4b",
-      "#7f6245",
-      "#987956",
-      "#a8a5a2"
+    "quaternion": [
+      -0.12055325573547336,
+      0.03868877113153296,
+      0.0047019478633969145,
+      0.9919415220698241
     ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+    "fov": 47,
+    "drawCalls": 2,
+    "triangles": 369812,
+    "renderInfo": {
+      "geometries": 2,
+      "textures": 3
+    },
+    "landmark": {
+      "id": "zhangye",
+      "heading": 306,
+      "hero": "Clear late afternoon on Rainbow Mountains"
+    }
   },
+  "candidateHistory": [
+    {
+      "id": "previous-ridgefield",
+      "capture": "../../artifacts/landmarks/zhangye-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          70,
+          73,
+          82,
+          71,
+          79,
+          70,
+          64,
+          88
+        ],
+        "weighted": 74.0,
+        "findings": "The closely spaced original bands smeared into the surface. Slower bands and a higher camera reveal the succession of tilted ridges. Local terraces and band edges remain smooth.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      },
+      "imageComparison": {
+        "referencePalette": [
+          "#614237",
+          "#855c4a",
+          "#71574b",
+          "#a18d88",
+          "#836e68",
+          "#98735e",
+          "#cdcace"
+        ],
+        "renderPalette": [
+          "#8b462e",
+          "#b4b7ba",
+          "#a5633c",
+          "#ba7e4b",
+          "#7f6245",
+          "#987956",
+          "#a8a5a2"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      }
+    },
+    {
+      "id": "natural-ochre-ridge",
+      "capture": "../../artifacts/landmarks/zhangye-ridge-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "findings": "The wider old view blurred the folds into a smooth orange landscape. The first hillside candidate showed the beds but repeated them too evenly. The retained scene varies exposed beds between slopes, deepens cut channels, adds thin mineral laminae and fine gravel, and separates the distant blue peaks. Exact crests and individual bands in the photograph remain approximate.",
+        "method": "Visual inspection of deterministic hero and alternate views against the supplied photograph.",
+        "decision": "retain for human review",
+        "humanApproval": "pending",
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          78,
+          76,
+          85,
+          74,
+          83,
+          74,
+          78,
+          83
+        ],
+        "weighted": 78.6
+      }
+    },
+    {
+      "id": "central-gully",
+      "preview": "/assets/landmarks/zhangye.webp",
+      "capture": "../../artifacts/landmarks/zhangye-gully-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
+    }
+  ],
+  "geography": {
+    "center": [
+      38.945,
+      100.071
+    ],
+    "boundaryRadiusKm": 9,
+    "visibilityKm": 36,
+    "cameraHeadingEstimatedDegrees": 306,
+    "camera": {
+      "position": [
+        0,
+        62.35,
+        76
+      ],
+      "target": [
+        -20,
+        -1,
+        -180
+      ]
+    },
+    "confidence": "The park location follows the existing registry. The supplied photograph guides the local relief, simulated mineral bedding, and camera; the viewpoint and bedding were not surveyed."
+  },
+  "referenceForCurrentPass": "User-supplied portrait of the Danxia ridges. Author, license, and exact viewpoint are unconfirmed. The photograph is referenced here without retaining a copy. The user asked to remove the far peaks and emphasized the central gully and uneven heights in this reference.",
   "candidateReview": {
+    "findings": "Removed the detached row of distant peaks. The first gully pass left the lower channel hidden by the foreground crest. Shortening the crest downslope revealed the winding gully, and widening the middle basin with a subdued sediment color gave the striped ridges clearer depth and height separation. The drainage and striped beds remain procedural approximations.",
+    "method": "Visual inspection of deterministic hero and alternate views against the supplied photograph.",
+    "decision": "retain for human review",
+    "humanApproval": "approved",
     "criteria": [
       "aesthetic",
       "composition",
@@ -256,82 +417,15 @@
       0.05
     ],
     "scores": [
-      70,
-      73,
-      82,
-      71,
-      79,
-      70,
-      64,
-      88
+      80,
+      81,
+      85,
+      78,
+      83,
+      76,
+      78,
+      85
     ],
-    "weighted": 74.0,
-    "findings": "The closely spaced original bands smeared into the surface. Slower bands and a higher camera reveal the succession of tilted ridges. Local terraces and band edges remain smooth.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
-  },
-  "measurements": {
-    "id": "zhangye",
-    "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 122.59999999776483,
-    "position": [
-      7.105427357601002e-15,
-      82,
-      76
-    ],
-    "quaternion": [
-      -0.10911201947469026,
-      0.09361247096389151,
-      0.010322029994180245,
-      0.9895578447887665
-    ],
-    "fov": 47,
-    "drawCalls": 2,
-    "triangles": 215180,
-    "renderInfo": {
-      "geometries": 2,
-      "textures": 3
-    },
-    "landmark": {
-      "id": "zhangye",
-      "heading": 306,
-      "hero": "Clear late afternoon on Rainbow Mountains"
-    }
-  },
-  "candidateHistory": [
-    {
-      "id": "retained",
-      "preview": "/assets/landmarks/zhangye.webp",
-      "capture": "../../artifacts/landmarks/zhangye-hero-73-1280.webp",
-      "seed": 73,
-      "weather": "original",
-      "lighting": "original",
-      "humanApproval": "pending"
-    }
-  ],
-  "geography": {
-    "center": [
-      38.945,
-      100.071
-    ],
-    "boundaryRadiusKm": 9,
-    "visibilityKm": 36,
-    "cameraHeadingEstimatedDegrees": 306,
-    "camera": {
-      "position": [
-        0,
-        82,
-        76
-      ],
-      "target": [
-        -42,
-        32,
-        -144
-      ]
-    },
-    "confidence": "Painted strata follow a procedural folded ridgefield modeled on Danxia photos. The local band order is illustrative."
+    "weighted": 80.8
   }
 }

@@ -28,11 +28,13 @@ test('Discovery bearing uses the shortest spherical arc across the date line',()
 });
 
 test('Every landmark publishes two rendered thumbnail crops and licensed reference metadata',()=>{
+  const progress=JSON.parse(readFileSync('visual-lab/landmarks/progress.json','utf8'));
   for(const {id} of landmarkProfiles){
     assert.ok(existsSync(`public/assets/landmarks/${id}.webp`),id);
     assert.ok(existsSync(`public/assets/landmarks/${id}-medallion.webp`),id);
     const report=JSON.parse(readFileSync(`visual-lab/landmarks/${id}.json`,'utf8'));
-    assert.equal(report.humanApproval,'pending');
+    assert.ok(['pending','approved','rejected'].includes(report.humanApproval),id);
+    assert.equal(report.humanApproval,progress.entries.find((entry:{id:string})=>entry.id===id)?.approval,id);
     assert.ok(report.references.length>=8&&report.references.length<=12,id);
     assert.ok(report.references.every((photo:{file:string;artist:string;license:string})=>photo.file&&photo.artist&&photo.license),id);
   }

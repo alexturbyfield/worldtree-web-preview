@@ -189,8 +189,8 @@
   ],
   "composition": "The avenue recedes between massive trunks, leaving a clear walking space. Sparse crowns read as distinctive forked silhouettes.",
   "cameraReconstruction": "Low position on the avenue, estimated 50–65° horizontal field. The selected daylight framing keeps trunk shape readable.",
-  "terrain": "Low dusty red-brown lane with flat verge. The measured component is the real geographic placement of the avenue.",
-  "vegetation": "Adansonia grandidieri cylindrical trunks and branching crowns with sparse dry-season leaf clusters.",
+  "terrain": "Flat dusty avenue with a gently curved, open footpath. Tall grasses grow in irregular patches along the verges and under the trees.",
+  "vegetation": "Grandidier’s baobab forms with subtly flared bases, gray-brown scarred bark, crooked branching crowns, and thin sprays of dry-season leaf cards.",
   "lightAndWeather": "Late diffuse daylight, cool cloud hue and warm earth; trunk highlights should delineate volume.",
   "palette": [
     "#b28e72",
@@ -200,33 +200,11 @@
     "#b6c9d2"
   ],
   "validationTargets": [
-    "Thick, long trunk cylinders",
-    "Spreading sparse crowns",
-    "Symmetric avenue interrupted by natural offsets"
+    "Tall, varied baobab trunks with continuous bark and subtle basal flares",
+    "Wide, asymmetric crowns with visible branches and gaps between leaves",
+    "Long dry grass along the verges and an open center lane"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#cfdffc",
-      "#d4e5fd",
-      "#8c7e74",
-      "#6f5f4d",
-      "#574a49",
-      "#43373b",
-      "#bdc1cc"
-    ],
-    "renderPalette": [
-      "#6e94a8",
-      "#65462c",
-      "#5c4127",
-      "#acb4b0",
-      "#95a6ab",
-      "#4c3720",
-      "#72604c"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -249,27 +227,27 @@
       0.05
     ],
     "scores": [
-      75,
-      81,
-      88,
-      78,
-      75,
-      64,
-      69,
-      89
+      79,
+      80,
+      87,
+      82,
+      80,
+      74,
+      82,
+      83
     ],
-    "weighted": 77.75,
-    "findings": "The shifted camera fits the near baobab crown and avenue taper. Crown tips and trunk materials remain stylized and the distant avenue ends too cleanly.",
+    "weighted": 80.7,
+    "findings": "The original render juxtaposed segmented, smooth trunks with rounded foliage blobs and almost bare shoulders. The first replacement improved trunk continuity, but the crowns were upright, and roadside cover was still thin. The retained version spreads the crowns sideways with finer twigs and leaf sprays, breaks up the bark mottling and thickens irregular clumps of long grass along the lane. Tree placements remain estimates and the grass represents dry bunchgrass forms.",
     "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
     "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "baobabs",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 113.5,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 1406.9000000059605,
     "position": [
       0,
       2.2499999999999982,
@@ -282,27 +260,95 @@
       0.9991235806808109
     ],
     "fov": 47,
-    "drawCalls": 5,
-    "triangles": 110388,
+    "drawCalls": 7,
+    "triangles": 296232,
     "renderInfo": {
-      "geometries": 5,
-      "textures": 3
+      "geometries": 7,
+      "textures": 4
     },
     "landmark": {
       "id": "baobabs",
       "heading": 76,
-      "hero": "Clear dry-season daylight"
+      "hero": "Clear dry-season daylight",
+      "leafCards": 11890
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/baobabs.webp",
       "capture": "../../artifacts/landmarks/baobabs-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#cfdffc",
+          "#d4e5fd",
+          "#8c7e74",
+          "#6f5f4d",
+          "#574a49",
+          "#43373b",
+          "#bdc1cc"
+        ],
+        "renderPalette": [
+          "#6e94a8",
+          "#65462c",
+          "#5c4127",
+          "#acb4b0",
+          "#95a6ab",
+          "#4c3720",
+          "#72604c"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          75,
+          81,
+          88,
+          78,
+          75,
+          64,
+          69,
+          89
+        ],
+        "weighted": 77.75,
+        "findings": "The shifted camera fits the near baobab crown and avenue taper. Crown tips and trunk materials remain stylized and the distant avenue ends too cleanly.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "bark-crowns-and-grass",
+      "preview": "/assets/landmarks/baobabs.webp",
+      "capture": "../../artifacts/landmarks/baobabs-detail-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved"
     }
   ],
   "geography": {

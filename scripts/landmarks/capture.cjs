@@ -38,7 +38,7 @@ async function run(){
       await page.goto(origin+'/explore?'+query);
       await page.locator('[data-testid="forest-stage"][data-state="ready"]').waitFor({timeout:60000,state:'attached'});
       await page.waitForFunction(()=>!!window.__visual);
-      if(site.family==='fjord'&&!baseline)await page.waitForFunction(()=>window.__visual.s.userData.landmark?.relief==='ready');
+      if((['fjord','buttes','patagonia','flutes','hills','volcanic','tepui','razor'].includes(site.family)||['pamukkale','yakushima'].includes(site.id))&&!baseline)await page.waitForFunction(()=>window.__visual.s.userData.landmark?.relief==='ready');
       const {dataUrl,...report}=await page.evaluate(({width,height})=>{
         const {r,s,c}=window.__visual;
         r.setPixelRatio(1);r.setSize(width,height,false);c.aspect=width/height;c.updateProjectionMatrix();c.updateMatrixWorld();

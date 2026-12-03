@@ -166,9 +166,9 @@
       "role": "reviewed"
     }
   ],
-  "composition": "The granite group breaks the high skyline over low turquoise water and an open golden shore.",
-  "cameraReconstruction": "Wide view from lake-side steppe. Photographs of the three towers inform the silhouette independently from the lake viewpoint.",
-  "terrain": "Ribbed uplift with sharp granite towers and rock/snow transitions. Open glacial water below.",
+  "composition": "A linked mountain massif rises beyond the glacial lake, with dark caps, pale rock, patchy snow, and a stony grass shore.",
+  "cameraReconstruction": "Compared oblique views of the measured skyline with a trace of the reference. The selected shoreline-area candidate lies near -51.076187, -73.074009, with the local DEM forward axis at 348 degrees. The photograph has no GPS coordinates.",
+  "terrain": "Surveyed Cuernos relief, photo-traced rock and a lowered near moraine with a continuous grass bank enclosing the lake. The exposed lower rock is inferred below the photographed toe.",
   "vegetation": "Golden Patagonian steppe and sparse low ground cover at the near shore.",
   "lightAndWeather": "Clear light with cool wreathed peaks, turquoise water and warm opening foreground.",
   "palette": [
@@ -179,33 +179,14 @@
     "#ad995f"
   ],
   "validationTargets": [
-    "Three light granite towers",
-    "Blue-green glacial water below high relief",
-    "Golden steppe in the foreground"
+    "Two dark horn summits separated by a deep narrow cleft",
+    "Pale granite intrudes between the cap and shadowed basal wall",
+    "Diagonal rib and snow-gully pattern on the right shoulder",
+    "Near steppe ridges occlude the lower rock and separate in the inspection view",
+    "The middle grass line exposes the lower shoulders of the massif",
+    "Short turf, pale tussock tips and local gravel interrupt the foreground meadow"
   ],
-  "humanApproval": "pending",
-  "imageComparison": {
-    "referencePalette": [
-      "#366193",
-      "#68634f",
-      "#877b50",
-      "#2e445b",
-      "#5a7797",
-      "#8d8e75",
-      "#b1beb7"
-    ],
-    "renderPalette": [
-      "#375c51",
-      "#6893af",
-      "#a5aca7",
-      "#b0bec2",
-      "#3b665f",
-      "#738380",
-      "#889da4"
-    ],
-    "skyline": true,
-    "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
-  },
+  "humanApproval": "approved",
   "candidateReview": {
     "criteria": [
       "aesthetic",
@@ -228,60 +209,412 @@
       0.05
     ],
     "scores": [
-      66,
-      69,
-      75,
-      64,
-      75,
-      68,
-      62,
+      86,
+      86,
+      92,
+      91,
+      84,
+      80,
+      88,
       84
     ],
-    "weighted": 69.55,
-    "findings": "A raised view and deeper channel expose the lake. The lake is too geometrically simple and the three granite towers need more characteristic broad slopes and fractured silhouettes.",
-    "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
-    "decision": "retain for review preview",
-    "humanApproval": "pending"
+    "weighted": 86.6,
+    "findings": "Same-camera captures show the grassy boundary 33–58 px lower at five sample columns (1280 × 720). More of the central basal wall and the foot of the eastern shoulder show. Green turf and straw are resolved at different scales; the near clumps still have a stylized silhouette. Exact hidden cliff shapes are estimated.",
+    "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+    "decision": "retain for human review",
+    "humanApproval": "approved"
   },
   "measurements": {
     "id": "paine",
     "seed": "73",
-    "width": 640,
-    "height": 360,
-    "readbackMs": 102.40000000223517,
+    "width": 1280,
+    "height": 720,
+    "readbackMs": 2618.89999999851,
     "position": [
-      7.105427357601002e-15,
-      27.99999999999997,
-      65.99999999999977
+      9.600000000000044,
+      5.47999999999989,
+      -10.999999999999886
     ],
     "quaternion": [
-      0.05207644262397461,
-      -0.014127495546555112,
-      0.0007367832811198065,
-      0.9985428959957655
+      0.059851532748034494,
+      -0.023637585527326945,
+      0.0014176854731468604,
+      0.9979263744114836
     ],
-    "fov": 47,
-    "drawCalls": 5,
-    "triangles": 139888,
+    "fov": 34,
+    "drawCalls": 15,
+    "triangles": 2399648,
     "renderInfo": {
-      "geometries": 5,
-      "textures": 3
+      "geometries": 9,
+      "textures": 7
     },
     "landmark": {
       "id": "paine",
-      "heading": 315,
-      "hero": "Clear shoulder-season daylight"
+      "heading": 348,
+      "hero": "Clear shoulder-season daylight",
+      "relief": "ready"
     }
   },
   "candidateHistory": [
     {
       "id": "retained",
-      "preview": "/assets/landmarks/paine.webp",
       "capture": "../../artifacts/landmarks/paine-hero-73-1280.webp",
       "seed": 73,
       "weather": "original",
       "lighting": "original",
-      "humanApproval": "pending"
+      "humanApproval": "pending",
+      "imageComparison": {
+        "referencePalette": [
+          "#366193",
+          "#68634f",
+          "#877b50",
+          "#2e445b",
+          "#5a7797",
+          "#8d8e75",
+          "#b1beb7"
+        ],
+        "renderPalette": [
+          "#375c51",
+          "#6893af",
+          "#a5aca7",
+          "#b0bec2",
+          "#3b665f",
+          "#738380",
+          "#889da4"
+        ],
+        "skyline": true,
+        "method": "Top-connected sky color estimate on center-cropped 16:9 views. Mist, canopy and water can confuse the mask."
+      },
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          66,
+          69,
+          75,
+          64,
+          75,
+          68,
+          62,
+          84
+        ],
+        "weighted": 69.55,
+        "findings": "A raised view and deeper channel expose the lake. The lake is too geometrically simple and the three granite towers need more characteristic broad slopes and fractured silhouettes.",
+        "method": "Agent visual assessment of actual captures against selected photographs. Art-direction estimates.",
+        "decision": "retain for review preview",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "reference-fidelity-pass",
+      "capture": "../../artifacts/landmarks/paine-fidelity-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          77,
+          76,
+          79,
+          73,
+          79,
+          74,
+          72,
+          82
+        ],
+        "weighted": 76.6,
+        "findings": "A linked mountain massif rises beyond the glacial lake, with dark caps, pale rock, patchy snow, and a stony grass shore. The mountain silhouette, snow and shoreline are reconstructed from the photograph.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "granite-band-and-glacial-shore",
+      "capture": "../../artifacts/landmarks/paine-shore-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          84,
+          83,
+          87,
+          82,
+          86,
+          81,
+          85,
+          83
+        ],
+        "weighted": 84.0,
+        "findings": "The previous massif lacked rock detail and had a muted cap boundary. The new rendering uses a continuous bright granite contact and layered fissures. Meadow tufts frame a shallow glacial shelf with refracted shingle. The massif and lakebed are procedural interpretations of the reference.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      }
+    },
+    {
+      "id": "elevation-fit-cuernos-and-far-bank",
+      "capture": "../../artifacts/landmarks/paine-dem-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          82,
+          84,
+          87,
+          84,
+          81,
+          76,
+          84,
+          83
+        ],
+        "weighted": 82.8,
+        "findings": "The procedural cone ridge was replaced by measured elevations. The first DEM render softened the summit and filled the notch. Bounded corrections near the skyline recovered those features while retaining the measured underlying slopes. The scene includes a continuous grass-covered far shore and an elevated shoulder on the right.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "The user asked for craggier, more realistic rock shapes and more natural grass variation."
+    },
+    {
+      "id": "jointed-granite-and-patchy-grass",
+      "capture": "../../artifacts/landmarks/paine-crags-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          85,
+          84,
+          88,
+          87,
+          84,
+          78,
+          88,
+          83
+        ],
+        "weighted": 84.7,
+        "findings": "The measured ridge read as smooth in the prior render. The revised 3D surface uses local subdivision and adds shorter ledges, fissures and variable material, while grass height, color and density vary in patches. Fine relief is art-directed rather than measured at this resolution.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "The user said the sides of the rocks still looked too smooth and asked for both texture and harder topology."
+    },
+    {
+      "id": "sharp-cliff-faces-and-joints",
+      "capture": "../../artifacts/landmarks/paine-rock-faces-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          85,
+          84,
+          88,
+          89,
+          84,
+          78,
+          89,
+          83
+        ],
+        "weighted": 85.0,
+        "findings": "The previous crag pass retained smoothly blended side faces. This revision builds stepped rock beds and lower buttresses into the heightfield, splits normals at sharp breaks, and adds fractured slabs and mineral joints at smaller scales. The exact small-scale rock features remain an interpretation of the photo.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "User reported that the mountain still looked procedural and asked to match the actual craggy rock in the hero photo."
+    },
+    {
+      "id": "cuernos-photo-guided-rock",
+      "capture": "../../artifacts/landmarks/paine-cuernos-hero-73-1280.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "pending",
+      "iterations": [
+        "A rock-only facies atlas, horn skyline registration and traced 3D buttresses resolved the repetitive upper face. An exposed gray apron remained below.",
+        "The nearer moraine concealed the uncovered apron but was too steep and visually dominant.",
+        "Lower, broader moraine modeled into existing relief. Extended the unseen rock toe and corrected texture filtering at the changing crest. Retained for human review."
+      ],
+      "evaluation": {
+        "criteria": [
+          "aesthetic",
+          "composition",
+          "recognizability",
+          "silhouette",
+          "lightingColor",
+          "atmosphere",
+          "vegetationMaterials",
+          "technical"
+        ],
+        "weights": [
+          0.25,
+          0.2,
+          0.15,
+          0.1,
+          0.1,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "scores": [
+          85,
+          85,
+          91,
+          91,
+          84,
+          79,
+          86,
+          84
+        ],
+        "weighted": 85.8,
+        "findings": "The two horns, pale wall, diagonal fins and snow-streaked eastern gullies now follow the selected photograph. The inspection view separates terrain layers. Hidden faces have lower fidelity and the foreground moraine is smoother than the real steppe.",
+        "method": "Visual estimates from the current hero and alternate renders compared with the saved photographs.",
+        "decision": "retain for human review",
+        "humanApproval": "pending"
+      },
+      "reviewReason": "User requested a lower grass line to show more of the mountain and more realistic grass."
+    },
+    {
+      "id": "lower-moraine-and-steppe-grass",
+      "capture": "../../artifacts/landmarks/paine-steppe-hero-73-1280.webp",
+      "preview": "/assets/landmarks/paine.webp",
+      "seed": 73,
+      "weather": "original",
+      "lighting": "original",
+      "humanApproval": "approved",
+      "iterations": [
+        "Lowered moraine and far bank, masked the lower rock, sampled turf and fine dry grass from the Indies1 photo and applied them at different world scales. Clumps read too dark from the shore.",
+        "Retained curved mesh tufts with shared normals, lit backs, pale seed heads and shorter nearby shoots. Narrow gravel exposures interrupt the far grass.",
+        "Rejected an alternate dense crossed-card tussock: subpixel stems merged into dark rounded clumps in the hero crop. Restored the second construction and recaptured both views."
+      ]
     }
   ],
   "geography": {
@@ -291,19 +624,19 @@
     ],
     "boundaryRadiusKm": 25,
     "visibilityKm": 88,
-    "cameraHeadingEstimatedDegrees": 315,
+    "cameraHeadingEstimatedDegrees": 348,
     "camera": {
       "position": [
-        0,
-        28,
-        66
+        9.6,
+        5.48,
+        -11
       ],
       "target": [
-        33,
-        150,
-        -1100
+        57,
+        126,
+        -1011
       ]
     },
-    "confidence": "Photo-derived granite towers and a representative glacial-lake foreground. Camera registration is approximate."
+    "confidence": "The elevation grid is measured. The skyline and rock exposures are registered to an untagged photo. Camera position, relief below the survey resolution and surfaces hidden by the foreground are estimates."
   }
 }
