@@ -48,7 +48,7 @@ The Lab captured the original composite, Natural cinematic with ACES and the sam
 | Deadvlei at sunset | Warm light wraps the sunward cloud edge and the sun shines through the branches. The isolated contribution stays concentrated in the sky. The projected tree shadows retain their long, readable shapes. |
 | Deadvlei at night | The moon is luminous over a cool, readable pan. ACES gives the nearest tree a stronger silhouette and retains the separation between the hills. |
 
-Natural cinematic with ACES is the preview default. It preserves warm–cool separation across the collection. AgX provides a gentler cloud shoulder with lower contrast in vegetation and mineral colors. Painterly luminous brightens the clearing and softens the transition around the sun. Dramatic golden hour gives the warm ground and projecting shadows the greatest emphasis. The sunset grades are intentionally close. Human visual approval is pending.
+Natural cinematic with ACES is the preview default. It preserves warm–cool separation across the collection. AgX provides a gentler cloud shoulder with lower contrast in vegetation and mineral colors. Painterly luminous brightens the clearing and softens the transition around the sun. Dramatic golden hour gives the warm ground and projecting shadows the greatest emphasis. The sunset grades are intentionally close. The user approved the HDR preview on December 3, 2026. The approval covers the preview at source commit `c821628`, with Natural cinematic and ACES as its default.
 
 ## Measured cost
 
