@@ -38,9 +38,14 @@ vec3 sceneRadiance(vec2 uv) {
   float luminance = dot(center, weights);
   if (luminance <= 12.) return center;
   vec2 x = vec2(2.*scenePixel.x,0.), y = vec2(0.,2.*scenePixel.y);
-  vec3 neighbors = max(max(validRadiance(texture2D(beautyColor,uv+x).rgb), validRadiance(texture2D(beautyColor,uv-x).rgb)),
-                       max(validRadiance(texture2D(beautyColor,uv+y).rgb), validRadiance(texture2D(beautyColor,uv-y).rgb)));
-  float localLimit = 12. + 4.*dot(neighbors,weights);
+  float east = dot(validRadiance(texture2D(beautyColor,uv+x).rgb),weights);
+  float west = dot(validRadiance(texture2D(beautyColor,uv-x).rgb),weights);
+  float north = dot(validRadiance(texture2D(beautyColor,uv+y).rgb),weights);
+  float south = dot(validRadiance(texture2D(beautyColor,uv-y).rgb),weights);
+  // A clamped sample at the screen edge can repeat the outlier itself.
+  // Require support from two directions before spreading its full radiance.
+  float support = max(max(min(east,west),min(north,south)),min(max(east,west),max(north,south)));
+  float localLimit = 12. + 4.*support;
   return center * min(1.,localLimit/luminance);
 }`;
 
