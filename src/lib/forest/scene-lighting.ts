@@ -29,6 +29,21 @@ vec3 validRadiance(vec3 color) {
   return mix(vec3(0.), max(color, 0.), lessThanEqual(abs(color), vec3(65504.)));
 }`;
 
+// Resolve isolated subpixel fireflies before their energy enters a wide blur.
+// Coherent highlights keep their full intensity, including very bright disks.
+const sampleBeauty = /* glsl */`
+vec3 sceneRadiance(vec2 uv) {
+  vec3 center = validRadiance(texture2D(beautyColor, uv).rgb);
+  const vec3 weights = vec3(.2126,.7152,.0722);
+  float luminance = dot(center, weights);
+  if (luminance <= 12.) return center;
+  vec2 x = vec2(2.*scenePixel.x,0.), y = vec2(0.,2.*scenePixel.y);
+  vec3 neighbors = max(max(validRadiance(texture2D(beautyColor,uv+x).rgb), validRadiance(texture2D(beautyColor,uv-x).rgb)),
+                       max(validRadiance(texture2D(beautyColor,uv+y).rgb), validRadiance(texture2D(beautyColor,uv-y).rgb)));
+  float localLimit = 12. + 4.*dot(neighbors,weights);
+  return center * min(1.,localLimit/luminance);
+}`;
+
 const gatherFragment = /* glsl */`
 ${finiteColor}
 varying vec2 frameUv;
@@ -36,10 +51,11 @@ uniform sampler2D beautyColor, beautyDepth;
 uniform vec2 scenePixel;
 uniform float threshold, knee, scatterScale;
 uniform vec3 airColor;
+${sampleBeauty}
 
 #ifdef USE_BLOOM
 vec3 bright(vec2 uv,float mist) {
-  vec3 pigment = validRadiance(texture2D(beautyColor, uv).rgb);
+  vec3 pigment = sceneRadiance(uv);
   pigment=pigment*(1.-mist*.22)+airColor*mist;
   float luma = dot(pigment, vec3(.2126, .7152, .0722));
   float width=max(.0001,threshold*knee);
