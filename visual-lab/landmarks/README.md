@@ -93,3 +93,7 @@ Inspected the fixed seed-73 hero and alternate views and the lower-water spring 
 The supplied photograph guides the eye-level composition from an ochre crest. Erosion cuts between rust-red and slate-colored ridges, and taller blue ridges fade behind them. The first hillside candidate repeated its bands across the mountains. The retained view varies the bed thickness and weathering, cuts deeper gullies, and resolves finer mineral seams on the nearer slopes.
 
 Inspected deterministic seed-73 hero and alternate captures. The hero submits about 415,000 triangles in three draws. The protected Puget render matched its baseline byte for byte. The camera position and individual strata were reconstructed from the photograph and remain approximate. Human approval is pending.
+
+## Batch 5
+
+Antelope, Vatnajökull, Grand Prismatic, Giant Forest and Dallol use the HDR compositor for their review captures. Use `--hdr --ids=antelope,vatnajokull,grand-prismatic,giant-forest,dallol` with the capture options above. The profiles expose passage dimensions and optical transmission, basin scale and the illustrative radial cooling curve, and sequoia height and girth multipliers. The camera coordinates are in scene units. Geographic centers identify the localities. [Comparison, measurements and reference credits](../../artifacts/landmarks/batch5/README.md)

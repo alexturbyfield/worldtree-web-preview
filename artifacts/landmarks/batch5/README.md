@@ -45,3 +45,13 @@ Lemon-yellow rims separate olive pools from a rust-red field. Low mineral chimne
 Hero reference by A.Savin. [Source photograph](https://commons.wikimedia.org/wiki/File:ET_Afar_asv2018-01_img46_Dallol.jpg) · [FAL](http://artlibre.org/licence/lal/en) · [Rendered hero](dallol-hero-73-1280.webp) · [Alternate view](dallol-inspection-73-640.webp)
 
 8 draw calls, 189,894 triangles, 719 ms render and readback.
+
+## Navigation and regression checks
+
+The landmark suite checked all 26 activation boundaries, direct URLs, thumbnail pairs and reference records. A seed-73 Deadvlei daylight capture at 640 × 360 matched the approved HDR deployment in every pixel channel. Each Batch 5 map preview linked to its registered HDR scene, and an ordinary encounter 0.02 degrees north of each center offered its discovery marker.
+
+- [Upper Antelope Canyon](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/explore?lat=36.8619&lon=-111.3743&habitat=forest&seed=73&wind=0&lightEffects=both&landmark=antelope) · [Map](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/?lat=36.8619&lon=-111.3743&selectedLandmark=antelope)
+- [Vatnajökull Ice Caves](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/explore?lat=64.08&lon=-16.39&habitat=forest&seed=73&wind=0&lightEffects=both&landmark=vatnajokull) · [Map](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/?lat=64.08&lon=-16.39&selectedLandmark=vatnajokull)
+- [Grand Prismatic Spring](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/explore?lat=44.5251&lon=-110.8382&habitat=forest&seed=73&wind=0&lightEffects=both&landmark=grand-prismatic) · [Map](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/?lat=44.5251&lon=-110.8382&selectedLandmark=grand-prismatic)
+- [Giant Forest](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/explore?lat=36.562&lon=-118.749&habitat=forest&seed=73&wind=0&lightEffects=both&landmark=giant-forest) · [Map](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/?lat=36.562&lon=-118.749&selectedLandmark=giant-forest)
+- [Dallol](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/explore?lat=14.2416&lon=40.2994&habitat=forest&seed=73&wind=0&lightEffects=both&landmark=dallol) · [Map](https://worldtree-web-preview-cl2boajcu-alex-turbyfield.vercel.app/?lat=14.2416&lon=40.2994&selectedLandmark=dallol)

@@ -39,16 +39,19 @@ async function run(){
       await page.locator('[data-testid="forest-stage"][data-state="ready"]').waitFor({timeout:60000,state:'attached'});
       await page.waitForFunction(()=>!!window.__visual);
       if((['canyon','fjord','buttes','patagonia','flutes','hills','volcanic','tepui','razor'].includes(site.family)||['pamukkale','yakushima'].includes(site.id))&&!baseline)await page.waitForFunction(()=>window.__visual.s.userData.landmark?.relief==='ready');
-      const {dataUrl,...report}=await page.evaluate(({width,height})=>{
+      const {dataUrl,...report}=await page.evaluate(({width,height,hdr})=>{
         const {r,s,c}=window.__visual;
         r.setPixelRatio(1);r.setSize(width,height,false);c.aspect=width/height;c.updateProjectionMatrix();c.updateMatrixWorld();
         const start=performance.now();
-        if(s.userData.lightingEffects)s.userData.lightingEffects.render();else r.render(s,c);
+        if(hdr){
+          if(!s.userData.lightingEffects)throw Error('HDR capture requires an active scene compositor');
+          s.userData.lightingEffects.render();
+        }else r.render(s,c);
         const dataUrl=r.domElement.toDataURL('image/png');
         return {dataUrl,readbackMs:performance.now()-start,position:c.position.toArray(),quaternion:c.quaternion.toArray(),
           fov:c.fov,drawCalls:r.info.render.calls,triangles:r.info.render.triangles,renderInfo:r.info.memory,
           landmark:s.userData.landmark??null};
-      },{width,height});
+      },{width,height,hdr:args.has('--hdr')});
       if(errors.length)throw Error(errors.join('\n'));
       if(!baseline&&report.landmark?.id!==site.id)throw Error('Wrong route for '+site.id);
       page.off('console',checkConsole);page.off('pageerror',checkPage);
