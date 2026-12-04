@@ -147,7 +147,7 @@
   "vegetation": "Mature giant sequoias with uneven buttresses and recessed basal scars. Clusters of young firs of mixed heights layer the spaces between the distant trunks.",
   "lightAndWeather": "Raking light separates the sunward bark ribs and cool interior woodland.",
   "palette": [
-    "#994d31",
+    "#a44b32",
     "#623d2b",
     "#406044"
   ],
@@ -158,13 +158,13 @@
   "heroSelection": "Selected for the visible relationship between the foreground, illuminated subject and enclosing landform.",
   "reviewedOn": "2026-12-04",
   "measurements": {
-    "readbackMs": 8477.60000000149,
+    "readbackMs": 7378.9000000059605,
     "drawCalls": 14,
     "triangles": 741804
   },
   "visualReview": {
-    "revision": "Retained hero composition and mature-tree placement. Added locally scaled bark fibers, root shoulders and a root-level inspection camera. Added a fine conifer-duff surface and clustered younger evergreens.",
-    "materialSource": "sequoia-bark.webp uses a cropped and exposure-balanced tile from the Pavel Špindler sequoia base photograph in this reference collection. Attribution and CC BY 3.0 terms accompany the public texture.",
+    "revision": "Retained hero composition and mature-tree placement. Added locally scaled bark fibers, root shoulders and a root-level inspection camera. Added a fine conifer-duff surface and clustered younger evergreens. Graded trunk and root bark toward cinnamon red, with a lighter treatment on pale, weathered fibers.",
+    "materialSource": "sequoia-bark.webp uses a cropped, exposure-balanced and color-graded tile from the Pavel Špindler sequoia base photograph in this reference collection. Attribution and CC BY 3.0 terms accompany the public texture.",
     "iterations": [
       {
         "severity": "major",
@@ -176,6 +176,12 @@
         "severity": "major",
         "hypothesis": "Shorter root toes, UV distance around the shoulders, contact shade and taller pockets of fir will ground the trunks and close the background.",
         "evidence": "The root close-up shows twisted bark over the shoulder, a darker cleft and pieces of debris where it enters the soil. In the hero the fir crowns overlap distant trunks while the front clearing stays open.",
+        "decision": "retain for human review"
+      },
+      {
+        "severity": "minor",
+        "hypothesis": "Concentrating the red grade in the warmer fibers will give the sequoias a richer cinnamon color and keep the weathered ridges legible.",
+        "evidence": "The same-camera comparison shows redder bark on both sunlit and shaded boles, with deep brown grooves, pale ridges and green firs still distinct.",
         "decision": "retain for human review"
       }
     ],
