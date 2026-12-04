@@ -33,3 +33,36 @@
 .landmark-discovery-link span{display:grid;gap:3px}
 .landmark-discovery-link small{color:#cddacf}
 @media(max-width:600px){.landmark-pin{width:64px}.landmark-pin img{width:40px;height:40px}.landmark-discovery{top:53px;max-width:154px}}
+
+.forest-stage-label:has(.scene-screenshot){padding-block:0;padding-right:0}
+.scene-screenshot {
+  display:inline-grid;
+  place-items:center;
+  flex:0 0 44px;
+  width:44px;
+  min-height:44px;
+  padding:0;
+  color:inherit;
+  background:transparent;
+  border:0;
+  border-radius:4px;
+  pointer-events:auto;
+  cursor:pointer;
+}
+.scene-screenshot:hover:not(:disabled){background:#70876826}
+.scene-screenshot:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+.scene-screenshot:disabled{opacity:.5;cursor:default}
+.scene-screenshot-error {
+  position:absolute;
+  top:100%;
+  right:0;
+  padding:6px 8px;
+  background:#fafbf5;
+  color:#294d3e;
+  font-size:11px;
+  letter-spacing:normal;
+}
+.forest-stage:has(.scene-screenshot) .landmark-discovery{top:70px}
+@media(max-width:800px){
+  .forest-stage:has(.scene-screenshot) .landmark-discovery{top:65px}
+}

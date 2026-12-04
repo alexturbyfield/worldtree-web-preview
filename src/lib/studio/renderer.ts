@@ -1,3 +1,4 @@
+import {captureScene} from '../scene-screenshot';
 import {layeredConifersEnabled} from './conifer-foliage';
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -180,7 +181,12 @@ export function mountStudio(host:HTMLDivElement,q:StudioSettings,onReady:(m:Stud
     if(measure){if(measure.last)measure.times.push(now-measure.last);measure.last=now;measure.cpu.push(performance.now()-cpu);if(now-measure.start>=5000){const m=measure;measure=null;controls.autoRotate=false;const times=[...m.times].sort((a,b)=>a-b);const result={...base,fps:m.times.length/((now-m.start)/1000),medianFrameMs:times[Math.floor(times.length*.5)],p95FrameMs:times[Math.floor(times.length*.95)],meanCpuMs:m.cpu.reduce((a,b)=>a+b,0)/m.cpu.length,fill:fill()};m.resolve(result);}}
   };render();if(!stopped){onReady({...base});animate();}
   const lost=(e:Event)=>{e.preventDefault();stopped=true;if(measure){measure.resolve({...base});measure=null;}onError('WebGL context lost. Reload to restore the same seeds.');};renderer.domElement.addEventListener('webglcontextlost',lost);
-  return {snapshot(){render();return renderer.domElement.toDataURL();},setSilhouette(enabled:boolean){material.uniforms.silhouette.value=enabled?1:0;wood.material=enabled?silhouetteWood:paintedWood;dirty=true;},benchmark(){if(stopped||measure)return Promise.reject(Error('Already measuring'));return new Promise<StudioMetrics>(resolve=>{measure={start:performance.now(),last:0,times:[],cpu:[],resolve};controls.autoRotate=true;controls.autoRotateSpeed=2;dirty=true;});},fit:()=>fit(true),view:()=>({position:camera.position.toArray() as Point,target:controls.target.toArray() as Point}),dispose(){stopped=true;if(measure){measure.resolve({...base});measure=null;}cancelAnimationFrame(frame);renderer.domElement.removeEventListener('webglcontextlost',lost);resize.disconnect();controls.dispose();geometry.dispose();wood.geometry.dispose();paintedWood.dispose();silhouetteWood.dispose();material.dispose();texture.dispose();bark.dispose();renderer.dispose();renderer.forceContextLoss();renderer.domElement.remove();}};
+  return {
+    screenshot(){
+      if(stopped) return Promise.reject(new Error('Scene is unavailable'));
+      try {return captureScene(renderer,()=>renderer.render(scene,camera));} finally {dirty=true;}
+    },
+    snapshot(){render();return renderer.domElement.toDataURL();},setSilhouette(enabled:boolean){material.uniforms.silhouette.value=enabled?1:0;wood.material=enabled?silhouetteWood:paintedWood;dirty=true;},benchmark(){if(stopped||measure)return Promise.reject(Error('Already measuring'));return new Promise<StudioMetrics>(resolve=>{measure={start:performance.now(),last:0,times:[],cpu:[],resolve};controls.autoRotate=true;controls.autoRotateSpeed=2;dirty=true;});},fit:()=>fit(true),view:()=>({position:camera.position.toArray() as Point,target:controls.target.toArray() as Point}),dispose(){stopped=true;if(measure){measure.resolve({...base});measure=null;}cancelAnimationFrame(frame);renderer.domElement.removeEventListener('webglcontextlost',lost);resize.disconnect();controls.dispose();geometry.dispose();wood.geometry.dispose();paintedWood.dispose();silhouetteWood.dispose();material.dispose();texture.dispose();bark.dispose();renderer.dispose();renderer.forceContextLoss();renderer.domElement.remove();}};
 }
 
 /** One tiny WebGL scene at a time; only bitmap silhouettes remain in the editor. */

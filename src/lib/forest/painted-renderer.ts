@@ -1,3 +1,4 @@
+import {captureScene} from '../scene-screenshot';
 import {finishPrairieTreeMaterial,prairieBarkTexture,prairieWoodUV} from './prairie-tree-finish';
 import {wave1Study} from './wave1';
 import {resolveEnvironmentSelection,environmentById} from './environment-registry';
@@ -313,6 +314,10 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     }
   }animate();
   return {
+    screenshot(){
+      if(stopped) return Promise.reject(new Error('Scene is unavailable'));
+      try {return captureScene(renderer,()=>{if(lightingEffects) lightingEffects.render(); else renderer.render(scene,camera);});} finally {dirty=true;}
+    },
     focusFoliage(){
       if(specimen){
         controls.target.fromArray(specimen.foliageFocus);
