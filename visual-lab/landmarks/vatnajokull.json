@@ -157,12 +157,12 @@
   "heroSelection": "Selected for the visible relationship between the foreground, illuminated subject and enclosing landform.",
   "reviewedOn": "2026-12-04",
   "measurements": {
-    "readbackMs": 2172.8000000044703,
     "drawCalls": 12,
-    "triangles": 347552
+    "triangles": 347552,
+    "readbackMs": 2387.2999999970198
   },
   "visualReview": {
-    "revision": "Added roof scallops at two smaller scales and gravel across the outwash floor. Reduced the gravel count after checking render cost.",
-    "limitations": "The reference contains finer fracture networks and stronger backlighting. Absorption and screen-space transmission approximate multiple scattering."
+    "revision": "Replaced crossing periodic lines with irregular fractures, cloudy inclusions at three refracted depths and fine surface relief. Increased exterior sky radiance and added daylight spill and pale outwash at the mouth.",
+    "limitations": "The material samples three apparent depths. Its lensing and scattering are approximations. The form represents a seasonal passage."
   }
 }

@@ -65,10 +65,10 @@ function uniforms(site:LandmarkProfile){
 }
 
 export function mountLandmarkSky(group:T.Group,site:LandmarkProfile){
-  const shader=new T.ShaderMaterial({uniforms:uniforms(site),vertexShader:skyVert,side:T.BackSide,depthWrite:false,toneMapped:false,
+  const shader=new T.ShaderMaterial({uniforms:{...uniforms(site),skyRadiance:{value:site.family==='ice'?8:1}},vertexShader:skyVert,side:T.BackSide,depthWrite:false,toneMapped:false,
     fragmentShader:`${atmosphere}
-    varying vec3 direction;
-    void main(){gl_FragColor=vec4(paintSky(normalize(direction)),1.);
+    varying vec3 direction;uniform float skyRadiance;
+    void main(){gl_FragColor=vec4(skyRadiance*paintSky(normalize(direction)),1.);
      #include <colorspace_fragment>
     }`});
   const sky=new T.Mesh(new T.BoxGeometry(2,2,2),shader);

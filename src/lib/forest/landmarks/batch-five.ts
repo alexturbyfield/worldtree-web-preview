@@ -1,6 +1,7 @@
 import * as T from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {terrain, earthMaterial, batch, BranchBatch, type Point} from './geometry';
+import {shadeGlacierIce} from './glacier-ice';
 import {mountAntelopeRim} from './antelope-rim';
 import {mountForestCanopy,type ForestCrown} from './forest-canopy';
 import {randomSource} from '../random';
@@ -51,18 +52,20 @@ export function mountPassage(group:T.Group,site:LandmarkProfile){
   geo.setAttribute('color',new T.BufferAttribute(colors,3));geo.computeVertexNormals();
   const mat=new T.MeshPhysicalMaterial({vertexColors:true,side:T.DoubleSide,roughness:ice?.28:.93,
     transmission:site.passage?.transmission??0,thickness:ice?1.2:0,ior:ice?1.31:1.48,attenuationColor:pigment('#35b8df'),attenuationDistance:2.8,clearcoat:ice?.42:0});
-  mat.onBeforeCompile=s=>{
-    s.vertexShader='varying vec3 passage;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n passage=position;');
-    s.fragmentShader='varying vec3 passage;\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+  if(ice)shadeGlacierIce(mat);
+  else {
+    mat.onBeforeCompile=s=>{
+      s.vertexShader='varying vec3 passage;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n passage=position;');
+      s.fragmentShader='varying vec3 passage;\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
     vec3 p=passage;float fold=p.y+.47*sin(.84*p.z+.56*p.x)+.26*sin(p.z*.32-p.x);
-    float beds=sin(fold*28.+.7*sin(fold*7.))*sin(fold*4.3);
-    float curl=sin(p.x*3.+sin(p.z*1.7)+p.y*2.)+sin(p.z*3.4+p.y*1.9);
-    diffuseColor.rgb*=${ice?'(.84+.20*smoothstep(-.9,1.,curl)+.24*pow(max(0.,1.-abs(curl)),12.))':'(.91+.12*beds+.09*sin(fold*5.))'};
-    `).replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
-    float micro=${ice?'curl*.075':'beds*.008'};
-    normal=normalize(normal+clamp(dFdx(micro)*cross(dFdy(vViewPosition),normal)+dFdy(micro)*cross(normal,dFdx(vViewPosition)),vec3(-.16),vec3(.16)));`);
-  };
-  mat.customProgramCacheKey=()=>ice?'cave-ice':'slot-stone';
+      float beds=sin(fold*28.+.7*sin(fold*7.))*sin(fold*4.3);
+      diffuseColor.rgb*=(.91+.12*beds+.09*sin(fold*5.));
+      `).replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+      float micro=beds*.008;
+      normal=normalize(normal+clamp(dFdx(micro)*cross(dFdy(vViewPosition),normal)+dFdy(micro)*cross(normal,dFdx(vViewPosition)),vec3(-.16),vec3(.16)));`);
+    };
+    mat.customProgramCacheKey=()=>'slot-stone';
+  }
   const wall=new T.Mesh(geo,mat);wall.castShadow=wall.receiveShadow=true;group.add(wall);
   if(!ice)mountAntelopeRim(group,geo,rows,columns);
   if(ice){
@@ -73,9 +76,10 @@ export function mountPassage(group:T.Group,site:LandmarkProfile){
     }
     batch(group,'glacial outwash',new T.IcosahedronGeometry(1,0),gravel);
   }
+  const snow=pigment('#d8eef6');
   const ground=pigment(ice?'#363e42':'#bc896d');
-  group.add(terrain(112,160,(x,z)=>-.15+.085*wave(x,z),(c,x,z)=>c.copy(ground).multiplyScalar(.9+.15*wave(x,z)),earthMaterial(ice?'stone':'sand')));
-  const lamps=ice?[[-2,3,-14,0x83dbff,65],[2,2,5,0x53bafa,28]]:[[.2,6,-4,0xffb27d,175],[-2,3,-15,0xff7745,115]];
+  group.add(terrain(112,160,(x,z)=>-.15+.085*wave(x,z),(c,x,z)=>{c.copy(ground);if(ice)c.lerp(snow,T.MathUtils.smoothstep(-z+.8*wave(x,z),23,36));c.multiplyScalar(.9+.15*wave(x,z));},earthMaterial(ice?'stone':'sand')));
+  const lamps=ice?[[1,3,-29,0xe1f6ff,230],[-2,3,-14,0x83dbff,65],[2,2,5,0x53bafa,28]]:[[.2,6,-4,0xffb27d,175],[-2,3,-15,0xff7745,115]];
   for(const [x,y,z,color,power] of lamps){const light=new T.PointLight(color,power,27,2);light.position.set(x,y,z);group.add(light);}
   if(!ice){
     const beam=new T.Mesh(new T.ConeGeometry(.78,11,48,1,true),new T.ShaderMaterial({
