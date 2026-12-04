@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useMemo,useRef,useState} from 'react';
+import SceneScreenshot from './SceneScreenshot';
 import Link from 'next/link';
 import Image from 'next/image';
 import {useSearchParams} from 'next/navigation';
@@ -34,7 +35,7 @@ function StudioSession({initial,autoMobile}:{initial:StudioSettings;autoMobile:b
       <div className="studio-heading"><div><span className="studio-kicker">A STUDY IN LAYERS, LIGHT & LIVING FORM</span><h1>Leaves with a little life.</h1><p>Three botanical directions. One shared painterly atlas. A separate study for visual review.</p></div><div className="studio-mode"><button aria-pressed={draft.mode==='groups'} onClick={()=>update({mode:'groups'})}>Foliage groups</button><button aria-pressed={draft.mode==='trees'} onClick={()=>update({mode:'trees'})}>Branch studies</button></div></div>
       <nav className="studio-tabs" aria-label="Foliage comparison">{Object.entries(labels).map(([key,label])=><button key={key} aria-pressed={draft.view===key} onClick={()=>update({view:key as StudioSettings['view']})}>{label}</button>)}</nav>
       <div className="studio-stage" data-testid="studio-stage" data-state={error?'error':metrics?.settingsKey===JSON.stringify(live)?'ready':'loading'} data-metrics={metrics?JSON.stringify({...metrics,fill:metrics.fill?{...metrics.fill,heatmap:undefined}:undefined}):undefined}>
-        <div className="studio-canvas" ref={host}/><div className="studio-stage-top"><span>STRUCTURE {live.structure} / PIGMENT {live.appearance}</span><button onClick={()=>runtime.current?.fit()}>Frame studies</button></div>
+        <div className="studio-canvas" ref={host}/><div className="studio-stage-top"><span>STRUCTURE {live.structure} / PIGMENT {live.appearance}</span><button onClick={()=>runtime.current?.fit()}>Frame studies</button><SceneScreenshot capture={()=>runtime.current?.screenshot()} disabled={!!error||metrics?.settingsKey!==JSON.stringify(live)} name="foliage-preview"/></div>
         {error?<div className="studio-error" role="alert">{error}</div>:<div className="studio-gesture">Drag to orbit · pinch / scroll to zoom</div>}
         <div className="studio-stage-foot">{metrics?`${metrics.surfaces} curved surfaces · ${metrics.calls} draws · ${metrics.triangles.toLocaleString()} triangles`:'Painting the first leaves…'}</div>
       </div>
