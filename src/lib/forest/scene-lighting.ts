@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {candidates,type HDRProfile} from './hdr-profile';
+import {candidates,hdrProfile,type HDRLayers,type HDRProfile} from './hdr-profile';
 
 export const lightingEffectOptions = [
   {value: 'original', label: 'Off'},
@@ -14,6 +14,18 @@ export function readLightingEffects(search: string, reference = false): Lighting
   const value = new URLSearchParams(search).get('lightEffects');
   if (value === 'original' || value === 'bloom' || value === 'volumetric' || value === 'both') return value;
   return reference ? 'original' : 'both';
+}
+
+export function sceneLightingSettings(search:string, reference:boolean, profile?:HDRLayers){
+  const params=new URLSearchParams(search);
+  const lab=params.get('lightingLab')==='1';
+  const approved=new URLSearchParams({timeOfDay:params.get('timeOfDay')??'original'});
+  return {
+    lab,
+    effects:lab?readLightingEffects(search,reference):'both' as const,
+    profile:hdrProfile(lab?search:approved.toString(),profile),
+    diagnostic:lab?params.get('hdr_view')??'final':'final',
+  };
 }
 
 const vertexShader = /* glsl */`

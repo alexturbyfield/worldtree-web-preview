@@ -4,7 +4,7 @@ const {installVisualProbe}=require('./visual-quality.cjs');
 for(const mode of ['fallback','desktop','mobile']){
  const p=await b.newPage({viewport:{width:700,height:650},reducedMotion:'reduce'});await p.addInitScript(installVisualProbe);
  if(mode==='fallback')await p.addInitScript(()=>{const get=WebGL2RenderingContext.prototype.getExtension;WebGL2RenderingContext.prototype.getExtension=function(name){return name==='EXT_color_buffer_float'?null:get.call(this,name)}});
- await p.goto('http://localhost:3001/explore?landmark=deadvlei&lat=-24.758&lon=15.29&seed=29&lightEffects=both&hdr_quality='+mode);
+ await p.goto('http://localhost:3001/explore?landmark=deadvlei&lat=-24.758&lon=15.29&seed=29&lightingLab=1&lightEffects=both&hdr_quality='+mode);
  await p.waitForFunction(()=>window.__visual,null,{timeout:120000});await p.locator('[data-state=ready][data-testid=forest-stage]').waitFor({state:'attached',timeout:120000});
  const stats=await p.evaluate(async()=>{const {s,c,r}=window.__visual,fx=s.userData.lightingEffects;
  r.setSize(640,360,false);r.setPixelRatio(1);c.aspect=16/9;c.updateProjectionMatrix();

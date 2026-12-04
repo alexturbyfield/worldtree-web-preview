@@ -33,7 +33,7 @@ async function run(){
       const checkConsole=msg=>{if(/invalid operation|INVALID_OPERATION|Shader Error|could not compile/i.test(msg.text()))errors.push(msg.text());};
       const checkPage=error=>errors.push(error.message);
       page.on('console',checkConsole);page.on('pageerror',checkPage);
-      const query=new URLSearchParams({lat:site.lat,lon:site.lon,habitat:'forest',seed,wind:'0',lightEffects:args.has('--hdr')?'both':'original',
+      const query=new URLSearchParams({lat:site.lat,lon:site.lon,habitat:'forest',seed,wind:'0',lightingLab:'1',lightEffects:args.has('--hdr')?'both':'original',
         ...(baseline?{autoEnvironment:'global-auto-v1'}:{landmark:site.id}),...(inspection?{camera:'inspection'}:{})});
       await page.goto(origin+'/explore?'+query);
       await page.locator('[data-testid="forest-stage"][data-state="ready"]').waitFor({timeout:60000,state:'attached'});

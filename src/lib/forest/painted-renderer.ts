@@ -1,5 +1,4 @@
 import {captureScene} from '../scene-screenshot';
-import {hdrProfile} from './hdr-profile';
 import {finishPrairieTreeMaterial,prairieBarkTexture,prairieWoodUV} from './prairie-tree-finish';
 import {wave1Study} from './wave1';
 import {resolveEnvironmentSelection,environmentById} from './environment-registry';
@@ -25,7 +24,7 @@ import {readWeather} from './weather-settings';
 import {mappedSandscapeWater} from './mapped-sandscape-study';
 import {mountWaterfront,shapeWaterfront} from './waterfront';
 import {readWaterfront} from './waterfront-settings';
-import {mountSceneLighting,readLightingEffects} from './scene-lighting';
+import {mountSceneLighting,sceneLightingSettings} from './scene-lighting';
 import {mountMountains} from './scene-mountains';
 import {mountainMode} from './mountain-geography';
 import {treeExperiment,treeStudyRendering} from './tree-experiment';
@@ -241,11 +240,12 @@ export function mountPaintedForest(host:HTMLDivElement,recipe:SceneRecipe,onPick
     camera.position.fromArray(shoreView.position);controls.target.fromArray(shoreView.target);
   }
   const mountains=geographicView?mountMountains(scene,camera,recipe,shoreView,mobile,weatherPreset,timeOfDay,sceneParams,sun):undefined;
-  const lightingPreset=lab?'original':readLightingEffects(location.search,pinnedReference);
-  const hdrQuality=sceneParams.get('hdr_quality');
+  const sceneLighting=sceneLightingSettings(location.search,pinnedReference,landmark??environmentById(environmentSelection.route.sceneId??''));
+  const lightingPreset=lab&&!sceneLighting.lab?'original':sceneLighting.effects;
+  const hdrQuality=sceneLighting.lab?sceneParams.get('hdr_quality'):null;
   const economyLighting=hdrQuality==='mobile'||(hdrQuality!=='desktop'&&(mobile||performanceMode));
-  const lightingEffects=(lab||pinnedReference)&&lightingPreset==='original'&&!sceneParams.has('hdr_view')?undefined:mountSceneLighting(renderer,scene,camera,sun,lightingPreset,economyLighting,
-    hdrProfile(location.search,landmark??environmentById(environmentSelection.route.sceneId??'')),sceneParams.get('hdr_view')??'final');
+  const lightingEffects=(lab||pinnedReference)&&lightingPreset==='original'&&sceneLighting.diagnostic==='final'?undefined:mountSceneLighting(renderer,scene,camera,sun,lightingPreset,economyLighting,
+    sceneLighting.profile,sceneLighting.diagnostic);
   const ring=new THREE.Mesh(new THREE.RingGeometry(.95,1.22,32),new THREE.MeshBasicMaterial({color:'#ffdb8b',side:THREE.DoubleSide,depthTest:false}));ring.rotation.x=-Math.PI/2;ring.visible=false;ring.renderOrder=10;scene.add(ring);
   let dirty=true,frame=0,stopped=false,lastReport=0,lastFar=false,frameCount=0,lastWindFrame=0;
   const windEnabled=(recipe.wind??true)&&(allCards.length>0||libraryGroups.size>0)&&!debugSkeleton&&!matchMedia('(prefers-reduced-motion: reduce)').matches;

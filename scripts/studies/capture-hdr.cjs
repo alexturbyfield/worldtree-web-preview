@@ -20,7 +20,7 @@ const cases={woodland:'lat=47.6062&lon=-122.3321&encounter=1&habitat=forest',rai
   page.on('console',m=>{if(m.type()==='error')console.error(name,m.text().slice(0,600));});
   page.on('pageerror',e=>console.error(name,e.message));
   const site=sites.find(s=>s.id===id),location=site?'lat='+site.lat+'&lon='+site.lon+'&habitat=forest&landmark='+id:id;
-  await page.goto((process.env.WORLDTREE_TEST_URL||'http://localhost:3001')+'/explore?'+location+'&mountains=off&hdr_quality='+(process.env.HDR_QUALITY||'auto')+'&seed='+seed+'&wind=0&camera=human&lightEffects=both&timeOfDay='+({night:'moonlight',sunset:'sunset'}[name]||'original'));
+  await page.goto((process.env.WORLDTREE_TEST_URL||'http://localhost:3001')+'/explore?'+location+'&mountains=off&hdr_quality='+(process.env.HDR_QUALITY||'auto')+'&seed='+seed+'&wind=0&camera=human&lightingLab=1&lightEffects=both&timeOfDay='+({night:'moonlight',sunset:'sunset'}[name]||'original'));
   await page.waitForFunction(()=>window.__visual?.s.userData.lightingEffects,null,{timeout:120000});
   if(name==='alpine')await page.waitForFunction(()=>window.__visual.s.userData.landmark?.relief==='ready');
   await page.locator('[data-testid="forest-stage"][data-state="ready"]').waitFor({state:'attached',timeout:120000});
