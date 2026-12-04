@@ -23,6 +23,12 @@ import roraima from '../../../visual-lab/landmarks/roraima.json';
 import grandCanyon from '../../../visual-lab/landmarks/grand-canyon.json';
 import napali from '../../../visual-lab/landmarks/napali.json';
 
+import antelope from '../../../visual-lab/landmarks/antelope.json';
+import vatnajokull from '../../../visual-lab/landmarks/vatnajokull.json';
+import grandprismatic from '../../../visual-lab/landmarks/grand-prismatic.json';
+import giantforest from '../../../visual-lab/landmarks/giant-forest.json';
+import dallol from '../../../visual-lab/landmarks/dallol.json';
+
 type Review={
   id:string;composition:string;cameraReconstruction:string;terrain:string;vegetation:string;lightAndWeather:string;
   palette:string[];validationTargets:string[];
@@ -33,7 +39,7 @@ type Review={
   measurements?:{drawCalls:number;triangles:number;readbackMs:number};
 };
 const reports:Review[]=[socotra,zhangjiajie,deadvlei,milford,uyuni,lencois,zhangye,tsingy,monument,chocolate,
-  landmannalaugar,baobabs,yakushima,paine,plitvice,causeway,pamukkale,hoh,roraima,napali,grandCanyon];
+  landmannalaugar,baobabs,yakushima,paine,plitvice,causeway,pamukkale,hoh,roraima,napali,grandCanyon,antelope,vatnajokull,grandprismatic,giantforest,dallol];
 export default function LandmarkGallery(){
   return <main className="scenic-gallery">
     <nav><Link href="/">← World map</Link><Link href="/lab">Tree Atelier</Link></nav>

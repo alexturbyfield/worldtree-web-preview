@@ -33,7 +33,7 @@ async function run(){
       const checkConsole=msg=>{if(/invalid operation|INVALID_OPERATION|Shader Error|could not compile/i.test(msg.text()))errors.push(msg.text());};
       const checkPage=error=>errors.push(error.message);
       page.on('console',checkConsole);page.on('pageerror',checkPage);
-      const query=new URLSearchParams({lat:site.lat,lon:site.lon,habitat:'forest',seed,wind:'0',lightEffects:'original',
+      const query=new URLSearchParams({lat:site.lat,lon:site.lon,habitat:'forest',seed,wind:'0',lightEffects:args.has('--hdr')?'both':'original',
         ...(baseline?{autoEnvironment:'global-auto-v1'}:{landmark:site.id}),...(inspection?{camera:'inspection'}:{})});
       await page.goto(origin+'/explore?'+query);
       await page.locator('[data-testid="forest-stage"][data-state="ready"]').waitFor({timeout:60000,state:'attached'});
@@ -42,7 +42,8 @@ async function run(){
       const {dataUrl,...report}=await page.evaluate(({width,height})=>{
         const {r,s,c}=window.__visual;
         r.setPixelRatio(1);r.setSize(width,height,false);c.aspect=width/height;c.updateProjectionMatrix();c.updateMatrixWorld();
-        const start=performance.now();r.render(s,c);
+        const start=performance.now();
+        if(s.userData.lightingEffects)s.userData.lightingEffects.render();else r.render(s,c);
         const dataUrl=r.domElement.toDataURL('image/png');
         return {dataUrl,readbackMs:performance.now()-start,position:c.position.toArray(),quaternion:c.quaternion.toArray(),
           fov:c.fov,drawCalls:r.info.render.calls,triangles:r.info.render.triangles,renderInfo:r.info.memory,

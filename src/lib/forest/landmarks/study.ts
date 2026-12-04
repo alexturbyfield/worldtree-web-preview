@@ -15,6 +15,7 @@ import {mountNapali} from './napali';
 import {mountYakushima} from './yakushima';
 import {tsingyRavine} from './tsingy';
 import {mountMonumentValley} from './monument';
+import {mountPassage,mountSpring,mountSequoias} from './batch-five';
 import {readTimeOfDay} from '../time-of-day';
 
 export function landmarkStudy(site:LandmarkProfile){
@@ -68,6 +69,9 @@ export function landmarkStudy(site:LandmarkProfile){
         scene.userData.artRevision=(scene.userData.artRevision??0)+1;scene.userData.recipeShadowDirty=true;
         if(!loaded)foldedRidges(group,site);
       });
+      if(site.family==='ice'||site.family==='slot')mountPassage(group,site);
+      if(site.family==='thermal'||site.family==='brine')mountSpring(group,site,recipe.seed);
+      if(site.family==='sequoia')return mountSequoias(group,site,recipe.seed,recipe.renderMode==='performance');
       if(site.family==='plateau')socotra(group,site,recipe.seed);
       if(site.family==='pillars')zhangjiajie(group,site,recipe.seed);
       if(site.family==='pan')deadvlei(group,site,recipe.seed);

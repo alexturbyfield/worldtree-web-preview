@@ -60,7 +60,7 @@ function uniforms(site:LandmarkProfile){
   const colors=salar&&time==='moonlight'?['#071b3a','#31517a','#9fb6d8']:
     salar&&time==='sunset'?['#765b96','#e39c6e','#ffd2a4']:site.sky;
   return {zenith:{value:new T.Color(colors[0])},horizon:{value:new T.Color(colors[1])},cloudTint:{value:new T.Color(colors[2])},
-    cloudCover:{value:({canyon:.13,plateau:.49,pillars:.79,pan:.13,fjord:.82,salar:.72,dunelakes:.09,folds:.20,razor:.58,buttes:.085,hills:.63,volcanic:.53,avenue:.29,rainwoods:.72,patagonia:.62,pools:.42,basalt:.73,tepui:.59,flutes:.54})[site.family]},
+    cloudCover:{value:({slot:.08,ice:.24,thermal:.35,sequoia:.24,brine:.14,canyon:.13,plateau:.49,pillars:.79,pan:.13,fjord:.82,salar:.72,dunelakes:.09,folds:.20,razor:.58,buttes:.085,hills:.63,volcanic:.53,avenue:.29,rainwoods:.72,patagonia:.62,pools:.42,basalt:.73,tepui:.59,flutes:.54})[site.family]},
     thermalDaylight:{value:site.id==='pamukkale'?1:0},dawn:{value:salar&&time==='sunset'?1:0},salarDaylight:{value:salar&&time!=='moonlight'&&time!=='sunset'?1:0}};
 }
 

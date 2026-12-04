@@ -7,7 +7,10 @@ type Coordinates={lat:number;lon:number};
 type Triplet<T>=[T,T,T];
 export type LandmarkProfile=Coordinates&HDRLayers&{
   id:string;name:string;region:string;radiusKm:number;visibilityKm:number;medallionX?:number;
-  family:'canyon'|'plateau'|'pillars'|'pan'|'fjord'|'salar'|'dunelakes'|'folds'|'razor'|'buttes'|'hills'|'volcanic'|'avenue'|'rainwoods'|'patagonia'|'pools'|'basalt'|'tepui'|'flutes';
+  family:'slot'|'ice'|'thermal'|'brine'|'sequoia'|'canyon'|'plateau'|'pillars'|'pan'|'fjord'|'salar'|'dunelakes'|'folds'|'razor'|'buttes'|'hills'|'volcanic'|'avenue'|'rainwoods'|'patagonia'|'pools'|'basalt'|'tepui'|'flutes';
+  passage?:{width:number;height:number;transmission:number};
+  hydrothermal?:{poolScale:number;ventCelsius?:number;coolingGradient?:number};
+  grove?:{heightScale:number;girthScale:number};
   heading:number;camera:CameraView;inspectionCamera?:CameraView;scale:number;fov?:number;
   sky:Triplet<string>;air:string;fog:[number,number];
   light:{position:Triplet<number>;color:string;intensity:number};
