@@ -1,6 +1,7 @@
 import * as T from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {terrain, earthMaterial, batch, BranchBatch, type Point} from './geometry';
+import {mountAntelopeRim} from './antelope-rim';
 import {mountForestCanopy,type ForestCrown} from './forest-canopy';
 import {randomSource} from '../random';
 import type {LandmarkProfile} from './registry';
@@ -13,7 +14,7 @@ const pigment=(hex:string)=>new T.Color(hex);
 // Rings follow a bent passage. The sandstone has an open roof slot. Ice closes
 // overhead and admits daylight through the mouth and the thin ceiling.
 export function mountPassage(group:T.Group,site:LandmarkProfile){
-  const ice=site.family==='ice',rows=180,columns=96;
+  const ice=site.family==='ice',rows=ice?180:256,columns=ice?96:168;
   const geo=new T.PlaneGeometry(1,1,columns,rows);
   const pos=geo.attributes.position,colors=new Float32Array(pos.count*3);
   const shade=pigment(site.palette[2]),body=pigment(site.palette[0]),lit=pigment(site.palette[1]),col=new T.Color();
@@ -31,6 +32,17 @@ export function mountPassage(group:T.Group,site:LandmarkProfile){
     }else{
       const r=(site.passage?.width??4.45)+1.05*sin(3*a+z*.35)+.68*sin(6*a-z*.47);
       x=bend+r*cos(a)+.55*sin(z*.6+a*4);y=5.2+(site.passage?.height??5.9)*sin(a)+.45*sin(z*.24+a);
+      // Narrow lips cut across only a portion of each sweeping wall.
+      const side=cos(a)>=0?1:-1;
+      for(const [level,center,length,depth] of [[3.2,-1,6,.83],[6.6,-7,8,.94],[8.5,4,5,.60]]){
+        const offset=y-level-.58*sin(z*.48+side*1.8)-.095*z*side;
+        const envelope=exp(-((z-center-side*2.4)**2)/(length*length));
+        const fin=exp(-abs(offset)*(offset<0?5:1.7));
+        x-=side*depth*fin*envelope;
+        y-=.15*fin*envelope;
+      }
+      const mouth=T.MathUtils.smoothstep(Math.min(18-z,z+49),0,8);
+      y=T.MathUtils.lerp(-.18,y,mouth);
       const high=T.MathUtils.clamp(y/10+.23*sin(z*.49+a*2),0,1);
       col.copy(shade).lerp(body,.28+high*.56).lerp(lit,high*high*.74);
     }
@@ -52,7 +64,7 @@ export function mountPassage(group:T.Group,site:LandmarkProfile){
   };
   mat.customProgramCacheKey=()=>ice?'cave-ice':'slot-stone';
   const wall=new T.Mesh(geo,mat);wall.castShadow=wall.receiveShadow=true;group.add(wall);
-  if(!ice){const end=new T.Mesh(new T.IcosahedronGeometry(1,2),new T.MeshStandardMaterial({color:site.palette[2],roughness:.98}));end.scale.set(5,7,3);end.position.set(4,4,-45);group.add(end);}
+  if(!ice)mountAntelopeRim(group,geo,rows,columns);
   if(ice){
     const gravel:Palettes=[],rng=randomSource('glacial-outwash');
     for(let i=0;i<4400;i++){
