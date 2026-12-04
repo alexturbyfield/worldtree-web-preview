@@ -143,8 +143,8 @@
   ],
   "composition": "Red-brown columns of unequal girth frame a shaded opening. Repeated trunks establish scale behind the nearest buttresses.",
   "cameraReconstruction": "Ground-level forest composition based on the Giant Forest grove photograph uploaded in 2006. Individual trees are illustrative.",
-  "terrain": "Rolling duff, fluted basal swelling and long clear boles.",
-  "vegetation": "Giant sequoias with high branched crowns, fine foliage cards and broken patches of forest-floor fronds.",
+  "terrain": "Rolling conifer duff with fine needles, localized contact shade and scattered chips of shed bark around the larger bases.",
+  "vegetation": "Mature giant sequoias with uneven buttresses and recessed basal scars. Clusters of young firs of mixed heights layer the spaces between the distant trunks.",
   "lightAndWeather": "Raking light separates the sunward bark ribs and cool interior woodland.",
   "palette": [
     "#994d31",
@@ -158,12 +158,27 @@
   "heroSelection": "Selected for the visible relationship between the foreground, illuminated subject and enclosing landform.",
   "reviewedOn": "2026-12-04",
   "measurements": {
-    "readbackMs": 4417.60000000149,
-    "drawCalls": 11,
-    "triangles": 508434
+    "readbackMs": 8477.60000000149,
+    "drawCalls": 14,
+    "triangles": 741804
   },
   "visualReview": {
-    "revision": "Turned the key across the boles, added fine bark fibers, and replaced faceted ground clumps with divided fern fronds.",
-    "limitations": "Crown transitions and trunk spacing are more regular than in the grove photograph. This was the most expensive software render."
+    "revision": "Retained hero composition and mature-tree placement. Added locally scaled bark fibers, root shoulders and a root-level inspection camera. Added a fine conifer-duff surface and clustered younger evergreens.",
+    "materialSource": "sequoia-bark.webp uses a cropped and exposure-balanced tile from the Pavel Špindler sequoia base photograph in this reference collection. Attribution and CC BY 3.0 terms accompany the public texture.",
+    "iterations": [
+      {
+        "severity": "major",
+        "hypothesis": "Photo-derived fibers, asymmetric basal lobes and young radial fir crowns will clarify bark, root structure and middle depth.",
+        "evidence": "Fixed-seed hero and root views resolved fibers and floor litter. The first root profile stretched bark on the broadest lobe and sky remained conspicuous between distant bases.",
+        "decision": "revise"
+      },
+      {
+        "severity": "major",
+        "hypothesis": "Shorter root toes, UV distance around the shoulders, contact shade and taller pockets of fir will ground the trunks and close the background.",
+        "evidence": "The root close-up shows twisted bark over the shoulder, a darker cleft and pieces of debris where it enters the soil. In the hero the fir crowns overlap distant trunks while the front clearing stays open.",
+        "decision": "retain for human review"
+      }
+    ],
+    "limitations": "Bark is tiled from a single photographed trunk. Root shapes and younger fir locations are illustrative. The hero rose from 11 to 14 draw calls. Render/readback timings use software WebGL and do not establish device frame rates."
   }
 }

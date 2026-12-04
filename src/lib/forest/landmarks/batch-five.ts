@@ -1,6 +1,7 @@
 import * as T from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {terrain, earthMaterial, batch, BranchBatch, type Point} from './geometry';
+import {sequoiaBole,groveDetails} from './sequoia-detail';
 import {shadeGlacierIce} from './glacier-ice';
 import {mountAntelopeRim} from './antelope-rim';
 import {mountForestCanopy,type ForestCrown} from './forest-canopy';
@@ -174,29 +175,30 @@ type Palettes={at:Point;size:Point;color:string;turn?:number}[];
 
 export function mountSequoias(group:T.Group,site:LandmarkProfile,seed:string,performance:boolean){
   const rng=randomSource(seed+site.id),trunks:T.BufferGeometry[]=[],crowns:ForestCrown[]=[],branches=new BranchBatch();
-  const soil=pigment('#956c4a'),duff=pigment('#504e33');
+  const soil=pigment('#d1bfaa'),duff=pigment('#978a75');
+  const groundMaterial=earthMaterial('forest');groundMaterial.color.set('#9e8067');
   const floor=(x:number,z:number)=>.46*wave(x*.13,z*.13)+.15*sin(x*.8+z*.3);
-  group.add(terrain(214,180,floor,(c,x,z)=>c.copy(soil).lerp(duff,.47+.28*wave(x*.43,z*.43)),earthMaterial('forest')));
   const trees=[[-7,-2,2.5,61],[6,-8,3.5,68],[-3,-27,3.3,73],[-14,-12,2.7,65],[11,-29,2.9,62]];
   for(let i=0;i<142;i++){
     const x=(rng()-.5)*135,z=13-rng()*110;
     if(z>-34&&abs(x)<14)continue;
     trees.push([x,z,.6+rng()*1.65,28+rng()*37]);
   }
-  const col=new T.Color(),bark=pigment(site.palette[0]),furrow=pigment('#482e28');
+  group.add(terrain(214,180,floor,(c,x,z)=>{
+    c.copy(soil).lerp(duff,.47+.28*wave(x*.43,z*.43));
+    let contact=1;
+    for(const [tx,tz,r] of trees){
+      if(abs(x-tx)>r*3||abs(z-tz)>r*3)continue;
+      const distance=Math.hypot(x-tx,z-tz)/r;
+      contact=Math.min(contact,.42+.58*T.MathUtils.smoothstep(distance,1.05,2.6));
+    }
+    c.multiplyScalar(contact);
+  },groundMaterial));
+  const bark=pigment(site.palette[0]);
   for(const [x,z,baseRadius,baseHeight] of trees){
     const r=baseRadius*(site.grove?.girthScale??1),h=baseHeight*(site.grove?.heightScale??1);
     const base=floor(x,z)-.3,phase=rng()*tau;
-    const segments=r>2.4?100:38,rings=24;
-    const geo=new T.PlaneGeometry(1,1,segments,rings),p=geo.attributes.position,colors=new Float32Array(p.count*3);
-    for(let j=0;j<=rings;j++)for(let i=0;i<=segments;i++){
-      const t=pow(j/rings,1.45),a=i/segments*tau,flute=sin(a*13+t*4+phase)+.43*sin(a*29-t*6);
-      const root=exp(-t*22)*(.5+.38*cos(a*6+phase));
-      const radius=r*(1-.89*pow(t,1.4)+root+.055*flute);
-      const k=j*(segments+1)+i;p.setXYZ(k,x+radius*cos(a)+t*t*sin(phase)*2,base+t*h,z+radius*sin(a));
-      col.copy(furrow).lerp(bark,T.MathUtils.clamp(.54+.26*flute+.13*cos(a*6),0,1));col.toArray(colors,k*3);
-    }
-    geo.setAttribute('color',new T.BufferAttribute(colors,3));geo.computeVertexNormals();trunks.push(geo);
+    trunks.push(sequoiaBole(x,z,r,h,phase,floor));
     for(let i=0;i<12;i++){
       const t=.48+i*.043,a=i*2.4+phase,reach=(1.12-t)*h*.24;
       const start=new T.Vector3(x,base+t*h,z),end=start.clone().add(new T.Vector3(cos(a)*reach,2+rng()*3,sin(a)*reach));
@@ -204,16 +206,8 @@ export function mountSequoias(group:T.Group,site:LandmarkProfile,seed:string,per
       crowns.push({at:end.toArray(),size:[reach*.59+1,reach*.57+1,reach*.53+1],color:rng()>.45?'#385944':'#536c45'});
     }
   }
-  const mat=new T.MeshStandardMaterial({vertexColors:true,side:T.DoubleSide,roughness:.98});
-  mat.onBeforeCompile=shader=>{
-    shader.vertexShader='varying vec3 barkPoint;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n barkPoint=position;');
-    shader.fragmentShader='varying vec3 barkPoint;\n'+shader.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
-      vec3 p=barkPoint;float u=p.x*.91+p.z*.72;
-      float fiber=sin(u*34.+sin(p.y*1.3+u*4.)+sin(u*11.+p.y*.3));
-      float strips=sin(u*7.+sin(p.y*.47+u)*1.4)+.39*sin(u*17.-p.y*.34);
-      diffuseColor.rgb*=.67+.32*smoothstep(-.8,.45,strips)+.16*fiber;
-    `);
-  };
+  const mat=new T.MeshStandardMaterial({color:bark,vertexColors:true,side:T.DoubleSide,roughness:.97});
+  const disposeDetails=groveDetails(group,randomSource(seed+'|sequoia-understory'),floor,trees,mat,groundMaterial,branches,performance);
   const wood=new T.Mesh(mergeGeometries(trunks),mat);trunks.forEach(g=>g.dispose());wood.castShadow=wood.receiveShadow=true;group.add(wood);branches.mount(group);
   const understory:Palettes=[];
   for(let i=0;i<4200;i++){const x=(rng()-.5)*95,z=22-rng()*95;if(wave(x*.29,z*.29)<.35)continue;
@@ -228,5 +222,6 @@ export function mountSequoias(group:T.Group,site:LandmarkProfile,seed:string,per
   }
   const fern=new T.BufferGeometry();fern.setAttribute('position',new T.Float32BufferAttribute(leaves,3));fern.computeVertexNormals();
   batch(group,'forest-floor fronds',fern,understory).material.side=T.DoubleSide;
-  return mountForestCanopy(group,crowns.slice(0,60),crowns.slice(60),seed,false,performance,'sequoias').dispose;
+  const canopy=mountForestCanopy(group,crowns.slice(0,60),crowns.slice(60),seed,false,performance,'sequoias');
+  return ()=>{disposeDetails();canopy.dispose();};
 }
